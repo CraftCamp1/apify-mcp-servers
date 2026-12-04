@@ -1,0 +1,40 @@
+{
+  "name": "apify-mcp-servers",
+  "version": "1.0.0",
+  "description": "Zero-dependency stdio-to-Streamable-HTTP MCP launcher and configuration hub for CraftCamp1 / salmon_chaparral hosted Apify MCP servers.",
+  "type": "module",
+  "bin": {
+    "apify-mcp-servers": "./bin/apify-mcp.mjs"
+  },
+  "exports": {
+    ".": "./bin/apify-mcp.mjs"
+  },
+  "scripts": {
+    "test": "node --test test/cli.test.mjs"
+  },
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "keywords": [
+    "mcp",
+    "mcp-server",
+    "model-context-protocol",
+    "apify",
+    "claude",
+    "cursor",
+    "ai-agents",
+    "shopify",
+    "seo",
+    "jobs",
+    "lead-generation"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/CraftCamp1/apify-mcp-servers.git"
+  },
+  "homepage": "https://craftcamp1.github.io/apify-mcp-servers/",
+  "bugs": {
+    "url": "https://github.com/CraftCamp1/apify-mcp-servers/issues"
+  },
+  "license": "MIT"
+}

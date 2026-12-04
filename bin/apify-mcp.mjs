@@ -1,0 +1,268 @@
+#!/usr/bin/env node
+/**
+ * Zero-dependency stdio <-> Streamable HTTP MCP bridge and config helper
+ * for hosted salmon_chaparral Apify MCP servers.
+ */
+import { createInterface } from 'node:readline';
+import { fileURLToPath } from 'node:url';
+
+export const SERVERS = {
+  'ats-career-jobs-mcp': {
+    title: 'Multi-ATS Career Jobs MCP',
+    description: 'Auto-detect ATS platforms and extract live open jobs across Greenhouse, Lever, Ashby, Workable, SmartRecruiters, Recruitee, and Teamtailor.',
+    oauthUrl: 'https://mcp.apify.com/?tools=salmon_chaparral/ats-career-jobs-mcp',
+    standbyUrl: 'https://salmon-chaparral--ats-career-jobs-mcp.apify.actor/mcp',
+    storeUrl: 'https://apify.com/salmon_chaparral/ats-career-jobs-mcp',
+    glamaUrl: 'https://glama.ai/mcp/connectors/io.github.CraftCamp1/ats-career-jobs-mcp',
+    tools: ['extract_company_jobs', 'detect_company_ats', 'search_jobs_across_companies'],
+  },
+  'domain-contact-tech-enricher': {
+    title: 'Domain Contact & Tech Stack Enricher',
+    description: 'Extract emails, phones, social links, DNS/MX/SPF/DMARC email hygiene, and 70+ website tech-stack signatures.',
+    oauthUrl: 'https://mcp.apify.com/?tools=salmon_chaparral/domain-contact-tech-enricher',
+    standbyUrl: 'https://salmon-chaparral--domain-contact-tech-enricher.apify.actor/mcp',
+    storeUrl: 'https://apify.com/salmon_chaparral/domain-contact-tech-enricher',
+    glamaUrl: 'https://glama.ai/mcp/connectors/io.github.CraftCamp1/domain-contact-tech-enricher',
+    tools: ['enrich_domain', 'verify_email_hygiene', 'detect_tech_stack'],
+  },
+  'shopify-store-intel': {
+    title: 'Shopify Store Intel',
+    description: 'Verify Shopify storefronts, detect 120+ installed apps & pixels, analyze catalog pricing/inventory, and export products.',
+    oauthUrl: 'https://mcp.apify.com/?tools=salmon_chaparral/shopify-store-intel',
+    standbyUrl: 'https://salmon-chaparral--shopify-store-intel.apify.actor/mcp',
+    storeUrl: 'https://apify.com/salmon_chaparral/shopify-store-intel',
+    glamaUrl: 'https://glama.ai/mcp/connectors/io.github.CraftCamp1/shopify-store-intel',
+    tools: ['profile_shopify_store', 'detect_shopify_apps', 'extract_shopify_products'],
+  },
+  'seo-llms-auditor': {
+    title: 'Technical SEO & llms.txt AI Auditor',
+    description: 'Audit page technical SEO, XML/gzip sitemaps, robots.txt AI crawler rules, and llms.txt / llms-full.txt readiness.',
+    oauthUrl: 'https://mcp.apify.com/?tools=salmon_chaparral/seo-llms-auditor',
+    standbyUrl: 'https://salmon-chaparral--seo-llms-auditor.apify.actor/mcp',
+    storeUrl: 'https://apify.com/salmon_chaparral/seo-llms-auditor',
+    glamaUrl: 'https://glama.ai/mcp/connectors/io.github.CraftCamp1/seo-llms-auditor',
+    tools: ['audit_page_seo', 'audit_ai_readiness', 'extract_sitemap_urls'],
+  },
+  'mobile-app-store-intel': {
+    title: 'Mobile App Store Intel (iOS & Google Play)',
+    description: 'Search Apple App Store and Google Play, fetch app profiles, extract filtered reviews, and pull top country charts.',
+    oauthUrl: 'https://mcp.apify.com/?tools=salmon_chaparral/mobile-app-store-intel',
+    standbyUrl: 'https://salmon-chaparral--mobile-app-store-intel.apify.actor/mcp',
+    storeUrl: 'https://apify.com/salmon_chaparral/mobile-app-store-intel',
+    glamaUrl: 'https://glama.ai/mcp/connectors/io.github.CraftCamp1/mobile-app-store-intel',
+    tools: ['search_mobile_apps', 'get_app_profile', 'get_app_reviews', 'get_app_store_charts'],
+  },
+};
+
+export function resolveEndpoint(slug, { direct = false } = {}) {
+  if (slug === 'all') {
+    const tools = Object.keys(SERVERS)
+      .map((s) => `salmon_chaparral/${s}`)
+      .join(',');
+    return `https://mcp.apify.com/?tools=${tools}`;
+  }
+  const server = SERVERS[slug];
+  if (!server) {
+    throw new Error(`Unknown server "${slug}". Valid slugs: ${Object.keys(SERVERS).join(', ')}, all`);
+  }
+  return direct ? server.standbyUrl : server.oauthUrl;
+}
+
+export function extractJsonRpcMessages(bodyText, contentType = '') {
+  const trimmed = bodyText.trim();
+  if (!trimmed) return [];
+  if (contentType.includes('text/event-stream') || trimmed.startsWith('event:') || trimmed.startsWith('data:')) {
+    const messages = [];
+    for (const line of trimmed.split(/\r?\n/)) {
+      if (line.startsWith('data:')) {
+        const data = line.slice(5).trim();
+        if (data && data !== '[DONE]') {
+          messages.push(data);
+        }
+      }
+    }
+    return messages;
+  }
+  return [trimmed];
+}
+
+export function formatClientConfig(client, slug) {
+  const url = resolveEndpoint(slug);
+  const name = slug === 'all' ? 'apify-web-intel' : slug;
+  switch (client) {
+    case 'claude':
+      return `claude mcp add --transport http ${name} "${url}"`;
+    case 'cursor':
+      return JSON.stringify(
+        {
+          mcpServers: {
+            [name]: {
+              url,
+              headers: { Authorization: 'Bearer YOUR_APIFY_TOKEN' },
+            },
+          },
+        },
+        null,
+        2,
+      );
+    case 'vscode':
+      return JSON.stringify(
+        {
+          servers: {
+            [name]: {
+              type: 'http',
+              url,
+              headers: { Authorization: 'Bearer ${input:apify_token}' },
+            },
+          },
+        },
+        null,
+        2,
+      );
+    case 'windsurf':
+      return JSON.stringify(
+        {
+          mcpServers: {
+            [name]: {
+              serverUrl: url,
+              headers: { Authorization: 'Bearer YOUR_APIFY_TOKEN' },
+            },
+          },
+        },
+        null,
+        2,
+      );
+    default:
+      throw new Error(`Unsupported client "${client}". Use: claude, cursor, vscode, windsurf`);
+  }
+}
+
+export async function forwardJsonRpc(endpoint, token, rawLine, sessionId, fetchImpl = fetch) {
+  const headers = {
+    'Content-Type': 'application/json',
+    Accept: 'application/json, text/event-stream',
+    Authorization: `Bearer ${token}`,
+  };
+  if (sessionId) {
+    headers['Mcp-Session-Id'] = sessionId;
+  }
+
+  const res = await fetchImpl(endpoint, {
+    method: 'POST',
+    headers,
+    body: rawLine,
+  });
+
+  const nextSessionId = res.headers.get('mcp-session-id') || sessionId;
+  const contentType = res.headers.get('content-type') || '';
+  const bodyText = await res.text();
+
+  if (!res.ok) {
+    let parsedId = null;
+    try {
+      parsedId = JSON.parse(rawLine)?.id ?? null;
+    } catch {}
+    return {
+      sessionId: nextSessionId,
+      messages: [
+        JSON.stringify({
+          jsonrpc: '2.0',
+          id: parsedId,
+          error: {
+            code: -32000,
+            message: `Remote MCP HTTP ${res.status}: ${bodyText.slice(0, 300)}`,
+          },
+        }),
+      ],
+    };
+  }
+
+  return {
+    sessionId: nextSessionId,
+    messages: extractJsonRpcMessages(bodyText, contentType),
+  };
+}
+
+function printHelp() {
+  const lines = [
+    'apify-mcp-servers — stdio <-> Streamable HTTP MCP bridge for salmon_chaparral Apify MCP servers',
+    '',
+    'Usage:',
+    '  apify-mcp-servers --list',
+    '  apify-mcp-servers --config <claude|cursor|vscode|windsurf> [slug|all]',
+    '  APIFY_TOKEN=<token> apify-mcp-servers <slug|all> [--direct]',
+    '',
+    'Available server slugs:',
+    ...Object.entries(SERVERS).map(([slug, info]) => `  ${slug.padEnd(30)} ${info.title}`),
+    '  all                            All 5 servers bundled on mcp.apify.com',
+  ];
+  process.stdout.write(`${lines.join('\n')}\n`);
+}
+
+async function runBridge(slug, { direct = false } = {}) {
+  const token = process.env.APIFY_TOKEN || process.env.APIFY_API_TOKEN;
+  if (!token) {
+    process.stderr.write(
+      'Missing APIFY_TOKEN environment variable. Create one at https://console.apify.com/settings/integrations\n',
+    );
+    process.exit(1);
+  }
+  const endpoint = resolveEndpoint(slug, { direct });
+  let sessionId = null;
+
+  const rl = createInterface({ input: process.stdin, crlfDelay: Infinity });
+  for await (const line of rl) {
+    const trimmed = line.trim();
+    if (!trimmed) continue;
+    try {
+      const result = await forwardJsonRpc(endpoint, token, trimmed, sessionId);
+      sessionId = result.sessionId;
+      for (const msg of result.messages) {
+        process.stdout.write(`${msg}\n`);
+      }
+    } catch (err) {
+      let parsedId = null;
+      try {
+        parsedId = JSON.parse(trimmed)?.id ?? null;
+      } catch {}
+      process.stdout.write(
+        `${JSON.stringify({
+          jsonrpc: '2.0',
+          id: parsedId,
+          error: {
+            code: -32603,
+            message: err instanceof Error ? err.message : String(err),
+          },
+        })}\n`,
+      );
+    }
+  }
+}
+
+async function main(argv = process.argv.slice(2)) {
+  if (argv.length === 0 || argv.includes('--help') || argv.includes('-h')) {
+    printHelp();
+    return;
+  }
+  if (argv.includes('--list')) {
+    process.stdout.write(`${JSON.stringify(SERVERS, null, 2)}\n`);
+    return;
+  }
+  const cfgIdx = argv.indexOf('--config');
+  if (cfgIdx !== -1) {
+    const client = argv[cfgIdx + 1];
+    const slug = argv[cfgIdx + 2] || 'ats-career-jobs-mcp';
+    process.stdout.write(`${formatClientConfig(client, slug)}\n`);
+    return;
+  }
+  const direct = argv.includes('--direct');
+  const slug = argv.find((a) => !a.startsWith('-')) || 'all';
+  await runBridge(slug, { direct });
+}
+
+if (process.argv[1] && fileURLToPath(import.meta.url) === process.argv[1]) {
+  main().catch((err) => {
+    process.stderr.write(`${err instanceof Error ? err.message : String(err)}\n`);
+    process.exit(1);
+  });
+}

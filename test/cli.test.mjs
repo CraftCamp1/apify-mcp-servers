@@ -1,0 +1,70 @@
+import assert from 'node:assert/strict';
+import test from 'node:test';
+import {
+  SERVERS,
+  extractJsonRpcMessages,
+  formatClientConfig,
+  forwardJsonRpc,
+  resolveEndpoint,
+} from '../bin/apify-mcp.mjs';
+
+test('resolveEndpoint returns OAuth proxy and direct Standby URLs', () => {
+  assert.equal(
+    resolveEndpoint('shopify-store-intel'),
+    'https://mcp.apify.com/?tools=salmon_chaparral/shopify-store-intel',
+  );
+  assert.equal(
+    resolveEndpoint('shopify-store-intel', { direct: true }),
+    'https://salmon-chaparral--shopify-store-intel.apify.actor/mcp',
+  );
+  assert.match(resolveEndpoint('all'), /^https:\/\/mcp\.apify\.com\/\?tools=salmon_chaparral\//);
+  assert.equal(Object.keys(SERVERS).length, 5);
+  assert.throws(() => resolveEndpoint('does-not-exist'), /Unknown server/);
+});
+
+test('extractJsonRpcMessages parses JSON and SSE payloads', () => {
+  assert.deepEqual(extractJsonRpcMessages('{"jsonrpc":"2.0","id":1,"result":{}}', 'application/json'), [
+    '{"jsonrpc":"2.0","id":1,"result":{}}',
+  ]);
+  assert.deepEqual(
+    extractJsonRpcMessages('event: message\ndata: {"jsonrpc":"2.0","id":2,"result":{"ok":true}}\n\n', 'text/event-stream'),
+    ['{"jsonrpc":"2.0","id":2,"result":{"ok":true}}'],
+  );
+});
+
+test('formatClientConfig outputs valid snippets for all clients', () => {
+  assert.match(formatClientConfig('claude', 'seo-llms-auditor'), /claude mcp add --transport http/);
+  const cursor = JSON.parse(formatClientConfig('cursor', 'ats-career-jobs-mcp'));
+  assert.equal(
+    cursor.mcpServers['ats-career-jobs-mcp'].url,
+    'https://mcp.apify.com/?tools=salmon_chaparral/ats-career-jobs-mcp',
+  );
+  const vscode = JSON.parse(formatClientConfig('vscode', 'domain-contact-tech-enricher'));
+  assert.equal(vscode.servers['domain-contact-tech-enricher'].type, 'http');
+  const windsurf = JSON.parse(formatClientConfig('windsurf', 'mobile-app-store-intel'));
+  assert.match(windsurf.mcpServers['mobile-app-store-intel'].serverUrl, /mobile-app-store-intel/);
+});
+
+test('forwardJsonRpc sends Authorization header and propagates Mcp-Session-Id', async () => {
+  let captured;
+  const fakeFetch = async (url, init) => {
+    captured = { url, init };
+    return new Response('{"jsonrpc":"2.0","id":1,"result":{"protocolVersion":"2025-06-18"}}', {
+      status: 200,
+      headers: {
+        'content-type': 'application/json',
+        'mcp-session-id': 'sess-123',
+      },
+    });
+  };
+  const res = await forwardJsonRpc(
+    'https://mcp.apify.com/?tools=salmon_chaparral/seo-llms-auditor',
+    'tok_test',
+    '{"jsonrpc":"2.0","id":1,"method":"initialize"}',
+    null,
+    fakeFetch,
+  );
+  assert.equal(captured.init.headers.Authorization, 'Bearer tok_test');
+  assert.equal(res.sessionId, 'sess-123');
+  assert.equal(res.messages.length, 1);
+});

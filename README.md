@@ -119,6 +119,22 @@ claude mcp add --transport http mobile-app-intel \
 3. Set **Endpoint** to `https://mcp.apify.com/?tools=salmon_chaparral/<slug>`.
 4. Set **Authentication** to `Header Auth` with `Authorization: Bearer YOUR_APIFY_TOKEN`.
 
+### Local Stdio Bridge CLI (for stdio-only MCP clients)
+
+Requires Node.js >= 20 (zero external dependencies):
+
+```bash
+# List all servers & tool names
+npx -y github:CraftCamp1/apify-mcp-servers --list
+
+# Print ready-to-paste config for claude, cursor, vscode, or windsurf
+npx -y github:CraftCamp1/apify-mcp-servers --config cursor shopify-store-intel
+
+# Run stdio <-> Streamable HTTP MCP bridge for a single server or all 5 bundled
+APIFY_TOKEN=apify_api_... npx -y github:CraftCamp1/apify-mcp-servers ats-career-jobs-mcp
+APIFY_TOKEN=apify_api_... npx -y github:CraftCamp1/apify-mcp-servers all
+```
+
 ---
 
 ## Server Reference
