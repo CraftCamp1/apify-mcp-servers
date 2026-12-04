@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Audit Technical SEO, XML Sitemaps, robots.txt AI Crawlers &amp; llms.txt via MCP</title>
+  <meta name="description" content="Step-by-step guide to check whether GPTBot, ClaudeBot, and PerplexityBot can index your site, validate /llms.txt soft-404 traps, extract gzip sitemaps, and audit technical SEO via MCP." />
+  <link rel="canonical" href="https://craftcamp1.github.io/apify-mcp-servers/guides/audit-llms-txt-ai-seo-readiness.html" />
+  <meta property="og:type" content="article" />
+  <meta property="og:title" content="Audit Technical SEO, XML Sitemaps, robots.txt AI Crawlers &amp; llms.txt via MCP" />
+  <meta property="og:description" content="Step-by-step guide to check whether GPTBot, ClaudeBot, and PerplexityBot can index your site, validate /llms.txt soft-404 traps, extract gzip sitemaps, and audit technical SEO via MCP." />
+  <meta property="og:url" content="https://craftcamp1.github.io/apify-mcp-servers/guides/audit-llms-txt-ai-seo-readiness.html" />
+  <link rel="stylesheet" href="../style.css" />
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "TechArticle",
+      "headline": "Audit Technical SEO, XML Sitemaps, robots.txt AI Crawlers & llms.txt via MCP",
+      "description": "Step-by-step guide to check whether GPTBot, ClaudeBot, and PerplexityBot can index your site, validate /llms.txt soft-404 traps, extract gzip sitemaps, and audit technical SEO via MCP.",
+      "url": "https://craftcamp1.github.io/apify-mcp-servers/guides/audit-llms-txt-ai-seo-readiness.html",
+      "datePublished": "2026-12-05",
+      "dateModified": "2026-12-05",
+      "author": {
+        "@type": "Organization",
+        "name": "CraftCamp1",
+        "url": "https://github.com/CraftCamp1"
+      }
+    },
+    {
+      "@type": "HowTo",
+      "name": "Audit Technical SEO, XML Sitemaps, robots.txt AI Crawlers & llms.txt via MCP",
+      "description": "Step-by-step guide to check whether GPTBot, ClaudeBot, and PerplexityBot can index your site, validate /llms.txt soft-404 traps, extract gzip sitemaps, and audit technical SEO via MCP.",
+      "step": [
+        {
+          "@type": "HowToStep",
+          "position": 1,
+          "name": "Connect Technical SEO & llms.txt AI Auditor MCP",
+          "text": "Add `https://mcp.apify.com/?tools=salmon_chaparral/seo-llms-auditor` to your MCP client with Apify OAuth or Bearer token."
+        },
+        {
+          "@type": "HowToStep",
+          "position": 2,
+          "name": "Check AI crawler policies and llms.txt",
+          "text": "Call `audit_ai_readiness` on your domain to inspect `/robots.txt` rules for GPTBot, OAI-SearchBot, ChatGPT-User, ClaudeBot, Claude-SearchBot, PerplexityBot, Google-Extended, CCBot, and Applebot-Extended, plus `/llms.txt` soft-404 traps."
+        },
+        {
+          "@type": "HowToStep",
+          "position": 3,
+          "name": "Run page-level technical SEO & JSON-LD checks",
+          "text": "Call `audit_page_seo` with `checkBrokenLinks: true` to inspect redirects, TTFB, security headers, canonicals, OpenGraph, headings, image alts, JSON-LD errors, and broken links."
+        },
+        {
+          "@type": "HowToStep",
+          "position": 4,
+          "name": "Extract every sitemap URL automatically",
+          "text": "Use `extract_sitemap_urls` to recursively expand sitemap indexes and `.xml.gz` files."
+        }
+      ]
+    }
+  ]
+}
+  </script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="wrap">
+      <nav class="breadcrumb" aria-label="Breadcrumb">
+        <a href="../">&larr; All Remote MCP Servers</a> &middot;
+        <a href="../servers/seo-llms-auditor.html">Server Reference</a> &middot;
+        <a href="../llms.txt">llms.txt</a>
+      </nav>
+      <div class="eyebrow">MCP Integration Guide &middot; Pure-HTTP Apify Remote MCP</div>
+      <h1>Audit Technical SEO, XML Sitemaps, robots.txt AI Crawlers &amp; llms.txt via MCP</h1>
+      <p class="lead">Give Claude Code, Cursor, or your CI workflow a pure-HTTP auditor that scores technical SEO (0–100), parses recursive XML/gzip sitemaps, and checks AI-search readiness in seconds.</p>
+      <div class="header-actions">
+        <a class="btn btn-primary" href="https://apify.com/salmon_chaparral/seo-llms-auditor" target="_blank" rel="noopener">Try Live on Apify Store</a>
+        <a class="btn btn-secondary" href="../servers/seo-llms-auditor.html">Full Tool Reference</a>
+        <a class="btn btn-secondary" href="https://github.com/CraftCamp1/apify-mcp-servers" target="_blank" rel="noopener">GitHub Repo</a>
+      </div>
+    </div>
+  </header>
+
+  <main class="wrap page-main">
+    <section class="panel">
+      <h2>Step-by-Step Workflow</h2>
+      <ol class="task-list">
+        <li><strong>Connect Technical SEO &amp; llms.txt AI Auditor MCP:</strong> Add `https://mcp.apify.com/?tools=salmon_chaparral/seo-llms-auditor` to your MCP client with Apify OAuth or Bearer token.</li>
+        <li><strong>Check AI crawler policies and llms.txt:</strong> Call `audit_ai_readiness` on your domain to inspect `/robots.txt` rules for GPTBot, OAI-SearchBot, ChatGPT-User, ClaudeBot, Claude-SearchBot, PerplexityBot, Google-Extended, CCBot, and Applebot-Extended, plus `/llms.txt` soft-404 traps.</li>
+        <li><strong>Run page-level technical SEO &amp; JSON-LD checks:</strong> Call `audit_page_seo` with `checkBrokenLinks: true` to inspect redirects, TTFB, security headers, canonicals, OpenGraph, headings, image alts, JSON-LD errors, and broken links.</li>
+        <li><strong>Extract every sitemap URL automatically:</strong> Use `extract_sitemap_urls` to recursively expand sitemap indexes and `.xml.gz` files.</li>
+      </ol>
+    </section>
+
+    <section class="panel">
+      <h2>Copy-Paste Setup &amp; Examples</h2>
+      <h3>Add to Claude Code</h3>
+      <pre><code>claude mcp add --transport http seo-llms-auditor \
+  &quot;https://mcp.apify.com/?tools=salmon_chaparral/seo-llms-auditor&quot;</code></pre>
+      <h3>Example Agent Prompt</h3>
+      <pre><code>Audit https://docs.apify.com for AI-search readiness: list which AI crawlers are blocked or allowed in robots.txt, check whether /llms.txt is valid Markdown, and run a technical SEO audit on the homepage.</code></pre>
+      <h3>Example Tool Arguments (audit_ai_readiness)</h3>
+      <pre><code>{
+  &quot;url&quot;: &quot;https://docs.apify.com&quot;,
+  &quot;maxSitemapUrls&quot;: 500
+}</code></pre>
+    </section>
+
+    <section class="panel">
+      <h2>Live One-Click Apify Store Tasks</h2>
+      <p class="note">Run these pre-configured public Apify Store tasks directly in the browser or via REST API:</p>
+      <ul class="task-list">
+        <li><a href="https://apify.com/salmon_chaparral/seo-llms-auditor/examples/llms-txt-ai-readiness-checker" target="_blank" rel="noopener">llms.txt &amp; AI Crawler robots.txt Readiness Checker</a></li>
+        <li><a href="https://apify.com/salmon_chaparral/seo-llms-auditor/examples/xml-sitemap-url-extractor" target="_blank" rel="noopener">Fast XML Sitemap &amp; Gzip Sitemap URL Extractor</a></li>
+        <li><a href="https://apify.com/salmon_chaparral/seo-llms-auditor/examples/technical-seo-meta-jsonld-auditor" target="_blank" rel="noopener">Technical SEO, OpenGraph &amp; JSON-LD Schema Auditor</a></li>
+        <li><a href="https://apify.com/salmon_chaparral/seo-llms-auditor/examples/robots-txt-ai-bot-policy-checker" target="_blank" rel="noopener">robots.txt AI Bot Policy Checker (GPTBot &amp; ClaudeBot)</a></li>
+        <li><a href="https://apify.com/salmon_chaparral/seo-llms-auditor/examples/meta-tags-canonical-opengraph-checker" target="_blank" rel="noopener">Meta Tags, Canonical URL &amp; OpenGraph SEO Checker API</a></li>
+      </ul>
+    </section>
+
+    <section class="panel">
+      <h2>More MCP Guides</h2>
+      <div class="sibling-links">
+        <a href="./claude-code-apify-mcp-setup.html">Connect Apify Remote MCP Servers to Claude Code, Cursor, VS Code, Windsurf &amp; n8n</a>
+        <a href="./scrape-greenhouse-ashby-lever-jobs-mcp.html">Extract Live Greenhouse, Lever, Ashby &amp; Workable Jobs from AI Agents via MCP</a>
+        <a href="./shopify-competitor-app-stack-audit-mcp.html">Audit Competitor Shopify App Stacks, Pixels &amp; Pricing with an MCP Server</a>
+        <a href="./enrich-b2b-domains-mx-dmarc-tech-stack.html">Enrich B2B Domains with Emails, DNS MX/SPF/DMARC Hygiene &amp; Tech Stacks via MCP</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer wrap">
+    <span>Published by <a href="https://github.com/CraftCamp1">CraftCamp1</a> &middot; <a href="../">Hub</a> &middot; <a href="../llms.txt">llms.txt</a> &middot; <a href="../sitemap.xml">sitemap.xml</a></span>
+  </footer>
+</body>
+</html>

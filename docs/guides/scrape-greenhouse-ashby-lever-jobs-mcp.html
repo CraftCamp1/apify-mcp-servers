@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Extract Live Greenhouse, Lever, Ashby &amp; Workable Jobs from AI Agents via MCP</title>
+  <meta name="description" content="How to auto-detect company ATS platforms and query live open job postings from Greenhouse, Lever, Ashby, Workable, SmartRecruiters, Recruitee, and Teamtailor in Claude Code, Cursor, or n8n." />
+  <link rel="canonical" href="https://craftcamp1.github.io/apify-mcp-servers/guides/scrape-greenhouse-ashby-lever-jobs-mcp.html" />
+  <meta property="og:type" content="article" />
+  <meta property="og:title" content="Extract Live Greenhouse, Lever, Ashby &amp; Workable Jobs from AI Agents via MCP" />
+  <meta property="og:description" content="How to auto-detect company ATS platforms and query live open job postings from Greenhouse, Lever, Ashby, Workable, SmartRecruiters, Recruitee, and Teamtailor in Claude Code, Cursor, or n8n." />
+  <meta property="og:url" content="https://craftcamp1.github.io/apify-mcp-servers/guides/scrape-greenhouse-ashby-lever-jobs-mcp.html" />
+  <link rel="stylesheet" href="../style.css" />
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "TechArticle",
+      "headline": "Extract Live Greenhouse, Lever, Ashby & Workable Jobs from AI Agents via MCP",
+      "description": "How to auto-detect company ATS platforms and query live open job postings from Greenhouse, Lever, Ashby, Workable, SmartRecruiters, Recruitee, and Teamtailor in Claude Code, Cursor, or n8n.",
+      "url": "https://craftcamp1.github.io/apify-mcp-servers/guides/scrape-greenhouse-ashby-lever-jobs-mcp.html",
+      "datePublished": "2026-12-05",
+      "dateModified": "2026-12-05",
+      "author": {
+        "@type": "Organization",
+        "name": "CraftCamp1",
+        "url": "https://github.com/CraftCamp1"
+      }
+    },
+    {
+      "@type": "HowTo",
+      "name": "Extract Live Greenhouse, Lever, Ashby & Workable Jobs from AI Agents via MCP",
+      "description": "How to auto-detect company ATS platforms and query live open job postings from Greenhouse, Lever, Ashby, Workable, SmartRecruiters, Recruitee, and Teamtailor in Claude Code, Cursor, or n8n.",
+      "step": [
+        {
+          "@type": "HowToStep",
+          "position": 1,
+          "name": "Connect Multi-ATS Career Jobs MCP",
+          "text": "Add `https://mcp.apify.com/?tools=salmon_chaparral/ats-career-jobs-mcp` to Claude Code, Cursor, VS Code, or n8n via Apify OAuth or Bearer token."
+        },
+        {
+          "@type": "HowToStep",
+          "position": 2,
+          "name": "Auto-detect ATS platforms from plain domains",
+          "text": "Call `detect_company_ats` with a list of company domains like `[\"stripe.com\", \"linear.app\", \"figma.com\"]` to resolve each ATS provider and board slug."
+        },
+        {
+          "@type": "HowToStep",
+          "position": 3,
+          "name": "Extract and filter live roles",
+          "text": "Call `extract_company_jobs` or `search_jobs_across_companies` with `remoteOnly: true`, `keywords`, `locationFilter`, or `departmentFilter` to get normalized JSON postings."
+        },
+        {
+          "@type": "HowToStep",
+          "position": 4,
+          "name": "Run scheduled batch pipelines on Apify",
+          "text": "Use the pre-configured Greenhouse, Ashby, Lever, Workable, and Remote Tech Jobs Apify Store tasks for recurring dataset exports."
+        }
+      ]
+    }
+  ]
+}
+  </script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="wrap">
+      <nav class="breadcrumb" aria-label="Breadcrumb">
+        <a href="../">&larr; All Remote MCP Servers</a> &middot;
+        <a href="../servers/ats-career-jobs-mcp.html">Server Reference</a> &middot;
+        <a href="../llms.txt">llms.txt</a>
+      </nav>
+      <div class="eyebrow">MCP Integration Guide &middot; Pure-HTTP Apify Remote MCP</div>
+      <h1>Extract Live Greenhouse, Lever, Ashby &amp; Workable Jobs from AI Agents via MCP</h1>
+      <p class="lead">Pull structured, real-time job postings directly from official public ATS JSON APIs without headless browsers, brittle CSS selectors, or manual board-slug lookups.</p>
+      <div class="header-actions">
+        <a class="btn btn-primary" href="https://apify.com/salmon_chaparral/ats-career-jobs-mcp" target="_blank" rel="noopener">Try Live on Apify Store</a>
+        <a class="btn btn-secondary" href="../servers/ats-career-jobs-mcp.html">Full Tool Reference</a>
+        <a class="btn btn-secondary" href="https://github.com/CraftCamp1/apify-mcp-servers" target="_blank" rel="noopener">GitHub Repo</a>
+      </div>
+    </div>
+  </header>
+
+  <main class="wrap page-main">
+    <section class="panel">
+      <h2>Step-by-Step Workflow</h2>
+      <ol class="task-list">
+        <li><strong>Connect Multi-ATS Career Jobs MCP:</strong> Add `https://mcp.apify.com/?tools=salmon_chaparral/ats-career-jobs-mcp` to Claude Code, Cursor, VS Code, or n8n via Apify OAuth or Bearer token.</li>
+        <li><strong>Auto-detect ATS platforms from plain domains:</strong> Call `detect_company_ats` with a list of company domains like `[&quot;stripe.com&quot;, &quot;linear.app&quot;, &quot;figma.com&quot;]` to resolve each ATS provider and board slug.</li>
+        <li><strong>Extract and filter live roles:</strong> Call `extract_company_jobs` or `search_jobs_across_companies` with `remoteOnly: true`, `keywords`, `locationFilter`, or `departmentFilter` to get normalized JSON postings.</li>
+        <li><strong>Run scheduled batch pipelines on Apify:</strong> Use the pre-configured Greenhouse, Ashby, Lever, Workable, and Remote Tech Jobs Apify Store tasks for recurring dataset exports.</li>
+      </ol>
+    </section>
+
+    <section class="panel">
+      <h2>Copy-Paste Setup &amp; Examples</h2>
+      <h3>Add to Claude Code</h3>
+      <pre><code>claude mcp add --transport http ats-career-jobs \
+  &quot;https://mcp.apify.com/?tools=salmon_chaparral/ats-career-jobs-mcp&quot;</code></pre>
+      <h3>Example Agent Prompt</h3>
+      <pre><code>Detect which ATS Linear, Figma, and Ramp use, then extract all remote backend engineering roles posted across their boards with department and apply URL.</code></pre>
+      <h3>Example Tool Arguments (search_jobs_across_companies)</h3>
+      <pre><code>{
+  &quot;targets&quot;: [&quot;greenhouse:figma&quot;, &quot;ashby:linear&quot;, &quot;ashby:ramp&quot;],
+  &quot;query&quot;: &quot;backend,staff&quot;,
+  &quot;remoteOnly&quot;: true,
+  &quot;maxJobsPerCompany&quot;: 25
+}</code></pre>
+    </section>
+
+    <section class="panel">
+      <h2>Live One-Click Apify Store Tasks</h2>
+      <p class="note">Run these pre-configured public Apify Store tasks directly in the browser or via REST API:</p>
+      <ul class="task-list">
+        <li><a href="https://apify.com/salmon_chaparral/ats-career-jobs-mcp/examples/greenhouse-jobs-extractor" target="_blank" rel="noopener">Greenhouse Job Board Scraper &amp; JSON API Extractor</a></li>
+        <li><a href="https://apify.com/salmon_chaparral/ats-career-jobs-mcp/examples/ashby-lever-jobs-extractor" target="_blank" rel="noopener">Ashby &amp; Lever Career Site Jobs Scraper &amp; API</a></li>
+        <li><a href="https://apify.com/salmon_chaparral/ats-career-jobs-mcp/examples/workable-smartrecruiters-jobs-extractor" target="_blank" rel="noopener">Workable &amp; SmartRecruiters Career Jobs Scraper &amp; API</a></li>
+        <li><a href="https://apify.com/salmon_chaparral/ats-career-jobs-mcp/examples/company-career-page-ats-detector" target="_blank" rel="noopener">Company Career Page ATS Detector &amp; Job Feed Finder</a></li>
+        <li><a href="https://apify.com/salmon_chaparral/ats-career-jobs-mcp/examples/lever-career-jobs-scraper" target="_blank" rel="noopener">Lever Job Board Scraper &amp; Career Postings JSON API</a></li>
+        <li><a href="https://apify.com/salmon_chaparral/ats-career-jobs-mcp/examples/remote-tech-jobs-ats-aggregator" target="_blank" rel="noopener">Remote Tech Jobs Multi-ATS Aggregator &amp; JSON API</a></li>
+      </ul>
+    </section>
+
+    <section class="panel">
+      <h2>More MCP Guides</h2>
+      <div class="sibling-links">
+        <a href="./claude-code-apify-mcp-setup.html">Connect Apify Remote MCP Servers to Claude Code, Cursor, VS Code, Windsurf &amp; n8n</a>
+        <a href="./shopify-competitor-app-stack-audit-mcp.html">Audit Competitor Shopify App Stacks, Pixels &amp; Pricing with an MCP Server</a>
+        <a href="./audit-llms-txt-ai-seo-readiness.html">Audit Technical SEO, XML Sitemaps, robots.txt AI Crawlers &amp; llms.txt via MCP</a>
+        <a href="./enrich-b2b-domains-mx-dmarc-tech-stack.html">Enrich B2B Domains with Emails, DNS MX/SPF/DMARC Hygiene &amp; Tech Stacks via MCP</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer wrap">
+    <span>Published by <a href="https://github.com/CraftCamp1">CraftCamp1</a> &middot; <a href="../">Hub</a> &middot; <a href="../llms.txt">llms.txt</a> &middot; <a href="../sitemap.xml">sitemap.xml</a></span>
+  </footer>
+</body>
+</html>

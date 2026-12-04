@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Audit Competitor Shopify App Stacks, Pixels &amp; Pricing with an MCP Server</title>
+  <meta name="description" content="How to verify Shopify storefronts, detect 120+ installed apps and marketing pixels (Klaviyo, Gorgias, Attentive, Yotpo), analyze catalog pricing, and export SKUs via MCP." />
+  <link rel="canonical" href="https://craftcamp1.github.io/apify-mcp-servers/guides/shopify-competitor-app-stack-audit-mcp.html" />
+  <meta property="og:type" content="article" />
+  <meta property="og:title" content="Audit Competitor Shopify App Stacks, Pixels &amp; Pricing with an MCP Server" />
+  <meta property="og:description" content="How to verify Shopify storefronts, detect 120+ installed apps and marketing pixels (Klaviyo, Gorgias, Attentive, Yotpo), analyze catalog pricing, and export SKUs via MCP." />
+  <meta property="og:url" content="https://craftcamp1.github.io/apify-mcp-servers/guides/shopify-competitor-app-stack-audit-mcp.html" />
+  <link rel="stylesheet" href="../style.css" />
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "TechArticle",
+      "headline": "Audit Competitor Shopify App Stacks, Pixels & Pricing with an MCP Server",
+      "description": "How to verify Shopify storefronts, detect 120+ installed apps and marketing pixels (Klaviyo, Gorgias, Attentive, Yotpo), analyze catalog pricing, and export SKUs via MCP.",
+      "url": "https://craftcamp1.github.io/apify-mcp-servers/guides/shopify-competitor-app-stack-audit-mcp.html",
+      "datePublished": "2026-12-05",
+      "dateModified": "2026-12-05",
+      "author": {
+        "@type": "Organization",
+        "name": "CraftCamp1",
+        "url": "https://github.com/CraftCamp1"
+      }
+    },
+    {
+      "@type": "HowTo",
+      "name": "Audit Competitor Shopify App Stacks, Pixels & Pricing with an MCP Server",
+      "description": "How to verify Shopify storefronts, detect 120+ installed apps and marketing pixels (Klaviyo, Gorgias, Attentive, Yotpo), analyze catalog pricing, and export SKUs via MCP.",
+      "step": [
+        {
+          "@type": "HowToStep",
+          "position": 1,
+          "name": "Connect Shopify Store Intel MCP",
+          "text": "Add `https://mcp.apify.com/?tools=salmon_chaparral/shopify-store-intel` over Streamable HTTP using Apify OAuth or an Apify API token."
+        },
+        {
+          "@type": "HowToStep",
+          "position": 2,
+          "name": "Fingerprint installed Shopify apps & pixels",
+          "text": "Run `detect_shopify_apps` for fast single-request detection across 120+ tools (Email/SMS, Support, Reviews, Subscriptions, Loyalty, BNPL, Analytics)."
+        },
+        {
+          "@type": "HowToStep",
+          "position": 3,
+          "name": "Benchmark catalog pricing & inventory",
+          "text": "Run `profile_shopify_store` to compute median/min/max prices, discount depth, variant availability, theme metadata, and store contacts."
+        },
+        {
+          "@type": "HowToStep",
+          "position": 4,
+          "name": "Export normalized product catalogs",
+          "text": "Call `extract_shopify_products` or launch the Apify Product Catalog Exporter task for paginated SKU, variant, and stock JSON/CSV tables."
+        }
+      ]
+    }
+  ]
+}
+  </script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="wrap">
+      <nav class="breadcrumb" aria-label="Breadcrumb">
+        <a href="../">&larr; All Remote MCP Servers</a> &middot;
+        <a href="../servers/shopify-store-intel.html">Server Reference</a> &middot;
+        <a href="../llms.txt">llms.txt</a>
+      </nav>
+      <div class="eyebrow">MCP Integration Guide &middot; Pure-HTTP Apify Remote MCP</div>
+      <h1>Audit Competitor Shopify App Stacks, Pixels &amp; Pricing with an MCP Server</h1>
+      <p class="lead">Turn any AI agent into a Shopify e-commerce analyst: detect 120+ installed apps and ad pixels, benchmark catalog pricing and out-of-stock rates, and export clean product feeds.</p>
+      <div class="header-actions">
+        <a class="btn btn-primary" href="https://apify.com/salmon_chaparral/shopify-store-intel" target="_blank" rel="noopener">Try Live on Apify Store</a>
+        <a class="btn btn-secondary" href="../servers/shopify-store-intel.html">Full Tool Reference</a>
+        <a class="btn btn-secondary" href="https://github.com/CraftCamp1/apify-mcp-servers" target="_blank" rel="noopener">GitHub Repo</a>
+      </div>
+    </div>
+  </header>
+
+  <main class="wrap page-main">
+    <section class="panel">
+      <h2>Step-by-Step Workflow</h2>
+      <ol class="task-list">
+        <li><strong>Connect Shopify Store Intel MCP:</strong> Add `https://mcp.apify.com/?tools=salmon_chaparral/shopify-store-intel` over Streamable HTTP using Apify OAuth or an Apify API token.</li>
+        <li><strong>Fingerprint installed Shopify apps &amp; pixels:</strong> Run `detect_shopify_apps` for fast single-request detection across 120+ tools (Email/SMS, Support, Reviews, Subscriptions, Loyalty, BNPL, Analytics).</li>
+        <li><strong>Benchmark catalog pricing &amp; inventory:</strong> Run `profile_shopify_store` to compute median/min/max prices, discount depth, variant availability, theme metadata, and store contacts.</li>
+        <li><strong>Export normalized product catalogs:</strong> Call `extract_shopify_products` or launch the Apify Product Catalog Exporter task for paginated SKU, variant, and stock JSON/CSV tables.</li>
+      </ol>
+    </section>
+
+    <section class="panel">
+      <h2>Copy-Paste Setup &amp; Examples</h2>
+      <h3>Add to Claude Code</h3>
+      <pre><code>claude mcp add --transport http shopify-intel \
+  &quot;https://mcp.apify.com/?tools=salmon_chaparral/shopify-store-intel&quot;</code></pre>
+      <h3>Example Agent Prompt</h3>
+      <pre><code>Profile allbirds.com and deathwishcoffee.com: compare their email/SMS apps, review platforms, support desk, median product price, and out-of-stock ratio.</code></pre>
+      <h3>Example Tool Arguments (profile_shopify_store)</h3>
+      <pre><code>{
+  &quot;storeUrl&quot;: &quot;allbirds.com&quot;,
+  &quot;includeProducts&quot;: true,
+  &quot;maxProducts&quot;: 100,
+  &quot;includeContacts&quot;: true,
+  &quot;includeCatalogAnalytics&quot;: true
+}</code></pre>
+    </section>
+
+    <section class="panel">
+      <h2>Live One-Click Apify Store Tasks</h2>
+      <p class="note">Run these pre-configured public Apify Store tasks directly in the browser or via REST API:</p>
+      <ul class="task-list">
+        <li><a href="https://apify.com/salmon_chaparral/shopify-store-intel/examples/shopify-app-stack-detector" target="_blank" rel="noopener">Shopify App &amp; Pixel Stack Detector (120+ Apps)</a></li>
+        <li><a href="https://apify.com/salmon_chaparral/shopify-store-intel/examples/shopify-product-catalog-exporter" target="_blank" rel="noopener">Shopify Product Catalog, SKU &amp; Pricing Exporter</a></li>
+        <li><a href="https://apify.com/salmon_chaparral/shopify-store-intel/examples/shopify-inventory-pricing-monitor" target="_blank" rel="noopener">Shopify Store Price &amp; Out-of-Stock Inventory Tracker</a></li>
+        <li><a href="https://apify.com/salmon_chaparral/shopify-store-intel/examples/shopify-theme-currency-detector" target="_blank" rel="noopener">Shopify Theme Detector, Currency &amp; Store Checker API</a></li>
+        <li><a href="https://apify.com/salmon_chaparral/shopify-store-intel/examples/shopify-marketing-pixels-tracker" target="_blank" rel="noopener">Shopify Marketing Pixels, Meta, GA4 &amp; Klaviyo Detector</a></li>
+      </ul>
+    </section>
+
+    <section class="panel">
+      <h2>More MCP Guides</h2>
+      <div class="sibling-links">
+        <a href="./claude-code-apify-mcp-setup.html">Connect Apify Remote MCP Servers to Claude Code, Cursor, VS Code, Windsurf &amp; n8n</a>
+        <a href="./scrape-greenhouse-ashby-lever-jobs-mcp.html">Extract Live Greenhouse, Lever, Ashby &amp; Workable Jobs from AI Agents via MCP</a>
+        <a href="./audit-llms-txt-ai-seo-readiness.html">Audit Technical SEO, XML Sitemaps, robots.txt AI Crawlers &amp; llms.txt via MCP</a>
+        <a href="./enrich-b2b-domains-mx-dmarc-tech-stack.html">Enrich B2B Domains with Emails, DNS MX/SPF/DMARC Hygiene &amp; Tech Stacks via MCP</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer wrap">
+    <span>Published by <a href="https://github.com/CraftCamp1">CraftCamp1</a> &middot; <a href="../">Hub</a> &middot; <a href="../llms.txt">llms.txt</a> &middot; <a href="../sitemap.xml">sitemap.xml</a></span>
+  </footer>
+</body>
+</html>

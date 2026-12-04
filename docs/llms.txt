@@ -8,7 +8,15 @@
 - Official MCP Registry: https://registry.modelcontextprotocol.io/v0/servers?search=CraftCamp1
 - All-in-One OAuth MCP Bundle: `https://mcp.apify.com/?tools=salmon_chaparral/ats-career-jobs-mcp,salmon_chaparral/domain-contact-tech-enricher,salmon_chaparral/shopify-store-intel,salmon_chaparral/seo-llms-auditor,salmon_chaparral/mobile-app-store-intel`
 
-## Hosted Remote MCP Servers
+## Developer Guides
+
+- [Connect Apify Remote MCP Servers to Claude Code, Cursor, VS Code, Windsurf & n8n](https://craftcamp1.github.io/apify-mcp-servers/guides/claude-code-apify-mcp-setup.html)
+- [Extract Live Greenhouse, Lever, Ashby & Workable Jobs from AI Agents via MCP](https://craftcamp1.github.io/apify-mcp-servers/guides/scrape-greenhouse-ashby-lever-jobs-mcp.html)
+- [Audit Competitor Shopify App Stacks, Pixels & Pricing with an MCP Server](https://craftcamp1.github.io/apify-mcp-servers/guides/shopify-competitor-app-stack-audit-mcp.html)
+- [Audit Technical SEO, XML Sitemaps, robots.txt AI Crawlers & llms.txt via MCP](https://craftcamp1.github.io/apify-mcp-servers/guides/audit-llms-txt-ai-seo-readiness.html)
+- [Enrich B2B Domains with Emails, DNS MX/SPF/DMARC Hygiene & Tech Stacks via MCP](https://craftcamp1.github.io/apify-mcp-servers/guides/enrich-b2b-domains-mx-dmarc-tech-stack.html)
+
+## Hosted Remote MCP Servers (26 Pre-Built Apify Store Tasks)
 
 ### 1. Multi-ATS Career Jobs MCP
 - Docs Page: https://craftcamp1.github.io/apify-mcp-servers/servers/ats-career-jobs-mcp.html
@@ -24,6 +32,8 @@
   - [Ashby & Lever Career Site Jobs Scraper & API](https://apify.com/salmon_chaparral/ats-career-jobs-mcp/examples/ashby-lever-jobs-extractor)
   - [Workable & SmartRecruiters Career Jobs Scraper & API](https://apify.com/salmon_chaparral/ats-career-jobs-mcp/examples/workable-smartrecruiters-jobs-extractor)
   - [Company Career Page ATS Detector & Job Feed Finder](https://apify.com/salmon_chaparral/ats-career-jobs-mcp/examples/company-career-page-ats-detector)
+  - [Lever Job Board Scraper & Career Postings JSON API](https://apify.com/salmon_chaparral/ats-career-jobs-mcp/examples/lever-career-jobs-scraper)
+  - [Remote Tech Jobs Multi-ATS Aggregator & JSON API](https://apify.com/salmon_chaparral/ats-career-jobs-mcp/examples/remote-tech-jobs-ats-aggregator)
 
 ### 2. Domain Contact & Tech Stack Enricher
 - Docs Page: https://craftcamp1.github.io/apify-mcp-servers/servers/domain-contact-tech-enricher.html
@@ -39,6 +49,8 @@
   - [Website Tech Stack Detector & Contact Enricher API](https://apify.com/salmon_chaparral/domain-contact-tech-enricher/examples/website-tech-stack-detector)
   - [Domain DNS, MX, SPF & DMARC Email Security Checker](https://apify.com/salmon_chaparral/domain-contact-tech-enricher/examples/domain-dns-spf-dmarc-security-audit)
   - [B2B Website Email, Phone & Social Profile Extractor](https://apify.com/salmon_chaparral/domain-contact-tech-enricher/examples/b2b-website-emails-socials-extractor)
+  - [Company LinkedIn & Social Media Profile Finder API](https://apify.com/salmon_chaparral/domain-contact-tech-enricher/examples/company-social-profiles-linkedin-finder)
+  - [SaaS Website Tech Stack & CMS Detector API (70+ Tools)](https://apify.com/salmon_chaparral/domain-contact-tech-enricher/examples/saas-tech-stack-cms-detector)
 
 ### 3. Shopify Store Intel
 - Docs Page: https://craftcamp1.github.io/apify-mcp-servers/servers/shopify-store-intel.html
@@ -53,6 +65,8 @@
   - [Shopify App & Pixel Stack Detector (120+ Apps)](https://apify.com/salmon_chaparral/shopify-store-intel/examples/shopify-app-stack-detector)
   - [Shopify Product Catalog, SKU & Pricing Exporter](https://apify.com/salmon_chaparral/shopify-store-intel/examples/shopify-product-catalog-exporter)
   - [Shopify Store Price & Out-of-Stock Inventory Tracker](https://apify.com/salmon_chaparral/shopify-store-intel/examples/shopify-inventory-pricing-monitor)
+  - [Shopify Theme Detector, Currency & Store Checker API](https://apify.com/salmon_chaparral/shopify-store-intel/examples/shopify-theme-currency-detector)
+  - [Shopify Marketing Pixels, Meta, GA4 & Klaviyo Detector](https://apify.com/salmon_chaparral/shopify-store-intel/examples/shopify-marketing-pixels-tracker)
 
 ### 4. Technical SEO & llms.txt AI Auditor
 - Docs Page: https://craftcamp1.github.io/apify-mcp-servers/servers/seo-llms-auditor.html
@@ -67,6 +81,8 @@
   - [llms.txt & AI Crawler robots.txt Readiness Checker](https://apify.com/salmon_chaparral/seo-llms-auditor/examples/llms-txt-ai-readiness-checker)
   - [Fast XML Sitemap & Gzip Sitemap URL Extractor](https://apify.com/salmon_chaparral/seo-llms-auditor/examples/xml-sitemap-url-extractor)
   - [Technical SEO, OpenGraph & JSON-LD Schema Auditor](https://apify.com/salmon_chaparral/seo-llms-auditor/examples/technical-seo-meta-jsonld-auditor)
+  - [robots.txt AI Bot Policy Checker (GPTBot & ClaudeBot)](https://apify.com/salmon_chaparral/seo-llms-auditor/examples/robots-txt-ai-bot-policy-checker)
+  - [Meta Tags, Canonical URL & OpenGraph SEO Checker API](https://apify.com/salmon_chaparral/seo-llms-auditor/examples/meta-tags-canonical-opengraph-checker)
 
 ### 5. Mobile App Store Intel (iOS & Google Play)
 - Docs Page: https://craftcamp1.github.io/apify-mcp-servers/servers/mobile-app-store-intel.html
@@ -80,6 +96,8 @@
 - Live Apify Task Examples:
   - [Apple App Store Reviews & Star Ratings Extractor](https://apify.com/salmon_chaparral/mobile-app-store-intel/examples/ios-app-store-reviews-extractor)
   - [Google Play Store App Profile, ASO & Reviews Scraper](https://apify.com/salmon_chaparral/mobile-app-store-intel/examples/google-play-app-aso-reviews-extractor)
+  - [iOS App Store Metadata, ASO & Pricing Extractor API](https://apify.com/salmon_chaparral/mobile-app-store-intel/examples/ios-app-store-metadata-aso-extractor)
+  - [Google Play Low-Star Reviews & Churn Monitor API](https://apify.com/salmon_chaparral/mobile-app-store-intel/examples/google-play-app-rating-sentiment-monitor)
 
 ## Quick Connect
 
