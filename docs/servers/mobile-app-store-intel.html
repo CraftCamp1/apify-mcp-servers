@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Apple App Store &amp; Google Play Intel, Charts &amp; Reviews MCP Server</title>
+  <meta name="description" content="Hosted Streamable HTTP MCP server for Apple App Store and Google Play intelligence: keyword search, normalized app profiles, filtered paginated reviews, and top country charts." />
+  <link rel="canonical" href="https://craftcamp1.github.io/apify-mcp-servers/servers/mobile-app-store-intel.html" />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Apple App Store &amp; Google Play Intel, Charts &amp; Reviews MCP Server" />
+  <meta property="og:description" content="Hosted Streamable HTTP MCP server for Apple App Store and Google Play intelligence: keyword search, normalized app profiles, filtered paginated reviews, and top country charts." />
+  <meta property="og:url" content="https://craftcamp1.github.io/apify-mcp-servers/servers/mobile-app-store-intel.html" />
+  <link rel="stylesheet" href="../style.css" />
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "SoftwareApplication",
+      "name": "Mobile App Store Intel (iOS & Google Play)",
+      "applicationCategory": "BusinessApplication",
+      "operatingSystem": "Web, Cloud (Streamable HTTP MCP)",
+      "url": "https://craftcamp1.github.io/apify-mcp-servers/servers/mobile-app-store-intel.html",
+      "downloadUrl": "https://apify.com/salmon_chaparral/mobile-app-store-intel",
+      "softwareVersion": "1.0.1",
+      "description": "Hosted Streamable HTTP MCP server for Apple App Store and Google Play intelligence: keyword search, normalized app profiles, filtered paginated reviews, and top country charts.",
+      "author": {
+        "@type": "Organization",
+        "name": "CraftCamp1",
+        "url": "https://github.com/CraftCamp1"
+      },
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "USD",
+        "description": "$0.0015\u2013$0.0006 per app profile or chart entry, $0.0002\u2013$0.00008 per user review extracted (errors and 404s are never charged)."
+      }
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Does Mobile App Store Intel support both iOS and Android?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. Search, app profiles, and paginated user reviews work across both Apple App Store and Google Play, plus Apple App Store Top Free/Paid/Grossing charts by country."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can I filter reviews to only 1-star and 2-star complaints?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. Pass minRating=1 and maxRating=2 on get_app_reviews along with sortBy=mostrecent or mosthelpful."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How do I connect from Claude Code, Cursor, Windsurf, or n8n?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Connect to https://mcp.apify.com/?tools=salmon_chaparral/mobile-app-store-intel over Streamable HTTP with Apify OAuth or Authorization: Bearer <APIFY_TOKEN>."
+          }
+        }
+      ]
+    }
+  ]
+}
+  </script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="wrap">
+      <nav class="breadcrumb" aria-label="Breadcrumb">
+        <a href="../">&larr; All Remote MCP Servers</a> &middot;
+        <a href="../llms.txt">llms.txt</a>
+      </nav>
+      <div class="card-top">
+        <div>
+          <div class="eyebrow">Hosted Streamable HTTP MCP &middot; Official Registry <code>io.github.CraftCamp1/mobile-app-store-intel</code></div>
+          <h1>Mobile App Store Intel (iOS &amp; Google Play)</h1>
+        </div>
+        <a href="https://glama.ai/mcp/connectors/io.github.CraftCamp1/mobile-app-store-intel" target="_blank" rel="noopener">
+          <img src="https://glama.ai/mcp/connectors/io.github.CraftCamp1/mobile-app-store-intel/badges/score.svg" alt="Mobile App Store Intel (iOS &amp; Google Play) Glama connector score" height="24" />
+        </a>
+      </div>
+      <p class="lead">Search Apple App Store and Google Play, pull normalized app profiles and ASO metadata, extract star-filtered paginated user reviews, and fetch live country leaderboards via pure HTTP.</p>
+      <div class="header-actions">
+        <a class="btn btn-primary" href="https://apify.com/salmon_chaparral/mobile-app-store-intel" target="_blank" rel="noopener">Open on Apify Store</a>
+        <a class="btn btn-secondary" href="https://glama.ai/mcp/connectors/io.github.CraftCamp1/mobile-app-store-intel" target="_blank" rel="noopener">Glama Connector</a>
+        <a class="btn btn-secondary" href="https://github.com/CraftCamp1/apify-mcp-servers" target="_blank" rel="noopener">GitHub &amp; CLI Bridge</a>
+      </div>
+    </div>
+  </header>
+
+  <main class="wrap page-main">
+    <section class="panel">
+      <h2>Endpoints &amp; Pricing</h2>
+      <p><strong>OAuth / Bearer Endpoint (Recommended):</strong></p>
+      <div class="endpoint"><code>https://mcp.apify.com/?tools=salmon_chaparral/mobile-app-store-intel</code></div>
+      <p style="margin-top:12px;"><strong>Direct Standby Endpoint (Bearer Token):</strong></p>
+      <div class="endpoint"><code>https://salmon-chaparral--mobile-app-store-intel.apify.actor/mcp</code></div>
+      <p class="note" style="margin-top:12px;"><strong>Pay-Per-Event Pricing:</strong> $0.0015–$0.0006 per app profile or chart entry, $0.0002–$0.00008 per user review extracted (errors and 404s are never charged).</p>
+    </section>
+
+    <section class="panel">
+      <h2>MCP Tools</h2>
+      <div class="table-wrap">
+        <table class="tool-table">
+          <thead>
+            <tr><th>Tool</th><th>Key Parameters</th><th>Description</th></tr>
+          </thead>
+          <tbody>
+          <tr><td><code>search_mobile_apps</code></td><td><code>query, store, country, limit</code></td><td>Search Apple App Store and/or Google Play by keyword and two-letter country code with ranked metadata, ratings, developer, and price.</td></tr>
+          <tr><td><code>get_app_profile</code></td><td><code>store, appId, country</code></td><td>Fetch full normalized profile for an Apple numeric track ID/URL or Google Play package ID/URL.</td></tr>
+          <tr><td><code>get_app_reviews</code></td><td><code>store, appId, country, limit, minRating, maxRating, sortBy, cursor</code></td><td>Extract paginated recent or most-helpful reviews with star-rating filters and cursor pagination.</td></tr>
+          <tr><td><code>get_app_store_charts</code></td><td><code>chartType, country, limit</code></td><td>Fetch live Apple App Store Top Free, Top Paid, or Top Grossing leaderboards for any country storefront.</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <section class="panel">
+      <h2>Quick Connect Configurations</h2>
+      <h3>Claude Code</h3>
+      <pre><code>claude mcp add --transport http mobile-app-intel \
+  "https://mcp.apify.com/?tools=salmon_chaparral/mobile-app-store-intel"</code></pre>
+
+      <h3>Cursor (<code>.cursor/mcp.json</code>)</h3>
+      <pre><code>{
+  &quot;mcpServers&quot;: {
+    &quot;mobile-app-intel&quot;: {
+      &quot;url&quot;: &quot;https://mcp.apify.com/?tools=salmon_chaparral/mobile-app-store-intel&quot;,
+      &quot;headers&quot;: {
+        &quot;Authorization&quot;: &quot;Bearer YOUR_APIFY_TOKEN&quot;
+      }
+    }
+  }
+}</code></pre>
+
+      <h3>VS Code (<code>.vscode/mcp.json</code>)</h3>
+      <pre><code>{
+  &quot;inputs&quot;: [
+    {
+      &quot;id&quot;: &quot;apify_token&quot;,
+      &quot;type&quot;: &quot;promptString&quot;,
+      &quot;description&quot;: &quot;Apify API Token&quot;,
+      &quot;password&quot;: true
+    }
+  ],
+  &quot;servers&quot;: {
+    &quot;mobile-app-intel&quot;: {
+      &quot;type&quot;: &quot;http&quot;,
+      &quot;url&quot;: &quot;https://mcp.apify.com/?tools=salmon_chaparral/mobile-app-store-intel&quot;,
+      &quot;headers&quot;: {
+        &quot;Authorization&quot;: &quot;Bearer ${input:apify_token}&quot;
+      }
+    }
+  }
+}</code></pre>
+
+      <h3>Windsurf (<code>mcp_config.json</code>)</h3>
+      <pre><code>{
+  &quot;mcpServers&quot;: {
+    &quot;mobile-app-intel&quot;: {
+      &quot;serverUrl&quot;: &quot;https://mcp.apify.com/?tools=salmon_chaparral/mobile-app-store-intel&quot;,
+      &quot;headers&quot;: {
+        &quot;Authorization&quot;: &quot;Bearer YOUR_APIFY_TOKEN&quot;
+      }
+    }
+  }
+}</code></pre>
+
+      <h3>n8n (MCP Client Tool Node)</h3>
+      <p class="note">Set Transport to <code>HTTP Streamable</code>, Endpoint to <code>https://mcp.apify.com/?tools=salmon_chaparral/mobile-app-store-intel</code>, and Header Auth to <code>Authorization: Bearer YOUR_APIFY_TOKEN</code>.</p>
+
+      <h3>Stdio-Only Clients (Zero-Dependency CLI Bridge)</h3>
+      <pre><code>APIFY_TOKEN=apify_api_... npx -y github:CraftCamp1/apify-mcp-servers mobile-app-store-intel</code></pre>
+    </section>
+
+    <section class="panel">
+      <h2>Ready-to-Run Apify Task Templates</h2>
+      <p class="note">Pre-configured Apify Store tasks you can run in one click or invoke via API:</p>
+      <ul class="task-list">
+        <li><a href="https://apify.com/salmon_chaparral/mobile-app-store-intel/examples/ios-app-store-reviews-extractor" target="_blank" rel="noopener">Apple App Store Reviews &amp; Star Ratings Extractor</a></li>
+        <li><a href="https://apify.com/salmon_chaparral/mobile-app-store-intel/examples/google-play-app-aso-reviews-extractor" target="_blank" rel="noopener">Google Play Store App Profile, ASO &amp; Reviews Scraper</a></li>
+      </ul>
+    </section>
+
+    <section class="panel">
+      <h2>FAQ</h2>
+      <details class="faq-item"><summary>Does Mobile App Store Intel support both iOS and Android?</summary><p>Yes. Search, app profiles, and paginated user reviews work across both Apple App Store and Google Play, plus Apple App Store Top Free/Paid/Grossing charts by country.</p></details>
+      <details class="faq-item"><summary>Can I filter reviews to only 1-star and 2-star complaints?</summary><p>Yes. Pass minRating=1 and maxRating=2 on get_app_reviews along with sortBy=mostrecent or mosthelpful.</p></details>
+      <details class="faq-item"><summary>How do I connect from Claude Code, Cursor, Windsurf, or n8n?</summary><p>Connect to https://mcp.apify.com/?tools=salmon_chaparral/mobile-app-store-intel over Streamable HTTP with Apify OAuth or Authorization: Bearer &lt;APIFY_TOKEN&gt;.</p></details>
+    </section>
+
+    <section class="panel">
+      <h2>More Hosted MCP Servers</h2>
+      <div class="sibling-links">
+        <a href="./ats-career-jobs-mcp.html">Multi-ATS Career Jobs MCP</a>
+        <a href="./domain-contact-tech-enricher.html">Domain Contact &amp; Tech Stack Enricher</a>
+        <a href="./shopify-store-intel.html">Shopify Store Intel</a>
+        <a href="./seo-llms-auditor.html">Technical SEO &amp; llms.txt AI Auditor</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer wrap">
+    <span>Published by <a href="https://github.com/CraftCamp1">CraftCamp1</a> &middot; <a href="../">Hub</a> &middot; <a href="../llms.txt">llms.txt</a> &middot; <a href="../sitemap.xml">sitemap.xml</a></span>
+  </footer>
+</body>
+</html>

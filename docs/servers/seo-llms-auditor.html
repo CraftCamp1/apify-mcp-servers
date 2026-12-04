@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Technical SEO, XML Sitemap &amp; llms.txt AI Readiness Auditor MCP Server</title>
+  <meta name="description" content="Remote Streamable HTTP MCP server to audit technical SEO, extract XML/gzip sitemaps, check robots.txt AI crawler rules (GPTBot, ClaudeBot, PerplexityBot), and validate llms.txt." />
+  <link rel="canonical" href="https://craftcamp1.github.io/apify-mcp-servers/servers/seo-llms-auditor.html" />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Technical SEO, XML Sitemap &amp; llms.txt AI Readiness Auditor MCP Server" />
+  <meta property="og:description" content="Remote Streamable HTTP MCP server to audit technical SEO, extract XML/gzip sitemaps, check robots.txt AI crawler rules (GPTBot, ClaudeBot, PerplexityBot), and validate llms.txt." />
+  <meta property="og:url" content="https://craftcamp1.github.io/apify-mcp-servers/servers/seo-llms-auditor.html" />
+  <link rel="stylesheet" href="../style.css" />
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "SoftwareApplication",
+      "name": "Technical SEO & llms.txt AI Auditor",
+      "applicationCategory": "DeveloperApplication",
+      "operatingSystem": "Web, Cloud (Streamable HTTP MCP)",
+      "url": "https://craftcamp1.github.io/apify-mcp-servers/servers/seo-llms-auditor.html",
+      "downloadUrl": "https://apify.com/salmon_chaparral/seo-llms-auditor",
+      "softwareVersion": "1.0.1",
+      "description": "Remote Streamable HTTP MCP server to audit technical SEO, extract XML/gzip sitemaps, check robots.txt AI crawler rules (GPTBot, ClaudeBot, PerplexityBot), and validate llms.txt.",
+      "author": {
+        "@type": "Organization",
+        "name": "CraftCamp1",
+        "url": "https://github.com/CraftCamp1"
+      },
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "USD",
+        "description": "$0.004\u2013$0.0018 per page audited, $0.005\u2013$0.0025 per site AI-readiness audit (free Apify tier includes $5/month credit)."
+      }
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Which AI crawlers does audit_ai_readiness check in robots.txt?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "It checks GPTBot, OAI-SearchBot, ChatGPT-User, ClaudeBot, Claude-SearchBot, PerplexityBot, Google-Extended, CCBot, and Applebot-Extended, plus validates /llms.txt and /llms-full.txt for HTML soft-404 traps."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can it parse compressed .xml.gz sitemaps and nested sitemap indexes?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. extract_sitemap_urls automatically follows robots.txt Sitemap directives, recursive sitemap indexes, and gzipped .xml.gz files."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How do I add it to VS Code or Claude Code?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Use Streamable HTTP URL https://mcp.apify.com/?tools=salmon_chaparral/seo-llms-auditor with Apify OAuth or Authorization: Bearer <APIFY_TOKEN>."
+          }
+        }
+      ]
+    }
+  ]
+}
+  </script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="wrap">
+      <nav class="breadcrumb" aria-label="Breadcrumb">
+        <a href="../">&larr; All Remote MCP Servers</a> &middot;
+        <a href="../llms.txt">llms.txt</a>
+      </nav>
+      <div class="card-top">
+        <div>
+          <div class="eyebrow">Hosted Streamable HTTP MCP &middot; Official Registry <code>io.github.CraftCamp1/seo-llms-auditor</code></div>
+          <h1>Technical SEO &amp; llms.txt AI Auditor</h1>
+        </div>
+        <a href="https://glama.ai/mcp/connectors/io.github.CraftCamp1/seo-llms-auditor" target="_blank" rel="noopener">
+          <img src="https://glama.ai/mcp/connectors/io.github.CraftCamp1/seo-llms-auditor/badges/score.svg" alt="Technical SEO &amp; llms.txt AI Auditor Glama connector score" height="24" />
+        </a>
+      </div>
+      <p class="lead">Run fast pure-HTTP technical SEO page audits, recursive XML/gzip sitemap extraction, and AI-search readiness checks for robots.txt AI crawlers and llms.txt files.</p>
+      <div class="header-actions">
+        <a class="btn btn-primary" href="https://apify.com/salmon_chaparral/seo-llms-auditor" target="_blank" rel="noopener">Open on Apify Store</a>
+        <a class="btn btn-secondary" href="https://glama.ai/mcp/connectors/io.github.CraftCamp1/seo-llms-auditor" target="_blank" rel="noopener">Glama Connector</a>
+        <a class="btn btn-secondary" href="https://github.com/CraftCamp1/apify-mcp-servers" target="_blank" rel="noopener">GitHub &amp; CLI Bridge</a>
+      </div>
+    </div>
+  </header>
+
+  <main class="wrap page-main">
+    <section class="panel">
+      <h2>Endpoints &amp; Pricing</h2>
+      <p><strong>OAuth / Bearer Endpoint (Recommended):</strong></p>
+      <div class="endpoint"><code>https://mcp.apify.com/?tools=salmon_chaparral/seo-llms-auditor</code></div>
+      <p style="margin-top:12px;"><strong>Direct Standby Endpoint (Bearer Token):</strong></p>
+      <div class="endpoint"><code>https://salmon-chaparral--seo-llms-auditor.apify.actor/mcp</code></div>
+      <p class="note" style="margin-top:12px;"><strong>Pay-Per-Event Pricing:</strong> $0.004–$0.0018 per page audited, $0.005–$0.0025 per site AI-readiness audit (free Apify tier includes $5/month credit).</p>
+    </section>
+
+    <section class="panel">
+      <h2>MCP Tools</h2>
+      <div class="table-wrap">
+        <table class="tool-table">
+          <thead>
+            <tr><th>Tool</th><th>Key Parameters</th><th>Description</th></tr>
+          </thead>
+          <tbody>
+          <tr><td><code>audit_page_seo</code></td><td><code>url, checkBrokenLinks, requestTimeoutMs</code></td><td>Inspect HTTP status, redirects, TTFB, security headers, meta/canonical/hreflang, OpenGraph/Twitter tags, headings, JSON-LD errors, optional broken-link sampling, and 0–100 seoScore.</td></tr>
+          <tr><td><code>audit_ai_readiness</code></td><td><code>url, maxSitemapUrls, requestTimeoutMs</code></td><td>Audit /robots.txt rules for GPTBot, OAI-SearchBot, ChatGPT-User, ClaudeBot, Claude-SearchBot, PerplexityBot, Google-Extended, CCBot, and Applebot-Extended plus /llms.txt soft-404 checks.</td></tr>
+          <tr><td><code>extract_sitemap_urls</code></td><td><code>url, maxSitemapUrls, requestTimeoutMs</code></td><td>Discover and recursively parse XML sitemaps, sitemap indexes, and gzipped .xml.gz sitemaps.</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <section class="panel">
+      <h2>Quick Connect Configurations</h2>
+      <h3>Claude Code</h3>
+      <pre><code>claude mcp add --transport http seo-llms-auditor \
+  "https://mcp.apify.com/?tools=salmon_chaparral/seo-llms-auditor"</code></pre>
+
+      <h3>Cursor (<code>.cursor/mcp.json</code>)</h3>
+      <pre><code>{
+  &quot;mcpServers&quot;: {
+    &quot;seo-llms-auditor&quot;: {
+      &quot;url&quot;: &quot;https://mcp.apify.com/?tools=salmon_chaparral/seo-llms-auditor&quot;,
+      &quot;headers&quot;: {
+        &quot;Authorization&quot;: &quot;Bearer YOUR_APIFY_TOKEN&quot;
+      }
+    }
+  }
+}</code></pre>
+
+      <h3>VS Code (<code>.vscode/mcp.json</code>)</h3>
+      <pre><code>{
+  &quot;inputs&quot;: [
+    {
+      &quot;id&quot;: &quot;apify_token&quot;,
+      &quot;type&quot;: &quot;promptString&quot;,
+      &quot;description&quot;: &quot;Apify API Token&quot;,
+      &quot;password&quot;: true
+    }
+  ],
+  &quot;servers&quot;: {
+    &quot;seo-llms-auditor&quot;: {
+      &quot;type&quot;: &quot;http&quot;,
+      &quot;url&quot;: &quot;https://mcp.apify.com/?tools=salmon_chaparral/seo-llms-auditor&quot;,
+      &quot;headers&quot;: {
+        &quot;Authorization&quot;: &quot;Bearer ${input:apify_token}&quot;
+      }
+    }
+  }
+}</code></pre>
+
+      <h3>Windsurf (<code>mcp_config.json</code>)</h3>
+      <pre><code>{
+  &quot;mcpServers&quot;: {
+    &quot;seo-llms-auditor&quot;: {
+      &quot;serverUrl&quot;: &quot;https://mcp.apify.com/?tools=salmon_chaparral/seo-llms-auditor&quot;,
+      &quot;headers&quot;: {
+        &quot;Authorization&quot;: &quot;Bearer YOUR_APIFY_TOKEN&quot;
+      }
+    }
+  }
+}</code></pre>
+
+      <h3>n8n (MCP Client Tool Node)</h3>
+      <p class="note">Set Transport to <code>HTTP Streamable</code>, Endpoint to <code>https://mcp.apify.com/?tools=salmon_chaparral/seo-llms-auditor</code>, and Header Auth to <code>Authorization: Bearer YOUR_APIFY_TOKEN</code>.</p>
+
+      <h3>Stdio-Only Clients (Zero-Dependency CLI Bridge)</h3>
+      <pre><code>APIFY_TOKEN=apify_api_... npx -y github:CraftCamp1/apify-mcp-servers seo-llms-auditor</code></pre>
+    </section>
+
+    <section class="panel">
+      <h2>Ready-to-Run Apify Task Templates</h2>
+      <p class="note">Pre-configured Apify Store tasks you can run in one click or invoke via API:</p>
+      <ul class="task-list">
+        <li><a href="https://apify.com/salmon_chaparral/seo-llms-auditor/examples/llms-txt-ai-readiness-checker" target="_blank" rel="noopener">llms.txt &amp; AI Crawler robots.txt Readiness Checker</a></li>
+        <li><a href="https://apify.com/salmon_chaparral/seo-llms-auditor/examples/xml-sitemap-url-extractor" target="_blank" rel="noopener">Fast XML Sitemap &amp; Gzip Sitemap URL Extractor</a></li>
+        <li><a href="https://apify.com/salmon_chaparral/seo-llms-auditor/examples/technical-seo-meta-jsonld-auditor" target="_blank" rel="noopener">Technical SEO, OpenGraph &amp; JSON-LD Schema Auditor</a></li>
+      </ul>
+    </section>
+
+    <section class="panel">
+      <h2>FAQ</h2>
+      <details class="faq-item"><summary>Which AI crawlers does audit_ai_readiness check in robots.txt?</summary><p>It checks GPTBot, OAI-SearchBot, ChatGPT-User, ClaudeBot, Claude-SearchBot, PerplexityBot, Google-Extended, CCBot, and Applebot-Extended, plus validates /llms.txt and /llms-full.txt for HTML soft-404 traps.</p></details>
+      <details class="faq-item"><summary>Can it parse compressed .xml.gz sitemaps and nested sitemap indexes?</summary><p>Yes. extract_sitemap_urls automatically follows robots.txt Sitemap directives, recursive sitemap indexes, and gzipped .xml.gz files.</p></details>
+      <details class="faq-item"><summary>How do I add it to VS Code or Claude Code?</summary><p>Use Streamable HTTP URL https://mcp.apify.com/?tools=salmon_chaparral/seo-llms-auditor with Apify OAuth or Authorization: Bearer &lt;APIFY_TOKEN&gt;.</p></details>
+    </section>
+
+    <section class="panel">
+      <h2>More Hosted MCP Servers</h2>
+      <div class="sibling-links">
+        <a href="./ats-career-jobs-mcp.html">Multi-ATS Career Jobs MCP</a>
+        <a href="./domain-contact-tech-enricher.html">Domain Contact &amp; Tech Stack Enricher</a>
+        <a href="./shopify-store-intel.html">Shopify Store Intel</a>
+        <a href="./mobile-app-store-intel.html">Mobile App Store Intel (iOS &amp; Google Play)</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer wrap">
+    <span>Published by <a href="https://github.com/CraftCamp1">CraftCamp1</a> &middot; <a href="../">Hub</a> &middot; <a href="../llms.txt">llms.txt</a> &middot; <a href="../sitemap.xml">sitemap.xml</a></span>
+  </footer>
+</body>
+</html>

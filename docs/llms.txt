@@ -1,0 +1,94 @@
+# CraftCamp1 Remote MCP Servers for Web Intelligence (Apify)
+
+> Hosted, pure-HTTP Streamable HTTP MCP servers operated on Apify (`salmon_chaparral`) and registered on the Official MCP Registry (`io.github.CraftCamp1/*@1.0.1`). Connect from Claude Code, Cursor, VS Code, Windsurf, or n8n via native Apify OAuth 2.1 or `Authorization: Bearer <APIFY_TOKEN>`. Free Apify accounts include $5/month in platform credits; Pay-Per-Event billing charges only on successful results.
+
+- Hub: https://craftcamp1.github.io/apify-mcp-servers/
+- GitHub & Stdio Bridge CLI (MIT): https://github.com/CraftCamp1/apify-mcp-servers
+- Apify Store Profile: https://apify.com/salmon_chaparral
+- Official MCP Registry: https://registry.modelcontextprotocol.io/v0/servers?search=CraftCamp1
+- All-in-One OAuth MCP Bundle: `https://mcp.apify.com/?tools=salmon_chaparral/ats-career-jobs-mcp,salmon_chaparral/domain-contact-tech-enricher,salmon_chaparral/shopify-store-intel,salmon_chaparral/seo-llms-auditor,salmon_chaparral/mobile-app-store-intel`
+
+## Hosted Remote MCP Servers
+
+### 1. Multi-ATS Career Jobs MCP
+- Docs Page: https://craftcamp1.github.io/apify-mcp-servers/servers/ats-career-jobs-mcp.html
+- Apify Store: https://apify.com/salmon_chaparral/ats-career-jobs-mcp
+- OAuth MCP Endpoint: `https://mcp.apify.com/?tools=salmon_chaparral/ats-career-jobs-mcp`
+- Direct Standby MCP Endpoint: `https://salmon-chaparral--ats-career-jobs-mcp.apify.actor/mcp`
+- Glama Connector: https://glama.ai/mcp/connectors/io.github.CraftCamp1/ats-career-jobs-mcp
+- Official Registry ID: `io.github.CraftCamp1/ats-career-jobs-mcp`
+- Tools: `extract_company_jobs`, `detect_company_ats`, `search_jobs_across_companies`
+- Pricing (PPE): `$0.0015`–`$0.0008` per job extracted; `$0.001`–`$0.0005` per ATS detected
+- Live Apify Task Examples:
+  - [Greenhouse Job Board Scraper & JSON API Extractor](https://apify.com/salmon_chaparral/ats-career-jobs-mcp/examples/greenhouse-jobs-extractor)
+  - [Ashby & Lever Career Site Jobs Scraper & API](https://apify.com/salmon_chaparral/ats-career-jobs-mcp/examples/ashby-lever-jobs-extractor)
+  - [Workable & SmartRecruiters Career Jobs Scraper & API](https://apify.com/salmon_chaparral/ats-career-jobs-mcp/examples/workable-smartrecruiters-jobs-extractor)
+  - [Company Career Page ATS Detector & Job Feed Finder](https://apify.com/salmon_chaparral/ats-career-jobs-mcp/examples/company-career-page-ats-detector)
+
+### 2. Domain Contact & Tech Stack Enricher
+- Docs Page: https://craftcamp1.github.io/apify-mcp-servers/servers/domain-contact-tech-enricher.html
+- Apify Store: https://apify.com/salmon_chaparral/domain-contact-tech-enricher
+- OAuth MCP Endpoint: `https://mcp.apify.com/?tools=salmon_chaparral/domain-contact-tech-enricher`
+- Direct Standby MCP Endpoint: `https://salmon-chaparral--domain-contact-tech-enricher.apify.actor/mcp`
+- Glama Connector: https://glama.ai/mcp/connectors/io.github.CraftCamp1/domain-contact-tech-enricher
+- Official Registry ID: `io.github.CraftCamp1/domain-contact-tech-enricher`
+- Tools: `enrich_domain`, `verify_email_hygiene`, `detect_tech_stack`
+- Pricing (PPE): `$0.0025`–`$0.0012` per domain enriched
+- Live Apify Task Examples:
+  - [Business Email MX, SPF & DMARC Deliverability Checker](https://apify.com/salmon_chaparral/domain-contact-tech-enricher/examples/business-email-mx-dmarc-verifier)
+  - [Website Tech Stack Detector & Contact Enricher API](https://apify.com/salmon_chaparral/domain-contact-tech-enricher/examples/website-tech-stack-detector)
+  - [Domain DNS, MX, SPF & DMARC Email Security Checker](https://apify.com/salmon_chaparral/domain-contact-tech-enricher/examples/domain-dns-spf-dmarc-security-audit)
+  - [B2B Website Email, Phone & Social Profile Extractor](https://apify.com/salmon_chaparral/domain-contact-tech-enricher/examples/b2b-website-emails-socials-extractor)
+
+### 3. Shopify Store Intel
+- Docs Page: https://craftcamp1.github.io/apify-mcp-servers/servers/shopify-store-intel.html
+- Apify Store: https://apify.com/salmon_chaparral/shopify-store-intel
+- OAuth MCP Endpoint: `https://mcp.apify.com/?tools=salmon_chaparral/shopify-store-intel`
+- Direct Standby MCP Endpoint: `https://salmon-chaparral--shopify-store-intel.apify.actor/mcp`
+- Glama Connector: https://glama.ai/mcp/connectors/io.github.CraftCamp1/shopify-store-intel
+- Official Registry ID: `io.github.CraftCamp1/shopify-store-intel`
+- Tools: `profile_shopify_store`, `detect_shopify_apps`, `extract_shopify_products`
+- Pricing (PPE): `$0.003`–`$0.0015` per store profiled; `$0.0005`–`$0.0002` per product row extracted
+- Live Apify Task Examples:
+  - [Shopify App & Pixel Stack Detector (120+ Apps)](https://apify.com/salmon_chaparral/shopify-store-intel/examples/shopify-app-stack-detector)
+  - [Shopify Product Catalog, SKU & Pricing Exporter](https://apify.com/salmon_chaparral/shopify-store-intel/examples/shopify-product-catalog-exporter)
+  - [Shopify Store Price & Out-of-Stock Inventory Tracker](https://apify.com/salmon_chaparral/shopify-store-intel/examples/shopify-inventory-pricing-monitor)
+
+### 4. Technical SEO & llms.txt AI Auditor
+- Docs Page: https://craftcamp1.github.io/apify-mcp-servers/servers/seo-llms-auditor.html
+- Apify Store: https://apify.com/salmon_chaparral/seo-llms-auditor
+- OAuth MCP Endpoint: `https://mcp.apify.com/?tools=salmon_chaparral/seo-llms-auditor`
+- Direct Standby MCP Endpoint: `https://salmon-chaparral--seo-llms-auditor.apify.actor/mcp`
+- Glama Connector: https://glama.ai/mcp/connectors/io.github.CraftCamp1/seo-llms-auditor
+- Official Registry ID: `io.github.CraftCamp1/seo-llms-auditor`
+- Tools: `audit_page_seo`, `audit_ai_readiness`, `extract_sitemap_urls`
+- Pricing (PPE): `$0.004`–`$0.0018` per page audited; `$0.005`–`$0.0025` per site AI-readiness audit
+- Live Apify Task Examples:
+  - [llms.txt & AI Crawler robots.txt Readiness Checker](https://apify.com/salmon_chaparral/seo-llms-auditor/examples/llms-txt-ai-readiness-checker)
+  - [Fast XML Sitemap & Gzip Sitemap URL Extractor](https://apify.com/salmon_chaparral/seo-llms-auditor/examples/xml-sitemap-url-extractor)
+  - [Technical SEO, OpenGraph & JSON-LD Schema Auditor](https://apify.com/salmon_chaparral/seo-llms-auditor/examples/technical-seo-meta-jsonld-auditor)
+
+### 5. Mobile App Store Intel (iOS & Google Play)
+- Docs Page: https://craftcamp1.github.io/apify-mcp-servers/servers/mobile-app-store-intel.html
+- Apify Store: https://apify.com/salmon_chaparral/mobile-app-store-intel
+- OAuth MCP Endpoint: `https://mcp.apify.com/?tools=salmon_chaparral/mobile-app-store-intel`
+- Direct Standby MCP Endpoint: `https://salmon-chaparral--mobile-app-store-intel.apify.actor/mcp`
+- Glama Connector: https://glama.ai/mcp/connectors/io.github.CraftCamp1/mobile-app-store-intel
+- Official Registry ID: `io.github.CraftCamp1/mobile-app-store-intel`
+- Tools: `search_mobile_apps`, `get_app_profile`, `get_app_reviews`, `get_app_store_charts`
+- Pricing (PPE): `$0.0015`–`$0.0006` per app profile or chart entry; `$0.0002`–`$0.00008` per review extracted
+- Live Apify Task Examples:
+  - [Apple App Store Reviews & Star Ratings Extractor](https://apify.com/salmon_chaparral/mobile-app-store-intel/examples/ios-app-store-reviews-extractor)
+  - [Google Play Store App Profile, ASO & Reviews Scraper](https://apify.com/salmon_chaparral/mobile-app-store-intel/examples/google-play-app-aso-reviews-extractor)
+
+## Quick Connect
+
+```bash
+claude mcp add --transport http <slug> "https://mcp.apify.com/?tools=salmon_chaparral/<slug>"
+```
+
+Stdio-only clients (zero-dependency Node >= 20 bridge):
+
+```bash
+APIFY_TOKEN=apify_api_... npx -y github:CraftCamp1/apify-mcp-servers <slug>
+```

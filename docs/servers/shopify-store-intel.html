@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Shopify Store Intel MCP Server — 120+ App Detector &amp; Product Catalog API</title>
+  <meta name="description" content="Hosted Streamable HTTP MCP server for Shopify storefront verification, 120+ installed app and pixel detection, catalog pricing/inventory analytics, and paginated product export." />
+  <link rel="canonical" href="https://craftcamp1.github.io/apify-mcp-servers/servers/shopify-store-intel.html" />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Shopify Store Intel MCP Server — 120+ App Detector &amp; Product Catalog API" />
+  <meta property="og:description" content="Hosted Streamable HTTP MCP server for Shopify storefront verification, 120+ installed app and pixel detection, catalog pricing/inventory analytics, and paginated product export." />
+  <meta property="og:url" content="https://craftcamp1.github.io/apify-mcp-servers/servers/shopify-store-intel.html" />
+  <link rel="stylesheet" href="../style.css" />
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "SoftwareApplication",
+      "name": "Shopify Store Intel",
+      "applicationCategory": "BusinessApplication",
+      "operatingSystem": "Web, Cloud (Streamable HTTP MCP)",
+      "url": "https://craftcamp1.github.io/apify-mcp-servers/servers/shopify-store-intel.html",
+      "downloadUrl": "https://apify.com/salmon_chaparral/shopify-store-intel",
+      "softwareVersion": "1.0.1",
+      "description": "Hosted Streamable HTTP MCP server for Shopify storefront verification, 120+ installed app and pixel detection, catalog pricing/inventory analytics, and paginated product export.",
+      "author": {
+        "@type": "Organization",
+        "name": "CraftCamp1",
+        "url": "https://github.com/CraftCamp1"
+      },
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "USD",
+        "description": "$0.003\u2013$0.0015 per store profiled, $0.0005\u2013$0.0002 per product row extracted (non-Shopify domains are never charged)."
+      }
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "What Shopify apps and pixels are detected?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Over 120 Shopify ecosystem tools across Email/SMS (Klaviyo, Omnisend, Attentive, Postscript), Support (Gorgias, Zendesk), Reviews (Yotpo, Judge.me, Okendo), Subscriptions, Loyalty, Analytics, and BNPL."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Am I charged if a domain is not a Shopify store?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. Unreachable or non-Shopify domains are never billed under Pay-Per-Event."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How do I connect Shopify Store Intel to Cursor or Claude Code?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Add https://mcp.apify.com/?tools=salmon_chaparral/shopify-store-intel as a Streamable HTTP MCP server and sign in with Apify OAuth or pass your Apify Bearer token."
+          }
+        }
+      ]
+    }
+  ]
+}
+  </script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="wrap">
+      <nav class="breadcrumb" aria-label="Breadcrumb">
+        <a href="../">&larr; All Remote MCP Servers</a> &middot;
+        <a href="../llms.txt">llms.txt</a>
+      </nav>
+      <div class="card-top">
+        <div>
+          <div class="eyebrow">Hosted Streamable HTTP MCP &middot; Official Registry <code>io.github.CraftCamp1/shopify-store-intel</code></div>
+          <h1>Shopify Store Intel</h1>
+        </div>
+        <a href="https://glama.ai/mcp/connectors/io.github.CraftCamp1/shopify-store-intel" target="_blank" rel="noopener">
+          <img src="https://glama.ai/mcp/connectors/io.github.CraftCamp1/shopify-store-intel/badges/score.svg" alt="Shopify Store Intel Glama connector score" height="24" />
+        </a>
+      </div>
+      <p class="lead">Verify Shopify storefronts, detect 120+ installed apps and marketing pixels, compute catalog pricing and stock analytics, and export normalized products over pure HTTP.</p>
+      <div class="header-actions">
+        <a class="btn btn-primary" href="https://apify.com/salmon_chaparral/shopify-store-intel" target="_blank" rel="noopener">Open on Apify Store</a>
+        <a class="btn btn-secondary" href="https://glama.ai/mcp/connectors/io.github.CraftCamp1/shopify-store-intel" target="_blank" rel="noopener">Glama Connector</a>
+        <a class="btn btn-secondary" href="https://github.com/CraftCamp1/apify-mcp-servers" target="_blank" rel="noopener">GitHub &amp; CLI Bridge</a>
+      </div>
+    </div>
+  </header>
+
+  <main class="wrap page-main">
+    <section class="panel">
+      <h2>Endpoints &amp; Pricing</h2>
+      <p><strong>OAuth / Bearer Endpoint (Recommended):</strong></p>
+      <div class="endpoint"><code>https://mcp.apify.com/?tools=salmon_chaparral/shopify-store-intel</code></div>
+      <p style="margin-top:12px;"><strong>Direct Standby Endpoint (Bearer Token):</strong></p>
+      <div class="endpoint"><code>https://salmon-chaparral--shopify-store-intel.apify.actor/mcp</code></div>
+      <p class="note" style="margin-top:12px;"><strong>Pay-Per-Event Pricing:</strong> $0.003–$0.0015 per store profiled, $0.0005–$0.0002 per product row extracted (non-Shopify domains are never charged).</p>
+    </section>
+
+    <section class="panel">
+      <h2>MCP Tools</h2>
+      <div class="table-wrap">
+        <table class="tool-table">
+          <thead>
+            <tr><th>Tool</th><th>Key Parameters</th><th>Description</th></tr>
+          </thead>
+          <tbody>
+          <tr><td><code>profile_shopify_store</code></td><td><code>storeUrl, includeProducts, maxProducts, includeContacts, includeCatalogAnalytics</code></td><td>Verify Shopify storefront, detect 120+ installed apps/pixels, analyze catalog pricing and inventory, and extract store contacts.</td></tr>
+          <tr><td><code>detect_shopify_apps</code></td><td><code>storeUrl</code></td><td>Fast single-request detector for 120+ Shopify apps across Email/SMS (Klaviyo, Attentive), Support (Gorgias), Reviews, Subscriptions, Loyalty, and BNPL.</td></tr>
+          <tr><td><code>extract_shopify_products</code></td><td><code>storeUrl, maxProducts</code></td><td>Paginated /products.json exporter returning normalized variants, prices, compare-at prices, SKUs, stock availability, tags, and image URLs.</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <section class="panel">
+      <h2>Quick Connect Configurations</h2>
+      <h3>Claude Code</h3>
+      <pre><code>claude mcp add --transport http shopify-intel \
+  "https://mcp.apify.com/?tools=salmon_chaparral/shopify-store-intel"</code></pre>
+
+      <h3>Cursor (<code>.cursor/mcp.json</code>)</h3>
+      <pre><code>{
+  &quot;mcpServers&quot;: {
+    &quot;shopify-intel&quot;: {
+      &quot;url&quot;: &quot;https://mcp.apify.com/?tools=salmon_chaparral/shopify-store-intel&quot;,
+      &quot;headers&quot;: {
+        &quot;Authorization&quot;: &quot;Bearer YOUR_APIFY_TOKEN&quot;
+      }
+    }
+  }
+}</code></pre>
+
+      <h3>VS Code (<code>.vscode/mcp.json</code>)</h3>
+      <pre><code>{
+  &quot;inputs&quot;: [
+    {
+      &quot;id&quot;: &quot;apify_token&quot;,
+      &quot;type&quot;: &quot;promptString&quot;,
+      &quot;description&quot;: &quot;Apify API Token&quot;,
+      &quot;password&quot;: true
+    }
+  ],
+  &quot;servers&quot;: {
+    &quot;shopify-intel&quot;: {
+      &quot;type&quot;: &quot;http&quot;,
+      &quot;url&quot;: &quot;https://mcp.apify.com/?tools=salmon_chaparral/shopify-store-intel&quot;,
+      &quot;headers&quot;: {
+        &quot;Authorization&quot;: &quot;Bearer ${input:apify_token}&quot;
+      }
+    }
+  }
+}</code></pre>
+
+      <h3>Windsurf (<code>mcp_config.json</code>)</h3>
+      <pre><code>{
+  &quot;mcpServers&quot;: {
+    &quot;shopify-intel&quot;: {
+      &quot;serverUrl&quot;: &quot;https://mcp.apify.com/?tools=salmon_chaparral/shopify-store-intel&quot;,
+      &quot;headers&quot;: {
+        &quot;Authorization&quot;: &quot;Bearer YOUR_APIFY_TOKEN&quot;
+      }
+    }
+  }
+}</code></pre>
+
+      <h3>n8n (MCP Client Tool Node)</h3>
+      <p class="note">Set Transport to <code>HTTP Streamable</code>, Endpoint to <code>https://mcp.apify.com/?tools=salmon_chaparral/shopify-store-intel</code>, and Header Auth to <code>Authorization: Bearer YOUR_APIFY_TOKEN</code>.</p>
+
+      <h3>Stdio-Only Clients (Zero-Dependency CLI Bridge)</h3>
+      <pre><code>APIFY_TOKEN=apify_api_... npx -y github:CraftCamp1/apify-mcp-servers shopify-store-intel</code></pre>
+    </section>
+
+    <section class="panel">
+      <h2>Ready-to-Run Apify Task Templates</h2>
+      <p class="note">Pre-configured Apify Store tasks you can run in one click or invoke via API:</p>
+      <ul class="task-list">
+        <li><a href="https://apify.com/salmon_chaparral/shopify-store-intel/examples/shopify-app-stack-detector" target="_blank" rel="noopener">Shopify App &amp; Pixel Stack Detector (120+ Apps)</a></li>
+        <li><a href="https://apify.com/salmon_chaparral/shopify-store-intel/examples/shopify-product-catalog-exporter" target="_blank" rel="noopener">Shopify Product Catalog, SKU &amp; Pricing Exporter</a></li>
+        <li><a href="https://apify.com/salmon_chaparral/shopify-store-intel/examples/shopify-inventory-pricing-monitor" target="_blank" rel="noopener">Shopify Store Price &amp; Out-of-Stock Inventory Tracker</a></li>
+      </ul>
+    </section>
+
+    <section class="panel">
+      <h2>FAQ</h2>
+      <details class="faq-item"><summary>What Shopify apps and pixels are detected?</summary><p>Over 120 Shopify ecosystem tools across Email/SMS (Klaviyo, Omnisend, Attentive, Postscript), Support (Gorgias, Zendesk), Reviews (Yotpo, Judge.me, Okendo), Subscriptions, Loyalty, Analytics, and BNPL.</p></details>
+      <details class="faq-item"><summary>Am I charged if a domain is not a Shopify store?</summary><p>No. Unreachable or non-Shopify domains are never billed under Pay-Per-Event.</p></details>
+      <details class="faq-item"><summary>How do I connect Shopify Store Intel to Cursor or Claude Code?</summary><p>Add https://mcp.apify.com/?tools=salmon_chaparral/shopify-store-intel as a Streamable HTTP MCP server and sign in with Apify OAuth or pass your Apify Bearer token.</p></details>
+    </section>
+
+    <section class="panel">
+      <h2>More Hosted MCP Servers</h2>
+      <div class="sibling-links">
+        <a href="./ats-career-jobs-mcp.html">Multi-ATS Career Jobs MCP</a>
+        <a href="./domain-contact-tech-enricher.html">Domain Contact &amp; Tech Stack Enricher</a>
+        <a href="./seo-llms-auditor.html">Technical SEO &amp; llms.txt AI Auditor</a>
+        <a href="./mobile-app-store-intel.html">Mobile App Store Intel (iOS &amp; Google Play)</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer wrap">
+    <span>Published by <a href="https://github.com/CraftCamp1">CraftCamp1</a> &middot; <a href="../">Hub</a> &middot; <a href="../llms.txt">llms.txt</a> &middot; <a href="../sitemap.xml">sitemap.xml</a></span>
+  </footer>
+</body>
+</html>

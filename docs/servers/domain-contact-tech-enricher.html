@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Domain Contact, DNS MX/SPF/DMARC &amp; Tech Stack Enricher MCP Server</title>
+  <meta name="description" content="Hosted Streamable HTTP MCP server for pure-HTTP domain enrichment: extract emails, phones, social links, DNS MX/SPF/DMARC email hygiene, and 70+ tech-stack signatures." />
+  <link rel="canonical" href="https://craftcamp1.github.io/apify-mcp-servers/servers/domain-contact-tech-enricher.html" />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Domain Contact, DNS MX/SPF/DMARC &amp; Tech Stack Enricher MCP Server" />
+  <meta property="og:description" content="Hosted Streamable HTTP MCP server for pure-HTTP domain enrichment: extract emails, phones, social links, DNS MX/SPF/DMARC email hygiene, and 70+ tech-stack signatures." />
+  <meta property="og:url" content="https://craftcamp1.github.io/apify-mcp-servers/servers/domain-contact-tech-enricher.html" />
+  <link rel="stylesheet" href="../style.css" />
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "SoftwareApplication",
+      "name": "Domain Contact & Tech Stack Enricher",
+      "applicationCategory": "BusinessApplication",
+      "operatingSystem": "Web, Cloud (Streamable HTTP MCP)",
+      "url": "https://craftcamp1.github.io/apify-mcp-servers/servers/domain-contact-tech-enricher.html",
+      "downloadUrl": "https://apify.com/salmon_chaparral/domain-contact-tech-enricher",
+      "softwareVersion": "1.0.1",
+      "description": "Hosted Streamable HTTP MCP server for pure-HTTP domain enrichment: extract emails, phones, social links, DNS MX/SPF/DMARC email hygiene, and 70+ tech-stack signatures.",
+      "author": {
+        "@type": "Organization",
+        "name": "CraftCamp1",
+        "url": "https://github.com/CraftCamp1"
+      },
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "USD",
+        "description": "$0.0025\u2013$0.0012 per domain enriched (only charged on successful lookups; free Apify tier includes $5/month credit)."
+      }
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Does email hygiene verification use port-25 SMTP probing?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. It uses pure DNS resolution (MX, SPF, DMARC), provider classification, syntax validation, and disposable/role detection for fast, safe deliverability scoring."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How many website technologies can it fingerprint?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "It detects 70+ signatures across CMS/ecommerce, web frameworks, analytics, CRM/chat, payment processors, and CDN/hosting providers."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How do I connect this server to Claude Code or n8n?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Use Streamable HTTP endpoint https://mcp.apify.com/?tools=salmon_chaparral/domain-contact-tech-enricher with Apify OAuth or Authorization: Bearer <APIFY_TOKEN>."
+          }
+        }
+      ]
+    }
+  ]
+}
+  </script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="wrap">
+      <nav class="breadcrumb" aria-label="Breadcrumb">
+        <a href="../">&larr; All Remote MCP Servers</a> &middot;
+        <a href="../llms.txt">llms.txt</a>
+      </nav>
+      <div class="card-top">
+        <div>
+          <div class="eyebrow">Hosted Streamable HTTP MCP &middot; Official Registry <code>io.github.CraftCamp1/domain-contact-tech-enricher</code></div>
+          <h1>Domain Contact &amp; Tech Stack Enricher</h1>
+        </div>
+        <a href="https://glama.ai/mcp/connectors/io.github.CraftCamp1/domain-contact-tech-enricher" target="_blank" rel="noopener">
+          <img src="https://glama.ai/mcp/connectors/io.github.CraftCamp1/domain-contact-tech-enricher/badges/score.svg" alt="Domain Contact &amp; Tech Stack Enricher Glama connector score" height="24" />
+        </a>
+      </div>
+      <p class="lead">Enrich any business domain in one pure-HTTP MCP call: extract contacts, social profiles, JSON-LD org data, native DNS MX/SPF/DMARC deliverability hygiene, and 70+ tech-stack signatures.</p>
+      <div class="header-actions">
+        <a class="btn btn-primary" href="https://apify.com/salmon_chaparral/domain-contact-tech-enricher" target="_blank" rel="noopener">Open on Apify Store</a>
+        <a class="btn btn-secondary" href="https://glama.ai/mcp/connectors/io.github.CraftCamp1/domain-contact-tech-enricher" target="_blank" rel="noopener">Glama Connector</a>
+        <a class="btn btn-secondary" href="https://github.com/CraftCamp1/apify-mcp-servers" target="_blank" rel="noopener">GitHub &amp; CLI Bridge</a>
+      </div>
+    </div>
+  </header>
+
+  <main class="wrap page-main">
+    <section class="panel">
+      <h2>Endpoints &amp; Pricing</h2>
+      <p><strong>OAuth / Bearer Endpoint (Recommended):</strong></p>
+      <div class="endpoint"><code>https://mcp.apify.com/?tools=salmon_chaparral/domain-contact-tech-enricher</code></div>
+      <p style="margin-top:12px;"><strong>Direct Standby Endpoint (Bearer Token):</strong></p>
+      <div class="endpoint"><code>https://salmon-chaparral--domain-contact-tech-enricher.apify.actor/mcp</code></div>
+      <p class="note" style="margin-top:12px;"><strong>Pay-Per-Event Pricing:</strong> $0.0025–$0.0012 per domain enriched (only charged on successful lookups; free Apify tier includes $5/month credit).</p>
+    </section>
+
+    <section class="panel">
+      <h2>MCP Tools</h2>
+      <div class="table-wrap">
+        <table class="tool-table">
+          <thead>
+            <tr><th>Tool</th><th>Key Parameters</th><th>Description</th></tr>
+          </thead>
+          <tbody>
+          <tr><td><code>enrich_domain</code></td><td><code>domain, maxPagesPerDomain, includeDns, includeTechStack, includeRdap</code></td><td>Crawl homepage and contact/about pages, resolve DNS MX/SPF/DMARC, detect 70+ technologies, and optionally fetch RDAP.</td></tr>
+          <tr><td><code>verify_email_hygiene</code></td><td><code>email, requestTimeoutMs</code></td><td>Validate syntax, resolve MX provider, parse SPF/DMARC policies, detect disposable/role addresses, and compute a 0–100 deliverability score without port-25 SMTP probing.</td></tr>
+          <tr><td><code>detect_tech_stack</code></td><td><code>domain, requestTimeoutMs</code></td><td>Single-request website technology fingerprinting across HTTP headers, cookies, HTML, meta tags, and scripts.</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <section class="panel">
+      <h2>Quick Connect Configurations</h2>
+      <h3>Claude Code</h3>
+      <pre><code>claude mcp add --transport http domain-enricher \
+  "https://mcp.apify.com/?tools=salmon_chaparral/domain-contact-tech-enricher"</code></pre>
+
+      <h3>Cursor (<code>.cursor/mcp.json</code>)</h3>
+      <pre><code>{
+  &quot;mcpServers&quot;: {
+    &quot;domain-enricher&quot;: {
+      &quot;url&quot;: &quot;https://mcp.apify.com/?tools=salmon_chaparral/domain-contact-tech-enricher&quot;,
+      &quot;headers&quot;: {
+        &quot;Authorization&quot;: &quot;Bearer YOUR_APIFY_TOKEN&quot;
+      }
+    }
+  }
+}</code></pre>
+
+      <h3>VS Code (<code>.vscode/mcp.json</code>)</h3>
+      <pre><code>{
+  &quot;inputs&quot;: [
+    {
+      &quot;id&quot;: &quot;apify_token&quot;,
+      &quot;type&quot;: &quot;promptString&quot;,
+      &quot;description&quot;: &quot;Apify API Token&quot;,
+      &quot;password&quot;: true
+    }
+  ],
+  &quot;servers&quot;: {
+    &quot;domain-enricher&quot;: {
+      &quot;type&quot;: &quot;http&quot;,
+      &quot;url&quot;: &quot;https://mcp.apify.com/?tools=salmon_chaparral/domain-contact-tech-enricher&quot;,
+      &quot;headers&quot;: {
+        &quot;Authorization&quot;: &quot;Bearer ${input:apify_token}&quot;
+      }
+    }
+  }
+}</code></pre>
+
+      <h3>Windsurf (<code>mcp_config.json</code>)</h3>
+      <pre><code>{
+  &quot;mcpServers&quot;: {
+    &quot;domain-enricher&quot;: {
+      &quot;serverUrl&quot;: &quot;https://mcp.apify.com/?tools=salmon_chaparral/domain-contact-tech-enricher&quot;,
+      &quot;headers&quot;: {
+        &quot;Authorization&quot;: &quot;Bearer YOUR_APIFY_TOKEN&quot;
+      }
+    }
+  }
+}</code></pre>
+
+      <h3>n8n (MCP Client Tool Node)</h3>
+      <p class="note">Set Transport to <code>HTTP Streamable</code>, Endpoint to <code>https://mcp.apify.com/?tools=salmon_chaparral/domain-contact-tech-enricher</code>, and Header Auth to <code>Authorization: Bearer YOUR_APIFY_TOKEN</code>.</p>
+
+      <h3>Stdio-Only Clients (Zero-Dependency CLI Bridge)</h3>
+      <pre><code>APIFY_TOKEN=apify_api_... npx -y github:CraftCamp1/apify-mcp-servers domain-contact-tech-enricher</code></pre>
+    </section>
+
+    <section class="panel">
+      <h2>Ready-to-Run Apify Task Templates</h2>
+      <p class="note">Pre-configured Apify Store tasks you can run in one click or invoke via API:</p>
+      <ul class="task-list">
+        <li><a href="https://apify.com/salmon_chaparral/domain-contact-tech-enricher/examples/business-email-mx-dmarc-verifier" target="_blank" rel="noopener">Business Email MX, SPF &amp; DMARC Deliverability Checker</a></li>
+        <li><a href="https://apify.com/salmon_chaparral/domain-contact-tech-enricher/examples/website-tech-stack-detector" target="_blank" rel="noopener">Website Tech Stack Detector &amp; Contact Enricher API</a></li>
+        <li><a href="https://apify.com/salmon_chaparral/domain-contact-tech-enricher/examples/domain-dns-spf-dmarc-security-audit" target="_blank" rel="noopener">Domain DNS, MX, SPF &amp; DMARC Email Security Checker</a></li>
+        <li><a href="https://apify.com/salmon_chaparral/domain-contact-tech-enricher/examples/b2b-website-emails-socials-extractor" target="_blank" rel="noopener">B2B Website Email, Phone &amp; Social Profile Extractor</a></li>
+      </ul>
+    </section>
+
+    <section class="panel">
+      <h2>FAQ</h2>
+      <details class="faq-item"><summary>Does email hygiene verification use port-25 SMTP probing?</summary><p>No. It uses pure DNS resolution (MX, SPF, DMARC), provider classification, syntax validation, and disposable/role detection for fast, safe deliverability scoring.</p></details>
+      <details class="faq-item"><summary>How many website technologies can it fingerprint?</summary><p>It detects 70+ signatures across CMS/ecommerce, web frameworks, analytics, CRM/chat, payment processors, and CDN/hosting providers.</p></details>
+      <details class="faq-item"><summary>How do I connect this server to Claude Code or n8n?</summary><p>Use Streamable HTTP endpoint https://mcp.apify.com/?tools=salmon_chaparral/domain-contact-tech-enricher with Apify OAuth or Authorization: Bearer &lt;APIFY_TOKEN&gt;.</p></details>
+    </section>
+
+    <section class="panel">
+      <h2>More Hosted MCP Servers</h2>
+      <div class="sibling-links">
+        <a href="./ats-career-jobs-mcp.html">Multi-ATS Career Jobs MCP</a>
+        <a href="./shopify-store-intel.html">Shopify Store Intel</a>
+        <a href="./seo-llms-auditor.html">Technical SEO &amp; llms.txt AI Auditor</a>
+        <a href="./mobile-app-store-intel.html">Mobile App Store Intel (iOS &amp; Google Play)</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer wrap">
+    <span>Published by <a href="https://github.com/CraftCamp1">CraftCamp1</a> &middot; <a href="../">Hub</a> &middot; <a href="../llms.txt">llms.txt</a> &middot; <a href="../sitemap.xml">sitemap.xml</a></span>
+  </footer>
+</body>
+</html>
