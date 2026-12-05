@@ -51,9 +51,16 @@ test('formatClientConfig outputs valid snippets for all clients', () => {
     'https://mcp.apify.com/?tools=salmon_chaparral/ats-career-jobs-mcp',
   );
   const vscode = JSON.parse(formatClientConfig('vscode', 'domain-contact-tech-enricher'));
+  assert.equal(vscode.inputs[0].id, 'apify_token');
   assert.equal(vscode.servers['domain-contact-tech-enricher'].type, 'http');
   const windsurf = JSON.parse(formatClientConfig('windsurf', 'mobile-app-store-intel'));
   assert.match(windsurf.mcpServers['mobile-app-store-intel'].serverUrl, /mobile-app-store-intel/);
+  const cline = JSON.parse(formatClientConfig('cline', 'shopify-store-intel'));
+  assert.equal(cline.mcpServers['shopify-store-intel'].type, 'streamableHttp');
+  assert.equal(
+    cline.mcpServers['shopify-store-intel'].url,
+    'https://mcp.apify.com/?tools=salmon_chaparral/shopify-store-intel',
+  );
 });
 
 test('forwardJsonRpc sends Authorization header and propagates Mcp-Session-Id', async () => {

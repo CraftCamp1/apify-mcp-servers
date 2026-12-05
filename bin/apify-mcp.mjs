@@ -153,6 +153,14 @@ export function formatClientConfig(client, slug) {
     case 'vscode':
       return JSON.stringify(
         {
+          inputs: [
+            {
+              id: 'apify_token',
+              type: 'promptString',
+              description: 'Apify API Token',
+              password: true,
+            },
+          ],
           servers: {
             [name]: {
               type: 'http',
@@ -177,8 +185,22 @@ export function formatClientConfig(client, slug) {
         null,
         2,
       );
+    case 'cline':
+      return JSON.stringify(
+        {
+          mcpServers: {
+            [name]: {
+              type: 'streamableHttp',
+              url,
+              headers: { Authorization: 'Bearer YOUR_APIFY_TOKEN' },
+            },
+          },
+        },
+        null,
+        2,
+      );
     default:
-      throw new Error(`Unsupported client "${client}". Use: claude, cursor, vscode, windsurf`);
+      throw new Error(`Unsupported client "${client}". Use: claude, cursor, vscode, windsurf, cline`);
   }
 }
 
@@ -234,7 +256,7 @@ function printHelp() {
     '',
     'Usage:',
     '  apify-mcp-servers --list',
-    '  apify-mcp-servers --config <claude|cursor|vscode|windsurf> [slug|all]',
+    '  apify-mcp-servers --config <claude|cursor|vscode|windsurf|cline> [slug|all]',
     '  APIFY_TOKEN=<token> apify-mcp-servers <slug|all> [--direct]',
     '',
     'Available server slugs:',

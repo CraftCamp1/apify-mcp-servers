@@ -192,6 +192,22 @@ claude mcp add --transport http extension-plugin-intel \
 }
 ```
 
+### Cline (`cline_mcp_settings.json`)
+
+```json
+{
+  "mcpServers": {
+    "shopify-store-intel": {
+      "type": "streamableHttp",
+      "url": "https://mcp.apify.com/?tools=salmon_chaparral/shopify-store-intel",
+      "headers": {
+        "Authorization": "Bearer YOUR_APIFY_TOKEN"
+      }
+    }
+  }
+}
+```
+
 ### n8n (MCP Client Tool Node)
 
 1. Add an **MCP Client Tool** node to your AI Agent workflow.
@@ -207,8 +223,9 @@ Requires Node.js >= 20 (zero external dependencies):
 # List all servers & tool names
 npx -y github:CraftCamp1/apify-mcp-servers --list
 
-# Print ready-to-paste config for claude, cursor, vscode, or windsurf
+# Print ready-to-paste config for claude, cursor, vscode, windsurf, or cline
 npx -y github:CraftCamp1/apify-mcp-servers --config cursor shopify-store-intel
+npx -y github:CraftCamp1/apify-mcp-servers --config cline shopify-store-intel
 
 # Run stdio <-> Streamable HTTP MCP bridge for a single server or all 10 bundled
 APIFY_TOKEN=apify_api_... npx -y github:CraftCamp1/apify-mcp-servers ats-career-jobs-mcp
