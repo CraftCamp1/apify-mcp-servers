@@ -7,9 +7,19 @@
   <meta name="description" content="Remote Streamable HTTP MCP server for AI agents to auto-detect ATS platforms and extract live open jobs from Greenhouse, Lever, Ashby, Workable, SmartRecruiters, Recruitee, and Teamtailor." />
   <link rel="canonical" href="https://craftcamp1.github.io/apify-mcp-servers/servers/ats-career-jobs-mcp.html" />
   <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="CraftCamp1 Apify Remote MCP Servers" />
+  <meta property="og:locale" content="en_US" />
   <meta property="og:title" content="Multi-ATS Career Jobs MCP Server — Greenhouse, Lever, Ashby &amp; Workable API" />
   <meta property="og:description" content="Remote Streamable HTTP MCP server for AI agents to auto-detect ATS platforms and extract live open jobs from Greenhouse, Lever, Ashby, Workable, SmartRecruiters, Recruitee, and Teamtailor." />
   <meta property="og:url" content="https://craftcamp1.github.io/apify-mcp-servers/servers/ats-career-jobs-mcp.html" />
+  <meta property="og:image" content="https://craftcamp1.github.io/apify-mcp-servers/og-card.png" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:image:alt" content="Multi-ATS Career Jobs MCP Server — Greenhouse, Lever, Ashby &amp; Workable API" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Multi-ATS Career Jobs MCP Server — Greenhouse, Lever, Ashby &amp; Workable API" />
+  <meta name="twitter:description" content="Remote Streamable HTTP MCP server for AI agents to auto-detect ATS platforms and extract live open jobs from Greenhouse, Lever, Ashby, Workable, SmartRecruiters, Recruitee, and Teamtailor." />
+  <meta name="twitter:image" content="https://craftcamp1.github.io/apify-mcp-servers/og-card.png" />
   <link rel="stylesheet" href="../style.css" />
   <script type="application/ld+json">
 {
@@ -18,10 +28,11 @@
     {
       "@type": "SoftwareApplication",
       "name": "Multi-ATS Career Jobs MCP",
-      "applicationCategory": "DeveloperApplication",
+      "applicationCategory": "BusinessApplication",
       "operatingSystem": "Web, Cloud (Streamable HTTP MCP)",
       "url": "https://craftcamp1.github.io/apify-mcp-servers/servers/ats-career-jobs-mcp.html",
       "downloadUrl": "https://apify.com/salmon_chaparral/ats-career-jobs-mcp",
+      "installUrl": "https://salmon-chaparral--ats-career-jobs-mcp.apify.actor/mcp",
       "softwareVersion": "1.0.1",
       "description": "Remote Streamable HTTP MCP server for AI agents to auto-detect ATS platforms and extract live open jobs from Greenhouse, Lever, Ashby, Workable, SmartRecruiters, Recruitee, and Teamtailor.",
       "author": {
@@ -29,12 +40,51 @@
         "name": "CraftCamp1",
         "url": "https://github.com/CraftCamp1"
       },
+      "publisher": {
+        "@type": "Organization",
+        "name": "CraftCamp1",
+        "url": "https://github.com/CraftCamp1"
+      },
+      "featureList": [
+        "extract_company_jobs: Extract live, normalized open job postings directly from public ATS APIs (Greenhouse, Lever, Ashby, SmartRecruiters, Workable, Recruitee, Teamtailor) or JSON-LD career pages. Accepts direct ATS board URLs, provider:slug pairs, or company domains.",
+        "detect_company_ats: Auto-detect which Applicant Tracking System (Greenhouse, Lever, Ashby, SmartRecruiters, Workable, Recruitee, Teamtailor, or JSON-LD) a company uses from a domain, career URL, or ATS URL.",
+        "search_jobs_across_companies: Search and filter live open jobs across a batch of companies by query/keywords, remote eligibility, location, or department."
+      ],
       "offers": {
         "@type": "Offer",
         "price": "0",
         "priceCurrency": "USD",
-        "description": "$0.0015\u2013$0.0008 per job extracted, $0.001\u2013$0.0005 per ATS detected (free Apify tier includes $5/month credit)."
+        "availability": "https://schema.org/InStock",
+        "description": "$0.0015-$0.0008 per job extracted; $0.001-$0.0005 per ATS detected (free Apify tier includes $5/month credit; empty/failed domains never billed)."
       }
+    },
+    {
+      "@type": "ItemList",
+      "name": "Multi-ATS Career Jobs MCP \u2014 MCP Tools (3)",
+      "numberOfItems": 3,
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "extract_company_jobs",
+          "description": "Extract live, normalized open job postings directly from public ATS APIs (Greenhouse, Lever, Ashby, SmartRecruiters, Workable, Recruitee, Teamtailor) or JSON-LD career pages. Accepts direct ATS board URLs, provider:slug pairs, or company domains.",
+          "url": "https://craftcamp1.github.io/apify-mcp-servers/servers/ats-career-jobs-mcp.html#tools"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "detect_company_ats",
+          "description": "Auto-detect which Applicant Tracking System (Greenhouse, Lever, Ashby, SmartRecruiters, Workable, Recruitee, Teamtailor, or JSON-LD) a company uses from a domain, career URL, or ATS URL.",
+          "url": "https://craftcamp1.github.io/apify-mcp-servers/servers/ats-career-jobs-mcp.html#tools"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "search_jobs_across_companies",
+          "description": "Search and filter live open jobs across a batch of companies by query/keywords, remote eligibility, location, or department.",
+          "url": "https://craftcamp1.github.io/apify-mcp-servers/servers/ats-career-jobs-mcp.html#tools"
+        }
+      ]
     },
     {
       "@type": "FAQPage",
@@ -74,7 +124,8 @@
     <div class="wrap">
       <nav class="breadcrumb" aria-label="Breadcrumb">
         <a href="../">&larr; All Remote MCP Servers</a> &middot;
-        <a href="../llms.txt">llms.txt</a>
+        <a href="../llms.txt">llms.txt</a> &middot;
+        <a href="../llms-full.txt">llms-full.txt</a>
       </nav>
       <div class="card-top">
         <div>
@@ -104,7 +155,7 @@
       <p class="note" style="margin-top:12px;"><strong>Pay-Per-Event Pricing:</strong> $0.0015–$0.0008 per job extracted, $0.001–$0.0005 per ATS detected (free Apify tier includes $5/month credit).</p>
     </section>
 
-    <section class="panel">
+    <section class="panel" id="tools">
       <h2>MCP Tools</h2>
       <div class="table-wrap">
         <table class="tool-table">
@@ -226,7 +277,7 @@
   </main>
 
   <footer class="site-footer wrap">
-    <span>Published by <a href="https://github.com/CraftCamp1">CraftCamp1</a> &middot; <a href="../">Hub</a> &middot; <a href="../llms.txt">llms.txt</a> &middot; <a href="../sitemap.xml">sitemap.xml</a></span>
+    <span>Published by <a href="https://github.com/CraftCamp1">CraftCamp1</a> &middot; <a href="../">Hub</a> &middot; <a href="../llms.txt">llms.txt</a> &middot; <a href="../llms-full.txt">llms-full.txt</a> &middot; <a href="../sitemap.xml">sitemap.xml</a> &middot; <a href="https://craftcamp1.github.io/geminineon-jetbrains-plugins/" target="_blank" rel="noopener">GeminiNeon JetBrains Plugins (41)</a></span>
   </footer>
   <script src="../mcp-config.js"></script>
 </body>

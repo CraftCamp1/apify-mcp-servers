@@ -7,9 +7,19 @@
   <meta name="description" content="Hosted Streamable HTTP MCP server for Shopify storefront verification, 120+ installed app and pixel detection, catalog pricing/inventory analytics, and paginated product export." />
   <link rel="canonical" href="https://craftcamp1.github.io/apify-mcp-servers/servers/shopify-store-intel.html" />
   <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="CraftCamp1 Apify Remote MCP Servers" />
+  <meta property="og:locale" content="en_US" />
   <meta property="og:title" content="Shopify Store Intel MCP Server — 120+ App Detector &amp; Product Catalog API" />
   <meta property="og:description" content="Hosted Streamable HTTP MCP server for Shopify storefront verification, 120+ installed app and pixel detection, catalog pricing/inventory analytics, and paginated product export." />
   <meta property="og:url" content="https://craftcamp1.github.io/apify-mcp-servers/servers/shopify-store-intel.html" />
+  <meta property="og:image" content="https://craftcamp1.github.io/apify-mcp-servers/og-card.png" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:image:alt" content="Shopify Store Intel MCP Server — 120+ App Detector &amp; Product Catalog API" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Shopify Store Intel MCP Server — 120+ App Detector &amp; Product Catalog API" />
+  <meta name="twitter:description" content="Hosted Streamable HTTP MCP server for Shopify storefront verification, 120+ installed app and pixel detection, catalog pricing/inventory analytics, and paginated product export." />
+  <meta name="twitter:image" content="https://craftcamp1.github.io/apify-mcp-servers/og-card.png" />
   <link rel="stylesheet" href="../style.css" />
   <script type="application/ld+json">
 {
@@ -22,6 +32,7 @@
       "operatingSystem": "Web, Cloud (Streamable HTTP MCP)",
       "url": "https://craftcamp1.github.io/apify-mcp-servers/servers/shopify-store-intel.html",
       "downloadUrl": "https://apify.com/salmon_chaparral/shopify-store-intel",
+      "installUrl": "https://salmon-chaparral--shopify-store-intel.apify.actor/mcp",
       "softwareVersion": "1.0.1",
       "description": "Hosted Streamable HTTP MCP server for Shopify storefront verification, 120+ installed app and pixel detection, catalog pricing/inventory analytics, and paginated product export.",
       "author": {
@@ -29,12 +40,51 @@
         "name": "CraftCamp1",
         "url": "https://github.com/CraftCamp1"
       },
+      "publisher": {
+        "@type": "Organization",
+        "name": "CraftCamp1",
+        "url": "https://github.com/CraftCamp1"
+      },
+      "featureList": [
+        "profile_shopify_store: Full Shopify store intelligence in one pure-HTTP call: verifies Shopify storefront, extracts theme/currency/country/shopId, detects 120+ installed apps & pixels, computes catalog pricing/inventory analytics from /products.json + /collections.json + /sitemap.xml, and extracts store emails, phones, and social links.",
+        "detect_shopify_apps: Fast single-request Shopify storefront verification and installed app/pixel stack detector across 120+ Shopify ecosystem tools (Email/SMS, Support, Reviews, Subscriptions, Loyalty, Upsell, Returns, Analytics/Ads, Payments/BNPL, Search, Consent).",
+        "extract_shopify_products: Extracts a normalized Shopify product catalog from /products.json with pagination, including variants, prices, compare-at prices, stock availability, SKUs, tags, vendors, and image URLs."
+      ],
       "offers": {
         "@type": "Offer",
         "price": "0",
         "priceCurrency": "USD",
-        "description": "$0.003\u2013$0.0015 per store profiled, $0.0005\u2013$0.0002 per product row extracted (non-Shopify domains are never charged)."
+        "availability": "https://schema.org/InStock",
+        "description": "$0.003-$0.0015 per store profiled; $0.0005-$0.0002 per product row extracted (non-Shopify/404 targets never billed)."
       }
+    },
+    {
+      "@type": "ItemList",
+      "name": "Shopify Store Intel \u2014 MCP Tools (3)",
+      "numberOfItems": 3,
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "profile_shopify_store",
+          "description": "Full Shopify store intelligence in one pure-HTTP call: verifies Shopify storefront, extracts theme/currency/country/shopId, detects 120+ installed apps & pixels, computes catalog pricing/inventory analytics from /products.json + /collections.json + /sitemap.xml, and extracts store emails, phones, and social links.",
+          "url": "https://craftcamp1.github.io/apify-mcp-servers/servers/shopify-store-intel.html#tools"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "detect_shopify_apps",
+          "description": "Fast single-request Shopify storefront verification and installed app/pixel stack detector across 120+ Shopify ecosystem tools (Email/SMS, Support, Reviews, Subscriptions, Loyalty, Upsell, Returns, Analytics/Ads, Payments/BNPL, Search, Consent).",
+          "url": "https://craftcamp1.github.io/apify-mcp-servers/servers/shopify-store-intel.html#tools"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "extract_shopify_products",
+          "description": "Extracts a normalized Shopify product catalog from /products.json with pagination, including variants, prices, compare-at prices, stock availability, SKUs, tags, vendors, and image URLs.",
+          "url": "https://craftcamp1.github.io/apify-mcp-servers/servers/shopify-store-intel.html#tools"
+        }
+      ]
     },
     {
       "@type": "FAQPage",
@@ -74,7 +124,8 @@
     <div class="wrap">
       <nav class="breadcrumb" aria-label="Breadcrumb">
         <a href="../">&larr; All Remote MCP Servers</a> &middot;
-        <a href="../llms.txt">llms.txt</a>
+        <a href="../llms.txt">llms.txt</a> &middot;
+        <a href="../llms-full.txt">llms-full.txt</a>
       </nav>
       <div class="card-top">
         <div>
@@ -104,7 +155,7 @@
       <p class="note" style="margin-top:12px;"><strong>Pay-Per-Event Pricing:</strong> $0.003–$0.0015 per store profiled, $0.0005–$0.0002 per product row extracted (non-Shopify domains are never charged).</p>
     </section>
 
-    <section class="panel">
+    <section class="panel" id="tools">
       <h2>MCP Tools</h2>
       <div class="table-wrap">
         <table class="tool-table">
@@ -225,7 +276,7 @@
   </main>
 
   <footer class="site-footer wrap">
-    <span>Published by <a href="https://github.com/CraftCamp1">CraftCamp1</a> &middot; <a href="../">Hub</a> &middot; <a href="../llms.txt">llms.txt</a> &middot; <a href="../sitemap.xml">sitemap.xml</a></span>
+    <span>Published by <a href="https://github.com/CraftCamp1">CraftCamp1</a> &middot; <a href="../">Hub</a> &middot; <a href="../llms.txt">llms.txt</a> &middot; <a href="../llms-full.txt">llms-full.txt</a> &middot; <a href="../sitemap.xml">sitemap.xml</a> &middot; <a href="https://craftcamp1.github.io/geminineon-jetbrains-plugins/" target="_blank" rel="noopener">GeminiNeon JetBrains Plugins (41)</a></span>
   </footer>
   <script src="../mcp-config.js"></script>
 </body>

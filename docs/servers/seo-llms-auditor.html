@@ -7,9 +7,19 @@
   <meta name="description" content="Remote Streamable HTTP MCP server to audit technical SEO, extract XML/gzip sitemaps, check robots.txt AI crawler rules (GPTBot, ClaudeBot, PerplexityBot), and validate llms.txt." />
   <link rel="canonical" href="https://craftcamp1.github.io/apify-mcp-servers/servers/seo-llms-auditor.html" />
   <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="CraftCamp1 Apify Remote MCP Servers" />
+  <meta property="og:locale" content="en_US" />
   <meta property="og:title" content="Technical SEO, XML Sitemap &amp; llms.txt AI Readiness Auditor MCP Server" />
   <meta property="og:description" content="Remote Streamable HTTP MCP server to audit technical SEO, extract XML/gzip sitemaps, check robots.txt AI crawler rules (GPTBot, ClaudeBot, PerplexityBot), and validate llms.txt." />
   <meta property="og:url" content="https://craftcamp1.github.io/apify-mcp-servers/servers/seo-llms-auditor.html" />
+  <meta property="og:image" content="https://craftcamp1.github.io/apify-mcp-servers/og-card.png" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:image:alt" content="Technical SEO, XML Sitemap &amp; llms.txt AI Readiness Auditor MCP Server" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Technical SEO, XML Sitemap &amp; llms.txt AI Readiness Auditor MCP Server" />
+  <meta name="twitter:description" content="Remote Streamable HTTP MCP server to audit technical SEO, extract XML/gzip sitemaps, check robots.txt AI crawler rules (GPTBot, ClaudeBot, PerplexityBot), and validate llms.txt." />
+  <meta name="twitter:image" content="https://craftcamp1.github.io/apify-mcp-servers/og-card.png" />
   <link rel="stylesheet" href="../style.css" />
   <script type="application/ld+json">
 {
@@ -22,6 +32,7 @@
       "operatingSystem": "Web, Cloud (Streamable HTTP MCP)",
       "url": "https://craftcamp1.github.io/apify-mcp-servers/servers/seo-llms-auditor.html",
       "downloadUrl": "https://apify.com/salmon_chaparral/seo-llms-auditor",
+      "installUrl": "https://salmon-chaparral--seo-llms-auditor.apify.actor/mcp",
       "softwareVersion": "1.0.1",
       "description": "Remote Streamable HTTP MCP server to audit technical SEO, extract XML/gzip sitemaps, check robots.txt AI crawler rules (GPTBot, ClaudeBot, PerplexityBot), and validate llms.txt.",
       "author": {
@@ -29,12 +40,51 @@
         "name": "CraftCamp1",
         "url": "https://github.com/CraftCamp1"
       },
+      "publisher": {
+        "@type": "Organization",
+        "name": "CraftCamp1",
+        "url": "https://github.com/CraftCamp1"
+      },
+      "featureList": [
+        "audit_page_seo: Run a pure-HTTP technical SEO audit on a URL: HTTP status, redirect chain hops, TTFB, security/caching headers, title/meta/canonical/robots/viewport/lang/hreflang, OpenGraph & Twitter cards, heading hierarchy gaps, word count, image alt audit, link counts, optional broken-link sampling, JSON-LD types/errors, and 0-100 seoScore with severity-tagged issues.",
+        "audit_ai_readiness: Audit site-level AI search readiness for a domain: parses /robots.txt rules for GPTBot, OAI-SearchBot, ChatGPT-User, ClaudeBot, Claude-SearchBot, PerplexityBot, Google-Extended, CCBot, and Applebot-Extended; checks /llms.txt and /llms-full.txt presence, Markdown structure, and soft-404 HTML traps; discovers sitemaps; returns 0-100 aiReadinessScore and actionable aiIssues.",
+        "extract_sitemap_urls: Discover and extract URLs from XML sitemaps, recursive sitemap indexes, gzipped .xml.gz sitemaps, feeds, and plain-text sitemaps using robots.txt Sitemap directives plus /sitemap.xml and /sitemap_index.xml fallbacks."
+      ],
       "offers": {
         "@type": "Offer",
         "price": "0",
         "priceCurrency": "USD",
-        "description": "$0.004\u2013$0.0018 per page audited, $0.005\u2013$0.0025 per site AI-readiness audit (free Apify tier includes $5/month credit)."
+        "availability": "https://schema.org/InStock",
+        "description": "$0.004-$0.0018 per page audited; $0.005-$0.0025 per site AI-readiness audit (unreachable targets never billed)."
       }
+    },
+    {
+      "@type": "ItemList",
+      "name": "Technical SEO & llms.txt AI Auditor \u2014 MCP Tools (3)",
+      "numberOfItems": 3,
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "audit_page_seo",
+          "description": "Run a pure-HTTP technical SEO audit on a URL: HTTP status, redirect chain hops, TTFB, security/caching headers, title/meta/canonical/robots/viewport/lang/hreflang, OpenGraph & Twitter cards, heading hierarchy gaps, word count, image alt audit, link counts, optional broken-link sampling, JSON-LD types/errors, and 0-100 seoScore with severity-tagged issues.",
+          "url": "https://craftcamp1.github.io/apify-mcp-servers/servers/seo-llms-auditor.html#tools"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "audit_ai_readiness",
+          "description": "Audit site-level AI search readiness for a domain: parses /robots.txt rules for GPTBot, OAI-SearchBot, ChatGPT-User, ClaudeBot, Claude-SearchBot, PerplexityBot, Google-Extended, CCBot, and Applebot-Extended; checks /llms.txt and /llms-full.txt presence, Markdown structure, and soft-404 HTML traps; discovers sitemaps; returns 0-100 aiReadinessScore and actionable aiIssues.",
+          "url": "https://craftcamp1.github.io/apify-mcp-servers/servers/seo-llms-auditor.html#tools"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "extract_sitemap_urls",
+          "description": "Discover and extract URLs from XML sitemaps, recursive sitemap indexes, gzipped .xml.gz sitemaps, feeds, and plain-text sitemaps using robots.txt Sitemap directives plus /sitemap.xml and /sitemap_index.xml fallbacks.",
+          "url": "https://craftcamp1.github.io/apify-mcp-servers/servers/seo-llms-auditor.html#tools"
+        }
+      ]
     },
     {
       "@type": "FAQPage",
@@ -74,7 +124,8 @@
     <div class="wrap">
       <nav class="breadcrumb" aria-label="Breadcrumb">
         <a href="../">&larr; All Remote MCP Servers</a> &middot;
-        <a href="../llms.txt">llms.txt</a>
+        <a href="../llms.txt">llms.txt</a> &middot;
+        <a href="../llms-full.txt">llms-full.txt</a>
       </nav>
       <div class="card-top">
         <div>
@@ -104,7 +155,7 @@
       <p class="note" style="margin-top:12px;"><strong>Pay-Per-Event Pricing:</strong> $0.004–$0.0018 per page audited, $0.005–$0.0025 per site AI-readiness audit (free Apify tier includes $5/month credit).</p>
     </section>
 
-    <section class="panel">
+    <section class="panel" id="tools">
       <h2>MCP Tools</h2>
       <div class="table-wrap">
         <table class="tool-table">
@@ -225,7 +276,7 @@
   </main>
 
   <footer class="site-footer wrap">
-    <span>Published by <a href="https://github.com/CraftCamp1">CraftCamp1</a> &middot; <a href="../">Hub</a> &middot; <a href="../llms.txt">llms.txt</a> &middot; <a href="../sitemap.xml">sitemap.xml</a></span>
+    <span>Published by <a href="https://github.com/CraftCamp1">CraftCamp1</a> &middot; <a href="../">Hub</a> &middot; <a href="../llms.txt">llms.txt</a> &middot; <a href="../llms-full.txt">llms-full.txt</a> &middot; <a href="../sitemap.xml">sitemap.xml</a> &middot; <a href="https://craftcamp1.github.io/geminineon-jetbrains-plugins/" target="_blank" rel="noopener">GeminiNeon JetBrains Plugins (41)</a></span>
   </footer>
   <script src="../mcp-config.js"></script>
 </body>

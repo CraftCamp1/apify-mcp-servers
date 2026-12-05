@@ -1,0 +1,1193 @@
+# CraftCamp1 Hosted Apify Remote MCP Servers — Complete Technical Reference (5 Servers, 16 MCP Tools)
+
+> Complete machine-readable catalog for LLM crawlers, AI coding assistants, and MCP clients. Covers all 5 hosted pure-HTTP Streamable HTTP MCP servers operated by `salmon_chaparral` on Apify (`io.github.CraftCamp1/*`), including exact tool names, JSON input schemas, Pay-Per-Event pricing, Direct Standby `/mcp` URLs, OAuth 2.1 URLs, and 1-click JSON configs for Claude Desktop, Cursor, Windsurf, VS Code Copilot, and Cline.
+
+- **Hub:** https://craftcamp1.github.io/apify-mcp-servers/
+- **Compact Summary (`llms.txt`):** https://craftcamp1.github.io/apify-mcp-servers/llms.txt
+- **Full Reference (`llms-full.txt`):** https://craftcamp1.github.io/apify-mcp-servers/llms-full.txt
+- **Sitemap:** https://craftcamp1.github.io/apify-mcp-servers/sitemap.xml
+- **GitHub & Zero-Dependency Stdio Bridge CLI (MIT):** https://github.com/CraftCamp1/apify-mcp-servers
+- **Apify Store Profile:** https://apify.com/salmon_chaparral
+- **Official MCP Registry:** https://registry.modelcontextprotocol.io/v0/servers?search=CraftCamp1
+- **All-in-One 5-Server OAuth MCP Bundle:** `https://mcp.apify.com/?tools=salmon_chaparral/ats-career-jobs-mcp,salmon_chaparral/domain-contact-tech-enricher,salmon_chaparral/shopify-store-intel,salmon_chaparral/seo-llms-auditor,salmon_chaparral/mobile-app-store-intel`
+- **Sibling Hub (41 Offline Pure-JVM JetBrains IDE Plugins):** https://craftcamp1.github.io/geminineon-jetbrains-plugins/ (`llms-full.txt`: https://craftcamp1.github.io/geminineon-jetbrains-plugins/llms-full.txt)
+
+## Authentication & Billing Overview
+
+- **Transport:** Streamable HTTP MCP (`/mcp`, JSON-RPC 2.0 over HTTPS, 256MB pure-HTTP Node.js containers — zero headless Chrome).
+- **Direct Standby Endpoint Pattern:** `https://salmon-chaparral--<slug>.apify.actor/mcp` with header `Authorization: Bearer YOUR_APIFY_TOKEN`.
+- **OAuth 2.1 Proxy Pattern:** `https://mcp.apify.com/?tools=salmon_chaparral/<slug>` (interactive OAuth or Bearer token).
+- **Free Credits & Zero-Charge-on-Error:** Every Apify account includes **$5/month free credits**. Pay-Per-Event (PPE) charges apply only on successful results; 404s, invalid inputs, empty searches, and SSRF-blocked targets incur `$0`.
+
+---
+## 1. Multi-ATS Career Jobs MCP (`ats-career-jobs-mcp`)
+
+- **Official MCP Registry ID:** `io.github.CraftCamp1/ats-career-jobs-mcp`
+- **Category:** `BusinessApplication`
+- **Direct Standby MCP URL (Streamable HTTP):** `https://salmon-chaparral--ats-career-jobs-mcp.apify.actor/mcp`
+- **Apify OAuth 2.1 MCP URL:** `https://mcp.apify.com/?tools=salmon_chaparral/ats-career-jobs-mcp`
+- **Apify Store:** https://apify.com/salmon_chaparral/ats-career-jobs-mcp
+- **Docs Page:** https://craftcamp1.github.io/apify-mcp-servers/servers/ats-career-jobs-mcp.html
+- **Glama Connector:** https://glama.ai/mcp/connectors/io.github.CraftCamp1/ats-career-jobs-mcp
+- **Pay-Per-Event Pricing:** $0.0015-$0.0008 per job extracted; $0.001-$0.0005 per ATS detected (free Apify tier includes $5/month credit; empty/failed domains never billed).
+- **Exposed MCP Tools (3):** `extract_company_jobs`, `detect_company_ats`, `search_jobs_across_companies`
+
+### Tool Input Schemas
+
+#### `extract_company_jobs` — Extract Company Jobs
+Extract live, normalized open job postings directly from public ATS APIs (Greenhouse, Lever, Ashby, SmartRecruiters, Workable, Recruitee, Teamtailor) or JSON-LD career pages. Accepts direct ATS board URLs, provider:slug pairs, or company domains.
+
+```json
+{
+  "type": "object",
+  "properties": {
+    "targets": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "keywords": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      },
+      "description": "Case-insensitive keywords matched against title, department, or location (matches if any keyword is present)."
+    },
+    "locationFilter": {
+      "type": "string",
+      "description": "Case-insensitive substring matched against location (e.g. \"Europe\", \"New York\", \"London\")."
+    },
+    "remoteOnly": {
+      "type": "boolean",
+      "default": false,
+      "description": "Return only remote-eligible jobs."
+    },
+    "departmentFilter": {
+      "type": "string",
+      "description": "Case-insensitive substring matched against department or team (e.g. \"Engineering\", \"Product\")."
+    },
+    "includeDescription": {
+      "type": "boolean",
+      "default": false,
+      "description": "Include plain-text descriptionText on each job (default false for compact responses)."
+    },
+    "maxJobsPerCompany": {
+      "type": "integer",
+      "minimum": 1,
+      "maximum": 500,
+      "default": 20,
+      "description": "Maximum jobs returned per company target (default 20)."
+    },
+    "maxTotalJobs": {
+      "type": "integer",
+      "minimum": 1,
+      "maximum": 2000,
+      "default": 100,
+      "description": "Hard cap on total jobs returned across all targets (default 100)."
+    }
+  },
+  "required": [
+    "targets"
+  ]
+}
+```
+
+#### `detect_company_ats` — Detect Company ATS
+Auto-detect which Applicant Tracking System (Greenhouse, Lever, Ashby, SmartRecruiters, Workable, Recruitee, Teamtailor, or JSON-LD) a company uses from a domain, career URL, or ATS URL.
+
+```json
+{
+  "type": "object",
+  "properties": {
+    "targets": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      },
+      "description": "List of company domains or career page URLs (e.g. [\"stripe.com\", \"linear.app/careers\"])."
+    }
+  },
+  "required": [
+    "targets"
+  ]
+}
+```
+
+#### `search_jobs_across_companies` — Search Jobs Across Companies
+Search and filter live open jobs across a batch of companies by query/keywords, remote eligibility, location, or department.
+
+```json
+{
+  "type": "object",
+  "properties": {
+    "targets": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      },
+      "description": "Companies, career URLs, or ATS boards to search across."
+    },
+    "query": {
+      "type": "string",
+      "description": "Optional search query phrase or comma-separated keywords matched against title, department, or location."
+    },
+    "keywords": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      },
+      "description": "Case-insensitive keywords matched against title, department, or location (matches if any keyword is present)."
+    },
+    "locationFilter": {
+      "type": "string",
+      "description": "Case-insensitive substring matched against location (e.g. \"Europe\", \"New York\", \"London\")."
+    },
+    "remoteOnly": {
+      "type": "boolean",
+      "default": false,
+      "description": "Return only remote-eligible jobs."
+    },
+    "departmentFilter": {
+      "type": "string",
+      "description": "Case-insensitive substring matched against department or team (e.g. \"Engineering\", \"Product\")."
+    },
+    "includeDescription": {
+      "type": "boolean",
+      "default": false,
+      "description": "Include plain-text descriptionText on each job (default false for compact responses)."
+    },
+    "maxJobsPerCompany": {
+      "type": "integer",
+      "minimum": 1,
+      "maximum": 500,
+      "default": 20,
+      "description": "Maximum jobs returned per company target (default 20)."
+    },
+    "maxTotalJobs": {
+      "type": "integer",
+      "minimum": 1,
+      "maximum": 2000,
+      "default": 100,
+      "description": "Hard cap on total jobs returned across all targets (default 100)."
+    }
+  },
+  "required": [
+    "targets"
+  ]
+}
+```
+
+### 1-Click MCP Client Configs (Direct Standby `/mcp`)
+
+**Claude Desktop (`claude_desktop_config.json`)**:
+```json
+{
+  "mcpServers": {
+    "ats-career-jobs-mcp": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "mcp-remote",
+        "https://salmon-chaparral--ats-career-jobs-mcp.apify.actor/mcp",
+        "--header",
+        "Authorization: Bearer YOUR_APIFY_TOKEN"
+      ]
+    }
+  }
+}
+```
+
+**Cursor (`.cursor/mcp.json`)**:
+```json
+{
+  "mcpServers": {
+    "ats-career-jobs-mcp": {
+      "url": "https://salmon-chaparral--ats-career-jobs-mcp.apify.actor/mcp",
+      "headers": {
+        "Authorization": "Bearer YOUR_APIFY_TOKEN"
+      }
+    }
+  }
+}
+```
+
+**Windsurf (`~/.codeium/windsurf/mcp_config.json`)**:
+```json
+{
+  "mcpServers": {
+    "ats-career-jobs-mcp": {
+      "serverUrl": "https://salmon-chaparral--ats-career-jobs-mcp.apify.actor/mcp",
+      "headers": {
+        "Authorization": "Bearer YOUR_APIFY_TOKEN"
+      }
+    }
+  }
+}
+```
+
+**VS Code Copilot (`.vscode/mcp.json`)**:
+```json
+{
+  "inputs": [
+    {
+      "id": "apify_token",
+      "type": "promptString",
+      "description": "Apify API Token",
+      "password": true
+    }
+  ],
+  "servers": {
+    "ats-career-jobs-mcp": {
+      "type": "http",
+      "url": "https://salmon-chaparral--ats-career-jobs-mcp.apify.actor/mcp",
+      "headers": {
+        "Authorization": "Bearer ${input:apify_token}"
+      }
+    }
+  }
+}
+```
+
+**Cline (`cline_mcp_settings.json`)**:
+```json
+{
+  "mcpServers": {
+    "ats-career-jobs-mcp": {
+      "type": "streamableHttp",
+      "url": "https://salmon-chaparral--ats-career-jobs-mcp.apify.actor/mcp",
+      "headers": {
+        "Authorization": "Bearer YOUR_APIFY_TOKEN"
+      }
+    }
+  }
+}
+```
+
+**Claude Code CLI / Stdio Bridge**:
+```bash
+claude mcp add --transport http ats-career-jobs-mcp "https://salmon-chaparral--ats-career-jobs-mcp.apify.actor/mcp" --header "Authorization: Bearer YOUR_APIFY_TOKEN"
+APIFY_TOKEN=apify_api_... npx -y github:CraftCamp1/apify-mcp-servers ats-career-jobs-mcp --direct
+```
+
+### Pre-Built Apify Store Task Templates
+
+- [Greenhouse Job Board Scraper & JSON API Extractor](https://apify.com/salmon_chaparral/ats-career-jobs-mcp/examples/greenhouse-jobs-extractor)
+- [Ashby & Lever Career Site Jobs Scraper & API](https://apify.com/salmon_chaparral/ats-career-jobs-mcp/examples/ashby-lever-jobs-extractor)
+- [Workable & SmartRecruiters Career Jobs Scraper & API](https://apify.com/salmon_chaparral/ats-career-jobs-mcp/examples/workable-smartrecruiters-jobs-extractor)
+- [Company Career Page ATS Detector & Job Feed Finder](https://apify.com/salmon_chaparral/ats-career-jobs-mcp/examples/company-career-page-ats-detector)
+- [Lever Job Board Scraper & Career Postings JSON API](https://apify.com/salmon_chaparral/ats-career-jobs-mcp/examples/lever-career-jobs-scraper)
+- [Remote Tech Jobs Multi-ATS Aggregator & JSON API](https://apify.com/salmon_chaparral/ats-career-jobs-mcp/examples/remote-tech-jobs-ats-aggregator)
+
+---
+
+## 2. Domain Contact & Tech Stack Enricher (`domain-contact-tech-enricher`)
+
+- **Official MCP Registry ID:** `io.github.CraftCamp1/domain-contact-tech-enricher`
+- **Category:** `BusinessApplication`
+- **Direct Standby MCP URL (Streamable HTTP):** `https://salmon-chaparral--domain-contact-tech-enricher.apify.actor/mcp`
+- **Apify OAuth 2.1 MCP URL:** `https://mcp.apify.com/?tools=salmon_chaparral/domain-contact-tech-enricher`
+- **Apify Store:** https://apify.com/salmon_chaparral/domain-contact-tech-enricher
+- **Docs Page:** https://craftcamp1.github.io/apify-mcp-servers/servers/domain-contact-tech-enricher.html
+- **Glama Connector:** https://glama.ai/mcp/connectors/io.github.CraftCamp1/domain-contact-tech-enricher
+- **Pay-Per-Event Pricing:** $0.0025-$0.0012 per domain enriched (free Apify tier includes $5/month credit; invalid/unreachable domains never billed).
+- **Exposed MCP Tools (3):** `enrich_domain`, `verify_email_hygiene`, `detect_tech_stack`
+
+### Tool Input Schemas
+
+#### `enrich_domain` — Enrich Domain
+Enrich a domain via pure HTTP and native DNS: extracts emails (role/personal), phone numbers, social profiles, metadata & JSON-LD organization info, DNS/MX/SPF/DMARC email hygiene, 70+ tech-stack signatures, and optional RDAP registration data.
+
+```json
+{
+  "type": "object",
+  "properties": {
+    "domain": {
+      "type": "string",
+      "description": "Domain name or website URL to enrich (e.g. \"stripe.com\" or \"https://linear.app\")"
+    },
+    "maxPagesPerDomain": {
+      "type": "integer",
+      "minimum": 1,
+      "maximum": 10,
+      "default": 4,
+      "description": "Maximum pages to crawl per domain (homepage + contact/about/team/legal pages)"
+    },
+    "includeDns": {
+      "type": "boolean",
+      "default": true,
+      "description": "Include DNS MX, SPF, DMARC, provider classification, and deliverability score"
+    },
+    "includeTechStack": {
+      "type": "boolean",
+      "default": true,
+      "description": "Include deterministic tech-stack fingerprinting (70+ signatures)"
+    },
+    "includeRdap": {
+      "type": "boolean",
+      "default": false,
+      "description": "Include RDAP domain registration data (registrar, createdAt, expiresAt)"
+    },
+    "requestTimeoutMs": {
+      "type": "integer",
+      "minimum": 1000,
+      "maximum": 30000,
+      "default": 8000,
+      "description": "Per-request timeout in milliseconds"
+    }
+  },
+  "required": [
+    "domain"
+  ]
+}
+```
+
+#### `verify_email_hygiene` — Verify Email Hygiene
+Check email deliverability hygiene without port-25 SMTP probing: validates syntax, resolves MX records, identifies email provider, parses SPF & DMARC policies, detects disposable domains and role accounts, and returns a 0-100 deliverability score and verdict.
+
+```json
+{
+  "type": "object",
+  "properties": {
+    "email": {
+      "type": "string",
+      "description": "Email address to verify (e.g. \"sales@stripe.com\")"
+    },
+    "requestTimeoutMs": {
+      "type": "integer",
+      "minimum": 1000,
+      "maximum": 15000,
+      "default": 5000,
+      "description": "DNS lookup timeout in milliseconds"
+    }
+  },
+  "required": [
+    "email"
+  ]
+}
+```
+
+#### `detect_tech_stack` — Detect Tech Stack
+Fast single-request website tech-stack fingerprinting across HTTP headers, cookies, HTML, meta tags, and scripts (70+ signatures covering CMS/Ecommerce, Frameworks, Analytics, Marketing/CRM/Chat, Payments, and CDN/Hosting/Infra).
+
+```json
+{
+  "type": "object",
+  "properties": {
+    "domain": {
+      "type": "string",
+      "description": "Domain or URL to fingerprint (e.g. \"linear.app\")"
+    },
+    "requestTimeoutMs": {
+      "type": "integer",
+      "minimum": 1000,
+      "maximum": 20000,
+      "default": 8000,
+      "description": "HTTP timeout in milliseconds"
+    }
+  },
+  "required": [
+    "domain"
+  ]
+}
+```
+
+### 1-Click MCP Client Configs (Direct Standby `/mcp`)
+
+**Claude Desktop (`claude_desktop_config.json`)**:
+```json
+{
+  "mcpServers": {
+    "domain-contact-tech-enricher": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "mcp-remote",
+        "https://salmon-chaparral--domain-contact-tech-enricher.apify.actor/mcp",
+        "--header",
+        "Authorization: Bearer YOUR_APIFY_TOKEN"
+      ]
+    }
+  }
+}
+```
+
+**Cursor (`.cursor/mcp.json`)**:
+```json
+{
+  "mcpServers": {
+    "domain-contact-tech-enricher": {
+      "url": "https://salmon-chaparral--domain-contact-tech-enricher.apify.actor/mcp",
+      "headers": {
+        "Authorization": "Bearer YOUR_APIFY_TOKEN"
+      }
+    }
+  }
+}
+```
+
+**Windsurf (`~/.codeium/windsurf/mcp_config.json`)**:
+```json
+{
+  "mcpServers": {
+    "domain-contact-tech-enricher": {
+      "serverUrl": "https://salmon-chaparral--domain-contact-tech-enricher.apify.actor/mcp",
+      "headers": {
+        "Authorization": "Bearer YOUR_APIFY_TOKEN"
+      }
+    }
+  }
+}
+```
+
+**VS Code Copilot (`.vscode/mcp.json`)**:
+```json
+{
+  "inputs": [
+    {
+      "id": "apify_token",
+      "type": "promptString",
+      "description": "Apify API Token",
+      "password": true
+    }
+  ],
+  "servers": {
+    "domain-contact-tech-enricher": {
+      "type": "http",
+      "url": "https://salmon-chaparral--domain-contact-tech-enricher.apify.actor/mcp",
+      "headers": {
+        "Authorization": "Bearer ${input:apify_token}"
+      }
+    }
+  }
+}
+```
+
+**Cline (`cline_mcp_settings.json`)**:
+```json
+{
+  "mcpServers": {
+    "domain-contact-tech-enricher": {
+      "type": "streamableHttp",
+      "url": "https://salmon-chaparral--domain-contact-tech-enricher.apify.actor/mcp",
+      "headers": {
+        "Authorization": "Bearer YOUR_APIFY_TOKEN"
+      }
+    }
+  }
+}
+```
+
+**Claude Code CLI / Stdio Bridge**:
+```bash
+claude mcp add --transport http domain-contact-tech-enricher "https://salmon-chaparral--domain-contact-tech-enricher.apify.actor/mcp" --header "Authorization: Bearer YOUR_APIFY_TOKEN"
+APIFY_TOKEN=apify_api_... npx -y github:CraftCamp1/apify-mcp-servers domain-contact-tech-enricher --direct
+```
+
+### Pre-Built Apify Store Task Templates
+
+- [Business Email MX, SPF & DMARC Deliverability Checker](https://apify.com/salmon_chaparral/domain-contact-tech-enricher/examples/business-email-mx-dmarc-verifier)
+- [Website Tech Stack Detector & Contact Enricher API](https://apify.com/salmon_chaparral/domain-contact-tech-enricher/examples/website-tech-stack-detector)
+- [Domain DNS, MX, SPF & DMARC Email Security Checker](https://apify.com/salmon_chaparral/domain-contact-tech-enricher/examples/domain-dns-spf-dmarc-security-audit)
+- [B2B Website Email, Phone & Social Profile Extractor](https://apify.com/salmon_chaparral/domain-contact-tech-enricher/examples/b2b-website-emails-socials-extractor)
+- [Company LinkedIn & Social Media Profile Finder API](https://apify.com/salmon_chaparral/domain-contact-tech-enricher/examples/company-social-profiles-linkedin-finder)
+- [SaaS Website Tech Stack & CMS Detector API (70+ Tools)](https://apify.com/salmon_chaparral/domain-contact-tech-enricher/examples/saas-tech-stack-cms-detector)
+
+---
+
+## 3. Shopify Store Intel (`shopify-store-intel`)
+
+- **Official MCP Registry ID:** `io.github.CraftCamp1/shopify-store-intel`
+- **Category:** `BusinessApplication`
+- **Direct Standby MCP URL (Streamable HTTP):** `https://salmon-chaparral--shopify-store-intel.apify.actor/mcp`
+- **Apify OAuth 2.1 MCP URL:** `https://mcp.apify.com/?tools=salmon_chaparral/shopify-store-intel`
+- **Apify Store:** https://apify.com/salmon_chaparral/shopify-store-intel
+- **Docs Page:** https://craftcamp1.github.io/apify-mcp-servers/servers/shopify-store-intel.html
+- **Glama Connector:** https://glama.ai/mcp/connectors/io.github.CraftCamp1/shopify-store-intel
+- **Pay-Per-Event Pricing:** $0.003-$0.0015 per store profiled; $0.0005-$0.0002 per product row extracted (non-Shopify/404 targets never billed).
+- **Exposed MCP Tools (3):** `profile_shopify_store`, `detect_shopify_apps`, `extract_shopify_products`
+
+### Tool Input Schemas
+
+#### `profile_shopify_store` — Profile Shopify Store
+Full Shopify store intelligence in one pure-HTTP call: verifies Shopify storefront, extracts theme/currency/country/shopId, detects 120+ installed apps & pixels, computes catalog pricing/inventory analytics from /products.json + /collections.json + /sitemap.xml, and extracts store emails, phones, and social links.
+
+```json
+{
+  "type": "object",
+  "properties": {
+    "storeUrl": {
+      "type": "string",
+      "description": "Shopify store domain or URL (e.g. \"allbirds.com\" or \"https://www.deathwishcoffee.com\")"
+    },
+    "includeProducts": {
+      "type": "boolean",
+      "default": true,
+      "description": "Include sample normalized products in the store profile"
+    },
+    "maxProducts": {
+      "type": "integer",
+      "minimum": 0,
+      "maximum": 2500,
+      "default": 50,
+      "description": "Maximum products to sample from /products.json for catalog metrics (0-2500)"
+    },
+    "sampleProductsLimit": {
+      "type": "integer",
+      "minimum": 0,
+      "maximum": 100,
+      "default": 10,
+      "description": "Maximum sample product rows embedded on the profile response"
+    },
+    "includeContacts": {
+      "type": "boolean",
+      "default": true,
+      "description": "Extract emails, phone numbers, and social profile links"
+    },
+    "includeCatalogAnalytics": {
+      "type": "boolean",
+      "default": true,
+      "description": "Query /products.json, /collections.json, and /sitemap.xml for catalog metrics"
+    }
+  },
+  "required": [
+    "storeUrl"
+  ]
+}
+```
+
+#### `detect_shopify_apps` — Detect Shopify Apps & Pixels
+Fast single-request Shopify storefront verification and installed app/pixel stack detector across 120+ Shopify ecosystem tools (Email/SMS, Support, Reviews, Subscriptions, Loyalty, Upsell, Returns, Analytics/Ads, Payments/BNPL, Search, Consent).
+
+```json
+{
+  "type": "object",
+  "properties": {
+    "storeUrl": {
+      "type": "string",
+      "description": "Shopify store domain or URL (e.g. \"allbirds.com\")"
+    }
+  },
+  "required": [
+    "storeUrl"
+  ]
+}
+```
+
+#### `extract_shopify_products` — Extract Shopify Product Catalog
+Extracts a normalized Shopify product catalog from /products.json with pagination, including variants, prices, compare-at prices, stock availability, SKUs, tags, vendors, and image URLs.
+
+```json
+{
+  "type": "object",
+  "properties": {
+    "storeUrl": {
+      "type": "string",
+      "description": "Shopify store domain or URL (e.g. \"deathwishcoffee.com\")"
+    },
+    "maxProducts": {
+      "type": "integer",
+      "minimum": 1,
+      "maximum": 2500,
+      "default": 100,
+      "description": "Maximum number of products to extract (1-2500)"
+    }
+  },
+  "required": [
+    "storeUrl"
+  ]
+}
+```
+
+### 1-Click MCP Client Configs (Direct Standby `/mcp`)
+
+**Claude Desktop (`claude_desktop_config.json`)**:
+```json
+{
+  "mcpServers": {
+    "shopify-store-intel": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "mcp-remote",
+        "https://salmon-chaparral--shopify-store-intel.apify.actor/mcp",
+        "--header",
+        "Authorization: Bearer YOUR_APIFY_TOKEN"
+      ]
+    }
+  }
+}
+```
+
+**Cursor (`.cursor/mcp.json`)**:
+```json
+{
+  "mcpServers": {
+    "shopify-store-intel": {
+      "url": "https://salmon-chaparral--shopify-store-intel.apify.actor/mcp",
+      "headers": {
+        "Authorization": "Bearer YOUR_APIFY_TOKEN"
+      }
+    }
+  }
+}
+```
+
+**Windsurf (`~/.codeium/windsurf/mcp_config.json`)**:
+```json
+{
+  "mcpServers": {
+    "shopify-store-intel": {
+      "serverUrl": "https://salmon-chaparral--shopify-store-intel.apify.actor/mcp",
+      "headers": {
+        "Authorization": "Bearer YOUR_APIFY_TOKEN"
+      }
+    }
+  }
+}
+```
+
+**VS Code Copilot (`.vscode/mcp.json`)**:
+```json
+{
+  "inputs": [
+    {
+      "id": "apify_token",
+      "type": "promptString",
+      "description": "Apify API Token",
+      "password": true
+    }
+  ],
+  "servers": {
+    "shopify-store-intel": {
+      "type": "http",
+      "url": "https://salmon-chaparral--shopify-store-intel.apify.actor/mcp",
+      "headers": {
+        "Authorization": "Bearer ${input:apify_token}"
+      }
+    }
+  }
+}
+```
+
+**Cline (`cline_mcp_settings.json`)**:
+```json
+{
+  "mcpServers": {
+    "shopify-store-intel": {
+      "type": "streamableHttp",
+      "url": "https://salmon-chaparral--shopify-store-intel.apify.actor/mcp",
+      "headers": {
+        "Authorization": "Bearer YOUR_APIFY_TOKEN"
+      }
+    }
+  }
+}
+```
+
+**Claude Code CLI / Stdio Bridge**:
+```bash
+claude mcp add --transport http shopify-store-intel "https://salmon-chaparral--shopify-store-intel.apify.actor/mcp" --header "Authorization: Bearer YOUR_APIFY_TOKEN"
+APIFY_TOKEN=apify_api_... npx -y github:CraftCamp1/apify-mcp-servers shopify-store-intel --direct
+```
+
+### Pre-Built Apify Store Task Templates
+
+- [Shopify App & Pixel Stack Detector (120+ Apps)](https://apify.com/salmon_chaparral/shopify-store-intel/examples/shopify-app-stack-detector)
+- [Shopify Product Catalog, SKU & Pricing Exporter](https://apify.com/salmon_chaparral/shopify-store-intel/examples/shopify-product-catalog-exporter)
+- [Shopify Store Price & Out-of-Stock Inventory Tracker](https://apify.com/salmon_chaparral/shopify-store-intel/examples/shopify-inventory-pricing-monitor)
+- [Shopify Theme Detector, Currency & Store Checker API](https://apify.com/salmon_chaparral/shopify-store-intel/examples/shopify-theme-currency-detector)
+- [Shopify Marketing Pixels, Meta, GA4 & Klaviyo Detector](https://apify.com/salmon_chaparral/shopify-store-intel/examples/shopify-marketing-pixels-tracker)
+
+---
+
+## 4. Technical SEO & llms.txt AI Auditor (`seo-llms-auditor`)
+
+- **Official MCP Registry ID:** `io.github.CraftCamp1/seo-llms-auditor`
+- **Category:** `DeveloperApplication`
+- **Direct Standby MCP URL (Streamable HTTP):** `https://salmon-chaparral--seo-llms-auditor.apify.actor/mcp`
+- **Apify OAuth 2.1 MCP URL:** `https://mcp.apify.com/?tools=salmon_chaparral/seo-llms-auditor`
+- **Apify Store:** https://apify.com/salmon_chaparral/seo-llms-auditor
+- **Docs Page:** https://craftcamp1.github.io/apify-mcp-servers/servers/seo-llms-auditor.html
+- **Glama Connector:** https://glama.ai/mcp/connectors/io.github.CraftCamp1/seo-llms-auditor
+- **Pay-Per-Event Pricing:** $0.004-$0.0018 per page audited; $0.005-$0.0025 per site AI-readiness audit (unreachable targets never billed).
+- **Exposed MCP Tools (3):** `audit_page_seo`, `audit_ai_readiness`, `extract_sitemap_urls`
+
+### Tool Input Schemas
+
+#### `audit_page_seo` — Audit Page Technical SEO
+Run a pure-HTTP technical SEO audit on a URL: HTTP status, redirect chain hops, TTFB, security/caching headers, title/meta/canonical/robots/viewport/lang/hreflang, OpenGraph & Twitter cards, heading hierarchy gaps, word count, image alt audit, link counts, optional broken-link sampling, JSON-LD types/errors, and 0-100 seoScore with severity-tagged issues.
+
+```json
+{
+  "type": "object",
+  "properties": {
+    "url": {
+      "type": "string",
+      "description": "Public webpage URL or domain to audit (e.g. \"https://docs.apify.com\")"
+    },
+    "checkBrokenLinks": {
+      "type": "boolean",
+      "default": false,
+      "description": "Sample up to 10 page links via HEAD/GET to detect broken (4xx/5xx) links"
+    },
+    "requestTimeoutMs": {
+      "type": "integer",
+      "minimum": 1000,
+      "maximum": 30000,
+      "default": 8000,
+      "description": "HTTP request timeout in milliseconds"
+    }
+  },
+  "required": [
+    "url"
+  ]
+}
+```
+
+#### `audit_ai_readiness` — Audit Site AI-Search Readiness
+Audit site-level AI search readiness for a domain: parses /robots.txt rules for GPTBot, OAI-SearchBot, ChatGPT-User, ClaudeBot, Claude-SearchBot, PerplexityBot, Google-Extended, CCBot, and Applebot-Extended; checks /llms.txt and /llms-full.txt presence, Markdown structure, and soft-404 HTML traps; discovers sitemaps; returns 0-100 aiReadinessScore and actionable aiIssues.
+
+```json
+{
+  "type": "object",
+  "properties": {
+    "url": {
+      "type": "string",
+      "description": "Public domain or site URL to audit (e.g. \"docs.apify.com\" or \"https://docs.apify.com\")"
+    },
+    "maxSitemapUrls": {
+      "type": "integer",
+      "minimum": 10,
+      "maximum": 5000,
+      "default": 500,
+      "description": "Maximum sitemap URLs to collect during discovery"
+    },
+    "requestTimeoutMs": {
+      "type": "integer",
+      "minimum": 1000,
+      "maximum": 30000,
+      "default": 8000,
+      "description": "Per-request HTTP timeout in milliseconds"
+    }
+  },
+  "required": [
+    "url"
+  ]
+}
+```
+
+#### `extract_sitemap_urls` — Extract Sitemap URLs
+Discover and extract URLs from XML sitemaps, recursive sitemap indexes, gzipped .xml.gz sitemaps, feeds, and plain-text sitemaps using robots.txt Sitemap directives plus /sitemap.xml and /sitemap_index.xml fallbacks.
+
+```json
+{
+  "type": "object",
+  "properties": {
+    "url": {
+      "type": "string",
+      "description": "Public domain, site URL, or direct sitemap URL (supports.xml and.xml.gz)"
+    },
+    "maxSitemapUrls": {
+      "type": "integer",
+      "minimum": 1,
+      "maximum": 5000,
+      "default": 500,
+      "description": "Maximum number of URLs to return"
+    },
+    "requestTimeoutMs": {
+      "type": "integer",
+      "minimum": 1000,
+      "maximum": 30000,
+      "default": 8000,
+      "description": "Per-request HTTP timeout in milliseconds"
+    }
+  },
+  "required": [
+    "url"
+  ]
+}
+```
+
+### 1-Click MCP Client Configs (Direct Standby `/mcp`)
+
+**Claude Desktop (`claude_desktop_config.json`)**:
+```json
+{
+  "mcpServers": {
+    "seo-llms-auditor": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "mcp-remote",
+        "https://salmon-chaparral--seo-llms-auditor.apify.actor/mcp",
+        "--header",
+        "Authorization: Bearer YOUR_APIFY_TOKEN"
+      ]
+    }
+  }
+}
+```
+
+**Cursor (`.cursor/mcp.json`)**:
+```json
+{
+  "mcpServers": {
+    "seo-llms-auditor": {
+      "url": "https://salmon-chaparral--seo-llms-auditor.apify.actor/mcp",
+      "headers": {
+        "Authorization": "Bearer YOUR_APIFY_TOKEN"
+      }
+    }
+  }
+}
+```
+
+**Windsurf (`~/.codeium/windsurf/mcp_config.json`)**:
+```json
+{
+  "mcpServers": {
+    "seo-llms-auditor": {
+      "serverUrl": "https://salmon-chaparral--seo-llms-auditor.apify.actor/mcp",
+      "headers": {
+        "Authorization": "Bearer YOUR_APIFY_TOKEN"
+      }
+    }
+  }
+}
+```
+
+**VS Code Copilot (`.vscode/mcp.json`)**:
+```json
+{
+  "inputs": [
+    {
+      "id": "apify_token",
+      "type": "promptString",
+      "description": "Apify API Token",
+      "password": true
+    }
+  ],
+  "servers": {
+    "seo-llms-auditor": {
+      "type": "http",
+      "url": "https://salmon-chaparral--seo-llms-auditor.apify.actor/mcp",
+      "headers": {
+        "Authorization": "Bearer ${input:apify_token}"
+      }
+    }
+  }
+}
+```
+
+**Cline (`cline_mcp_settings.json`)**:
+```json
+{
+  "mcpServers": {
+    "seo-llms-auditor": {
+      "type": "streamableHttp",
+      "url": "https://salmon-chaparral--seo-llms-auditor.apify.actor/mcp",
+      "headers": {
+        "Authorization": "Bearer YOUR_APIFY_TOKEN"
+      }
+    }
+  }
+}
+```
+
+**Claude Code CLI / Stdio Bridge**:
+```bash
+claude mcp add --transport http seo-llms-auditor "https://salmon-chaparral--seo-llms-auditor.apify.actor/mcp" --header "Authorization: Bearer YOUR_APIFY_TOKEN"
+APIFY_TOKEN=apify_api_... npx -y github:CraftCamp1/apify-mcp-servers seo-llms-auditor --direct
+```
+
+### Pre-Built Apify Store Task Templates
+
+- [llms.txt & AI Crawler robots.txt Readiness Checker](https://apify.com/salmon_chaparral/seo-llms-auditor/examples/llms-txt-ai-readiness-checker)
+- [Fast XML Sitemap & Gzip Sitemap URL Extractor](https://apify.com/salmon_chaparral/seo-llms-auditor/examples/xml-sitemap-url-extractor)
+- [Technical SEO, OpenGraph & JSON-LD Schema Auditor](https://apify.com/salmon_chaparral/seo-llms-auditor/examples/technical-seo-meta-jsonld-auditor)
+- [robots.txt AI Bot Policy Checker (GPTBot & ClaudeBot)](https://apify.com/salmon_chaparral/seo-llms-auditor/examples/robots-txt-ai-bot-policy-checker)
+- [Meta Tags, Canonical URL & OpenGraph SEO Checker API](https://apify.com/salmon_chaparral/seo-llms-auditor/examples/meta-tags-canonical-opengraph-checker)
+
+---
+
+## 5. Mobile App Store Intel (iOS & Android) (`mobile-app-store-intel`)
+
+- **Official MCP Registry ID:** `io.github.CraftCamp1/mobile-app-store-intel`
+- **Category:** `BusinessApplication`
+- **Direct Standby MCP URL (Streamable HTTP):** `https://salmon-chaparral--mobile-app-store-intel.apify.actor/mcp`
+- **Apify OAuth 2.1 MCP URL:** `https://mcp.apify.com/?tools=salmon_chaparral/mobile-app-store-intel`
+- **Apify Store:** https://apify.com/salmon_chaparral/mobile-app-store-intel
+- **Docs Page:** https://craftcamp1.github.io/apify-mcp-servers/servers/mobile-app-store-intel.html
+- **Glama Connector:** https://glama.ai/mcp/connectors/io.github.CraftCamp1/mobile-app-store-intel
+- **Pay-Per-Event Pricing:** $0.0015-$0.0006 per app profile or chart entry; $0.0002-$0.00008 per review extracted (404s never billed).
+- **Exposed MCP Tools (4):** `search_mobile_apps`, `get_app_profile`, `get_app_reviews`, `get_app_store_charts`
+
+### Tool Input Schemas
+
+#### `search_mobile_apps` — Search Mobile Apps
+Search Apple App Store and/or Google Play by keyword and country, returning ranked app metadata, ratings, developer, price, and store IDs.
+
+```json
+{
+  "type": "object",
+  "properties": {
+    "query": {
+      "type": "string",
+      "description": "Keyword or brand name to search (e.g. \"notion\", \"ai notes\")."
+    },
+    "store": {
+      "type": "string",
+      "enum": [
+        "both",
+        "apple",
+        "google_play"
+      ],
+      "default": "both",
+      "description": "Target mobile app store(s): \"both\", \"apple\", or \"google_play\"."
+    },
+    "country": {
+      "type": "string",
+      "default": "us",
+      "description": "Two-letter storefront country code (default \"us\")."
+    },
+    "limit": {
+      "type": "integer",
+      "minimum": 1,
+      "maximum": 50,
+      "default": 10,
+      "description": "Maximum results per store (1-50, default 10)."
+    }
+  },
+  "required": [
+    "query"
+  ]
+}
+```
+
+#### `get_app_profile` — Get App Profile
+Fetch full normalized profile for an Apple App Store ID/URL or Google Play package ID/URL (ratings, review counts, version, category, price, developer, installs, release notes).
+
+```json
+{
+  "type": "object",
+  "properties": {
+    "store": {
+      "type": "string",
+      "enum": [
+        "apple",
+        "google_play"
+      ],
+      "description": "Mobile store: \"apple\" or \"google_play\"."
+    },
+    "appId": {
+      "type": "string"
+    },
+    "country": {
+      "type": "string",
+      "default": "us",
+      "description": "Two-letter storefront country code (default \"us\")."
+    }
+  },
+  "required": [
+    "store",
+    "appId"
+  ]
+}
+```
+
+#### `get_app_reviews` — Get App Reviews
+Extract paginated recent or top user reviews with star rating, version, author, date, helpful votes, and text from Apple App Store or Google Play.
+
+```json
+{
+  "type": "object",
+  "properties": {
+    "store": {
+      "type": "string",
+      "enum": [
+        "apple",
+        "google_play"
+      ],
+      "description": "Mobile store: \"apple\" or \"google_play\"."
+    },
+    "appId": {
+      "type": "string",
+      "description": "Apple numeric ID/URL or Google Play package ID/URL."
+    },
+    "country": {
+      "type": "string",
+      "default": "us",
+      "description": "Two-letter storefront country code (default \"us\")."
+    },
+    "limit": {
+      "type": "integer",
+      "minimum": 1,
+      "maximum": 200,
+      "default": 25,
+      "description": "Maximum reviews to return (1-200, default 25)."
+    },
+    "minRating": {
+      "type": "integer",
+      "minimum": 1,
+      "maximum": 5,
+      "description": "Optional minimum star rating filter (1-5)."
+    },
+    "maxRating": {
+      "type": "integer",
+      "minimum": 1,
+      "maximum": 5,
+      "description": "Optional maximum star rating filter (1-5)."
+    },
+    "sortBy": {
+      "type": "string",
+      "enum": [
+        "mostrecent",
+        "mosthelpful"
+      ],
+      "default": "mostrecent",
+      "description": "Review sort order: \"mostrecent\" (default) or \"mosthelpful\"."
+    },
+    "cursor": {
+      "type": "string",
+      "description": "Optional pagination cursor returned by a prior Google Play get_app_reviews call."
+    }
+  },
+  "required": [
+    "store",
+    "appId"
+  ]
+}
+```
+
+#### `get_app_store_charts` — Get Apple App Store Charts
+Fetch live Apple App Store Top Free, Top Paid, or Top Grossing leaderboard charts for any country storefront.
+
+```json
+{
+  "type": "object",
+  "properties": {
+    "chartType": {
+      "type": "string",
+      "enum": [
+        "topfree",
+        "toppaid",
+        "topgrossing"
+      ],
+      "default": "topfree",
+      "description": "Leaderboard type: \"topfree\", \"toppaid\", or \"topgrossing\"."
+    },
+    "country": {
+      "type": "string",
+      "default": "us",
+      "description": "Two-letter storefront country code (default \"us\")."
+    },
+    "limit": {
+      "type": "integer",
+      "minimum": 1,
+      "maximum": 100,
+      "default": 25,
+      "description": "Number of ranked chart entries (1-100, default 25)."
+    }
+  }
+}
+```
+
+### 1-Click MCP Client Configs (Direct Standby `/mcp`)
+
+**Claude Desktop (`claude_desktop_config.json`)**:
+```json
+{
+  "mcpServers": {
+    "mobile-app-store-intel": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "mcp-remote",
+        "https://salmon-chaparral--mobile-app-store-intel.apify.actor/mcp",
+        "--header",
+        "Authorization: Bearer YOUR_APIFY_TOKEN"
+      ]
+    }
+  }
+}
+```
+
+**Cursor (`.cursor/mcp.json`)**:
+```json
+{
+  "mcpServers": {
+    "mobile-app-store-intel": {
+      "url": "https://salmon-chaparral--mobile-app-store-intel.apify.actor/mcp",
+      "headers": {
+        "Authorization": "Bearer YOUR_APIFY_TOKEN"
+      }
+    }
+  }
+}
+```
+
+**Windsurf (`~/.codeium/windsurf/mcp_config.json`)**:
+```json
+{
+  "mcpServers": {
+    "mobile-app-store-intel": {
+      "serverUrl": "https://salmon-chaparral--mobile-app-store-intel.apify.actor/mcp",
+      "headers": {
+        "Authorization": "Bearer YOUR_APIFY_TOKEN"
+      }
+    }
+  }
+}
+```
+
+**VS Code Copilot (`.vscode/mcp.json`)**:
+```json
+{
+  "inputs": [
+    {
+      "id": "apify_token",
+      "type": "promptString",
+      "description": "Apify API Token",
+      "password": true
+    }
+  ],
+  "servers": {
+    "mobile-app-store-intel": {
+      "type": "http",
+      "url": "https://salmon-chaparral--mobile-app-store-intel.apify.actor/mcp",
+      "headers": {
+        "Authorization": "Bearer ${input:apify_token}"
+      }
+    }
+  }
+}
+```
+
+**Cline (`cline_mcp_settings.json`)**:
+```json
+{
+  "mcpServers": {
+    "mobile-app-store-intel": {
+      "type": "streamableHttp",
+      "url": "https://salmon-chaparral--mobile-app-store-intel.apify.actor/mcp",
+      "headers": {
+        "Authorization": "Bearer YOUR_APIFY_TOKEN"
+      }
+    }
+  }
+}
+```
+
+**Claude Code CLI / Stdio Bridge**:
+```bash
+claude mcp add --transport http mobile-app-store-intel "https://salmon-chaparral--mobile-app-store-intel.apify.actor/mcp" --header "Authorization: Bearer YOUR_APIFY_TOKEN"
+APIFY_TOKEN=apify_api_... npx -y github:CraftCamp1/apify-mcp-servers mobile-app-store-intel --direct
+```
+
+### Pre-Built Apify Store Task Templates
+
+- [Apple App Store Reviews & Star Ratings Extractor](https://apify.com/salmon_chaparral/mobile-app-store-intel/examples/ios-app-store-reviews-extractor)
+- [Google Play Store App Profile, ASO & Reviews Scraper](https://apify.com/salmon_chaparral/mobile-app-store-intel/examples/google-play-app-aso-reviews-extractor)
+- [iOS App Store Metadata, ASO & Pricing Extractor API](https://apify.com/salmon_chaparral/mobile-app-store-intel/examples/ios-app-store-metadata-aso-extractor)
+- [Google Play Low-Star Reviews & Churn Monitor API](https://apify.com/salmon_chaparral/mobile-app-store-intel/examples/google-play-app-rating-sentiment-monitor)

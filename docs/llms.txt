@@ -3,10 +3,11 @@
 > Hosted, pure-HTTP Streamable HTTP MCP servers operated on Apify (`salmon_chaparral`) and registered on the Official MCP Registry (`io.github.CraftCamp1/*@1.0.1`). Connect from Claude Code, Cursor, VS Code, Windsurf, or n8n via native Apify OAuth 2.1 or `Authorization: Bearer <APIFY_TOKEN>`. Free Apify accounts include $5/month in platform credits; Pay-Per-Event billing charges only on successful results.
 
 - Hub: https://craftcamp1.github.io/apify-mcp-servers/
+- Full Schema & Config Reference (llms-full.txt): https://craftcamp1.github.io/apify-mcp-servers/llms-full.txt
 - GitHub & Stdio Bridge CLI (MIT): https://github.com/CraftCamp1/apify-mcp-servers
 - Apify Store Profile: https://apify.com/salmon_chaparral
 - Official MCP Registry: https://registry.modelcontextprotocol.io/v0/servers?search=CraftCamp1
-- All-in-One OAuth MCP Bundle: `https://mcp.apify.com/?tools=salmon_chaparral/ats-career-jobs-mcp,salmon_chaparral/domain-contact-tech-enricher,salmon_chaparral/shopify-store-intel,salmon_chaparral/seo-llms-auditor,salmon_chaparral/mobile-app-store-intel`
+- All-in-One 5-Server OAuth MCP Bundle: `https://mcp.apify.com/?tools=salmon_chaparral/ats-career-jobs-mcp,salmon_chaparral/domain-contact-tech-enricher,salmon_chaparral/shopify-store-intel,salmon_chaparral/seo-llms-auditor,salmon_chaparral/mobile-app-store-intel`
 
 ## Developer Guides
 
