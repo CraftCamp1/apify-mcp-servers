@@ -9,6 +9,12 @@
 - Official MCP Registry: https://registry.modelcontextprotocol.io/v0/servers?search=CraftCamp1
 - All-in-One 5-Server OAuth MCP Bundle: `https://mcp.apify.com/?tools=salmon_chaparral/ats-career-jobs-mcp,salmon_chaparral/domain-contact-tech-enricher,salmon_chaparral/shopify-store-intel,salmon_chaparral/seo-llms-auditor,salmon_chaparral/mobile-app-store-intel`
 
+## Runnable Zero-Auth Starter Templates (3)
+
+- [Greenhouse, Lever & Ashby ATS Jobs Scraper + MCP Starter](https://craftcamp1.github.io/apify-mcp-servers/templates/greenhouse-lever-ashby-ats-jobs-starter.html) (`templates/greenhouse-lever-ashby-ats-jobs/`: zero-auth Node.js demo + Claude Code, Cursor, n8n, LangChain setups)
+- [Polymarket + Kalshi Prediction Markets Odds & Orderbooks MCP Starter](https://craftcamp1.github.io/apify-mcp-servers/templates/polymarket-kalshi-prediction-markets-mcp-starter.html) (`templates/polymarket-kalshi-prediction-markets-mcp/`: zero-auth Node.js demo + Claude Code, Cursor, n8n, LangChain setups)
+- [SEC EDGAR 10-K / 8-K Filings, XBRL & Form 4 MCP Starter](https://craftcamp1.github.io/apify-mcp-servers/templates/sec-edgar-10k-8k-filings-mcp-starter.html) (`templates/sec-edgar-10k-8k-filings-mcp/`: zero-auth Node.js demo + Claude Code, Cursor, n8n, LangChain setups)
+
 ## Developer Guides (10)
 
 - [Apple App Store & Google Play ASO, Reviews & Charts API via MCP (vs Sensor Tower & Appfigures)](https://craftcamp1.github.io/apify-mcp-servers/guides/app-store-google-play-aso-intel-mcp-guide.html)

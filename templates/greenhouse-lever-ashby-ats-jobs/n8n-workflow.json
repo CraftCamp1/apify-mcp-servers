@@ -1,0 +1,63 @@
+{
+  "name": "Greenhouse, Lever & Ashby ATS Jobs MCP Agent",
+  "nodes": [
+    {
+      "parameters": {},
+      "id": "trigger-manual",
+      "name": "When clicking 'Test workflow'",
+      "type": "n8n-nodes-base.manualTrigger",
+      "typeVersion": 1,
+      "position": [220, 300]
+    },
+    {
+      "parameters": {
+        "promptType": "define",
+        "text": "Detect which ATS stripe.com, linear.app, and ramp.com use, then list their remote engineering roles with title, location, and apply URL."
+      },
+      "id": "ai-agent",
+      "name": "AI Agent",
+      "type": "@n8n/n8n-nodes-langchain.agent",
+      "typeVersion": 1.8,
+      "position": [520, 300]
+    },
+    {
+      "parameters": {
+        "sseEndpoint": "https://mcp.apify.com/?tools=salmon_chaparral/ats-career-jobs-mcp",
+        "authentication": "headerAuth"
+      },
+      "id": "mcp-ats-jobs",
+      "name": "Multi-ATS Career Jobs MCP",
+      "type": "@n8n/n8n-nodes-langchain.mcpClientTool",
+      "typeVersion": 1,
+      "position": [520, 520]
+    }
+  ],
+  "connections": {
+    "When clicking 'Test workflow'": {
+      "main": [
+        [
+          {
+            "node": "AI Agent",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Multi-ATS Career Jobs MCP": {
+      "ai_tool": [
+        [
+          {
+            "node": "AI Agent",
+            "type": "ai_tool",
+            "index": 0
+          }
+        ]
+      ]
+    }
+  },
+  "active": false,
+  "settings": {
+    "executionOrder": "v1"
+  }
+}

@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Polymarket + Kalshi Prediction Markets MCP Starter (Claude Code, Cursor, n8n, LangChain)</title>
+  <meta name="description" content="Zero-auth runnable Node.js starter for live Polymarket and Kalshi prediction market odds plus copy-paste Claude Code, Cursor, n8n, and LangChain MCP setups." />
+  <link rel="canonical" href="https://craftcamp1.github.io/apify-mcp-servers/templates/polymarket-kalshi-prediction-markets-mcp-starter.html" />
+  <meta property="og:type" content="article" />
+  <meta property="og:site_name" content="CraftCamp1 Apify Remote MCP Servers" />
+  <meta property="og:locale" content="en_US" />
+  <meta property="og:title" content="Polymarket + Kalshi Prediction Markets MCP Starter" />
+  <meta property="og:description" content="Stream live Polymarket and Kalshi odds with zero auth, then connect Claude Code, Cursor, n8n, or LangChain to Prediction Markets Odds &amp; Orderbooks MCP." />
+  <meta property="og:url" content="https://craftcamp1.github.io/apify-mcp-servers/templates/polymarket-kalshi-prediction-markets-mcp-starter.html" />
+  <meta property="og:image" content="https://craftcamp1.github.io/apify-mcp-servers/og-card.png" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:image:alt" content="Polymarket + Kalshi Prediction Markets MCP Starter" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Polymarket + Kalshi Prediction Markets MCP Starter" />
+  <meta name="twitter:description" content="Zero-auth Polymarket and Kalshi odds demo plus Claude Code, Cursor, n8n, and LangChain MCP configs for cross-venue spreads and L2 orderbooks." />
+  <meta name="twitter:image" content="https://craftcamp1.github.io/apify-mcp-servers/og-card.png" />
+  <link rel="stylesheet" href="../style.css" />
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "TechArticle",
+      "headline": "Polymarket + Kalshi Prediction Markets MCP Starter (Claude Code, Cursor, n8n, LangChain)",
+      "description": "Zero-auth runnable Node.js starter for live Polymarket and Kalshi prediction market odds plus copy-paste Claude Code, Cursor, n8n, and LangChain MCP setups.",
+      "url": "https://craftcamp1.github.io/apify-mcp-servers/templates/polymarket-kalshi-prediction-markets-mcp-starter.html",
+      "datePublished": "2026-12-05",
+      "dateModified": "2026-12-05",
+      "author": {
+        "@type": "Organization",
+        "name": "CraftCamp1",
+        "url": "https://github.com/CraftCamp1"
+      }
+    },
+    {
+      "@type": "SoftwareSourceCode",
+      "name": "Polymarket + Kalshi Prediction Markets MCP Starter",
+      "codeRepository": "https://github.com/CraftCamp1/apify-mcp-servers/tree/main/templates/polymarket-kalshi-prediction-markets-mcp",
+      "programmingLanguage": ["JavaScript", "Python", "JSON"],
+      "runtimePlatform": "Node.js >= 20, Claude Code, Cursor, n8n, LangChain",
+      "license": "https://opensource.org/licenses/MIT"
+    },
+    {
+      "@type": "HowTo",
+      "name": "Stream Polymarket & Kalshi Odds and Connect Prediction Markets MCP",
+      "step": [
+        {
+          "@type": "HowToStep",
+          "position": 1,
+          "name": "Run the zero-auth Polymarket + Kalshi script",
+          "text": "Run `node templates/polymarket-kalshi-prediction-markets-mcp/demo.mjs --limit 5` to pull live implied probabilities and 24h volume with zero API keys."
+        },
+        {
+          "@type": "HowToStep",
+          "position": 2,
+          "name": "Connect Claude Code or Cursor to Prediction Markets MCP",
+          "text": "Register `https://mcp.apify.com/?tools=salmon_chaparral/prediction-markets-mcp` (Official MCP Registry `io.github.CraftCamp1/prediction-markets-mcp`)."
+        },
+        {
+          "@type": "HowToStep",
+          "position": 3,
+          "name": "Automate cross-venue spread alerts in n8n or LangChain",
+          "text": "Import `n8n-workflow.json` or run `langchain_agent.py` to invoke `compare_cross_venue_odds`, `get_market_orderbook`, and `get_top_movers_and_volume`."
+        }
+      ]
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Apify Remote MCP Servers",
+          "item": "https://craftcamp1.github.io/apify-mcp-servers/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Polymarket + Kalshi Prediction Markets MCP Starter",
+          "item": "https://craftcamp1.github.io/apify-mcp-servers/templates/polymarket-kalshi-prediction-markets-mcp-starter.html"
+        }
+      ]
+    }
+  ]
+}
+  </script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="wrap">
+      <nav class="breadcrumb" aria-label="Breadcrumb">
+        <a href="../">&larr; All Remote MCP Servers</a> &middot;
+        <a href="https://glama.ai/mcp/connectors/io.github.CraftCamp1/prediction-markets-mcp" target="_blank" rel="noopener">Glama Connector</a> &middot;
+        <a href="https://registry.modelcontextprotocol.io/v0/servers?search=CraftCamp1" target="_blank" rel="noopener">Official MCP Registry</a> &middot;
+        <a href="../llms.txt">llms.txt</a>
+      </nav>
+      <div class="eyebrow">Runnable Starter Template &middot; Zero-Auth Demo + MCP Setup</div>
+      <h1>Polymarket + Kalshi Prediction Markets MCP Starter</h1>
+      <p class="lead">Pull live Polymarket and Kalshi implied probabilities from public APIs with zero keys, then connect Claude Code, Cursor, n8n, or LangChain to <code>io.github.CraftCamp1/prediction-markets-mcp</code> for cross-venue arbitrage spreads, L2 orderbooks, Manifold, and Metaculus.</p>
+      <div class="header-actions">
+        <a class="btn btn-primary" href="https://glama.ai/mcp/connectors/io.github.CraftCamp1/prediction-markets-mcp" target="_blank" rel="noopener">Glama MCP Connector</a>
+        <a class="btn btn-secondary" href="https://github.com/CraftCamp1/apify-mcp-servers/tree/main/templates/polymarket-kalshi-prediction-markets-mcp" target="_blank" rel="noopener">Template Source Files</a>
+        <a class="btn btn-secondary" href="https://registry.modelcontextprotocol.io/v0/servers?search=CraftCamp1" target="_blank" rel="noopener">Official MCP Registry</a>
+      </div>
+    </div>
+  </header>
+
+  <main class="wrap page-main">
+    <section class="panel">
+      <h2>1. Zero-Auth Local Demo (Node.js &gt;= 20)</h2>
+      <p class="note">Fetches active Polymarket Gamma markets and Kalshi single-event markets with live bid/ask implied probabilities:</p>
+      <pre><code>git clone https://github.com/CraftCamp1/apify-mcp-servers.git
+cd apify-mcp-servers
+node templates/polymarket-kalshi-prediction-markets-mcp/demo.mjs --limit 5</code></pre>
+    </section>
+
+    <section class="panel">
+      <h2>2. Copy-Paste MCP Setups (Cross-Venue Spreads &amp; L2 Orderbooks)</h2>
+      <h3>Claude Code (Apify OAuth 2.1)</h3>
+      <pre><code>claude mcp add --transport http prediction-markets \
+  "https://mcp.apify.com/?tools=salmon_chaparral/prediction-markets-mcp"</code></pre>
+
+      <h3>Cursor (<code>.cursor/mcp.json</code>)</h3>
+      <pre><code>{
+  "mcpServers": {
+    "prediction-markets-mcp": {
+      "url": "https://mcp.apify.com/?tools=salmon_chaparral/prediction-markets-mcp",
+      "headers": {
+        "Authorization": "Bearer YOUR_APIFY_TOKEN"
+      }
+    }
+  }
+}</code></pre>
+
+      <h3>n8n Workflow (Importable JSON)</h3>
+      <p class="note">Import <a href="https://github.com/CraftCamp1/apify-mcp-servers/blob/main/templates/polymarket-kalshi-prediction-markets-mcp/n8n-workflow.json" target="_blank" rel="noopener"><code>templates/polymarket-kalshi-prediction-markets-mcp/n8n-workflow.json</code></a> and attach a Header Auth credential (<code>Authorization: Bearer YOUR_APIFY_TOKEN</code>).</p>
+
+      <h3>LangChain (Python <code>langchain-mcp-adapters</code>)</h3>
+      <pre><code>from langchain_mcp_adapters.client import MultiServerMCPClient
+
+client = MultiServerMCPClient({
+    "prediction-markets": {
+        "transport": "streamable_http",
+        "url": "https://mcp.apify.com/?tools=salmon_chaparral/prediction-markets-mcp",
+        "headers": {"Authorization": f"Bearer {APIFY_TOKEN}"},
+    }
+})
+tools = await client.get_tools()</code></pre>
+    </section>
+
+    <section class="panel">
+      <h2>More Runnable MCP Starter Templates</h2>
+      <div class="sibling-links">
+        <a href="./sec-edgar-10k-8k-filings-mcp-starter.html">SEC EDGAR 10-K / 8-K Filings, XBRL &amp; Form 4 MCP Starter</a>
+        <a href="./greenhouse-lever-ashby-ats-jobs-starter.html">Greenhouse, Lever &amp; Ashby ATS Jobs Scraper + MCP Starter</a>
+        <a href="../">All Hosted Apify MCP Servers</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer wrap">
+    <span>Published by <a href="https://github.com/CraftCamp1">CraftCamp1</a> &middot; <a href="../">Hub</a> &middot; <a href="../llms.txt">llms.txt</a> &middot; <a href="../llms-full.txt">llms-full.txt</a> &middot; <a href="../sitemap.xml">sitemap.xml</a></span>
+  </footer>
+</body>
+</html>

@@ -1,0 +1,10 @@
+{
+  "mcpServers": {
+    "sec-edgar-filings-mcp": {
+      "url": "https://mcp.apify.com/?tools=salmon_chaparral/sec-edgar-filings-mcp",
+      "headers": {
+        "Authorization": "Bearer YOUR_APIFY_TOKEN"
+      }
+    }
+  }
+}

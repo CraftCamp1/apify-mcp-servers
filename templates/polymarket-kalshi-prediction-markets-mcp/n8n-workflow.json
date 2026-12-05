@@ -1,0 +1,63 @@
+{
+  "name": "Polymarket & Kalshi Cross-Venue Odds MCP Agent",
+  "nodes": [
+    {
+      "parameters": {},
+      "id": "trigger-manual",
+      "name": "When clicking 'Test workflow'",
+      "type": "n8n-nodes-base.manualTrigger",
+      "typeVersion": 1,
+      "position": [220, 300]
+    },
+    {
+      "parameters": {
+        "promptType": "define",
+        "text": "Compare active Polymarket and Kalshi markets on Federal Reserve rate cuts, highlight cross-venue probability spreads above 200 bps, and inspect top-of-book L2 depth."
+      },
+      "id": "ai-agent",
+      "name": "AI Agent",
+      "type": "@n8n/n8n-nodes-langchain.agent",
+      "typeVersion": 1.8,
+      "position": [520, 300]
+    },
+    {
+      "parameters": {
+        "sseEndpoint": "https://mcp.apify.com/?tools=salmon_chaparral/prediction-markets-mcp",
+        "authentication": "headerAuth"
+      },
+      "id": "mcp-prediction-markets",
+      "name": "Prediction Markets Odds MCP",
+      "type": "@n8n/n8n-nodes-langchain.mcpClientTool",
+      "typeVersion": 1,
+      "position": [520, 520]
+    }
+  ],
+  "connections": {
+    "When clicking 'Test workflow'": {
+      "main": [
+        [
+          {
+            "node": "AI Agent",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Prediction Markets Odds MCP": {
+      "ai_tool": [
+        [
+          {
+            "node": "AI Agent",
+            "type": "ai_tool",
+            "index": 0
+          }
+        ]
+      ]
+    }
+  },
+  "active": false,
+  "settings": {
+    "executionOrder": "v1"
+  }
+}

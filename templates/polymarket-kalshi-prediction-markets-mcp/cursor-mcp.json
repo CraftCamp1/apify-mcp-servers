@@ -1,0 +1,10 @@
+{
+  "mcpServers": {
+    "prediction-markets-mcp": {
+      "url": "https://mcp.apify.com/?tools=salmon_chaparral/prediction-markets-mcp",
+      "headers": {
+        "Authorization": "Bearer YOUR_APIFY_TOKEN"
+      }
+    }
+  }
+}

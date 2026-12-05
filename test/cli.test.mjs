@@ -1,4 +1,6 @@
 import assert from 'node:assert/strict';
+import { readFileSync } from 'node:fs';
+import { join } from 'node:path';
 import test from 'node:test';
 import {
   SERVERS,
@@ -67,4 +69,21 @@ test('forwardJsonRpc sends Authorization header and propagates Mcp-Session-Id', 
   assert.equal(captured.init.headers.Authorization, 'Bearer tok_test');
   assert.equal(res.sessionId, 'sess-123');
   assert.equal(res.messages.length, 1);
+});
+
+test('starter templates contain valid Cursor MCP, n8n workflow JSON, and solution pages', () => {
+  const starters = [
+    ['greenhouse-lever-ashby-ats-jobs', 'ats-career-jobs-mcp', 'greenhouse-lever-ashby-ats-jobs-starter.html'],
+    ['polymarket-kalshi-prediction-markets-mcp', 'prediction-markets-mcp', 'polymarket-kalshi-prediction-markets-mcp-starter.html'],
+    ['sec-edgar-10k-8k-filings-mcp', 'sec-edgar-filings-mcp', 'sec-edgar-10k-8k-filings-mcp-starter.html'],
+  ];
+  for (const [dir, slug, htmlFile] of starters) {
+    const cursorCfg = JSON.parse(readFileSync(join('templates', dir, 'cursor-mcp.json'), 'utf8'));
+    assert.match(cursorCfg.mcpServers[slug].url, new RegExp(`salmon_chaparral/${slug}$`));
+    const n8n = JSON.parse(readFileSync(join('templates', dir, 'n8n-workflow.json'), 'utf8'));
+    assert.ok(Array.isArray(n8n.nodes) && n8n.nodes.length >= 3);
+    const html = readFileSync(join('docs', 'templates', htmlFile), 'utf8');
+    assert.match(html, /"@type": "SoftwareSourceCode"/);
+    assert.match(html, /"@type": "BreadcrumbList"/);
+  }
 });
