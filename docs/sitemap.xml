@@ -307,6 +307,30 @@
     <priority>0.9</priority>
   </url>
   <url>
+    <loc>https://craftcamp1.github.io/apify-mcp-servers/servers/eu-uk-company-insolvency-tenders-mcp.html</loc>
+    <lastmod>2026-12-05</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://craftcamp1.github.io/apify-mcp-servers/servers/aviation-maritime-transport-mcp.html</loc>
+    <lastmod>2026-12-05</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://craftcamp1.github.io/apify-mcp-servers/servers/global-holidays-timezones-workdays-mcp.html</loc>
+    <lastmod>2026-12-05</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://craftcamp1.github.io/apify-mcp-servers/servers/open-models-datasets-hf-intel-mcp.html</loc>
+    <lastmod>2026-12-05</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
     <loc>https://craftcamp1.github.io/apify-mcp-servers/guides/app-store-google-play-aso-intel-mcp-guide.html</loc>
     <lastmod>2026-12-05</lastmod>
     <changefreq>weekly</changefreq>

@@ -457,6 +457,42 @@ export const SERVERS = {
     glamaUrl: 'https://glama.ai/mcp/connectors/io.github.CraftCamp1/food-nutrition-allergen-intel-mcp',
     tools: ['lookup_product_barcode', 'search_food_products', 'screen_additives_allergens', 'search_recipes_nutrition_brief'],
   },
+  'eu-uk-company-insolvency-tenders-mcp': {
+    title: 'EU & UK Company Registry, Insolvency & Tenders MCP',
+    description: 'Search European & UK companies across French INSEE, Norwegian Brreg & GLEIF LEI, screen official insolvency/bankruptcy distress flags, and query live EU TED v3, UK Find a Tender, and UK Contracts Finder tenders over pure HTTP.',
+    oauthUrl: 'https://mcp.apify.com/?tools=salmon_chaparral/eu-uk-company-insolvency-tenders-mcp',
+    standbyUrl: 'https://salmon-chaparral--eu-uk-company-insolvency-tenders-mcp.apify.actor/mcp',
+    storeUrl: 'https://apify.com/salmon_chaparral/eu-uk-company-insolvency-tenders-mcp',
+    glamaUrl: 'https://glama.ai/mcp/connectors/io.github.CraftCamp1/eu-uk-company-insolvency-tenders-mcp',
+    tools: ['search_european_companies', 'check_insolvency_distress', 'search_uk_eu_tenders', 'build_eu_uk_procurement_dossier'],
+  },
+  'aviation-maritime-transport-mcp': {
+    title: 'Aviation Weather, FAA Delays, ADS-B & Maritime MCP',
+    description: 'Retrieve live NOAA Aviation Weather METAR/TAF/SIGMET/PIREPs and FAA NAS airport delays, track live ADSB.lol/OpenSky airspace traffic, and monitor NOAA CO-OPS port tides, NDBC offshore buoys & NWS marine alerts over pure HTTP.',
+    oauthUrl: 'https://mcp.apify.com/?tools=salmon_chaparral/aviation-maritime-transport-mcp',
+    standbyUrl: 'https://salmon-chaparral--aviation-maritime-transport-mcp.apify.actor/mcp',
+    storeUrl: 'https://apify.com/salmon_chaparral/aviation-maritime-transport-mcp',
+    glamaUrl: 'https://glama.ai/mcp/connectors/io.github.CraftCamp1/aviation-maritime-transport-mcp',
+    tools: ['get_airport_weather_and_delays', 'track_airspace_and_flights', 'get_maritime_port_conditions', 'build_transport_corridor_brief'],
+  },
+  'global-holidays-timezones-workdays-mcp': {
+    title: 'Global Holidays, Timezones, Workdays & Business SLA MCP',
+    description: 'Lookup 115+ country national & regional public holidays and bridge-day long weekends, compute multi-country business-day SLAs with custom weekends, inspect IANA timezone/DST rules & team overlaps, and build payroll calendar briefs over pure HTTP.',
+    oauthUrl: 'https://mcp.apify.com/?tools=salmon_chaparral/global-holidays-timezones-workdays-mcp',
+    standbyUrl: 'https://salmon-chaparral--global-holidays-timezones-workdays-mcp.apify.actor/mcp',
+    storeUrl: 'https://apify.com/salmon_chaparral/global-holidays-timezones-workdays-mcp',
+    glamaUrl: 'https://glama.ai/mcp/connectors/io.github.CraftCamp1/global-holidays-timezones-workdays-mcp',
+    tools: ['lookup_public_holidays', 'calculate_business_days_sla', 'inspect_timezone_dst', 'build_country_workforce_calendar_brief'],
+  },
+  'open-models-datasets-hf-intel-mcp': {
+    title: 'Open AI Models, Datasets, Papers & GGUF VRAM Intel MCP',
+    description: 'Search Hugging Face Hub open-weights models cross-referenced with live OpenRouter pricing, estimate exact safetensors & GGUF GPU VRAM + KV-cache sizing, and explore Datasets (with Parquet row counts), Spaces, and Daily ML Papers over pure HTTP.',
+    oauthUrl: 'https://mcp.apify.com/?tools=salmon_chaparral/open-models-datasets-hf-intel-mcp',
+    standbyUrl: 'https://salmon-chaparral--open-models-datasets-hf-intel-mcp.apify.actor/mcp',
+    storeUrl: 'https://apify.com/salmon_chaparral/open-models-datasets-hf-intel-mcp',
+    glamaUrl: 'https://glama.ai/mcp/connectors/io.github.CraftCamp1/open-models-datasets-hf-intel-mcp',
+    tools: ['search_open_models', 'estimate_model_vram_quantization', 'search_datasets_spaces_papers', 'build_open_ai_model_brief'],
+  },
 };
 
 export function resolveEndpoint(slug, { direct = false } = {}) {
@@ -599,7 +635,7 @@ function printHelp() {
     '',
     'Available server slugs:',
     ...Object.entries(SERVERS).map(([slug, info]) => `  ${slug.padEnd(30)} ${info.title}`),
-    '  all                            All 50 servers bundled on mcp.apify.com',
+    '  all                            All 54 servers bundled on mcp.apify.com',
   ];
   process.stdout.write(`${lines.join('\n')}\n`);
 }

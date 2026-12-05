@@ -28,8 +28,8 @@ test('resolveEndpoint returns OAuth proxy and direct Standby URLs', () => {
     'https://salmon-chaparral--prediction-markets-mcp.apify.actor/mcp',
   );
   assert.match(resolveEndpoint('all'), /^https:\/\/mcp\.apify\.com\/\?tools=salmon_chaparral\//);
-  assert.equal(resolveEndpoint('all').split(',').length, 50);
-  assert.equal(Object.keys(SERVERS).length, 50);
+  assert.equal(resolveEndpoint('all').split(',').length, 54);
+  assert.equal(Object.keys(SERVERS).length, 54);
   assert.throws(() => resolveEndpoint('does-not-exist'), /Unknown server/);
 });
 

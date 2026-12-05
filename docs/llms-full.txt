@@ -1,6 +1,6 @@
-# CraftCamp1 Hosted Apify Remote MCP Servers — Complete Technical Reference (50 Servers, 199 MCP Tools)
+# CraftCamp1 Hosted Apify Remote MCP Servers — Complete Technical Reference (54 Servers, 215 MCP Tools)
 
-> Complete machine-readable catalog for LLM crawlers, AI coding assistants, and MCP clients. Covers all 50 hosted pure-HTTP Streamable HTTP MCP servers operated by `salmon_chaparral` on Apify (`io.github.CraftCamp1/*`), including exact tool names, JSON input schemas, Pay-Per-Event pricing, Direct Standby `/mcp` URLs, OAuth 2.1 URLs, and 1-click JSON configs for Claude Desktop, Cursor, Windsurf, VS Code Copilot, and Cline.
+> Complete machine-readable catalog for LLM crawlers, AI coding assistants, and MCP clients. Covers all 54 hosted pure-HTTP Streamable HTTP MCP servers operated by `salmon_chaparral` on Apify (`io.github.CraftCamp1/*`), including exact tool names, JSON input schemas, Pay-Per-Event pricing, Direct Standby `/mcp` URLs, OAuth 2.1 URLs, and 1-click JSON configs for Claude Desktop, Cursor, Windsurf, VS Code Copilot, and Cline.
 
 - **Hub:** https://craftcamp1.github.io/apify-mcp-servers/
 - **Compact Summary (`llms.txt`):** https://craftcamp1.github.io/apify-mcp-servers/llms.txt
@@ -9,7 +9,7 @@
 - **GitHub & Zero-Dependency Stdio Bridge CLI (MIT):** https://github.com/CraftCamp1/apify-mcp-servers
 - **Apify Store Profile:** https://apify.com/salmon_chaparral
 - **Official MCP Registry:** https://registry.modelcontextprotocol.io/v0/servers?search=CraftCamp1
-- **All-in-One 50-Server OAuth MCP Bundle:** `https://mcp.apify.com/?tools=salmon_chaparral/ats-career-jobs-mcp,salmon_chaparral/domain-contact-tech-enricher,salmon_chaparral/shopify-store-intel,salmon_chaparral/seo-llms-auditor,salmon_chaparral/mobile-app-store-intel,salmon_chaparral/news-rss-article-mcp,salmon_chaparral/prediction-markets-mcp,salmon_chaparral/sec-edgar-filings-mcp,salmon_chaparral/substack-podcast-intel,salmon_chaparral/extension-plugin-intel,salmon_chaparral/events-discovery-mcp,salmon_chaparral/startup-company-registry-mcp,salmon_chaparral/pdf-document-markdown-mcp,salmon_chaparral/crypto-defi-markets-mcp,salmon_chaparral/github-repo-health-mcp,salmon_chaparral/npm-pypi-package-intel-mcp,salmon_chaparral/saas-pricing-changelog-mcp,salmon_chaparral/academic-papers-patents-mcp,salmon_chaparral/government-grants-tenders-mcp,salmon_chaparral/api-status-changelog-mcp,salmon_chaparral/ecommerce-price-stock-watch-mcp,salmon_chaparral/domain-whois-ssl-security-mcp,salmon_chaparral/cloud-pricing-gpu-rates-mcp,salmon_chaparral/cve-exploit-advisory-mcp,salmon_chaparral/sanctions-pep-compliance-mcp,salmon_chaparral/company-tech-hiring-signals-mcp,salmon_chaparral/hn-reddit-producthunt-pulse-mcp,salmon_chaparral/real-estate-macro-rates-mcp,salmon_chaparral/docker-helm-k8s-registry-mcp,salmon_chaparral/flights-weather-geodata-mcp,salmon_chaparral/fda-clinical-trials-drugs-mcp,salmon_chaparral/sports-scores-schedules-stats-mcp,salmon_chaparral/open-data-census-demographics-mcp,salmon_chaparral/legal-court-dockets-legislation-mcp,salmon_chaparral/email-dns-deliverability-mcp,salmon_chaparral/fx-commodities-central-banks-mcp,salmon_chaparral/open-science-arxiv-pubmed-mcp,salmon_chaparral/carbon-esg-energy-grid-mcp,salmon_chaparral/geospatial-osm-routing-mcp,salmon_chaparral/media-podcasts-books-movies-mcp,salmon_chaparral/supply-chain-maritime-trade-mcp,salmon_chaparral/ai-models-benchmarks-pricing-mcp,salmon_chaparral/cybersecurity-threat-ioc-mcp,salmon_chaparral/b2b-entity-lei-registry-mcp,salmon_chaparral/patent-trademark-ip-intel-mcp,salmon_chaparral/nonprofit-charity-990-intel-mcp,salmon_chaparral/consumer-product-recall-safety-mcp,salmon_chaparral/web3-dao-treasury-contracts-mcp,salmon_chaparral/us-uk-gov-lobbying-rules-mcp,salmon_chaparral/food-nutrition-allergen-intel-mcp`
+- **All-in-One 54-Server OAuth MCP Bundle:** `https://mcp.apify.com/?tools=salmon_chaparral/ats-career-jobs-mcp,salmon_chaparral/domain-contact-tech-enricher,salmon_chaparral/shopify-store-intel,salmon_chaparral/seo-llms-auditor,salmon_chaparral/mobile-app-store-intel,salmon_chaparral/news-rss-article-mcp,salmon_chaparral/prediction-markets-mcp,salmon_chaparral/sec-edgar-filings-mcp,salmon_chaparral/substack-podcast-intel,salmon_chaparral/extension-plugin-intel,salmon_chaparral/events-discovery-mcp,salmon_chaparral/startup-company-registry-mcp,salmon_chaparral/pdf-document-markdown-mcp,salmon_chaparral/crypto-defi-markets-mcp,salmon_chaparral/github-repo-health-mcp,salmon_chaparral/npm-pypi-package-intel-mcp,salmon_chaparral/saas-pricing-changelog-mcp,salmon_chaparral/academic-papers-patents-mcp,salmon_chaparral/government-grants-tenders-mcp,salmon_chaparral/api-status-changelog-mcp,salmon_chaparral/ecommerce-price-stock-watch-mcp,salmon_chaparral/domain-whois-ssl-security-mcp,salmon_chaparral/cloud-pricing-gpu-rates-mcp,salmon_chaparral/cve-exploit-advisory-mcp,salmon_chaparral/sanctions-pep-compliance-mcp,salmon_chaparral/company-tech-hiring-signals-mcp,salmon_chaparral/hn-reddit-producthunt-pulse-mcp,salmon_chaparral/real-estate-macro-rates-mcp,salmon_chaparral/docker-helm-k8s-registry-mcp,salmon_chaparral/flights-weather-geodata-mcp,salmon_chaparral/fda-clinical-trials-drugs-mcp,salmon_chaparral/sports-scores-schedules-stats-mcp,salmon_chaparral/open-data-census-demographics-mcp,salmon_chaparral/legal-court-dockets-legislation-mcp,salmon_chaparral/email-dns-deliverability-mcp,salmon_chaparral/fx-commodities-central-banks-mcp,salmon_chaparral/open-science-arxiv-pubmed-mcp,salmon_chaparral/carbon-esg-energy-grid-mcp,salmon_chaparral/geospatial-osm-routing-mcp,salmon_chaparral/media-podcasts-books-movies-mcp,salmon_chaparral/supply-chain-maritime-trade-mcp,salmon_chaparral/ai-models-benchmarks-pricing-mcp,salmon_chaparral/cybersecurity-threat-ioc-mcp,salmon_chaparral/b2b-entity-lei-registry-mcp,salmon_chaparral/patent-trademark-ip-intel-mcp,salmon_chaparral/nonprofit-charity-990-intel-mcp,salmon_chaparral/consumer-product-recall-safety-mcp,salmon_chaparral/web3-dao-treasury-contracts-mcp,salmon_chaparral/us-uk-gov-lobbying-rules-mcp,salmon_chaparral/food-nutrition-allergen-intel-mcp,salmon_chaparral/eu-uk-company-insolvency-tenders-mcp,salmon_chaparral/aviation-maritime-transport-mcp,salmon_chaparral/global-holidays-timezones-workdays-mcp,salmon_chaparral/open-models-datasets-hf-intel-mcp`
 - **Sibling Hub (41 Offline Pure-JVM JetBrains IDE Plugins):** https://craftcamp1.github.io/geminineon-jetbrains-plugins/ (`llms-full.txt`: https://craftcamp1.github.io/geminineon-jetbrains-plugins/llms-full.txt)
 
 ## Authentication & Billing Overview
@@ -12706,3 +12706,1077 @@ APIFY_TOKEN=apify_api_... npx -y github:CraftCamp1/apify-mcp-servers food-nutrit
 - [OpenFoodFacts Barcode Nutrition & Nutri-Score JSON API](https://apify.com/salmon_chaparral/food-nutrition-allergen-intel-mcp/examples/openfoodfacts-barcode-nutrition-nutriscore-api)
 - [Packaged Food Search, Nutri-Score & Allergen Filter API](https://apify.com/salmon_chaparral/food-nutrition-allergen-intel-mcp/examples/cpg-food-search-allergen-filter-nutriscore)
 - [E-Number Food Additives & FDA Allergen Recall Screener](https://apify.com/salmon_chaparral/food-nutrition-allergen-intel-mcp/examples/efsa-e-number-additives-fda-allergen-screener)
+
+---
+
+## 51. EU & UK Company Registry, Insolvency & Tenders MCP (`eu-uk-company-insolvency-tenders-mcp`)
+
+- **Official MCP Registry ID:** `io.github.CraftCamp1/eu-uk-company-insolvency-tenders-mcp`
+- **Category:** `BusinessApplication`
+- **Direct Standby MCP URL (Streamable HTTP):** `https://salmon-chaparral--eu-uk-company-insolvency-tenders-mcp.apify.actor/mcp`
+- **Apify OAuth 2.1 MCP URL:** `https://mcp.apify.com/?tools=salmon_chaparral/eu-uk-company-insolvency-tenders-mcp`
+- **Apify Store:** https://apify.com/salmon_chaparral/eu-uk-company-insolvency-tenders-mcp
+- **Docs Page:** https://craftcamp1.github.io/apify-mcp-servers/servers/eu-uk-company-insolvency-tenders-mcp.html
+- **Glama Connector:** https://glama.ai/mcp/connectors/io.github.CraftCamp1/eu-uk-company-insolvency-tenders-mcp
+- **Pay-Per-Event Pricing:** $0.0012-$0.0005 per European company lookup, insolvency screen, or UK/EU tender search, $0.0025-$0.0010 per unified KYB & public procurement dossier (unknown queries never billed).
+- **Exposed MCP Tools (4):** `search_european_companies`, `check_insolvency_distress`, `search_uk_eu_tenders`, `build_eu_uk_procurement_dossier`
+
+### Tool Input Schemas
+
+#### `search_european_companies` — Search European & UK Company Registries (INSEE, Brreg & GLEIF LEI)
+Search European and UK companies by legal name, 9-digit French SIREN / Norwegian OrgNr, or 20-char LEI across French INSEE/DINUM, Norwegian Brønnøysundregistrene, and GLEIF Global LEI Index. Returns active/closed status, financials, headcount, legal form, and distress flags. Zero charge on invalid inputs or zero matches.
+
+```json
+{
+  "type": "object",
+  "properties": {
+    "query": {
+      "type": "string",
+      "description": "Company legal name (e.g. \"Airbus\", \"Equinor\", \"Siemens\"), 9-digit SIREN/OrgNr, or 20-char LEI."
+    },
+    "country": {
+      "type": "string",
+      "default": "ALL",
+      "description": "Optional ISO-2 or ISO-3 country code filter (e.g. \"ALL\", \"FR\", \"NO\", \"GB\", \"DE\")."
+    },
+    "limit": {
+      "type": "integer",
+      "minimum": 1,
+      "maximum": 50,
+      "default": 10,
+      "description": "Max company records returned (1-50, default 10)."
+    }
+  },
+  "required": [
+    "query"
+  ]
+}
+```
+
+#### `check_insolvency_distress` — Screen European & UK Entities for Insolvency, Bankruptcy & Closure Flags
+Screen a company or sample official bankruptcy feeds across Norwegian Brønnøysundregistrene (konkurs, underAvvikling, forced dissolution), French INSEE/DINUM administrative closures, and GLEIF LEI inactive/lapsed statuses with 0-100 distress scoring. Zero charge on invalid inputs or zero matches.
+
+```json
+{
+  "type": "object",
+  "properties": {
+    "query": {
+      "type": "string",
+      "description": "Company name, 9-digit SIREN/OrgNr, or 20-char LEI to screen."
+    },
+    "country": {
+      "type": "string",
+      "default": "ALL",
+      "description": "Optional ISO-2/ISO-3 jurisdiction filter (e.g. \"NO\", \"FR\", \"DE\", \"GB\")."
+    },
+    "includeRecentBankruptcies": {
+      "type": "boolean",
+      "default": false,
+      "description": "Also pull recent official bankruptcies/closures from live registry feeds."
+    },
+    "limit": {
+      "type": "integer",
+      "minimum": 1,
+      "maximum": 50,
+      "default": 10,
+      "description": "Max records inspected (1-50, default 10)."
+    }
+  }
+}
+```
+
+#### `search_uk_eu_tenders` — Search EU TED v3, UK Find a Tender & UK Contracts Finder Public Tenders
+Search live European Union (TED API v3) and UK government procurement notices (Find a Tender Service OCDS & Contracts Finder OCDS) by keyword, country, OCDS stage (planning/tender/award), and CPV code. Zero charge on invalid inputs or zero matches.
+
+```json
+{
+  "type": "object",
+  "properties": {
+    "query": {
+      "type": "string",
+      "description": "Procurement keyword or buyer name (e.g. \"software\", \"security\", \"maintenance\")."
+    },
+    "portal": {
+      "type": "string",
+      "enum": [
+        "all",
+        "eu_ted",
+        "uk_fts",
+        "uk_cf"
+      ],
+      "default": "all",
+      "description": "Target procurement portal (default \"all\")."
+    },
+    "country": {
+      "type": "string",
+      "default": "ALL",
+      "description": "Optional ISO-2/ISO-3 country code (e.g. \"GB\", \"FR\", \"DE\")."
+    },
+    "stage": {
+      "type": "string",
+      "enum": [
+        "all",
+        "planning",
+        "tender",
+        "award"
+      ],
+      "default": "all",
+      "description": "Optional OCDS procurement stage filter."
+    },
+    "cpvCode": {
+      "type": "string",
+      "description": "Optional CPV classification prefix (e.g. \"72000000\")."
+    },
+    "limit": {
+      "type": "integer",
+      "minimum": 1,
+      "maximum": 50,
+      "default": 10,
+      "description": "Max tender notices returned (1-50, default 10)."
+    }
+  }
+}
+```
+
+#### `build_eu_uk_procurement_dossier` — Build Unified EU/UK Corporate KYB, Insolvency & Procurement Dossier
+Generate an executive B2B/GovTech KYB and public procurement dossier combining French INSEE, Norwegian Brønnøysundregistrene, GLEIF LEI, insolvency/closure screening, and EU TED v3 + UK OCDS tenders with deterministic 0-100 KYB risk scoring.
+
+```json
+{
+  "type": "object",
+  "properties": {
+    "target": {
+      "type": "string",
+      "description": "Company name (e.g. \"Airbus\", \"Siemens\"), SIREN/OrgNr, LEI, or sector keyword."
+    },
+    "country": {
+      "type": "string",
+      "default": "ALL",
+      "description": "Optional ISO-2/ISO-3 country filter."
+    },
+    "limitPerSource": {
+      "type": "integer",
+      "minimum": 1,
+      "maximum": 20,
+      "default": 5,
+      "description": "Max records sampled per source (1-20, default 5)."
+    }
+  },
+  "required": [
+    "target"
+  ]
+}
+```
+
+### 1-Click MCP Client Configs (Direct Standby `/mcp`)
+
+**Claude Desktop (`claude_desktop_config.json`)**:
+```json
+{
+  "mcpServers": {
+    "eu-uk-company-insolvency-tenders-mcp": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "mcp-remote",
+        "https://salmon-chaparral--eu-uk-company-insolvency-tenders-mcp.apify.actor/mcp",
+        "--header",
+        "Authorization: Bearer YOUR_APIFY_TOKEN"
+      ]
+    }
+  }
+}
+```
+
+**Cursor (`.cursor/mcp.json`)**:
+```json
+{
+  "mcpServers": {
+    "eu-uk-company-insolvency-tenders-mcp": {
+      "url": "https://salmon-chaparral--eu-uk-company-insolvency-tenders-mcp.apify.actor/mcp",
+      "headers": {
+        "Authorization": "Bearer YOUR_APIFY_TOKEN"
+      }
+    }
+  }
+}
+```
+
+**Windsurf (`~/.codeium/windsurf/mcp_config.json`)**:
+```json
+{
+  "mcpServers": {
+    "eu-uk-company-insolvency-tenders-mcp": {
+      "serverUrl": "https://salmon-chaparral--eu-uk-company-insolvency-tenders-mcp.apify.actor/mcp",
+      "headers": {
+        "Authorization": "Bearer YOUR_APIFY_TOKEN"
+      }
+    }
+  }
+}
+```
+
+**VS Code Copilot (`.vscode/mcp.json`)**:
+```json
+{
+  "inputs": [
+    {
+      "id": "apify_token",
+      "type": "promptString",
+      "description": "Apify API Token",
+      "password": true
+    }
+  ],
+  "servers": {
+    "eu-uk-company-insolvency-tenders-mcp": {
+      "type": "http",
+      "url": "https://salmon-chaparral--eu-uk-company-insolvency-tenders-mcp.apify.actor/mcp",
+      "headers": {
+        "Authorization": "Bearer ${input:apify_token}"
+      }
+    }
+  }
+}
+```
+
+**Cline (`cline_mcp_settings.json`)**:
+```json
+{
+  "mcpServers": {
+    "eu-uk-company-insolvency-tenders-mcp": {
+      "type": "streamableHttp",
+      "url": "https://salmon-chaparral--eu-uk-company-insolvency-tenders-mcp.apify.actor/mcp",
+      "headers": {
+        "Authorization": "Bearer YOUR_APIFY_TOKEN"
+      }
+    }
+  }
+}
+```
+
+**Claude Code CLI / Stdio Bridge**:
+```bash
+claude mcp add --transport http eu-uk-company-insolvency-tenders-mcp "https://salmon-chaparral--eu-uk-company-insolvency-tenders-mcp.apify.actor/mcp" --header "Authorization: Bearer YOUR_APIFY_TOKEN"
+APIFY_TOKEN=apify_api_... npx -y github:CraftCamp1/apify-mcp-servers eu-uk-company-insolvency-tenders-mcp --direct
+```
+
+### Pre-Built Apify Store Task Templates
+
+- [EU & UK Company Search: INSEE, Brreg & GLEIF LEI API](https://apify.com/salmon_chaparral/eu-uk-company-insolvency-tenders-mcp/examples/eu-insee-brreg-gleif-company-registry-search)
+- [EU Company Insolvency, Konkurs & Closure Screener API](https://apify.com/salmon_chaparral/eu-uk-company-insolvency-tenders-mcp/examples/eu-uk-company-insolvency-bankruptcy-screener)
+- [EU TED v3, UK Find a Tender & Contracts Finder API](https://apify.com/salmon_chaparral/eu-uk-company-insolvency-tenders-mcp/examples/eu-ted-uk-find-a-tender-procurement-api)
+
+---
+
+## 52. Aviation Weather, FAA Delays, ADS-B & Maritime MCP (`aviation-maritime-transport-mcp`)
+
+- **Official MCP Registry ID:** `io.github.CraftCamp1/aviation-maritime-transport-mcp`
+- **Category:** `BusinessApplication`
+- **Direct Standby MCP URL (Streamable HTTP):** `https://salmon-chaparral--aviation-maritime-transport-mcp.apify.actor/mcp`
+- **Apify OAuth 2.1 MCP URL:** `https://mcp.apify.com/?tools=salmon_chaparral/aviation-maritime-transport-mcp`
+- **Apify Store:** https://apify.com/salmon_chaparral/aviation-maritime-transport-mcp
+- **Docs Page:** https://craftcamp1.github.io/apify-mcp-servers/servers/aviation-maritime-transport-mcp.html
+- **Glama Connector:** https://glama.ai/mcp/connectors/io.github.CraftCamp1/aviation-maritime-transport-mcp
+- **Pay-Per-Event Pricing:** $0.0012-$0.0005 per airport weather/delay, ADS-B airspace, or maritime port condition lookup, $0.0025-$0.0010 per multimodal air-and-sea transport corridor brief (invalid codes never billed).
+- **Exposed MCP Tools (4):** `get_airport_weather_and_delays`, `track_airspace_and_flights`, `get_maritime_port_conditions`, `build_transport_corridor_brief`
+
+### Tool Input Schemas
+
+#### `get_airport_weather_and_delays` — Get Airport METAR, TAF, PIREPs & FAA NAS Delays
+Retrieve live NOAA Aviation Weather Center METAR, TAF, airport metadata, nearby PIREPs, and FAA NAS ground stops/delays/closures for any ICAO or IATA airport code with deterministic 0-100 disruption scoring. Zero charge on invalid codes or zero matches.
+
+```json
+{
+  "type": "object",
+  "properties": {
+    "airport": {
+      "type": "string",
+      "description": "4-letter ICAO (e.g. \"KJFK\", \"EGLL\") or 3-letter IATA code (e.g. \"JFK\", \"LHR\")."
+    },
+    "includePireps": {
+      "type": "boolean",
+      "default": true,
+      "description": "Include live PIREPs within 100 NM (default true)."
+    },
+    "limit": {
+      "type": "integer",
+      "minimum": 1,
+      "maximum": 50,
+      "default": 10,
+      "description": "Max PIREPs returned (1-50, default 10)."
+    }
+  },
+  "required": [
+    "airport"
+  ]
+}
+```
+
+#### `track_airspace_and_flights` — Track Live ADS-B Flights & Active SIGMET Airspace Hazards
+Track live ADS-B aircraft near an airport ICAO/IATA or lat/lon radius (or look up by callsign, ICAO24 hex, registration, or military feed) via ADSB.lol v2 (+ OpenSky fallback), enriched with active US & International AWC SIGMET/AIRMET hazards. Zero charge on invalid inputs or offline flights.
+
+```json
+{
+  "type": "object",
+  "properties": {
+    "airport": {
+      "type": "string",
+      "description": "Airport ICAO/IATA center point (e.g. \"EGLL\", \"KJFK\")."
+    },
+    "lat": {
+      "type": "number",
+      "minimum": -90,
+      "maximum": 90,
+      "description": "Center latitude in decimal degrees."
+    },
+    "lon": {
+      "type": "number",
+      "minimum": -180,
+      "maximum": 180,
+      "description": "Center longitude in decimal degrees."
+    },
+    "radiusNm": {
+      "type": "integer",
+      "minimum": 5,
+      "maximum": 250,
+      "default": 35,
+      "description": "Search radius in nautical miles (5-250, default 35)."
+    },
+    "callsign": {
+      "type": "string",
+      "description": "Optional flight callsign (e.g. \"DAL1\")."
+    },
+    "icao24Hex": {
+      "type": "string",
+      "description": "Optional 6-char hex ICAO24 transponder code."
+    },
+    "registration": {
+      "type": "string",
+      "description": "Optional tail registration (e.g. \"N839MH\")."
+    },
+    "militaryOnly": {
+      "type": "boolean",
+      "default": false,
+      "description": "Query global live military ADS-B feed."
+    },
+    "includeSigmet": {
+      "type": "boolean",
+      "default": true,
+      "description": "Include active US & International SIGMET advisories."
+    },
+    "limit": {
+      "type": "integer",
+      "minimum": 1,
+      "maximum": 50,
+      "default": 15,
+      "description": "Max aircraft returned (1-50, default 15)."
+    }
+  }
+}
+```
+
+#### `get_maritime_port_conditions` — Get NOAA CO-OPS Port Tides, NDBC Offshore Buoys & NWS Marine Alerts
+Retrieve live maritime port water levels, high/low tide predictions (NOAA CO-OPS), nearest real-time offshore marine buoy wave height & wind speed (NOAA NDBC), and active NWS marine weather warnings (Gale/Storm/Small Craft) with 0-100 maritime risk scoring.
+
+```json
+{
+  "type": "object",
+  "properties": {
+    "port": {
+      "type": "string",
+      "description": "Major US port name (e.g. \"New York\", \"Los Angeles\", \"Seattle\", \"Houston\", \"Miami\") or 7-digit NOAA CO-OPS station ID (e.g. \"8518750\")."
+    },
+    "buoyRadiusNm": {
+      "type": "integer",
+      "minimum": 10,
+      "maximum": 300,
+      "default": 120,
+      "description": "Offshore NDBC buoy search radius in nautical miles (default 120)."
+    },
+    "limit": {
+      "type": "integer",
+      "minimum": 1,
+      "maximum": 25,
+      "default": 5,
+      "description": "Max nearby buoys & marine alerts returned (1-25, default 5)."
+    }
+  },
+  "required": [
+    "port"
+  ]
+}
+```
+
+#### `build_transport_corridor_brief` — Build Unified Multimodal Aviation + Maritime Transport Corridor Brief
+Generate an executive multimodal air-and-sea logistics brief uniting airport METAR/TAF, FAA NAS delays, live ADS-B traffic density, active SIGMET hazards, and nearby maritime port tides, NDBC buoys & NWS marine advisories with deterministic 0-100 disruption scoring.
+
+```json
+{
+  "type": "object",
+  "properties": {
+    "hub": {
+      "type": "string",
+      "description": "Airport ICAO/IATA code (e.g. \"KJFK\", \"KLAX\", \"KSEA\", \"EGLL\") or US port name (e.g. \"New York\", \"Seattle\")."
+    },
+    "radiusNm": {
+      "type": "integer",
+      "minimum": 10,
+      "maximum": 150,
+      "default": 35,
+      "description": "ADS-B airspace radius in nautical miles (default 35)."
+    }
+  },
+  "required": [
+    "hub"
+  ]
+}
+```
+
+### 1-Click MCP Client Configs (Direct Standby `/mcp`)
+
+**Claude Desktop (`claude_desktop_config.json`)**:
+```json
+{
+  "mcpServers": {
+    "aviation-maritime-transport-mcp": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "mcp-remote",
+        "https://salmon-chaparral--aviation-maritime-transport-mcp.apify.actor/mcp",
+        "--header",
+        "Authorization: Bearer YOUR_APIFY_TOKEN"
+      ]
+    }
+  }
+}
+```
+
+**Cursor (`.cursor/mcp.json`)**:
+```json
+{
+  "mcpServers": {
+    "aviation-maritime-transport-mcp": {
+      "url": "https://salmon-chaparral--aviation-maritime-transport-mcp.apify.actor/mcp",
+      "headers": {
+        "Authorization": "Bearer YOUR_APIFY_TOKEN"
+      }
+    }
+  }
+}
+```
+
+**Windsurf (`~/.codeium/windsurf/mcp_config.json`)**:
+```json
+{
+  "mcpServers": {
+    "aviation-maritime-transport-mcp": {
+      "serverUrl": "https://salmon-chaparral--aviation-maritime-transport-mcp.apify.actor/mcp",
+      "headers": {
+        "Authorization": "Bearer YOUR_APIFY_TOKEN"
+      }
+    }
+  }
+}
+```
+
+**VS Code Copilot (`.vscode/mcp.json`)**:
+```json
+{
+  "inputs": [
+    {
+      "id": "apify_token",
+      "type": "promptString",
+      "description": "Apify API Token",
+      "password": true
+    }
+  ],
+  "servers": {
+    "aviation-maritime-transport-mcp": {
+      "type": "http",
+      "url": "https://salmon-chaparral--aviation-maritime-transport-mcp.apify.actor/mcp",
+      "headers": {
+        "Authorization": "Bearer ${input:apify_token}"
+      }
+    }
+  }
+}
+```
+
+**Cline (`cline_mcp_settings.json`)**:
+```json
+{
+  "mcpServers": {
+    "aviation-maritime-transport-mcp": {
+      "type": "streamableHttp",
+      "url": "https://salmon-chaparral--aviation-maritime-transport-mcp.apify.actor/mcp",
+      "headers": {
+        "Authorization": "Bearer YOUR_APIFY_TOKEN"
+      }
+    }
+  }
+}
+```
+
+**Claude Code CLI / Stdio Bridge**:
+```bash
+claude mcp add --transport http aviation-maritime-transport-mcp "https://salmon-chaparral--aviation-maritime-transport-mcp.apify.actor/mcp" --header "Authorization: Bearer YOUR_APIFY_TOKEN"
+APIFY_TOKEN=apify_api_... npx -y github:CraftCamp1/apify-mcp-servers aviation-maritime-transport-mcp --direct
+```
+
+### Pre-Built Apify Store Task Templates
+
+- [Aviation METAR, TAF, PIREPs & FAA Airport Delays API](https://apify.com/salmon_chaparral/aviation-maritime-transport-mcp/examples/noaa-metar-taf-faa-airport-delays-api)
+- [Live ADS-B Airspace Flights & SIGMET Advisories API](https://apify.com/salmon_chaparral/aviation-maritime-transport-mcp/examples/adsb-live-airspace-flights-sigmet-tracker)
+- [NOAA CO-OPS Port Tides, NDBC Buoys & Marine Alerts API](https://apify.com/salmon_chaparral/aviation-maritime-transport-mcp/examples/noaa-coops-maritime-port-tides-buoys-api)
+
+---
+
+## 53. Global Holidays, Timezones, Workdays & Business SLA MCP (`global-holidays-timezones-workdays-mcp`)
+
+- **Official MCP Registry ID:** `io.github.CraftCamp1/global-holidays-timezones-workdays-mcp`
+- **Category:** `BusinessApplication`
+- **Direct Standby MCP URL (Streamable HTTP):** `https://salmon-chaparral--global-holidays-timezones-workdays-mcp.apify.actor/mcp`
+- **Apify OAuth 2.1 MCP URL:** `https://mcp.apify.com/?tools=salmon_chaparral/global-holidays-timezones-workdays-mcp`
+- **Apify Store:** https://apify.com/salmon_chaparral/global-holidays-timezones-workdays-mcp
+- **Docs Page:** https://craftcamp1.github.io/apify-mcp-servers/servers/global-holidays-timezones-workdays-mcp.html
+- **Glama Connector:** https://glama.ai/mcp/connectors/io.github.CraftCamp1/global-holidays-timezones-workdays-mcp
+- **Pay-Per-Event Pricing:** $0.0012-$0.0005 per public holiday, business-day SLA, or timezone/DST lookup, $0.0025-$0.0010 per country workforce & payroll calendar brief (invalid country codes or dates never billed).
+- **Exposed MCP Tools (4):** `lookup_public_holidays`, `calculate_business_days_sla`, `inspect_timezone_dst`, `build_country_workforce_calendar_brief`
+
+### Tool Input Schemas
+
+#### `lookup_public_holidays` — Lookup Global Public Holidays, Long Weekends & School Breaks
+Lookup live public holidays, regional subdivision holidays (e.g. DE-BY, US-CA), bridge-day long weekends, and optional school breaks for 115+ countries via Nager.Date v3 + OpenHolidaysAPI.
+
+```json
+{
+  "type": "object",
+  "properties": {
+    "countryCode": {
+      "type": "string",
+      "description": "ISO 3166-1 alpha-2 country code (e.g. \"US\", \"DE\", \"GB\", \"JP\")."
+    },
+    "year": {
+      "type": "integer",
+      "minimum": 2000,
+      "maximum": 2040,
+      "default": 2026,
+      "description": "Calendar year (2000-2040, default 2026)."
+    },
+    "subdivisionCode": {
+      "type": "string",
+      "description": "Optional ISO 3166-2 subdivision filter (e.g. \"DE-BY\", \"US-CA\")."
+    },
+    "includeLongWeekends": {
+      "type": "boolean",
+      "default": true,
+      "description": "Include bridge-day long-weekend windows alongside public holidays."
+    },
+    "includeSchoolHolidays": {
+      "type": "boolean",
+      "default": false,
+      "description": "Also include OpenHolidaysAPI regional school breaks where supported."
+    },
+    "limit": {
+      "type": "integer",
+      "minimum": 1,
+      "maximum": 100,
+      "default": 25,
+      "description": "Maximum records returned (1-100, default 25)."
+    }
+  },
+  "required": [
+    "countryCode"
+  ]
+}
+```
+
+#### `calculate_business_days_sla` — Calculate Multi-Country Business Days & SLA Deadlines
+Compute exact business-day counts between two dates OR add/subtract business days from a start date across 1-10 countries simultaneously, honoring live public holidays, regional subdivisions, and custom weekend patterns (e.g. Sat/Sun or Fri/Sat).
+
+```json
+{
+  "type": "object",
+  "properties": {
+    "countryCodes": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      },
+      "description": "List of 1-10 ISO2 country codes (e.g. [\"US\", \"GB\", \"DE\"]) for joint holiday calendars."
+    },
+    "startDate": {
+      "type": "string",
+      "description": "Start date in strict ISO YYYY-MM-DD format (e.g. \"2026-12-18\")."
+    },
+    "endDate": {
+      "type": "string",
+      "description": "Optional end date (YYYY-MM-DD) to count business days between startDate and endDate."
+    },
+    "businessDaysOffset": {
+      "type": "integer",
+      "minimum": -365,
+      "maximum": 365,
+      "default": 5,
+      "description": "Business days to add or subtract from startDate when endDate is omitted (-365 to 365)."
+    },
+    "weekendDays": {
+      "type": "array",
+      "items": {
+        "type": "number"
+      },
+      "description": "Numeric weekdays treated as weekends (0=Sun..6=Sat; default [0, 6])."
+    },
+    "subdivisionCode": {
+      "type": "string",
+      "description": "Optional ISO 3166-2 subdivision filter (e.g. \"DE-BY\")."
+    },
+    "includeHolidayDetails": {
+      "type": "boolean",
+      "default": true,
+      "description": "Include the list of skipped public holidays with names and country codes."
+    }
+  },
+  "required": [
+    "countryCodes",
+    "startDate"
+  ]
+}
+```
+
+#### `inspect_timezone_dst` — Inspect IANA Timezones, DST Transitions & Meeting Overlap
+Inspect 1-12 IANA timezones for live local time, exact UTC offset, Daylight Saving Time (DST) active flag & start/end transition UTC timestamps (TimeAPI.io + Intl), plus cross-zone business-hour meeting overlap windows.
+
+```json
+{
+  "type": "object",
+  "properties": {
+    "timeZones": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      },
+      "description": "Canonical IANA timezone IDs (e.g. [\"America/New_York\", \"Europe/London\", \"Asia/Tokyo\"])."
+    },
+    "referenceIso": {
+      "type": "string",
+      "description": "Optional ISO 8601 UTC timestamp to evaluate offsets/conversions at a specific moment."
+    },
+    "workdayStartHour": {
+      "type": "integer",
+      "minimum": 0,
+      "maximum": 22,
+      "default": 9,
+      "description": "Local workday start hour (0-22, default 9)."
+    },
+    "workdayEndHour": {
+      "type": "integer",
+      "minimum": 1,
+      "maximum": 24,
+      "default": 17,
+      "description": "Local workday end hour (1-24, default 17)."
+    }
+  },
+  "required": [
+    "timeZones"
+  ]
+}
+```
+
+#### `build_country_workforce_calendar_brief` — Build Unified Country Workforce Calendar, ISO & ECB FX Brief
+Build a complete country payroll, logistics, and scheduling calendar dossier fusing Nager.Date public holidays & bridge-day long weekends, OpenHolidaysAPI subdivisions, World Bank ISO country metadata, Frankfurter ECB currency & FX rates, net annual working-day counts, and primary IANA timezone/DST rules.
+
+```json
+{
+  "type": "object",
+  "properties": {
+    "countryCode": {
+      "type": "string",
+      "description": "ISO 3166-1 alpha-2 country code (e.g. \"US\", \"DE\", \"GB\", \"JP\")."
+    },
+    "year": {
+      "type": "integer",
+      "minimum": 2000,
+      "maximum": 2040,
+      "default": 2026,
+      "description": "Calendar year (2000-2040, default 2026)."
+    },
+    "baseCurrency": {
+      "type": "string",
+      "default": "USD",
+      "description": "Base ISO-4217 currency for live ECB Frankfurter FX rates (default \"USD\")."
+    }
+  },
+  "required": [
+    "countryCode"
+  ]
+}
+```
+
+### 1-Click MCP Client Configs (Direct Standby `/mcp`)
+
+**Claude Desktop (`claude_desktop_config.json`)**:
+```json
+{
+  "mcpServers": {
+    "global-holidays-timezones-workdays-mcp": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "mcp-remote",
+        "https://salmon-chaparral--global-holidays-timezones-workdays-mcp.apify.actor/mcp",
+        "--header",
+        "Authorization: Bearer YOUR_APIFY_TOKEN"
+      ]
+    }
+  }
+}
+```
+
+**Cursor (`.cursor/mcp.json`)**:
+```json
+{
+  "mcpServers": {
+    "global-holidays-timezones-workdays-mcp": {
+      "url": "https://salmon-chaparral--global-holidays-timezones-workdays-mcp.apify.actor/mcp",
+      "headers": {
+        "Authorization": "Bearer YOUR_APIFY_TOKEN"
+      }
+    }
+  }
+}
+```
+
+**Windsurf (`~/.codeium/windsurf/mcp_config.json`)**:
+```json
+{
+  "mcpServers": {
+    "global-holidays-timezones-workdays-mcp": {
+      "serverUrl": "https://salmon-chaparral--global-holidays-timezones-workdays-mcp.apify.actor/mcp",
+      "headers": {
+        "Authorization": "Bearer YOUR_APIFY_TOKEN"
+      }
+    }
+  }
+}
+```
+
+**VS Code Copilot (`.vscode/mcp.json`)**:
+```json
+{
+  "inputs": [
+    {
+      "id": "apify_token",
+      "type": "promptString",
+      "description": "Apify API Token",
+      "password": true
+    }
+  ],
+  "servers": {
+    "global-holidays-timezones-workdays-mcp": {
+      "type": "http",
+      "url": "https://salmon-chaparral--global-holidays-timezones-workdays-mcp.apify.actor/mcp",
+      "headers": {
+        "Authorization": "Bearer ${input:apify_token}"
+      }
+    }
+  }
+}
+```
+
+**Cline (`cline_mcp_settings.json`)**:
+```json
+{
+  "mcpServers": {
+    "global-holidays-timezones-workdays-mcp": {
+      "type": "streamableHttp",
+      "url": "https://salmon-chaparral--global-holidays-timezones-workdays-mcp.apify.actor/mcp",
+      "headers": {
+        "Authorization": "Bearer YOUR_APIFY_TOKEN"
+      }
+    }
+  }
+}
+```
+
+**Claude Code CLI / Stdio Bridge**:
+```bash
+claude mcp add --transport http global-holidays-timezones-workdays-mcp "https://salmon-chaparral--global-holidays-timezones-workdays-mcp.apify.actor/mcp" --header "Authorization: Bearer YOUR_APIFY_TOKEN"
+APIFY_TOKEN=apify_api_... npx -y github:CraftCamp1/apify-mcp-servers global-holidays-timezones-workdays-mcp --direct
+```
+
+### Pre-Built Apify Store Task Templates
+
+- [Global Public Holidays & Long-Weekend Calendar JSON API](https://apify.com/salmon_chaparral/global-holidays-timezones-workdays-mcp/examples/nager-global-public-holidays-long-weekends)
+- [Multi-Country Business Days & Holiday SLA Calculator API](https://apify.com/salmon_chaparral/global-holidays-timezones-workdays-mcp/examples/multi-country-business-days-sla-calculator)
+- [IANA Timezone, DST Transitions & Workday Overlap API](https://apify.com/salmon_chaparral/global-holidays-timezones-workdays-mcp/examples/iana-timezone-dst-workforce-overlap-api)
+
+---
+
+## 54. Open AI Models, Datasets, Papers & GGUF VRAM Intel MCP (`open-models-datasets-hf-intel-mcp`)
+
+- **Official MCP Registry ID:** `io.github.CraftCamp1/open-models-datasets-hf-intel-mcp`
+- **Category:** `DeveloperApplication`
+- **Direct Standby MCP URL (Streamable HTTP):** `https://salmon-chaparral--open-models-datasets-hf-intel-mcp.apify.actor/mcp`
+- **Apify OAuth 2.1 MCP URL:** `https://mcp.apify.com/?tools=salmon_chaparral/open-models-datasets-hf-intel-mcp`
+- **Apify Store:** https://apify.com/salmon_chaparral/open-models-datasets-hf-intel-mcp
+- **Docs Page:** https://craftcamp1.github.io/apify-mcp-servers/servers/open-models-datasets-hf-intel-mcp.html
+- **Glama Connector:** https://glama.ai/mcp/connectors/io.github.CraftCamp1/open-models-datasets-hf-intel-mcp
+- **Pay-Per-Event Pricing:** $0.0012-$0.0005 per Hugging Face model search, VRAM estimate, or datasets/spaces/papers lookup, $0.0025-$0.0010 per complete open-weights AI model brief (404 repos never billed).
+- **Exposed MCP Tools (4):** `search_open_models`, `estimate_model_vram_quantization`, `search_datasets_spaces_papers`, `build_open_ai_model_brief`
+
+### Tool Input Schemas
+
+#### `search_open_models` — Search Hugging Face Open-Weights Models & OpenRouter Pricing
+Search live Hugging Face Hub open-weights AI models by keyword ("qwen", "deepseek", "llama") or exact owner/repo ID ("Qwen/Qwen2.5-7B-Instruct"), filter by pipelineTag/library/sort, and enrich matches with live OpenRouter hosted $/1M token pricing and context lengths.
+
+```json
+{
+  "type": "object",
+  "properties": {
+    "query": {
+      "type": "string",
+      "description": "Model search keyword (\"qwen\", \"deepseek\") or exact HF repo ID (\"Qwen/Qwen2.5-7B-Instruct\")."
+    },
+    "pipelineTag": {
+      "type": "string",
+      "description": "Optional HF pipeline tag (e.g. \"text-generation\", \"image-text-to-text\")."
+    },
+    "library": {
+      "type": "string",
+      "description": "Optional framework/format filter (e.g. \"transformers\", \"gguf\", \"mlx\", \"vllm\")."
+    },
+    "sort": {
+      "type": "string",
+      "enum": [
+        "downloads",
+        "likes",
+        "trendingScore",
+        "lastModified"
+      ],
+      "default": "downloads",
+      "description": "Sort order for Hugging Face model search."
+    },
+    "includeOpenRouterPricing": {
+      "type": "boolean",
+      "default": true,
+      "description": "Attach live OpenRouter hosted API pricing & context length when matched."
+    },
+    "limit": {
+      "type": "integer",
+      "minimum": 1,
+      "maximum": 25,
+      "default": 5,
+      "description": "Maximum models returned (1-25, default 5)."
+    }
+  },
+  "required": [
+    "query"
+  ]
+}
+```
+
+#### `estimate_model_vram_quantization` — Estimate Model GGUF / Quantization VRAM & GPU Hardware Fit
+Inspect live Hugging Face safetensors parameter counts, transformer config dimensions, and exact .gguf shard sizes (/tree/main) to calculate weight + KV-cache + runtime VRAM across FP16/BF16, Q8_0/FP8, Q6_K, Q5_K_M, Q4_K_M, Q3_K_M, and IQ2_XS tiers with fitting consumer & datacenter GPU recommendations.
+
+```json
+{
+  "type": "object",
+  "properties": {
+    "modelId": {
+      "type": "string",
+      "description": "Exact Hugging Face repo ID in owner/model format (e.g. \"Qwen/Qwen2.5-7B-Instruct\" or \"bartowski/Qwen2.5-7B-Instruct-GGUF\")."
+    },
+    "contextLength": {
+      "type": "integer",
+      "minimum": 512,
+      "maximum": 1048576,
+      "default": 8192,
+      "description": "Target sequence context length in tokens for KV-cache sizing (default 8192)."
+    },
+    "batchSize": {
+      "type": "integer",
+      "minimum": 1,
+      "maximum": 64,
+      "default": 1,
+      "description": "Concurrent batch size for KV-cache sizing (1-64, default 1)."
+    },
+    "kvCachePrecision": {
+      "type": "string",
+      "enum": [
+        "fp16",
+        "fp8",
+        "q8"
+      ],
+      "default": "fp16",
+      "description": "KV-cache precision (\"fp16\", \"fp8\", or \"q8\")."
+    },
+    "includeGgufFiles": {
+      "type": "boolean",
+      "default": true,
+      "description": "Inspect /tree/main to list exact.gguf quantization file sizes when present."
+    }
+  },
+  "required": [
+    "modelId"
+  ]
+}
+```
+
+#### `search_datasets_spaces_papers` — Search Hugging Face Datasets, Spaces, Daily ML Papers & Trending
+Search Hugging Face Datasets (enriched with live Datasets Server Parquet row counts & byte sizes), Hugging Face Spaces (Gradio/Streamlit/Docker SDK & likes), Daily ML Papers (arXiv IDs, authors, upvotes), and live Trending repos.
+
+```json
+{
+  "type": "object",
+  "properties": {
+    "query": {
+      "type": "string",
+      "description": "Optional keyword filter (e.g. \"code\", \"gsm8k\", \"agent\", \"flux\"). Required for focus=\"datasets\" or \"spaces\"."
+    },
+    "focus": {
+      "type": "string",
+      "enum": [
+        "all",
+        "datasets",
+        "spaces",
+        "papers",
+        "trending"
+      ],
+      "default": "all",
+      "description": "Ecosystem slice to query: all, datasets, spaces, papers, or trending."
+    },
+    "limit": {
+      "type": "integer",
+      "minimum": 1,
+      "maximum": 25,
+      "default": 5,
+      "description": "Maximum records returned (1-25, default 5)."
+    }
+  }
+}
+```
+
+#### `build_open_ai_model_brief` — Build Unified Open-Weights AI Model & Ecosystem Brief
+Build a complete open-weights AI engineering dossier for any model ID or family ("Qwen/Qwen2.5-7B-Instruct", "deepseek", "llama") combining flagship Hugging Face metadata, GGUF quantization VRAM & GPU sizing, OpenRouter hosted API cost comparison, related Parquet datasets, Spaces, Daily ML Papers, Ollama/vLLM latest releases, and a 0-100 adoption score.
+
+```json
+{
+  "type": "object",
+  "properties": {
+    "topicOrModelId": {
+      "type": "string",
+      "description": "Exact Hugging Face model ID (\"Qwen/Qwen2.5-7B-Instruct\") or model family/topic (\"qwen\", \"deepseek\")."
+    },
+    "contextLength": {
+      "type": "integer",
+      "minimum": 512,
+      "maximum": 1048576,
+      "default": 8192,
+      "description": "Target context length for VRAM sizing summary (default 8192)."
+    }
+  },
+  "required": [
+    "topicOrModelId"
+  ]
+}
+```
+
+### 1-Click MCP Client Configs (Direct Standby `/mcp`)
+
+**Claude Desktop (`claude_desktop_config.json`)**:
+```json
+{
+  "mcpServers": {
+    "open-models-datasets-hf-intel-mcp": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "mcp-remote",
+        "https://salmon-chaparral--open-models-datasets-hf-intel-mcp.apify.actor/mcp",
+        "--header",
+        "Authorization: Bearer YOUR_APIFY_TOKEN"
+      ]
+    }
+  }
+}
+```
+
+**Cursor (`.cursor/mcp.json`)**:
+```json
+{
+  "mcpServers": {
+    "open-models-datasets-hf-intel-mcp": {
+      "url": "https://salmon-chaparral--open-models-datasets-hf-intel-mcp.apify.actor/mcp",
+      "headers": {
+        "Authorization": "Bearer YOUR_APIFY_TOKEN"
+      }
+    }
+  }
+}
+```
+
+**Windsurf (`~/.codeium/windsurf/mcp_config.json`)**:
+```json
+{
+  "mcpServers": {
+    "open-models-datasets-hf-intel-mcp": {
+      "serverUrl": "https://salmon-chaparral--open-models-datasets-hf-intel-mcp.apify.actor/mcp",
+      "headers": {
+        "Authorization": "Bearer YOUR_APIFY_TOKEN"
+      }
+    }
+  }
+}
+```
+
+**VS Code Copilot (`.vscode/mcp.json`)**:
+```json
+{
+  "inputs": [
+    {
+      "id": "apify_token",
+      "type": "promptString",
+      "description": "Apify API Token",
+      "password": true
+    }
+  ],
+  "servers": {
+    "open-models-datasets-hf-intel-mcp": {
+      "type": "http",
+      "url": "https://salmon-chaparral--open-models-datasets-hf-intel-mcp.apify.actor/mcp",
+      "headers": {
+        "Authorization": "Bearer ${input:apify_token}"
+      }
+    }
+  }
+}
+```
+
+**Cline (`cline_mcp_settings.json`)**:
+```json
+{
+  "mcpServers": {
+    "open-models-datasets-hf-intel-mcp": {
+      "type": "streamableHttp",
+      "url": "https://salmon-chaparral--open-models-datasets-hf-intel-mcp.apify.actor/mcp",
+      "headers": {
+        "Authorization": "Bearer YOUR_APIFY_TOKEN"
+      }
+    }
+  }
+}
+```
+
+**Claude Code CLI / Stdio Bridge**:
+```bash
+claude mcp add --transport http open-models-datasets-hf-intel-mcp "https://salmon-chaparral--open-models-datasets-hf-intel-mcp.apify.actor/mcp" --header "Authorization: Bearer YOUR_APIFY_TOKEN"
+APIFY_TOKEN=apify_api_... npx -y github:CraftCamp1/apify-mcp-servers open-models-datasets-hf-intel-mcp --direct
+```
+
+### Pre-Built Apify Store Task Templates
+
+- [Hugging Face Open-Weights Models & OpenRouter Pricing](https://apify.com/salmon_chaparral/open-models-datasets-hf-intel-mcp/examples/huggingface-open-models-openrouter-pricing)
+- [LLM GGUF & Safetensors GPU VRAM Quantization Estimator](https://apify.com/salmon_chaparral/open-models-datasets-hf-intel-mcp/examples/gguf-safetensors-llm-vram-quantization-api)
+- [Hugging Face Datasets, Spaces & Daily ML Papers API](https://apify.com/salmon_chaparral/open-models-datasets-hf-intel-mcp/examples/huggingface-datasets-spaces-daily-papers-api)
