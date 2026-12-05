@@ -133,6 +133,42 @@ export const SERVERS = {
     glamaUrl: 'https://glama.ai/mcp/connectors/io.github.CraftCamp1/crypto-defi-markets-mcp',
     tools: ['search_dex_pairs', 'get_defi_tvl_and_yields', 'get_perp_funding_rates', 'get_spot_tickers', 'get_crypto_market_snapshot'],
   },
+  'github-repo-health-mcp': {
+    title: 'GitHub Repo Health, Bus-Factor & Dependency Intel MCP',
+    description: 'Score any public GitHub repository 0-100 for maintenance freshness, release cadence, 50%/80% contributor bus-factor concentration, and dependency manifests without cloning.',
+    oauthUrl: 'https://mcp.apify.com/?tools=salmon_chaparral/github-repo-health-mcp',
+    standbyUrl: 'https://salmon-chaparral--github-repo-health-mcp.apify.actor/mcp',
+    storeUrl: 'https://apify.com/salmon_chaparral/github-repo-health-mcp',
+    glamaUrl: 'https://glama.ai/mcp/connectors/io.github.CraftCamp1/github-repo-health-mcp',
+    tools: ['analyze_repo_health', 'analyze_bus_factor', 'extract_repo_dependencies', 'search_github_repos'],
+  },
+  'npm-pypi-package-intel-mcp': {
+    title: 'npm & PyPI Package Health, Downloads & OSV Vulnerability MCP',
+    description: 'Inspect npm and PyPI packages for 30-day download velocity, maintainer counts, release freshness, 0-100 health scores, and live OSV.dev CVE/GHSA vulnerabilities over pure HTTP.',
+    oauthUrl: 'https://mcp.apify.com/?tools=salmon_chaparral/npm-pypi-package-intel-mcp',
+    standbyUrl: 'https://salmon-chaparral--npm-pypi-package-intel-mcp.apify.actor/mcp',
+    storeUrl: 'https://apify.com/salmon_chaparral/npm-pypi-package-intel-mcp',
+    glamaUrl: 'https://glama.ai/mcp/connectors/io.github.CraftCamp1/npm-pypi-package-intel-mcp',
+    tools: ['inspect_package', 'check_package_vulnerabilities', 'compare_packages', 'search_npm_packages'],
+  },
+  'saas-pricing-changelog-mcp': {
+    title: 'SaaS Pricing, Changelog, RSS & Status Page Intel MCP',
+    description: 'Auto-discover SaaS /pricing tiers and monthly/annual amounts, parse changelogs and RSS/Atom release notes, and check live Statuspage.io uptime and incidents from any public domain.',
+    oauthUrl: 'https://mcp.apify.com/?tools=salmon_chaparral/saas-pricing-changelog-mcp',
+    standbyUrl: 'https://salmon-chaparral--saas-pricing-changelog-mcp.apify.actor/mcp',
+    storeUrl: 'https://apify.com/salmon_chaparral/saas-pricing-changelog-mcp',
+    glamaUrl: 'https://glama.ai/mcp/connectors/io.github.CraftCamp1/saas-pricing-changelog-mcp',
+    tools: ['extract_saas_pricing', 'extract_saas_changelog', 'check_saas_status', 'analyze_saas_profile'],
+  },
+  'academic-papers-patents-mcp': {
+    title: 'arXiv, OpenAlex, Crossref, PubMed & Patents Intel MCP',
+    description: 'Search and deduplicate academic papers across OpenAlex, arXiv, Crossref, PubMed, and Semantic Scholar, enrich DOI/arXiv citations, analyze researcher h-index profiles, and extract US/EP/WO patents with BibTeX.',
+    oauthUrl: 'https://mcp.apify.com/?tools=salmon_chaparral/academic-papers-patents-mcp',
+    standbyUrl: 'https://salmon-chaparral--academic-papers-patents-mcp.apify.actor/mcp',
+    storeUrl: 'https://apify.com/salmon_chaparral/academic-papers-patents-mcp',
+    glamaUrl: 'https://glama.ai/mcp/connectors/io.github.CraftCamp1/academic-papers-patents-mcp',
+    tools: ['search_academic_papers', 'inspect_paper_citations', 'analyze_author_profile', 'lookup_patent'],
+  },
 };
 
 export function resolveEndpoint(slug, { direct = false } = {}) {
@@ -275,7 +311,7 @@ function printHelp() {
     '',
     'Available server slugs:',
     ...Object.entries(SERVERS).map(([slug, info]) => `  ${slug.padEnd(30)} ${info.title}`),
-    '  all                            All 14 servers bundled on mcp.apify.com',
+    '  all                            All 18 servers bundled on mcp.apify.com',
   ];
   process.stdout.write(`${lines.join('\n')}\n`);
 }

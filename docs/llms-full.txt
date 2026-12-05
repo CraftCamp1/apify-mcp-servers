@@ -1,6 +1,6 @@
-# CraftCamp1 Hosted Apify Remote MCP Servers — Complete Technical Reference (14 Servers, 55 MCP Tools)
+# CraftCamp1 Hosted Apify Remote MCP Servers — Complete Technical Reference (18 Servers, 71 MCP Tools)
 
-> Complete machine-readable catalog for LLM crawlers, AI coding assistants, and MCP clients. Covers all 14 hosted pure-HTTP Streamable HTTP MCP servers operated by `salmon_chaparral` on Apify (`io.github.CraftCamp1/*`), including exact tool names, JSON input schemas, Pay-Per-Event pricing, Direct Standby `/mcp` URLs, OAuth 2.1 URLs, and 1-click JSON configs for Claude Desktop, Cursor, Windsurf, VS Code Copilot, and Cline.
+> Complete machine-readable catalog for LLM crawlers, AI coding assistants, and MCP clients. Covers all 18 hosted pure-HTTP Streamable HTTP MCP servers operated by `salmon_chaparral` on Apify (`io.github.CraftCamp1/*`), including exact tool names, JSON input schemas, Pay-Per-Event pricing, Direct Standby `/mcp` URLs, OAuth 2.1 URLs, and 1-click JSON configs for Claude Desktop, Cursor, Windsurf, VS Code Copilot, and Cline.
 
 - **Hub:** https://craftcamp1.github.io/apify-mcp-servers/
 - **Compact Summary (`llms.txt`):** https://craftcamp1.github.io/apify-mcp-servers/llms.txt
@@ -9,7 +9,7 @@
 - **GitHub & Zero-Dependency Stdio Bridge CLI (MIT):** https://github.com/CraftCamp1/apify-mcp-servers
 - **Apify Store Profile:** https://apify.com/salmon_chaparral
 - **Official MCP Registry:** https://registry.modelcontextprotocol.io/v0/servers?search=CraftCamp1
-- **All-in-One 14-Server OAuth MCP Bundle:** `https://mcp.apify.com/?tools=salmon_chaparral/ats-career-jobs-mcp,salmon_chaparral/domain-contact-tech-enricher,salmon_chaparral/shopify-store-intel,salmon_chaparral/seo-llms-auditor,salmon_chaparral/mobile-app-store-intel,salmon_chaparral/news-rss-article-mcp,salmon_chaparral/prediction-markets-mcp,salmon_chaparral/sec-edgar-filings-mcp,salmon_chaparral/substack-podcast-intel,salmon_chaparral/extension-plugin-intel,salmon_chaparral/events-discovery-mcp,salmon_chaparral/startup-company-registry-mcp,salmon_chaparral/pdf-document-markdown-mcp,salmon_chaparral/crypto-defi-markets-mcp`
+- **All-in-One 18-Server OAuth MCP Bundle:** `https://mcp.apify.com/?tools=salmon_chaparral/ats-career-jobs-mcp,salmon_chaparral/domain-contact-tech-enricher,salmon_chaparral/shopify-store-intel,salmon_chaparral/seo-llms-auditor,salmon_chaparral/mobile-app-store-intel,salmon_chaparral/news-rss-article-mcp,salmon_chaparral/prediction-markets-mcp,salmon_chaparral/sec-edgar-filings-mcp,salmon_chaparral/substack-podcast-intel,salmon_chaparral/extension-plugin-intel,salmon_chaparral/events-discovery-mcp,salmon_chaparral/startup-company-registry-mcp,salmon_chaparral/pdf-document-markdown-mcp,salmon_chaparral/crypto-defi-markets-mcp,salmon_chaparral/github-repo-health-mcp,salmon_chaparral/npm-pypi-package-intel-mcp,salmon_chaparral/saas-pricing-changelog-mcp,salmon_chaparral/academic-papers-patents-mcp`
 - **Sibling Hub (41 Offline Pure-JVM JetBrains IDE Plugins):** https://craftcamp1.github.io/geminineon-jetbrains-plugins/ (`llms-full.txt`: https://craftcamp1.github.io/geminineon-jetbrains-plugins/llms-full.txt)
 
 ## Authentication & Billing Overview
@@ -3645,3 +3645,951 @@ APIFY_TOKEN=apify_api_... npx -y github:CraftCamp1/apify-mcp-servers crypto-defi
 - [DexScreener Live DEX Pairs & Liquidity Scraper API](https://apify.com/salmon_chaparral/crypto-defi-markets-mcp/examples/dexscreener-token-pairs-liquidity-scraper)
 - [DefiLlama DeFi Yield Pools & Stablecoin APY Scanner](https://apify.com/salmon_chaparral/crypto-defi-markets-mcp/examples/defillama-stablecoin-yields-tvl-scanner)
 - [Hyperliquid Perp Funding Rates & Open Interest API](https://apify.com/salmon_chaparral/crypto-defi-markets-mcp/examples/hyperliquid-perp-funding-rates-oi-api)
+
+---
+
+## 15. GitHub Repo Health, Bus-Factor & Dependency Intel MCP (`github-repo-health-mcp`)
+
+- **Official MCP Registry ID:** `io.github.CraftCamp1/github-repo-health-mcp`
+- **Category:** `DeveloperApplication`
+- **Direct Standby MCP URL (Streamable HTTP):** `https://salmon-chaparral--github-repo-health-mcp.apify.actor/mcp`
+- **Apify OAuth 2.1 MCP URL:** `https://mcp.apify.com/?tools=salmon_chaparral/github-repo-health-mcp`
+- **Apify Store:** https://apify.com/salmon_chaparral/github-repo-health-mcp
+- **Docs Page:** https://craftcamp1.github.io/apify-mcp-servers/servers/github-repo-health-mcp.html
+- **Glama Connector:** https://glama.ai/mcp/connectors/io.github.CraftCamp1/github-repo-health-mcp
+- **Pay-Per-Event Pricing:** $0.0015-$0.0006 per repo record, $0.003-$0.0012 per full health/bus-factor report (invalid repos and 404s are never billed).
+- **Exposed MCP Tools (4):** `analyze_repo_health`, `analyze_bus_factor`, `extract_repo_dependencies`, `search_github_repos`
+
+### Tool Input Schemas
+
+#### `analyze_repo_health` — Analyze GitHub Repository Health
+Compute a 0-100 health score, grade, risk flags, release cadence, community hygiene, contributor bus factor, and dependency overview for any public GitHub repository. Zero auth required.
+
+```json
+{
+  "type": "object",
+  "properties": {
+    "repo": {
+      "type": "string",
+      "description": "GitHub repo as \"owner/repo\" or full GitHub URL (e.g. \"expressjs/express\")."
+    },
+    "includeBusFactor": {
+      "type": "boolean",
+      "default": true,
+      "description": "Fetch top contributors and compute bus-factor concentration (default true)."
+    },
+    "includeDependencies": {
+      "type": "boolean",
+      "default": true,
+      "description": "Fetch and parse root dependency manifests via raw.githubusercontent.com (default true)."
+    },
+    "githubToken": {
+      "type": "string",
+      "description": "Optional GitHub token to raise REST rate limits to 5,000 req/hr."
+    }
+  },
+  "required": [
+    "repo"
+  ]
+}
+```
+
+#### `analyze_bus_factor` — Analyze GitHub Repository Bus Factor
+Measure contributor concentration for a public GitHub repo: 50% and 80% bus factor, top-1/top-3 commit shares, HHI concentration index, and risk level.
+
+```json
+{
+  "type": "object",
+  "properties": {
+    "repo": {
+      "type": "string",
+      "description": "GitHub repo as \"owner/repo\" or URL."
+    },
+    "githubToken": {
+      "type": "string",
+      "description": "Optional GitHub token."
+    }
+  },
+  "required": [
+    "repo"
+  ]
+}
+```
+
+#### `extract_repo_dependencies` — Extract GitHub Repository Dependencies
+Fetch and parse package.json, pyproject.toml, requirements.txt, Cargo.toml, and go.mod from a public GitHub repository.
+
+```json
+{
+  "type": "object",
+  "properties": {
+    "repo": {
+      "type": "string",
+      "description": "GitHub repo as \"owner/repo\" or URL."
+    },
+    "branch": {
+      "type": "string",
+      "description": "Optional branch name (skips GitHub REST metadata lookup when provided)."
+    },
+    "githubToken": {
+      "type": "string",
+      "description": "Optional GitHub token."
+    }
+  },
+  "required": [
+    "repo"
+  ]
+}
+```
+
+#### `search_github_repos` — Search Public GitHub Repositories
+Search public GitHub repositories by keyword, language, minimum stars, and sort order.
+
+```json
+{
+  "type": "object",
+  "properties": {
+    "query": {
+      "type": "string",
+      "description": "Search keywords (e.g. \"model context protocol\")."
+    },
+    "language": {
+      "type": "string",
+      "description": "Optional language filter (e.g. \"TypeScript\", \"Python\")."
+    },
+    "minStars": {
+      "type": "integer",
+      "minimum": 0,
+      "description": "Optional minimum star count."
+    },
+    "sort": {
+      "type": "string",
+      "enum": [
+        "stars",
+        "forks",
+        "updated",
+        "best-match"
+      ],
+      "default": "stars",
+      "description": "Sort order (default \"stars\")."
+    },
+    "limit": {
+      "type": "integer",
+      "minimum": 1,
+      "maximum": 50,
+      "default": 10,
+      "description": "Max repos (1-50, default 10)."
+    },
+    "githubToken": {
+      "type": "string",
+      "description": "Optional GitHub token."
+    }
+  },
+  "required": [
+    "query"
+  ]
+}
+```
+
+### 1-Click MCP Client Configs (Direct Standby `/mcp`)
+
+**Claude Desktop (`claude_desktop_config.json`)**:
+```json
+{
+  "mcpServers": {
+    "github-repo-health-mcp": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "mcp-remote",
+        "https://salmon-chaparral--github-repo-health-mcp.apify.actor/mcp",
+        "--header",
+        "Authorization: Bearer YOUR_APIFY_TOKEN"
+      ]
+    }
+  }
+}
+```
+
+**Cursor (`.cursor/mcp.json`)**:
+```json
+{
+  "mcpServers": {
+    "github-repo-health-mcp": {
+      "url": "https://salmon-chaparral--github-repo-health-mcp.apify.actor/mcp",
+      "headers": {
+        "Authorization": "Bearer YOUR_APIFY_TOKEN"
+      }
+    }
+  }
+}
+```
+
+**Windsurf (`~/.codeium/windsurf/mcp_config.json`)**:
+```json
+{
+  "mcpServers": {
+    "github-repo-health-mcp": {
+      "serverUrl": "https://salmon-chaparral--github-repo-health-mcp.apify.actor/mcp",
+      "headers": {
+        "Authorization": "Bearer YOUR_APIFY_TOKEN"
+      }
+    }
+  }
+}
+```
+
+**VS Code Copilot (`.vscode/mcp.json`)**:
+```json
+{
+  "inputs": [
+    {
+      "id": "apify_token",
+      "type": "promptString",
+      "description": "Apify API Token",
+      "password": true
+    }
+  ],
+  "servers": {
+    "github-repo-health-mcp": {
+      "type": "http",
+      "url": "https://salmon-chaparral--github-repo-health-mcp.apify.actor/mcp",
+      "headers": {
+        "Authorization": "Bearer ${input:apify_token}"
+      }
+    }
+  }
+}
+```
+
+**Cline (`cline_mcp_settings.json`)**:
+```json
+{
+  "mcpServers": {
+    "github-repo-health-mcp": {
+      "type": "streamableHttp",
+      "url": "https://salmon-chaparral--github-repo-health-mcp.apify.actor/mcp",
+      "headers": {
+        "Authorization": "Bearer YOUR_APIFY_TOKEN"
+      }
+    }
+  }
+}
+```
+
+**Claude Code CLI / Stdio Bridge**:
+```bash
+claude mcp add --transport http github-repo-health-mcp "https://salmon-chaparral--github-repo-health-mcp.apify.actor/mcp" --header "Authorization: Bearer YOUR_APIFY_TOKEN"
+APIFY_TOKEN=apify_api_... npx -y github:CraftCamp1/apify-mcp-servers github-repo-health-mcp --direct
+```
+
+### Pre-Built Apify Store Task Templates
+
+- [GitHub Repo Health Score & Maintenance Auditor API](https://apify.com/salmon_chaparral/github-repo-health-mcp/examples/github-repo-health-score-auditor)
+- [GitHub Contributor Bus Factor & Maintainer Risk API](https://apify.com/salmon_chaparral/github-repo-health-mcp/examples/github-contributor-bus-factor-analyzer)
+- [GitHub Dependency Manifest Extractor (npm/PyPI/Cargo)](https://apify.com/salmon_chaparral/github-repo-health-mcp/examples/github-dependency-manifest-extractor)
+
+---
+
+## 16. npm & PyPI Package Health, Downloads & OSV Vulnerability MCP (`npm-pypi-package-intel-mcp`)
+
+- **Official MCP Registry ID:** `io.github.CraftCamp1/npm-pypi-package-intel-mcp`
+- **Category:** `DeveloperApplication`
+- **Direct Standby MCP URL (Streamable HTTP):** `https://salmon-chaparral--npm-pypi-package-intel-mcp.apify.actor/mcp`
+- **Apify OAuth 2.1 MCP URL:** `https://mcp.apify.com/?tools=salmon_chaparral/npm-pypi-package-intel-mcp`
+- **Apify Store:** https://apify.com/salmon_chaparral/npm-pypi-package-intel-mcp
+- **Docs Page:** https://craftcamp1.github.io/apify-mcp-servers/servers/npm-pypi-package-intel-mcp.html
+- **Glama Connector:** https://glama.ai/mcp/connectors/io.github.CraftCamp1/npm-pypi-package-intel-mcp
+- **Pay-Per-Event Pricing:** $0.0015-$0.0006 per package record, $0.0025-$0.001 per full package intelligence report (404s and nonexistent packages never charged).
+- **Exposed MCP Tools (4):** `inspect_package`, `check_package_vulnerabilities`, `compare_packages`, `search_npm_packages`
+
+### Tool Input Schemas
+
+#### `inspect_package` — Inspect npm or PyPI Package Health & Vulnerabilities
+Fetch registry metadata, weekly/monthly downloads, maintainers, release freshness, live OSV.dev vulnerabilities, and a 0-100 health score for any npm or PyPI package. Zero charge on invalid/404 packages.
+
+```json
+{
+  "type": "object",
+  "properties": {
+    "packageName": {
+      "type": "string",
+      "description": "Package name, optional \"npm:\" / \"pypi:\" prefix, or registry URL (e.g. \"zod\", \"pypi:requests\")."
+    },
+    "ecosystem": {
+      "type": "string",
+      "enum": [
+        "npm",
+        "pypi"
+      ],
+      "default": "npm",
+      "description": "Registry ecosystem when not prefixed (default \"npm\")."
+    },
+    "includeVulnerabilities": {
+      "type": "boolean",
+      "default": true,
+      "description": "Query api.osv.dev for vulnerabilities affecting the latest version (default true)."
+    }
+  },
+  "required": [
+    "packageName"
+  ]
+}
+```
+
+#### `check_package_vulnerabilities` — Check Package Vulnerabilities (OSV.dev)
+Verify an npm or PyPI package exists and query api.osv.dev for known CVEs, GHSAs, severities, and fixed versions (latest or pinned version). Zero charge on 404/invalid packages.
+
+```json
+{
+  "type": "object",
+  "properties": {
+    "packageName": {
+      "type": "string",
+      "description": "Package name or \"npm:\"/\"pypi:\" prefixed identifier."
+    },
+    "ecosystem": {
+      "type": "string",
+      "enum": [
+        "npm",
+        "pypi"
+      ],
+      "default": "npm"
+    },
+    "version": {
+      "type": "string",
+      "description": "Optional specific version to audit (defaults to latest published version)."
+    }
+  },
+  "required": [
+    "packageName"
+  ]
+}
+```
+
+#### `compare_packages` — Compare npm & PyPI Packages Side-by-Side
+Compare 2 to 10 npm and/or PyPI packages side-by-side ranked by health score, monthly downloads, maintainer count, and vulnerability posture. Charges only for valid found packages.
+
+```json
+{
+  "type": "object",
+  "properties": {
+    "packages": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      },
+      "description": "List of 2-10 packages (e.g. [\"npm:zod\", \"npm:yup\", \"pypi:pydantic\"])."
+    },
+    "defaultEcosystem": {
+      "type": "string",
+      "enum": [
+        "npm",
+        "pypi"
+      ],
+      "default": "npm"
+    },
+    "includeVulnerabilities": {
+      "type": "boolean",
+      "default": true
+    }
+  },
+  "required": [
+    "packages"
+  ]
+}
+```
+
+#### `search_npm_packages` — Search npm Registry Packages
+Search public npm packages by keyword with quality, popularity, and maintenance scores.
+
+```json
+{
+  "type": "object",
+  "properties": {
+    "query": {
+      "type": "string",
+      "description": "Search keywords (e.g. \"schema validation\")."
+    },
+    "limit": {
+      "type": "integer",
+      "minimum": 1,
+      "maximum": 50,
+      "default": 10
+    }
+  },
+  "required": [
+    "query"
+  ]
+}
+```
+
+### 1-Click MCP Client Configs (Direct Standby `/mcp`)
+
+**Claude Desktop (`claude_desktop_config.json`)**:
+```json
+{
+  "mcpServers": {
+    "npm-pypi-package-intel-mcp": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "mcp-remote",
+        "https://salmon-chaparral--npm-pypi-package-intel-mcp.apify.actor/mcp",
+        "--header",
+        "Authorization: Bearer YOUR_APIFY_TOKEN"
+      ]
+    }
+  }
+}
+```
+
+**Cursor (`.cursor/mcp.json`)**:
+```json
+{
+  "mcpServers": {
+    "npm-pypi-package-intel-mcp": {
+      "url": "https://salmon-chaparral--npm-pypi-package-intel-mcp.apify.actor/mcp",
+      "headers": {
+        "Authorization": "Bearer YOUR_APIFY_TOKEN"
+      }
+    }
+  }
+}
+```
+
+**Windsurf (`~/.codeium/windsurf/mcp_config.json`)**:
+```json
+{
+  "mcpServers": {
+    "npm-pypi-package-intel-mcp": {
+      "serverUrl": "https://salmon-chaparral--npm-pypi-package-intel-mcp.apify.actor/mcp",
+      "headers": {
+        "Authorization": "Bearer YOUR_APIFY_TOKEN"
+      }
+    }
+  }
+}
+```
+
+**VS Code Copilot (`.vscode/mcp.json`)**:
+```json
+{
+  "inputs": [
+    {
+      "id": "apify_token",
+      "type": "promptString",
+      "description": "Apify API Token",
+      "password": true
+    }
+  ],
+  "servers": {
+    "npm-pypi-package-intel-mcp": {
+      "type": "http",
+      "url": "https://salmon-chaparral--npm-pypi-package-intel-mcp.apify.actor/mcp",
+      "headers": {
+        "Authorization": "Bearer ${input:apify_token}"
+      }
+    }
+  }
+}
+```
+
+**Cline (`cline_mcp_settings.json`)**:
+```json
+{
+  "mcpServers": {
+    "npm-pypi-package-intel-mcp": {
+      "type": "streamableHttp",
+      "url": "https://salmon-chaparral--npm-pypi-package-intel-mcp.apify.actor/mcp",
+      "headers": {
+        "Authorization": "Bearer YOUR_APIFY_TOKEN"
+      }
+    }
+  }
+}
+```
+
+**Claude Code CLI / Stdio Bridge**:
+```bash
+claude mcp add --transport http npm-pypi-package-intel-mcp "https://salmon-chaparral--npm-pypi-package-intel-mcp.apify.actor/mcp" --header "Authorization: Bearer YOUR_APIFY_TOKEN"
+APIFY_TOKEN=apify_api_... npx -y github:CraftCamp1/apify-mcp-servers npm-pypi-package-intel-mcp --direct
+```
+
+### Pre-Built Apify Store Task Templates
+
+- [npm & PyPI Package Health, Downloads & Score API](https://apify.com/salmon_chaparral/npm-pypi-package-intel-mcp/examples/npm-pypi-package-health-downloads-auditor)
+- [npm & PyPI OSV.dev CVE Vulnerability Scanner API](https://apify.com/salmon_chaparral/npm-pypi-package-intel-mcp/examples/npm-pypi-osv-cve-vulnerability-scanner)
+- [npm Registry Package Search & Metadata JSON API](https://apify.com/salmon_chaparral/npm-pypi-package-intel-mcp/examples/npm-registry-packages-search-api)
+
+---
+
+## 17. SaaS Pricing, Changelog, RSS & Status Page Intel MCP (`saas-pricing-changelog-mcp`)
+
+- **Official MCP Registry ID:** `io.github.CraftCamp1/saas-pricing-changelog-mcp`
+- **Category:** `BusinessApplication`
+- **Direct Standby MCP URL (Streamable HTTP):** `https://salmon-chaparral--saas-pricing-changelog-mcp.apify.actor/mcp`
+- **Apify OAuth 2.1 MCP URL:** `https://mcp.apify.com/?tools=salmon_chaparral/saas-pricing-changelog-mcp`
+- **Apify Store:** https://apify.com/salmon_chaparral/saas-pricing-changelog-mcp
+- **Docs Page:** https://craftcamp1.github.io/apify-mcp-servers/servers/saas-pricing-changelog-mcp.html
+- **Glama Connector:** https://glama.ai/mcp/connectors/io.github.CraftCamp1/saas-pricing-changelog-mcp
+- **Pay-Per-Event Pricing:** $0.0015-$0.0006 per pricing/changelog/status signal, $0.003-$0.0012 per unified SaaS vendor profile (404s and SSRF-blocked targets never billed).
+- **Exposed MCP Tools (4):** `extract_saas_pricing`, `extract_saas_changelog`, `check_saas_status`, `analyze_saas_profile`
+
+### Tool Input Schemas
+
+#### `extract_saas_pricing` — Extract SaaS Pricing Tiers & Plans
+Extract structured pricing plans, monthly/annual prices, currencies, free-tier/trial/enterprise flags, and pricing model from any public SaaS domain or pricing URL over pure HTTP.
+
+```json
+{
+  "type": "object",
+  "properties": {
+    "target": {
+      "type": "string",
+      "description": "Public SaaS domain (e.g. \"supabase.com\", \"vercel.com\") or direct pricing URL."
+    },
+    "requestTimeoutSecs": {
+      "type": "integer",
+      "minimum": 5,
+      "maximum": 60
+    }
+  },
+  "required": [
+    "target"
+  ]
+}
+```
+
+#### `extract_saas_changelog` — Extract SaaS Changelog & RSS/Atom Release Notes
+Auto-discover and parse SaaS changelogs, RSS 2.0, Atom 1.0, JSON Feed, or HTML release-notes pages with dates, semver tags, categories, and release cadence.
+
+```json
+{
+  "type": "object",
+  "properties": {
+    "target": {
+      "type": "string",
+      "description": "Public SaaS domain (e.g. \"linear.app\", \"vercel.com\") or direct changelog/RSS URL."
+    },
+    "limit": {
+      "type": "integer",
+      "minimum": 1,
+      "maximum": 50,
+      "default": 15
+    },
+    "requestTimeoutSecs": {
+      "type": "integer",
+      "minimum": 5,
+      "maximum": 60
+    }
+  },
+  "required": [
+    "target"
+  ]
+}
+```
+
+#### `check_saas_status` — Check SaaS Status Page & Uptime Incidents
+Query Statuspage.io v2 JSON APIs or public status pages for live operational status, component health, active incidents, and scheduled maintenances.
+
+```json
+{
+  "type": "object",
+  "properties": {
+    "target": {
+      "type": "string",
+      "description": "Public SaaS domain (e.g. \"github.com\", \"supabase.com\") or direct status URL."
+    },
+    "includeComponents": {
+      "type": "boolean",
+      "default": true
+    },
+    "requestTimeoutSecs": {
+      "type": "integer",
+      "minimum": 5,
+      "maximum": 60
+    }
+  },
+  "required": [
+    "target"
+  ]
+}
+```
+
+#### `analyze_saas_profile` — Analyze Combined SaaS Vendor Profile
+Build a unified SaaS vendor intelligence profile combining pricing tiers, recent changelog/RSS releases, live status-page health, and transparency score.
+
+```json
+{
+  "type": "object",
+  "properties": {
+    "target": {
+      "type": "string",
+      "description": "Public SaaS domain (e.g. \"supabase.com\", \"vercel.com\", \"linear.app\")."
+    },
+    "changelogLimit": {
+      "type": "integer",
+      "minimum": 1,
+      "maximum": 50,
+      "default": 15
+    },
+    "includeComponents": {
+      "type": "boolean",
+      "default": true
+    },
+    "requestTimeoutSecs": {
+      "type": "integer",
+      "minimum": 5,
+      "maximum": 60
+    }
+  },
+  "required": [
+    "target"
+  ]
+}
+```
+
+### 1-Click MCP Client Configs (Direct Standby `/mcp`)
+
+**Claude Desktop (`claude_desktop_config.json`)**:
+```json
+{
+  "mcpServers": {
+    "saas-pricing-changelog-mcp": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "mcp-remote",
+        "https://salmon-chaparral--saas-pricing-changelog-mcp.apify.actor/mcp",
+        "--header",
+        "Authorization: Bearer YOUR_APIFY_TOKEN"
+      ]
+    }
+  }
+}
+```
+
+**Cursor (`.cursor/mcp.json`)**:
+```json
+{
+  "mcpServers": {
+    "saas-pricing-changelog-mcp": {
+      "url": "https://salmon-chaparral--saas-pricing-changelog-mcp.apify.actor/mcp",
+      "headers": {
+        "Authorization": "Bearer YOUR_APIFY_TOKEN"
+      }
+    }
+  }
+}
+```
+
+**Windsurf (`~/.codeium/windsurf/mcp_config.json`)**:
+```json
+{
+  "mcpServers": {
+    "saas-pricing-changelog-mcp": {
+      "serverUrl": "https://salmon-chaparral--saas-pricing-changelog-mcp.apify.actor/mcp",
+      "headers": {
+        "Authorization": "Bearer YOUR_APIFY_TOKEN"
+      }
+    }
+  }
+}
+```
+
+**VS Code Copilot (`.vscode/mcp.json`)**:
+```json
+{
+  "inputs": [
+    {
+      "id": "apify_token",
+      "type": "promptString",
+      "description": "Apify API Token",
+      "password": true
+    }
+  ],
+  "servers": {
+    "saas-pricing-changelog-mcp": {
+      "type": "http",
+      "url": "https://salmon-chaparral--saas-pricing-changelog-mcp.apify.actor/mcp",
+      "headers": {
+        "Authorization": "Bearer ${input:apify_token}"
+      }
+    }
+  }
+}
+```
+
+**Cline (`cline_mcp_settings.json`)**:
+```json
+{
+  "mcpServers": {
+    "saas-pricing-changelog-mcp": {
+      "type": "streamableHttp",
+      "url": "https://salmon-chaparral--saas-pricing-changelog-mcp.apify.actor/mcp",
+      "headers": {
+        "Authorization": "Bearer YOUR_APIFY_TOKEN"
+      }
+    }
+  }
+}
+```
+
+**Claude Code CLI / Stdio Bridge**:
+```bash
+claude mcp add --transport http saas-pricing-changelog-mcp "https://salmon-chaparral--saas-pricing-changelog-mcp.apify.actor/mcp" --header "Authorization: Bearer YOUR_APIFY_TOKEN"
+APIFY_TOKEN=apify_api_... npx -y github:CraftCamp1/apify-mcp-servers saas-pricing-changelog-mcp --direct
+```
+
+### Pre-Built Apify Store Task Templates
+
+- [SaaS Pricing Page & Tier Plans Extractor API](https://apify.com/salmon_chaparral/saas-pricing-changelog-mcp/examples/saas-pricing-tiers-plans-extractor)
+- [SaaS Changelog, Release Notes & RSS/Atom Tracker API](https://apify.com/salmon_chaparral/saas-pricing-changelog-mcp/examples/saas-changelog-rss-release-notes-tracker)
+- [SaaS Statuspage.io Uptime & Incidents Monitor API](https://apify.com/salmon_chaparral/saas-pricing-changelog-mcp/examples/saas-statuspage-uptime-incidents-monitor)
+
+---
+
+## 18. arXiv, OpenAlex, Crossref, PubMed & Patents Intel MCP (`academic-papers-patents-mcp`)
+
+- **Official MCP Registry ID:** `io.github.CraftCamp1/academic-papers-patents-mcp`
+- **Category:** `DeveloperApplication`
+- **Direct Standby MCP URL (Streamable HTTP):** `https://salmon-chaparral--academic-papers-patents-mcp.apify.actor/mcp`
+- **Apify OAuth 2.1 MCP URL:** `https://mcp.apify.com/?tools=salmon_chaparral/academic-papers-patents-mcp`
+- **Apify Store:** https://apify.com/salmon_chaparral/academic-papers-patents-mcp
+- **Docs Page:** https://craftcamp1.github.io/apify-mcp-servers/servers/academic-papers-patents-mcp.html
+- **Glama Connector:** https://glama.ai/mcp/connectors/io.github.CraftCamp1/academic-papers-patents-mcp
+- **Pay-Per-Event Pricing:** $0.0015-$0.0006 per paper or patent record, $0.0025-$0.001 per citation or author intelligence report (invalid DOIs and 404s never billed).
+- **Exposed MCP Tools (4):** `search_academic_papers`, `inspect_paper_citations`, `analyze_author_profile`, `lookup_patent`
+
+### Tool Input Schemas
+
+#### `search_academic_papers` — Search Academic Papers (arXiv, OpenAlex, Crossref, PubMed)
+Search and deduplicate scholarly papers across OpenAlex, arXiv, Crossref, PubMed, and Semantic Scholar with citation counts, open-access PDFs, and BibTeX. Zero API keys required.
+
+```json
+{
+  "type": "object",
+  "properties": {
+    "query": {
+      "type": "string",
+      "description": "Topic, title, or keyword query."
+    },
+    "sources": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "enum": [
+          "openalex",
+          "arxiv",
+          "crossref",
+          "pubmed",
+          "semantic_scholar"
+        ]
+      },
+      "default": [
+        "openalex",
+        "arxiv"
+      ],
+      "description": "Sources to query (default [\"openalex\", \"arxiv\"])."
+    },
+    "sortBy": {
+      "type": "string",
+      "enum": [
+        "relevance",
+        "citations",
+        "year"
+      ],
+      "default": "relevance"
+    },
+    "yearFrom": {
+      "type": "integer",
+      "minimum": 1900,
+      "maximum": 2100
+    },
+    "limit": {
+      "type": "integer",
+      "minimum": 1,
+      "maximum": 40,
+      "default": 10
+    },
+    "includeBibtex": {
+      "type": "boolean",
+      "default": true
+    },
+    "semanticScholarApiKey": {
+      "type": "string"
+    }
+  },
+  "required": [
+    "query"
+  ]
+}
+```
+
+#### `inspect_paper_citations` — Inspect Paper Citations & BibTeX (DOI / arXiv / PMID)
+Enrich a DOI (e.g. "10.1038/nature14539"), arXiv ID ("1706.03762"), PMID ("pmid:22745249"), or OpenAlex ID with merged metadata, citation counts, reference counts, open-access PDF, and BibTeX.
+
+```json
+{
+  "type": "object",
+  "properties": {
+    "identifier": {
+      "type": "string",
+      "description": "DOI, arXiv ID, PMID (pmid:...), or OpenAlex ID."
+    },
+    "includeBibtex": {
+      "type": "boolean",
+      "default": true
+    },
+    "semanticScholarApiKey": {
+      "type": "string"
+    }
+  },
+  "required": [
+    "identifier"
+  ]
+}
+```
+
+#### `analyze_author_profile` — Analyze Researcher / Author h-index Profile
+Retrieve a researcher profile from OpenAlex by name or ORCID: works count, total citations, h-index, i10-index, institutional affiliations, top research topics, and top cited papers with BibTeX.
+
+```json
+{
+  "type": "object",
+  "properties": {
+    "author": {
+      "type": "string",
+      "description": "Researcher name (e.g. \"Yoshua Bengio\") or ORCID."
+    },
+    "includeBibtex": {
+      "type": "boolean",
+      "default": true
+    }
+  },
+  "required": [
+    "author"
+  ]
+}
+```
+
+#### `lookup_patent` — Look Up Public Patent Metadata & BibTeX
+Extract structured patent title, abstract, inventors, assignees, filing/publication dates, CPC codes, cited patents, PDF URL, and BibTeX for any public patent number (e.g. "US10000000B2").
+
+```json
+{
+  "type": "object",
+  "properties": {
+    "patentNumber": {
+      "type": "string",
+      "description": "Patent number or Google Patents URL (e.g. \"US10000000B2\", \"EP3456789A1\")."
+    },
+    "includeBibtex": {
+      "type": "boolean",
+      "default": true
+    }
+  },
+  "required": [
+    "patentNumber"
+  ]
+}
+```
+
+### 1-Click MCP Client Configs (Direct Standby `/mcp`)
+
+**Claude Desktop (`claude_desktop_config.json`)**:
+```json
+{
+  "mcpServers": {
+    "academic-papers-patents-mcp": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "mcp-remote",
+        "https://salmon-chaparral--academic-papers-patents-mcp.apify.actor/mcp",
+        "--header",
+        "Authorization: Bearer YOUR_APIFY_TOKEN"
+      ]
+    }
+  }
+}
+```
+
+**Cursor (`.cursor/mcp.json`)**:
+```json
+{
+  "mcpServers": {
+    "academic-papers-patents-mcp": {
+      "url": "https://salmon-chaparral--academic-papers-patents-mcp.apify.actor/mcp",
+      "headers": {
+        "Authorization": "Bearer YOUR_APIFY_TOKEN"
+      }
+    }
+  }
+}
+```
+
+**Windsurf (`~/.codeium/windsurf/mcp_config.json`)**:
+```json
+{
+  "mcpServers": {
+    "academic-papers-patents-mcp": {
+      "serverUrl": "https://salmon-chaparral--academic-papers-patents-mcp.apify.actor/mcp",
+      "headers": {
+        "Authorization": "Bearer YOUR_APIFY_TOKEN"
+      }
+    }
+  }
+}
+```
+
+**VS Code Copilot (`.vscode/mcp.json`)**:
+```json
+{
+  "inputs": [
+    {
+      "id": "apify_token",
+      "type": "promptString",
+      "description": "Apify API Token",
+      "password": true
+    }
+  ],
+  "servers": {
+    "academic-papers-patents-mcp": {
+      "type": "http",
+      "url": "https://salmon-chaparral--academic-papers-patents-mcp.apify.actor/mcp",
+      "headers": {
+        "Authorization": "Bearer ${input:apify_token}"
+      }
+    }
+  }
+}
+```
+
+**Cline (`cline_mcp_settings.json`)**:
+```json
+{
+  "mcpServers": {
+    "academic-papers-patents-mcp": {
+      "type": "streamableHttp",
+      "url": "https://salmon-chaparral--academic-papers-patents-mcp.apify.actor/mcp",
+      "headers": {
+        "Authorization": "Bearer YOUR_APIFY_TOKEN"
+      }
+    }
+  }
+}
+```
+
+**Claude Code CLI / Stdio Bridge**:
+```bash
+claude mcp add --transport http academic-papers-patents-mcp "https://salmon-chaparral--academic-papers-patents-mcp.apify.actor/mcp" --header "Authorization: Bearer YOUR_APIFY_TOKEN"
+APIFY_TOKEN=apify_api_... npx -y github:CraftCamp1/apify-mcp-servers academic-papers-patents-mcp --direct
+```
+
+### Pre-Built Apify Store Task Templates
+
+- [arXiv, OpenAlex & PubMed Paper Search + BibTeX API](https://apify.com/salmon_chaparral/academic-papers-patents-mcp/examples/arxiv-openalex-academic-papers-bibtex-search)
+- [DOI, arXiv & PMID Citation Count + BibTeX Enricher](https://apify.com/salmon_chaparral/academic-papers-patents-mcp/examples/doi-arxiv-citation-count-bibtex-enricher)
+- [Public Patent Metadata, Assignees & Citations API](https://apify.com/salmon_chaparral/academic-papers-patents-mcp/examples/us-eu-google-patents-metadata-extractor)

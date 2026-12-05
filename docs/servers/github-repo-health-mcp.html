@@ -1,0 +1,272 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>GitHub Repository Health Score, Bus Factor &amp; Dependency Manifest MCP Server</title>
+  <meta name="description" content="Pure-HTTP Streamable HTTP MCP server for 0-100 GitHub repo health scores, 50%/80% contributor bus factor, release cadence, and package.json/pyproject/Cargo/go.mod extraction." />
+  <link rel="canonical" href="https://craftcamp1.github.io/apify-mcp-servers/servers/github-repo-health-mcp.html" />
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="CraftCamp1 Apify Remote MCP Servers" />
+  <meta property="og:locale" content="en_US" />
+  <meta property="og:title" content="GitHub Repository Health Score, Bus Factor &amp; Dependency Manifest MCP Server" />
+  <meta property="og:description" content="Pure-HTTP Streamable HTTP MCP server for 0-100 GitHub repo health scores, 50%/80% contributor bus factor, release cadence, and package.json/pyproject/Cargo/go.mod extraction." />
+  <meta property="og:url" content="https://craftcamp1.github.io/apify-mcp-servers/servers/github-repo-health-mcp.html" />
+  <meta property="og:image" content="https://craftcamp1.github.io/apify-mcp-servers/og-card.png" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:image:alt" content="GitHub Repository Health Score, Bus Factor &amp; Dependency Manifest MCP Server" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="GitHub Repository Health Score, Bus Factor &amp; Dependency Manifest MCP Server" />
+  <meta name="twitter:description" content="Pure-HTTP Streamable HTTP MCP server for 0-100 GitHub repo health scores, 50%/80% contributor bus factor, release cadence, and package.json/pyproject/Cargo/go.mod extraction." />
+  <meta name="twitter:image" content="https://craftcamp1.github.io/apify-mcp-servers/og-card.png" />
+  <link rel="stylesheet" href="../style.css" />
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "SoftwareApplication",
+      "name": "GitHub Repo Health, Bus-Factor & Dependency Intel MCP",
+      "applicationCategory": "DeveloperApplication",
+      "operatingSystem": "Web, Cloud (Streamable HTTP MCP)",
+      "url": "https://craftcamp1.github.io/apify-mcp-servers/servers/github-repo-health-mcp.html",
+      "downloadUrl": "https://apify.com/salmon_chaparral/github-repo-health-mcp",
+      "installUrl": "https://salmon-chaparral--github-repo-health-mcp.apify.actor/mcp",
+      "softwareVersion": "1.0.1",
+      "description": "Pure-HTTP Streamable HTTP MCP server for 0-100 GitHub repo health scores, 50%/80% contributor bus factor, release cadence, and package.json/pyproject/Cargo/go.mod extraction.",
+      "author": {
+        "@type": "Organization",
+        "name": "CraftCamp1",
+        "url": "https://github.com/CraftCamp1"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "CraftCamp1",
+        "url": "https://github.com/CraftCamp1"
+      },
+      "featureList": [
+        "analyze_repo_health: Compute a 0-100 health score, grade, risk flags, release cadence, community hygiene, contributor bus factor, and dependency overview for any public GitHub repository. Zero auth required.",
+        "analyze_bus_factor: Measure contributor concentration for a public GitHub repo: 50% and 80% bus factor, top-1/top-3 commit shares, HHI concentration index, and risk level.",
+        "extract_repo_dependencies: Fetch and parse package.json, pyproject.toml, requirements.txt, Cargo.toml, and go.mod from a public GitHub repository.",
+        "search_github_repos: Search public GitHub repositories by keyword, language, minimum stars, and sort order."
+      ],
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "USD",
+        "availability": "https://schema.org/InStock",
+        "description": "$0.0015-$0.0006 per repo record, $0.003-$0.0012 per full health/bus-factor report (invalid repos and 404s are never billed)."
+      }
+    },
+    {
+      "@type": "ItemList",
+      "name": "GitHub Repo Health, Bus-Factor & Dependency Intel MCP \u2014 MCP Tools (4)",
+      "numberOfItems": 4,
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "analyze_repo_health",
+          "description": "Compute a 0-100 health score, grade, risk flags, release cadence, community hygiene, contributor bus factor, and dependency overview for any public GitHub repository. Zero auth required.",
+          "url": "https://craftcamp1.github.io/apify-mcp-servers/servers/github-repo-health-mcp.html#tools"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "analyze_bus_factor",
+          "description": "Measure contributor concentration for a public GitHub repo: 50% and 80% bus factor, top-1/top-3 commit shares, HHI concentration index, and risk level.",
+          "url": "https://craftcamp1.github.io/apify-mcp-servers/servers/github-repo-health-mcp.html#tools"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "extract_repo_dependencies",
+          "description": "Fetch and parse package.json, pyproject.toml, requirements.txt, Cargo.toml, and go.mod from a public GitHub repository.",
+          "url": "https://craftcamp1.github.io/apify-mcp-servers/servers/github-repo-health-mcp.html#tools"
+        },
+        {
+          "@type": "ListItem",
+          "position": 4,
+          "name": "search_github_repos",
+          "description": "Search public GitHub repositories by keyword, language, minimum stars, and sort order.",
+          "url": "https://craftcamp1.github.io/apify-mcp-servers/servers/github-repo-health-mcp.html#tools"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Do I need a GitHub token for public repos?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. Public repos work out of the box; passing an optional githubToken increases GitHub REST rate limits from 60 to 5,000 req/hr."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Which dependency manifests are extracted?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "package.json, pyproject.toml, requirements.txt, Cargo.toml, and go.mod directly from the repository default branch."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How do I connect GitHub Repo Health MCP to VS Code Copilot or Cursor?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Use https://salmon-chaparral--github-repo-health-mcp.apify.actor/mcp with Authorization: Bearer YOUR_APIFY_TOKEN."
+          }
+        }
+      ]
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Apify Remote MCP Servers",
+          "item": "https://craftcamp1.github.io/apify-mcp-servers/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "GitHub Repo Health, Bus-Factor & Dependency Intel MCP",
+          "item": "https://craftcamp1.github.io/apify-mcp-servers/servers/github-repo-health-mcp.html"
+        }
+      ]
+    }
+  ]
+}
+  </script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="wrap">
+      <nav class="breadcrumb" aria-label="Breadcrumb">
+        <a href="../">&larr; All Remote MCP Servers</a> &middot;
+        <a href="../llms.txt">llms.txt</a> &middot;
+        <a href="../llms-full.txt">llms-full.txt</a>
+      </nav>
+      <div class="card-top">
+        <div>
+          <div class="eyebrow">Hosted Streamable HTTP MCP &middot; Official Registry <code>io.github.CraftCamp1/github-repo-health-mcp</code></div>
+          <h1>GitHub Repo Health, Bus-Factor &amp; Dependency Intel MCP</h1>
+        </div>
+        <a href="https://glama.ai/mcp/connectors/io.github.CraftCamp1/github-repo-health-mcp" target="_blank" rel="noopener">
+          <img src="https://glama.ai/mcp/connectors/io.github.CraftCamp1/github-repo-health-mcp/badges/score.svg" alt="GitHub Repo Health, Bus-Factor &amp; Dependency Intel MCP Glama connector score" height="24" />
+        </a>
+      </div>
+      <p class="lead">Score any public GitHub repository 0-100 for maintenance freshness, release cadence, 50%/80% contributor bus-factor concentration, and dependency manifests without cloning.</p>
+      <div class="header-actions">
+        <a class="btn btn-primary" href="https://apify.com/salmon_chaparral/github-repo-health-mcp" target="_blank" rel="noopener">Open on Apify Store</a>
+        <a class="btn btn-secondary" href="https://glama.ai/mcp/connectors/io.github.CraftCamp1/github-repo-health-mcp" target="_blank" rel="noopener">Glama Connector</a>
+        <a class="btn btn-secondary" href="https://github.com/CraftCamp1/apify-mcp-servers" target="_blank" rel="noopener">GitHub &amp; CLI Bridge</a>
+      </div>
+    </div>
+  </header>
+
+  <main class="wrap page-main">
+    <section class="panel">
+      <h2>Endpoints &amp; Pricing</h2>
+      <p><strong>Direct Standby Endpoint (Bearer Token):</strong></p>
+      <div class="endpoint"><code>https://salmon-chaparral--github-repo-health-mcp.apify.actor/mcp</code></div>
+      <p style="margin-top:12px;"><strong>OAuth / Apify Proxy Endpoint:</strong></p>
+      <div class="endpoint"><code>https://mcp.apify.com/?tools=salmon_chaparral/github-repo-health-mcp</code></div>
+      <p class="note" style="margin-top:12px;"><strong>Pay-Per-Event Pricing:</strong> $0.0015-$0.0006 per repo record, $0.003-$0.0012 per full health/bus-factor report (invalid repos and 404s are never billed).</p>
+    </section>
+
+    <section class="panel" id="tools">
+      <h2>MCP Tools</h2>
+      <div class="table-wrap">
+        <table class="tool-table">
+          <thead>
+            <tr><th>Tool</th><th>Key Parameters</th><th>Description</th></tr>
+          </thead>
+          <tbody>
+          <tr><td><code>analyze_repo_health</code></td><td><code>repo, includeBusFactor, includeDependencies, githubToken</code></td><td>Compute a 0-100 health score, A-F grade, risk flags, release cadence, community hygiene, bus factor, and dependency overview.</td></tr>
+          <tr><td><code>analyze_bus_factor</code></td><td><code>repo, githubToken</code></td><td>Measure contributor concentration: 50% and 80% bus factor, top-1/top-3 commit shares, HHI index, and single-maintainer risk.</td></tr>
+          <tr><td><code>extract_repo_dependencies</code></td><td><code>repo, githubToken</code></td><td>Fetch and parse package.json, pyproject.toml, requirements.txt, Cargo.toml, and go.mod over raw HTTP without git clone.</td></tr>
+          <tr><td><code>search_github_repos</code></td><td><code>query, language, minStars, sort, limit</code></td><td>Search public GitHub repositories by keyword, language, minimum stars, and sort order.</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+<!-- MCP-CONFIG-GENERATOR -->
+    <section class="panel" id="config-generator" aria-label="Interactive MCP Client Config Generator">
+      <h2>1-Click MCP Client Config Generator</h2>
+      <p class="note" style="margin-bottom:14px;">Select your AI client and click <strong>Copy Config</strong> to connect directly to <code>https://salmon-chaparral--github-repo-health-mcp.apify.actor/mcp</code>.</p>
+      <div class="cfg-widget" data-mcp-config-generator data-slug="github-repo-health-mcp" data-title="GitHub Repo Health, Bus-Factor &amp; Dependency Intel MCP"></div>
+    </section>
+
+    <section class="panel">
+      <h2>CLI &amp; Advanced Connect Options</h2>
+      <h3>Claude Code</h3>
+      <pre><code>claude mcp add --transport http github-repo-health \
+  "https://salmon-chaparral--github-repo-health-mcp.apify.actor/mcp" --header "Authorization: Bearer YOUR_APIFY_TOKEN"</code></pre>
+      <h3>Stdio-Only Clients (Zero-Dependency CLI Bridge)</h3>
+      <pre><code>APIFY_TOKEN=apify_api_... npx -y github:CraftCamp1/apify-mcp-servers github-repo-health-mcp --direct</code></pre>
+    </section>
+
+    <section class="panel">
+      <h2>Ready-to-Run Apify Task Templates</h2>
+      <p class="note">Pre-configured Apify Store tasks you can run in one click or invoke via API:</p>
+      <ul class="task-list">
+        <li><a href="https://apify.com/salmon_chaparral/github-repo-health-mcp/examples/github-repo-health-score-auditor" target="_blank" rel="noopener">GitHub Repo Health Score &amp; Maintenance Auditor API</a></li>
+        <li><a href="https://apify.com/salmon_chaparral/github-repo-health-mcp/examples/github-contributor-bus-factor-analyzer" target="_blank" rel="noopener">GitHub Contributor Bus Factor &amp; Maintainer Risk API</a></li>
+        <li><a href="https://apify.com/salmon_chaparral/github-repo-health-mcp/examples/github-dependency-manifest-extractor" target="_blank" rel="noopener">GitHub Dependency Manifest Extractor (npm/PyPI/Cargo)</a></li>
+      </ul>
+    </section>
+
+    <section class="panel">
+      <h2>FAQ</h2>
+      <details class="faq-item"><summary>Do I need a GitHub token for public repos?</summary><p>No. Public repos work out of the box; passing an optional githubToken increases GitHub REST rate limits from 60 to 5,000 req/hr.</p></details>
+      <details class="faq-item"><summary>Which dependency manifests are extracted?</summary><p>package.json, pyproject.toml, requirements.txt, Cargo.toml, and go.mod directly from the repository default branch.</p></details>
+      <details class="faq-item"><summary>How do I connect GitHub Repo Health MCP to VS Code Copilot or Cursor?</summary><p>Use https://salmon-chaparral--github-repo-health-mcp.apify.actor/mcp with Authorization: Bearer YOUR_APIFY_TOKEN.</p></details>
+    </section>
+
+    <section class="panel">
+      <h2>More Hosted MCP Servers</h2>
+      <div class="sibling-links">
+        <a href="./ats-career-jobs-mcp.html">Multi-ATS Career Jobs MCP</a>
+        <a href="./domain-contact-tech-enricher.html">Domain Contact &amp; Tech Stack Enricher</a>
+        <a href="./shopify-store-intel.html">Shopify Store Intel</a>
+        <a href="./seo-llms-auditor.html">Technical SEO &amp; llms.txt AI Auditor</a>
+        <a href="./mobile-app-store-intel.html">Mobile App Store Intel (iOS &amp; Android)</a>
+        <a href="./news-rss-article-mcp.html">Google News, RSS/Atom Feeds &amp; Article Extractor (MCP)</a>
+        <a href="./prediction-markets-mcp.html">Polymarket, Kalshi &amp; Prediction Markets Odds MCP</a>
+        <a href="./sec-edgar-filings-mcp.html">SEC EDGAR Filings, XBRL, Form 4 &amp; Form D Intel (MCP)</a>
+        <a href="./substack-podcast-intel.html">Substack Newsletters &amp; Podcast Creator Intel (MCP)</a>
+        <a href="./extension-plugin-intel.html">Chrome, Firefox, VS Code &amp; WordPress Plugin Intel (MCP)</a>
+        <a href="./events-discovery-mcp.html">Luma, Eventbrite &amp; Meetup Events + Organizer Intel (MCP)</a>
+        <a href="./startup-company-registry-mcp.html">YC Startups, UK Companies House, SIRENE &amp; GLEIF MCP</a>
+        <a href="./pdf-document-markdown-mcp.html">PDF, Office &amp; Webpage-to-Markdown Extractor + RAG Chunker (MCP)</a>
+        <a href="./crypto-defi-markets-mcp.html">Crypto, DeFi &amp; Perps Intel: DexScreener, DefiLlama &amp; Perps MCP</a>
+        <a href="./npm-pypi-package-intel-mcp.html">npm &amp; PyPI Package Health, Downloads &amp; OSV Vulnerability MCP</a>
+        <a href="./saas-pricing-changelog-mcp.html">SaaS Pricing, Changelog, RSS &amp; Status Page Intel MCP</a>
+        <a href="./academic-papers-patents-mcp.html">arXiv, OpenAlex, Crossref, PubMed &amp; Patents Intel MCP</a>
+      </div>
+    </section>
+
+    <!-- GEMININEON-CROSS-LINK -->
+    <section class="cross-promo" aria-label="GeminiNeon JetBrains Marketplace Plugins">
+      <div class="cross-promo-copy">
+        <div class="cross-promo-kicker">Sibling Developer Tools &middot; GeminiNeon</div>
+        <h2>Building in IntelliJ IDEA, WebStorm, PyCharm, GoLand, or Rider?</h2>
+        <p>Explore our <strong>41 offline, pure-JVM JetBrains Marketplace plugins</strong> for OpenAPI, Docker/K8s, Terraform, CloudFormation, CI/CD, and security linting &mdash; free core tier + 30-day Pro trial.</p>
+      </div>
+      <a class="btn btn-primary" href="https://craftcamp1.github.io/geminineon-jetbrains-plugins/" target="_blank" rel="noopener">Browse 41 JetBrains Plugins &rarr;</a>
+    </section>
+  </main>
+
+  <footer class="site-footer wrap">
+    <span>Published by <a href="https://github.com/CraftCamp1">CraftCamp1</a> &middot; <a href="../">Hub</a> &middot; <a href="../llms.txt">llms.txt</a> &middot; <a href="../llms-full.txt">llms-full.txt</a> &middot; <a href="../sitemap.xml">sitemap.xml</a> &middot; <a href="https://craftcamp1.github.io/geminineon-jetbrains-plugins/" target="_blank" rel="noopener">GeminiNeon JetBrains Plugins (41)</a></span>
+  </footer>
+  <script src="../mcp-config.js"></script>
+</body>
+</html>

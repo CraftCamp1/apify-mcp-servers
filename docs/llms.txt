@@ -7,7 +7,7 @@
 - GitHub & Stdio Bridge CLI (MIT): https://github.com/CraftCamp1/apify-mcp-servers
 - Apify Store Profile: https://apify.com/salmon_chaparral
 - Official MCP Registry: https://registry.modelcontextprotocol.io/v0/servers?search=CraftCamp1
-- All-in-One 14-Server OAuth MCP Bundle: `https://mcp.apify.com/?tools=salmon_chaparral/ats-career-jobs-mcp,salmon_chaparral/domain-contact-tech-enricher,salmon_chaparral/shopify-store-intel,salmon_chaparral/seo-llms-auditor,salmon_chaparral/mobile-app-store-intel,salmon_chaparral/news-rss-article-mcp,salmon_chaparral/prediction-markets-mcp,salmon_chaparral/sec-edgar-filings-mcp,salmon_chaparral/substack-podcast-intel,salmon_chaparral/extension-plugin-intel,salmon_chaparral/events-discovery-mcp,salmon_chaparral/startup-company-registry-mcp,salmon_chaparral/pdf-document-markdown-mcp,salmon_chaparral/crypto-defi-markets-mcp`
+- All-in-One 18-Server OAuth MCP Bundle: `https://mcp.apify.com/?tools=salmon_chaparral/ats-career-jobs-mcp,salmon_chaparral/domain-contact-tech-enricher,salmon_chaparral/shopify-store-intel,salmon_chaparral/seo-llms-auditor,salmon_chaparral/mobile-app-store-intel,salmon_chaparral/news-rss-article-mcp,salmon_chaparral/prediction-markets-mcp,salmon_chaparral/sec-edgar-filings-mcp,salmon_chaparral/substack-podcast-intel,salmon_chaparral/extension-plugin-intel,salmon_chaparral/events-discovery-mcp,salmon_chaparral/startup-company-registry-mcp,salmon_chaparral/pdf-document-markdown-mcp,salmon_chaparral/crypto-defi-markets-mcp,salmon_chaparral/github-repo-health-mcp,salmon_chaparral/npm-pypi-package-intel-mcp,salmon_chaparral/saas-pricing-changelog-mcp,salmon_chaparral/academic-papers-patents-mcp`
 
 ## Runnable Zero-Auth Starter Templates (6)
 
@@ -252,3 +252,55 @@ APIFY_TOKEN=apify_api_... npx -y github:CraftCamp1/apify-mcp-servers <slug>
 - Task: [DexScreener Live DEX Pairs & Liquidity Scraper API](https://apify.com/salmon_chaparral/crypto-defi-markets-mcp/examples/dexscreener-token-pairs-liquidity-scraper)
 - Task: [DefiLlama DeFi Yield Pools & Stablecoin APY Scanner](https://apify.com/salmon_chaparral/crypto-defi-markets-mcp/examples/defillama-stablecoin-yields-tvl-scanner)
 - Task: [Hyperliquid Perp Funding Rates & Open Interest API](https://apify.com/salmon_chaparral/crypto-defi-markets-mcp/examples/hyperliquid-perp-funding-rates-oi-api)
+
+### 15. GitHub Repo Health, Bus-Factor & Dependency Intel MCP
+- Docs Page: https://craftcamp1.github.io/apify-mcp-servers/servers/github-repo-health-mcp.html
+- Apify Store: https://apify.com/salmon_chaparral/github-repo-health-mcp
+- OAuth MCP Endpoint: `https://mcp.apify.com/?tools=salmon_chaparral/github-repo-health-mcp`
+- Direct Standby MCP Endpoint: `https://salmon-chaparral--github-repo-health-mcp.apify.actor/mcp`
+- Glama Connector: https://glama.ai/mcp/connectors/io.github.CraftCamp1/github-repo-health-mcp
+- Official Registry ID: `io.github.CraftCamp1/github-repo-health-mcp`
+- Tools: `analyze_repo_health`, `analyze_bus_factor`, `extract_repo_dependencies`, `search_github_repos`
+- Pricing: $0.0015-$0.0006 per repo record, $0.003-$0.0012 per full health/bus-factor report (invalid repos and 404s are never billed).
+- Task: [GitHub Repo Health Score & Maintenance Auditor API](https://apify.com/salmon_chaparral/github-repo-health-mcp/examples/github-repo-health-score-auditor)
+- Task: [GitHub Contributor Bus Factor & Maintainer Risk API](https://apify.com/salmon_chaparral/github-repo-health-mcp/examples/github-contributor-bus-factor-analyzer)
+- Task: [GitHub Dependency Manifest Extractor (npm/PyPI/Cargo)](https://apify.com/salmon_chaparral/github-repo-health-mcp/examples/github-dependency-manifest-extractor)
+
+### 16. npm & PyPI Package Health, Downloads & OSV Vulnerability MCP
+- Docs Page: https://craftcamp1.github.io/apify-mcp-servers/servers/npm-pypi-package-intel-mcp.html
+- Apify Store: https://apify.com/salmon_chaparral/npm-pypi-package-intel-mcp
+- OAuth MCP Endpoint: `https://mcp.apify.com/?tools=salmon_chaparral/npm-pypi-package-intel-mcp`
+- Direct Standby MCP Endpoint: `https://salmon-chaparral--npm-pypi-package-intel-mcp.apify.actor/mcp`
+- Glama Connector: https://glama.ai/mcp/connectors/io.github.CraftCamp1/npm-pypi-package-intel-mcp
+- Official Registry ID: `io.github.CraftCamp1/npm-pypi-package-intel-mcp`
+- Tools: `inspect_package`, `check_package_vulnerabilities`, `compare_packages`, `search_npm_packages`
+- Pricing: $0.0015-$0.0006 per package record, $0.0025-$0.001 per full package intelligence report (404s and nonexistent packages never charged).
+- Task: [npm & PyPI Package Health, Downloads & Score API](https://apify.com/salmon_chaparral/npm-pypi-package-intel-mcp/examples/npm-pypi-package-health-downloads-auditor)
+- Task: [npm & PyPI OSV.dev CVE Vulnerability Scanner API](https://apify.com/salmon_chaparral/npm-pypi-package-intel-mcp/examples/npm-pypi-osv-cve-vulnerability-scanner)
+- Task: [npm Registry Package Search & Metadata JSON API](https://apify.com/salmon_chaparral/npm-pypi-package-intel-mcp/examples/npm-registry-packages-search-api)
+
+### 17. SaaS Pricing, Changelog, RSS & Status Page Intel MCP
+- Docs Page: https://craftcamp1.github.io/apify-mcp-servers/servers/saas-pricing-changelog-mcp.html
+- Apify Store: https://apify.com/salmon_chaparral/saas-pricing-changelog-mcp
+- OAuth MCP Endpoint: `https://mcp.apify.com/?tools=salmon_chaparral/saas-pricing-changelog-mcp`
+- Direct Standby MCP Endpoint: `https://salmon-chaparral--saas-pricing-changelog-mcp.apify.actor/mcp`
+- Glama Connector: https://glama.ai/mcp/connectors/io.github.CraftCamp1/saas-pricing-changelog-mcp
+- Official Registry ID: `io.github.CraftCamp1/saas-pricing-changelog-mcp`
+- Tools: `extract_saas_pricing`, `extract_saas_changelog`, `check_saas_status`, `analyze_saas_profile`
+- Pricing: $0.0015-$0.0006 per pricing/changelog/status signal, $0.003-$0.0012 per unified SaaS vendor profile (404s and SSRF-blocked targets never billed).
+- Task: [SaaS Pricing Page & Tier Plans Extractor API](https://apify.com/salmon_chaparral/saas-pricing-changelog-mcp/examples/saas-pricing-tiers-plans-extractor)
+- Task: [SaaS Changelog, Release Notes & RSS/Atom Tracker API](https://apify.com/salmon_chaparral/saas-pricing-changelog-mcp/examples/saas-changelog-rss-release-notes-tracker)
+- Task: [SaaS Statuspage.io Uptime & Incidents Monitor API](https://apify.com/salmon_chaparral/saas-pricing-changelog-mcp/examples/saas-statuspage-uptime-incidents-monitor)
+
+### 18. arXiv, OpenAlex, Crossref, PubMed & Patents Intel MCP
+- Docs Page: https://craftcamp1.github.io/apify-mcp-servers/servers/academic-papers-patents-mcp.html
+- Apify Store: https://apify.com/salmon_chaparral/academic-papers-patents-mcp
+- OAuth MCP Endpoint: `https://mcp.apify.com/?tools=salmon_chaparral/academic-papers-patents-mcp`
+- Direct Standby MCP Endpoint: `https://salmon-chaparral--academic-papers-patents-mcp.apify.actor/mcp`
+- Glama Connector: https://glama.ai/mcp/connectors/io.github.CraftCamp1/academic-papers-patents-mcp
+- Official Registry ID: `io.github.CraftCamp1/academic-papers-patents-mcp`
+- Tools: `search_academic_papers`, `inspect_paper_citations`, `analyze_author_profile`, `lookup_patent`
+- Pricing: $0.0015-$0.0006 per paper or patent record, $0.0025-$0.001 per citation or author intelligence report (invalid DOIs and 404s never billed).
+- Task: [arXiv, OpenAlex & PubMed Paper Search + BibTeX API](https://apify.com/salmon_chaparral/academic-papers-patents-mcp/examples/arxiv-openalex-academic-papers-bibtex-search)
+- Task: [DOI, arXiv & PMID Citation Count + BibTeX Enricher](https://apify.com/salmon_chaparral/academic-papers-patents-mcp/examples/doi-arxiv-citation-count-bibtex-enricher)
+- Task: [Public Patent Metadata, Assignees & Citations API](https://apify.com/salmon_chaparral/academic-papers-patents-mcp/examples/us-eu-google-patents-metadata-extractor)
