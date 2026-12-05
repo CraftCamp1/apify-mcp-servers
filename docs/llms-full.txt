@@ -1,6 +1,6 @@
-# CraftCamp1 Hosted Apify Remote MCP Servers — Complete Technical Reference (58 Servers, 231 MCP Tools)
+# CraftCamp1 Hosted Apify Remote MCP Servers — Complete Technical Reference (62 Servers, 251 MCP Tools)
 
-> Complete machine-readable catalog for LLM crawlers, AI coding assistants, and MCP clients. Covers all 58 hosted pure-HTTP Streamable HTTP MCP servers operated by `salmon_chaparral` on Apify (`io.github.CraftCamp1/*`), including exact tool names, JSON input schemas, Pay-Per-Event pricing, Direct Standby `/mcp` URLs, OAuth 2.1 URLs, and 1-click JSON configs for Claude Desktop, Cursor, Windsurf, VS Code Copilot, and Cline.
+> Complete machine-readable catalog for LLM crawlers, AI coding assistants, and MCP clients. Covers all 62 hosted pure-HTTP Streamable HTTP MCP servers operated by `salmon_chaparral` on Apify (`io.github.CraftCamp1/*`), including exact tool names, JSON input schemas, Pay-Per-Event pricing, Direct Standby `/mcp` URLs, OAuth 2.1 URLs, and 1-click JSON configs for Claude Desktop, Cursor, Windsurf, VS Code Copilot, and Cline.
 
 - **Hub:** https://craftcamp1.github.io/apify-mcp-servers/
 - **Compact Summary (`llms.txt`):** https://craftcamp1.github.io/apify-mcp-servers/llms.txt
@@ -9,7 +9,7 @@
 - **GitHub & Zero-Dependency Stdio Bridge CLI (MIT):** https://github.com/CraftCamp1/apify-mcp-servers
 - **Apify Store Profile:** https://apify.com/salmon_chaparral
 - **Official MCP Registry:** https://registry.modelcontextprotocol.io/v0/servers?search=CraftCamp1
-- **All-in-One 58-Server OAuth MCP Bundle:** `https://mcp.apify.com/?tools=salmon_chaparral/ats-career-jobs-mcp,salmon_chaparral/domain-contact-tech-enricher,salmon_chaparral/shopify-store-intel,salmon_chaparral/seo-llms-auditor,salmon_chaparral/mobile-app-store-intel,salmon_chaparral/news-rss-article-mcp,salmon_chaparral/prediction-markets-mcp,salmon_chaparral/sec-edgar-filings-mcp,salmon_chaparral/substack-podcast-intel,salmon_chaparral/extension-plugin-intel,salmon_chaparral/events-discovery-mcp,salmon_chaparral/startup-company-registry-mcp,salmon_chaparral/pdf-document-markdown-mcp,salmon_chaparral/crypto-defi-markets-mcp,salmon_chaparral/github-repo-health-mcp,salmon_chaparral/npm-pypi-package-intel-mcp,salmon_chaparral/saas-pricing-changelog-mcp,salmon_chaparral/academic-papers-patents-mcp,salmon_chaparral/government-grants-tenders-mcp,salmon_chaparral/api-status-changelog-mcp,salmon_chaparral/ecommerce-price-stock-watch-mcp,salmon_chaparral/domain-whois-ssl-security-mcp,salmon_chaparral/cloud-pricing-gpu-rates-mcp,salmon_chaparral/cve-exploit-advisory-mcp,salmon_chaparral/sanctions-pep-compliance-mcp,salmon_chaparral/company-tech-hiring-signals-mcp,salmon_chaparral/hn-reddit-producthunt-pulse-mcp,salmon_chaparral/real-estate-macro-rates-mcp,salmon_chaparral/docker-helm-k8s-registry-mcp,salmon_chaparral/flights-weather-geodata-mcp,salmon_chaparral/fda-clinical-trials-drugs-mcp,salmon_chaparral/sports-scores-schedules-stats-mcp,salmon_chaparral/open-data-census-demographics-mcp,salmon_chaparral/legal-court-dockets-legislation-mcp,salmon_chaparral/email-dns-deliverability-mcp,salmon_chaparral/fx-commodities-central-banks-mcp,salmon_chaparral/open-science-arxiv-pubmed-mcp,salmon_chaparral/carbon-esg-energy-grid-mcp,salmon_chaparral/geospatial-osm-routing-mcp,salmon_chaparral/media-podcasts-books-movies-mcp,salmon_chaparral/supply-chain-maritime-trade-mcp,salmon_chaparral/ai-models-benchmarks-pricing-mcp,salmon_chaparral/cybersecurity-threat-ioc-mcp,salmon_chaparral/b2b-entity-lei-registry-mcp,salmon_chaparral/patent-trademark-ip-intel-mcp,salmon_chaparral/nonprofit-charity-990-intel-mcp,salmon_chaparral/consumer-product-recall-safety-mcp,salmon_chaparral/web3-dao-treasury-contracts-mcp,salmon_chaparral/us-uk-gov-lobbying-rules-mcp,salmon_chaparral/food-nutrition-allergen-intel-mcp,salmon_chaparral/eu-uk-company-insolvency-tenders-mcp,salmon_chaparral/aviation-maritime-transport-mcp,salmon_chaparral/global-holidays-timezones-workdays-mcp,salmon_chaparral/open-models-datasets-hf-intel-mcp,salmon_chaparral/education-universities-courses-mcp,salmon_chaparral/telecom-asn-bgp-peering-intel-mcp,salmon_chaparral/clinical-pharma-rx-interactions-mcp,salmon_chaparral/earth-climate-disasters-mcp`
+- **All-in-One 62-Server OAuth MCP Bundle:** `https://mcp.apify.com/?tools=salmon_chaparral/ats-career-jobs-mcp,salmon_chaparral/domain-contact-tech-enricher,salmon_chaparral/shopify-store-intel,salmon_chaparral/seo-llms-auditor,salmon_chaparral/mobile-app-store-intel,salmon_chaparral/news-rss-article-mcp,salmon_chaparral/prediction-markets-mcp,salmon_chaparral/sec-edgar-filings-mcp,salmon_chaparral/substack-podcast-intel,salmon_chaparral/extension-plugin-intel,salmon_chaparral/events-discovery-mcp,salmon_chaparral/startup-company-registry-mcp,salmon_chaparral/pdf-document-markdown-mcp,salmon_chaparral/crypto-defi-markets-mcp,salmon_chaparral/github-repo-health-mcp,salmon_chaparral/npm-pypi-package-intel-mcp,salmon_chaparral/saas-pricing-changelog-mcp,salmon_chaparral/academic-papers-patents-mcp,salmon_chaparral/government-grants-tenders-mcp,salmon_chaparral/api-status-changelog-mcp,salmon_chaparral/ecommerce-price-stock-watch-mcp,salmon_chaparral/domain-whois-ssl-security-mcp,salmon_chaparral/cloud-pricing-gpu-rates-mcp,salmon_chaparral/cve-exploit-advisory-mcp,salmon_chaparral/sanctions-pep-compliance-mcp,salmon_chaparral/company-tech-hiring-signals-mcp,salmon_chaparral/hn-reddit-producthunt-pulse-mcp,salmon_chaparral/real-estate-macro-rates-mcp,salmon_chaparral/docker-helm-k8s-registry-mcp,salmon_chaparral/flights-weather-geodata-mcp,salmon_chaparral/fda-clinical-trials-drugs-mcp,salmon_chaparral/sports-scores-schedules-stats-mcp,salmon_chaparral/open-data-census-demographics-mcp,salmon_chaparral/legal-court-dockets-legislation-mcp,salmon_chaparral/email-dns-deliverability-mcp,salmon_chaparral/fx-commodities-central-banks-mcp,salmon_chaparral/open-science-arxiv-pubmed-mcp,salmon_chaparral/carbon-esg-energy-grid-mcp,salmon_chaparral/geospatial-osm-routing-mcp,salmon_chaparral/media-podcasts-books-movies-mcp,salmon_chaparral/supply-chain-maritime-trade-mcp,salmon_chaparral/ai-models-benchmarks-pricing-mcp,salmon_chaparral/cybersecurity-threat-ioc-mcp,salmon_chaparral/b2b-entity-lei-registry-mcp,salmon_chaparral/patent-trademark-ip-intel-mcp,salmon_chaparral/nonprofit-charity-990-intel-mcp,salmon_chaparral/consumer-product-recall-safety-mcp,salmon_chaparral/web3-dao-treasury-contracts-mcp,salmon_chaparral/us-uk-gov-lobbying-rules-mcp,salmon_chaparral/food-nutrition-allergen-intel-mcp,salmon_chaparral/eu-uk-company-insolvency-tenders-mcp,salmon_chaparral/aviation-maritime-transport-mcp,salmon_chaparral/global-holidays-timezones-workdays-mcp,salmon_chaparral/open-models-datasets-hf-intel-mcp,salmon_chaparral/education-universities-courses-mcp,salmon_chaparral/telecom-asn-bgp-peering-intel-mcp,salmon_chaparral/clinical-pharma-rx-interactions-mcp,salmon_chaparral/earth-climate-disasters-mcp,salmon_chaparral/software-licenses-oss-sbom-mcp,salmon_chaparral/wayback-web-archive-diff-mcp,salmon_chaparral/onchain-wallet-gas-security-mcp,salmon_chaparral/biotech-chem-protein-intel-mcp`
 - **Sibling Hub (41 Offline Pure-JVM JetBrains IDE Plugins):** https://craftcamp1.github.io/geminineon-jetbrains-plugins/ (`llms-full.txt`: https://craftcamp1.github.io/geminineon-jetbrains-plugins/llms-full.txt)
 
 ## Authentication & Billing Overview
@@ -14803,3 +14803,1043 @@ APIFY_TOKEN=apify_api_... npx -y github:CraftCamp1/apify-mcp-servers earth-clima
 - [NASA EONET Natural Disasters & USGS Earthquakes JSON API](https://apify.com/salmon_chaparral/earth-climate-disasters-mcp/examples/nasa-eonet-usgs-disasters-earthquakes-api)
 - [NOAA NWS Severe Weather Alerts & USGS Streamflow API](https://apify.com/salmon_chaparral/earth-climate-disasters-mcp/examples/noaa-nws-severe-weather-usgs-streamflow-api)
 - [Location AQI, GloFAS Flood & Multi-Hazard Climate Risk](https://apify.com/salmon_chaparral/earth-climate-disasters-mcp/examples/open-meteo-aqi-glofas-flood-climate-risk)
+
+---
+
+## 59. OSS License, SBOM, OSV CVE & OpenSSF Scorecard MCP (`software-licenses-oss-sbom-mcp`)
+
+- **Official MCP Registry ID:** `io.github.CraftCamp1/software-licenses-oss-sbom-mcp`
+- **Category:** `DeveloperApplication`
+- **Direct Standby MCP URL (Streamable HTTP):** `https://salmon-chaparral--software-licenses-oss-sbom-mcp.apify.actor/mcp`
+- **Apify OAuth 2.1 MCP URL:** `https://mcp.apify.com/?tools=salmon_chaparral/software-licenses-oss-sbom-mcp`
+- **Apify Store:** https://apify.com/salmon_chaparral/software-licenses-oss-sbom-mcp
+- **Docs Page:** https://craftcamp1.github.io/apify-mcp-servers/servers/software-licenses-oss-sbom-mcp.html
+- **Glama Connector:** https://glama.ai/mcp/connectors/io.github.CraftCamp1/software-licenses-oss-sbom-mcp
+- **Pay-Per-Event Pricing:** $0.0012-$0.0005 per OSS package audit, OSV check, OpenSSF Scorecard, or SPDX lookup, $0.0025-$0.0010 per multi-package SBOM & transitive dependency audit (404s and invalid coordinates never billed).
+- **Exposed MCP Tools (5):** `audit_package_compliance`, `check_osv_vulnerabilities`, `get_openssf_scorecard`, `lookup_spdx_license`, `analyze_sbom_dependencies`
+
+### Tool Input Schemas
+
+#### `audit_package_compliance` — Audit Open-Source Package License, CVEs & OpenSSF Scorecard
+Audit any npm, PyPI, Go, Cargo, Maven, NuGet, or RubyGems package (coordinate like "npm:express@4.21.2" or PURL) across deps.dev, OSV.dev CVEs, ClearlyDefined declared/discovered licenses & attribution, SPDX copyleft rules, and OpenSSF Scorecard with a 0-100 Compliance Score. Zero charge on invalid coordinates or 404 packages.
+
+```json
+{
+  "type": "object",
+  "properties": {
+    "packageTarget": {
+      "type": "string",
+      "description": "Package coordinate (e.g. \"npm:express@4.21.2\", \"pypi:requests@2.32.3\", or PURL \"pkg:npm/lodash@4.17.21\")."
+    },
+    "ecosystem": {
+      "type": "string",
+      "enum": [
+        "npm",
+        "pypi",
+        "go",
+        "cargo",
+        "maven",
+        "nuget",
+        "rubygems"
+      ],
+      "description": "Optional default ecosystem if omitted from packageTarget."
+    },
+    "version": {
+      "type": "string",
+      "description": "Optional explicit package version override."
+    },
+    "includeScorecard": {
+      "type": "boolean",
+      "default": true,
+      "description": "Include OpenSSF Security Scorecard for linked source repository."
+    },
+    "includeClearlyDefined": {
+      "type": "boolean",
+      "default": true,
+      "description": "Include ClearlyDefined declared/discovered license & attribution signals."
+    }
+  },
+  "required": [
+    "packageTarget"
+  ]
+}
+```
+
+#### `check_osv_vulnerabilities` — Check OSV.dev Package Vulnerabilities or CVE/GHSA Advisory
+Query Google OSV.dev for known vulnerabilities affecting an open-source package/version (e.g. "npm:lodash@4.17.20") or inspect a specific CVE/GHSA/PYSEC/RUSTSEC advisory ID (e.g. "GHSA-29mw-wpgm-hmr9") with normalized severity, CVSS vectors, CWE IDs, and fixed versions.
+
+```json
+{
+  "type": "object",
+  "properties": {
+    "target": {
+      "type": "string",
+      "description": "Package coordinate (\"npm:lodash@4.17.20\", \"pkg:pypi/requests@2.31.0\") or advisory ID (\"GHSA-29mw-wpgm-hmr9\", \"CVE-2021-44228\")."
+    },
+    "ecosystem": {
+      "type": "string",
+      "enum": [
+        "npm",
+        "pypi",
+        "go",
+        "cargo",
+        "maven",
+        "nuget",
+        "rubygems"
+      ],
+      "description": "Optional default ecosystem when omitted from target."
+    },
+    "version": {
+      "type": "string",
+      "description": "Optional explicit version to narrow vulnerability query."
+    }
+  },
+  "required": [
+    "target"
+  ]
+}
+```
+
+#### `get_openssf_scorecard` — Get OpenSSF Security Scorecard & Repo Hygiene
+Fetch live OpenSSF Security Scorecard check-by-check scores (0-10), overall grade, prioritized remediations, and deps.dev repository metadata (stars, forks, open issues, license) for any public GitHub or GitLab repository.
+
+```json
+{
+  "type": "object",
+  "properties": {
+    "repository": {
+      "type": "string",
+      "description": "Repository slug or URL (e.g. \"expressjs/express\", \"github.com/expressjs/express\", or \"https://github.com/psf/requests\")."
+    }
+  },
+  "required": [
+    "repository"
+  ]
+}
+```
+
+#### `lookup_spdx_license` — Look Up SPDX License or Evaluate SPDX Expression
+Query the official SPDX License List for an exact SPDX ID ("MIT", "Apache-2.0", "AGPL-3.0-only"), keyword search ("Mozilla Public"), or compound SPDX expression ("MIT OR Apache-2.0", "GPL-2.0-only WITH Classpath-exception-2.0") with OSI/FSF status, copyleft tier, and commercial SaaS policy guidance.
+
+```json
+{
+  "type": "object",
+  "properties": {
+    "query": {
+      "type": "string",
+      "description": "SPDX ID (\"MIT\", \"Apache-2.0\"), compound SPDX expression (\"MIT OR GPL-3.0-only\"), or search keyword."
+    },
+    "includeLicenseText": {
+      "type": "boolean",
+      "default": true,
+      "description": "Include license text excerpt for exact/small result sets."
+    },
+    "limit": {
+      "type": "integer",
+      "minimum": 1,
+      "maximum": 20,
+      "default": 8,
+      "description": "Maximum keyword search matches (1-20, default 8)."
+    }
+  },
+  "required": [
+    "query"
+  ]
+}
+```
+
+#### `analyze_sbom_dependencies` — Audit SBOM or Transitive Dependency Graph (OSV + Licenses)
+Audit a CycloneDX JSON SBOM, SPDX JSON SBOM, package.json, explicit versioned package list, or auto-expanded deps.dev transitive dependency tree (rootPackage) via batch OSV.dev CVE scanning, SPDX copyleft distribution, deprecation flags, and a 0-100 Supply Chain Risk Score.
+
+```json
+{
+  "type": "object",
+  "properties": {
+    "rootPackage": {
+      "type": "string",
+      "description": "Optional root package coordinate (e.g. \"npm:express@4.21.2\") to auto-expand its full transitive graph via deps.dev."
+    },
+    "sbomJson": {
+      "type": "string",
+      "description": "Optional raw JSON string of a CycloneDX SBOM, SPDX JSON SBOM, or package.json."
+    },
+    "packages": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      },
+      "description": "Optional list of versioned coordinates or PURLs (e.g. [\"npm:lodash@4.17.20\", \"pypi:requests@2.32.3\"])."
+    },
+    "ecosystem": {
+      "type": "string",
+      "enum": [
+        "npm",
+        "pypi",
+        "go",
+        "cargo",
+        "maven",
+        "nuget",
+        "rubygems"
+      ],
+      "description": "Optional default ecosystem for unprefixed coordinates."
+    },
+    "maxPackages": {
+      "type": "integer",
+      "minimum": 1,
+      "maximum": 50,
+      "default": 25,
+      "description": "Max dependency nodes audited (1-50, default 25)."
+    }
+  }
+}
+```
+
+### 1-Click MCP Client Configs (Direct Standby `/mcp`)
+
+**Claude Desktop (`claude_desktop_config.json`)**:
+```json
+{
+  "mcpServers": {
+    "software-licenses-oss-sbom-mcp": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "mcp-remote",
+        "https://salmon-chaparral--software-licenses-oss-sbom-mcp.apify.actor/mcp",
+        "--header",
+        "Authorization: Bearer YOUR_APIFY_TOKEN"
+      ]
+    }
+  }
+}
+```
+
+**Cursor (`.cursor/mcp.json`)**:
+```json
+{
+  "mcpServers": {
+    "software-licenses-oss-sbom-mcp": {
+      "url": "https://salmon-chaparral--software-licenses-oss-sbom-mcp.apify.actor/mcp",
+      "headers": {
+        "Authorization": "Bearer YOUR_APIFY_TOKEN"
+      }
+    }
+  }
+}
+```
+
+**Windsurf (`~/.codeium/windsurf/mcp_config.json`)**:
+```json
+{
+  "mcpServers": {
+    "software-licenses-oss-sbom-mcp": {
+      "serverUrl": "https://salmon-chaparral--software-licenses-oss-sbom-mcp.apify.actor/mcp",
+      "headers": {
+        "Authorization": "Bearer YOUR_APIFY_TOKEN"
+      }
+    }
+  }
+}
+```
+
+**VS Code Copilot (`.vscode/mcp.json`)**:
+```json
+{
+  "inputs": [
+    {
+      "id": "apify_token",
+      "type": "promptString",
+      "description": "Apify API Token",
+      "password": true
+    }
+  ],
+  "servers": {
+    "software-licenses-oss-sbom-mcp": {
+      "type": "http",
+      "url": "https://salmon-chaparral--software-licenses-oss-sbom-mcp.apify.actor/mcp",
+      "headers": {
+        "Authorization": "Bearer ${input:apify_token}"
+      }
+    }
+  }
+}
+```
+
+**Cline (`cline_mcp_settings.json`)**:
+```json
+{
+  "mcpServers": {
+    "software-licenses-oss-sbom-mcp": {
+      "type": "streamableHttp",
+      "url": "https://salmon-chaparral--software-licenses-oss-sbom-mcp.apify.actor/mcp",
+      "headers": {
+        "Authorization": "Bearer YOUR_APIFY_TOKEN"
+      }
+    }
+  }
+}
+```
+
+**Claude Code CLI / Stdio Bridge**:
+```bash
+claude mcp add --transport http software-licenses-oss-sbom-mcp "https://salmon-chaparral--software-licenses-oss-sbom-mcp.apify.actor/mcp" --header "Authorization: Bearer YOUR_APIFY_TOKEN"
+APIFY_TOKEN=apify_api_... npx -y github:CraftCamp1/apify-mcp-servers software-licenses-oss-sbom-mcp --direct
+```
+
+### Pre-Built Apify Store Task Templates
+
+- [deps.dev SBOM, OSV CVE & OSS License Compliance API](https://apify.com/salmon_chaparral/software-licenses-oss-sbom-mcp/examples/depsdev-sbom-package-license-compliance-api)
+- [OpenSSF Security Scorecard Supply-Chain Audit JSON API](https://apify.com/salmon_chaparral/software-licenses-oss-sbom-mcp/examples/openssf-scorecard-osv-supply-chain-audit)
+- [SPDX OSS License Classifier & Copyleft Compliance API](https://apify.com/salmon_chaparral/software-licenses-oss-sbom-mcp/examples/spdx-oss-license-copyleft-compliance-lookup)
+
+---
+
+## 60. Wayback Machine, Web Archive Diff & Common Crawl MCP (`wayback-web-archive-diff-mcp`)
+
+- **Official MCP Registry ID:** `io.github.CraftCamp1/wayback-web-archive-diff-mcp`
+- **Category:** `DeveloperApplication`
+- **Direct Standby MCP URL (Streamable HTTP):** `https://salmon-chaparral--wayback-web-archive-diff-mcp.apify.actor/mcp`
+- **Apify OAuth 2.1 MCP URL:** `https://mcp.apify.com/?tools=salmon_chaparral/wayback-web-archive-diff-mcp`
+- **Apify Store:** https://apify.com/salmon_chaparral/wayback-web-archive-diff-mcp
+- **Docs Page:** https://craftcamp1.github.io/apify-mcp-servers/servers/wayback-web-archive-diff-mcp.html
+- **Glama Connector:** https://glama.ai/mcp/connectors/io.github.CraftCamp1/wayback-web-archive-diff-mcp
+- **Pay-Per-Event Pricing:** $0.0012-$0.0005 per Wayback CDX, closest snapshot, Common Crawl, or CT subdomain query, $0.0025-$0.0010 per historical page diff & SHA-256 evidence report (SSRF/unarchived targets never billed).
+- **Exposed MCP Tools (5):** `list_wayback_snapshots`, `get_closest_snapshot`, `diff_archived_pages`, `search_commoncrawl_index`, `discover_historical_subdomains`
+
+### Tool Input Schemas
+
+#### `list_wayback_snapshots` — List Wayback Machine CDX Snapshots & Timeline
+Query the Internet Archive Wayback Machine CDX API for any public URL or domain with optional date range (fromTimestamp/toTimestamp), HTTP status filter, and digest/monthly/daily deduplication. Zero charge on private/invalid URLs or unarchived 404s.
+
+```json
+{
+  "type": "object",
+  "properties": {
+    "url": {
+      "type": "string",
+      "description": "Public URL or domain (e.g. \"https://example.com\", \"iana.org\")."
+    },
+    "fromTimestamp": {
+      "type": "string",
+      "description": "Optional start date/timestamp (YYYY, YYYYMMDD, or YYYYMMDDhhmmss)."
+    },
+    "toTimestamp": {
+      "type": "string",
+      "description": "Optional end date/timestamp (YYYY, YYYYMMDD, or YYYYMMDDhhmmss)."
+    },
+    "statusCode": {
+      "type": "string",
+      "description": "Optional 3-digit HTTP status filter (e.g. \"200\")."
+    },
+    "collapse": {
+      "type": "string",
+      "enum": [
+        "none",
+        "digest",
+        "timestamp:6",
+        "timestamp:8"
+      ],
+      "default": "digest",
+      "description": "CDX deduplication mode: \"digest\" (unique content), \"timestamp:6\" (monthly), \"timestamp:8\" (daily), or \"none\"."
+    },
+    "limit": {
+      "type": "integer",
+      "minimum": 1,
+      "maximum": 50,
+      "default": 15,
+      "description": "Maximum snapshots returned (1-50, default 15)."
+    },
+    "latestFirst": {
+      "type": "boolean",
+      "default": true,
+      "description": "Return most recent captures (true) or earliest captures (false)."
+    }
+  },
+  "required": [
+    "url"
+  ]
+}
+```
+
+#### `get_closest_snapshot` — Get Closest Wayback Snapshot & HTML Evidence
+Locate the closest Wayback Machine capture to any target date/timestamp via archive.org/wayback/available and optionally fetch raw id_ archived HTML to extract page title, meta description, canonical URL, H1 headings, word count, outbound link count, text preview, and SHA-256 content hash.
+
+```json
+{
+  "type": "object",
+  "properties": {
+    "url": {
+      "type": "string",
+      "description": "Public URL or domain (e.g. \"https://example.com\")."
+    },
+    "timestamp": {
+      "type": "string",
+      "description": "Optional target date/timestamp (e.g. \"20200101\"). Defaults to latest available capture."
+    },
+    "fetchContent": {
+      "type": "boolean",
+      "default": true,
+      "description": "Fetch raw id_ HTML to extract metadata, text preview, and SHA-256 hash."
+    }
+  },
+  "required": [
+    "url"
+  ]
+}
+```
+
+#### `diff_archived_pages` — Diff Two Historical Wayback Machine Snapshots
+Compare two historical Wayback Machine snapshots of a public URL (pass explicit fromTimestamp/toTimestamp, or omit to automatically compare the earliest vs latest unique-digest captures). Returns title/meta/canonical deltas, SHA-256 evidence hashes, Jaccard similarity, change percentage, word delta, and line-level diff hunks.
+
+```json
+{
+  "type": "object",
+  "properties": {
+    "url": {
+      "type": "string",
+      "description": "Public URL or domain (e.g. \"https://example.com\")."
+    },
+    "fromTimestamp": {
+      "type": "string",
+      "description": "Optional baseline snapshot timestamp (e.g. \"20150101\")."
+    },
+    "toTimestamp": {
+      "type": "string",
+      "description": "Optional comparison snapshot timestamp (e.g. \"20240101\")."
+    }
+  },
+  "required": [
+    "url"
+  ]
+}
+```
+
+#### `search_commoncrawl_index` — Search Common Crawl Index & WARC Pointers
+Search Common Crawl CDX index collections resolved live from index.commoncrawl.org/collinfo.json with automatic multi-crawl resilient fallback across recent crawls. Returns WARC file paths, byte offsets/lengths, HTTP status codes, MIME types, and content digests.
+
+```json
+{
+  "type": "object",
+  "properties": {
+    "url": {
+      "type": "string",
+      "description": "Public URL or domain (e.g. \"iana.org\", \"https://example.com\")."
+    },
+    "crawlId": {
+      "type": "string",
+      "default": "latest",
+      "description": "Specific crawl ID (e.g. \"CC-MAIN-2026-34\") or \"latest\" for resilient automatic shard fallback."
+    },
+    "limit": {
+      "type": "integer",
+      "minimum": 1,
+      "maximum": 50,
+      "default": 10,
+      "description": "Max Common Crawl captures returned (1-50, default 10)."
+    }
+  },
+  "required": [
+    "url"
+  ]
+}
+```
+
+#### `discover_historical_subdomains` — Discover Historical Subdomains via CT Logs (CertSpotter + crt.sh)
+Discover historical and currently active subdomains for any public apex domain by combining CertSpotter CT API and crt.sh Certificate Transparency logs with graceful rate-limit failover and optional Cloudflare DoH live DNS verification.
+
+```json
+{
+  "type": "object",
+  "properties": {
+    "domain": {
+      "type": "string",
+      "description": "Public apex domain (e.g. \"iana.org\", \"example.com\")."
+    },
+    "resolveLiveDns": {
+      "type": "boolean",
+      "default": false,
+      "description": "Check up to 15 top subdomains against Cloudflare DoH for live A records."
+    },
+    "limit": {
+      "type": "integer",
+      "minimum": 1,
+      "maximum": 100,
+      "default": 30,
+      "description": "Maximum unique subdomains returned (1-100, default 30)."
+    }
+  },
+  "required": [
+    "domain"
+  ]
+}
+```
+
+### 1-Click MCP Client Configs (Direct Standby `/mcp`)
+
+**Claude Desktop (`claude_desktop_config.json`)**:
+```json
+{
+  "mcpServers": {
+    "wayback-web-archive-diff-mcp": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "mcp-remote",
+        "https://salmon-chaparral--wayback-web-archive-diff-mcp.apify.actor/mcp",
+        "--header",
+        "Authorization: Bearer YOUR_APIFY_TOKEN"
+      ]
+    }
+  }
+}
+```
+
+**Cursor (`.cursor/mcp.json`)**:
+```json
+{
+  "mcpServers": {
+    "wayback-web-archive-diff-mcp": {
+      "url": "https://salmon-chaparral--wayback-web-archive-diff-mcp.apify.actor/mcp",
+      "headers": {
+        "Authorization": "Bearer YOUR_APIFY_TOKEN"
+      }
+    }
+  }
+}
+```
+
+**Windsurf (`~/.codeium/windsurf/mcp_config.json`)**:
+```json
+{
+  "mcpServers": {
+    "wayback-web-archive-diff-mcp": {
+      "serverUrl": "https://salmon-chaparral--wayback-web-archive-diff-mcp.apify.actor/mcp",
+      "headers": {
+        "Authorization": "Bearer YOUR_APIFY_TOKEN"
+      }
+    }
+  }
+}
+```
+
+**VS Code Copilot (`.vscode/mcp.json`)**:
+```json
+{
+  "inputs": [
+    {
+      "id": "apify_token",
+      "type": "promptString",
+      "description": "Apify API Token",
+      "password": true
+    }
+  ],
+  "servers": {
+    "wayback-web-archive-diff-mcp": {
+      "type": "http",
+      "url": "https://salmon-chaparral--wayback-web-archive-diff-mcp.apify.actor/mcp",
+      "headers": {
+        "Authorization": "Bearer ${input:apify_token}"
+      }
+    }
+  }
+}
+```
+
+**Cline (`cline_mcp_settings.json`)**:
+```json
+{
+  "mcpServers": {
+    "wayback-web-archive-diff-mcp": {
+      "type": "streamableHttp",
+      "url": "https://salmon-chaparral--wayback-web-archive-diff-mcp.apify.actor/mcp",
+      "headers": {
+        "Authorization": "Bearer YOUR_APIFY_TOKEN"
+      }
+    }
+  }
+}
+```
+
+**Claude Code CLI / Stdio Bridge**:
+```bash
+claude mcp add --transport http wayback-web-archive-diff-mcp "https://salmon-chaparral--wayback-web-archive-diff-mcp.apify.actor/mcp" --header "Authorization: Bearer YOUR_APIFY_TOKEN"
+APIFY_TOKEN=apify_api_... npx -y github:CraftCamp1/apify-mcp-servers wayback-web-archive-diff-mcp --direct
+```
+
+### Pre-Built Apify Store Task Templates
+
+- [Internet Archive Wayback Machine CDX Snapshot API](https://apify.com/salmon_chaparral/wayback-web-archive-diff-mcp/examples/wayback-machine-cdx-snapshot-history-api)
+- [Wayback Machine Historical Webpage HTML Diff & Hash API](https://apify.com/salmon_chaparral/wayback-web-archive-diff-mcp/examples/wayback-archived-webpage-html-diff-evidence)
+- [CertSpotter & crt.sh Historical Subdomain Discovery API](https://apify.com/salmon_chaparral/wayback-web-archive-diff-mcp/examples/commoncrawl-index-certspotter-subdomain-api)
+
+---
+
+## 61. Onchain Wallet, BTC Mempool, Gas & Token Security MCP (`onchain-wallet-gas-security-mcp`)
+
+- **Official MCP Registry ID:** `io.github.CraftCamp1/onchain-wallet-gas-security-mcp`
+- **Category:** `FinanceApplication`
+- **Direct Standby MCP URL (Streamable HTTP):** `https://salmon-chaparral--onchain-wallet-gas-security-mcp.apify.actor/mcp`
+- **Apify OAuth 2.1 MCP URL:** `https://mcp.apify.com/?tools=salmon_chaparral/onchain-wallet-gas-security-mcp`
+- **Apify Store:** https://apify.com/salmon_chaparral/onchain-wallet-gas-security-mcp
+- **Docs Page:** https://craftcamp1.github.io/apify-mcp-servers/servers/onchain-wallet-gas-security-mcp.html
+- **Glama Connector:** https://glama.ai/mcp/connectors/io.github.CraftCamp1/onchain-wallet-gas-security-mcp
+- **Pay-Per-Event Pricing:** $0.0012-$0.0005 per Bitcoin mempool, EVM wallet, ENS, or gas/tx query, $0.0025-$0.0010 per multi-chain token honeypot & contract security audit (invalid 0x/BTC addresses never billed).
+- **Exposed MCP Tools (5):** `get_bitcoin_mempool_and_address`, `inspect_evm_wallet_portfolio`, `check_token_contract_security`, `resolve_ens_identity`, `get_evm_gas_and_tx`
+
+### Tool Input Schemas
+
+#### `get_bitcoin_mempool_and_address` — Get Bitcoin Mempool Fees, Blocks & Address/Tx Details
+Fetch live Bitcoin mempool recommended fees (sat/vB), mempool backlog, latest block height, BTC/USD spot price, and optionally inspect a Bitcoin address (confirmed/unconfirmed balance, UTXOs, recent txs) or 64-hex txid via Mempool.space & DeFiLlama. Zero charge on invalid targets or 404s.
+
+```json
+{
+  "type": "object",
+  "properties": {
+    "target": {
+      "type": "string",
+      "description": "Optional Bitcoin address (1..., 3..., bc1...) or 64-char hex txid. Omit for network-wide mempool & fee snapshot."
+    },
+    "includeRecentTxs": {
+      "type": "boolean",
+      "default": true,
+      "description": "Include up to 5 recent transactions when inspecting a Bitcoin address (default true)."
+    }
+  }
+}
+```
+
+#### `inspect_evm_wallet_portfolio` — Inspect Multi-Chain EVM Wallet Portfolio & Address Security
+Inspect any 0x EVM address or .eth ENS name across Ethereum, Base, Arbitrum, Optimism, and Polygon for native balances, USD valuation, nonces, contract flags, Ethereum/Optimism Blockscout activity, and GoPlus malicious address screening. Zero charge on invalid addresses or unresolved ENS names.
+
+```json
+{
+  "type": "object",
+  "properties": {
+    "addressOrEns": {
+      "type": "string",
+      "description": "EVM 0x address (e.g. \"0xd8dA6BF26964aF9D7eEd9e03E53415D37aA96045\") or ENS domain (e.g. \"vitalik.eth\")."
+    },
+    "includeRecentTxs": {
+      "type": "boolean",
+      "default": true,
+      "description": "Include up to 5 recent Ethereum Mainnet transactions (default true)."
+    }
+  },
+  "required": [
+    "addressOrEns"
+  ]
+}
+```
+
+#### `check_token_contract_security` — Audit Token Contract Honeypot & Smart Contract Security
+Audit any ERC-20/BEP-20 token contract on Ethereum, Base, Arbitrum, Optimism, Polygon, BSC, or Scroll combining GoPlus Token Security v1, Honeypot.is DEX swap simulation, Sourcify v2 source verification, Blockscout contract info, and DeFiLlama live USD price with a deterministic 0-100 risk score.
+
+```json
+{
+  "type": "object",
+  "properties": {
+    "contractAddress": {
+      "type": "string",
+      "description": "Token contract 0x address (e.g. \"0xA0b86991c6218b36c1d19D4a2e9Eb0cE3606eB48\")."
+    },
+    "chain": {
+      "type": "string",
+      "default": "ethereum",
+      "description": "Chain name or ID: ethereum (1), base (8453), arbitrum (42161), optimism (10), polygon (137), bsc (56), scroll (534352)."
+    }
+  },
+  "required": [
+    "contractAddress"
+  ]
+}
+```
+
+#### `resolve_ens_identity` — Resolve ENS Identity, Avatar, Text Records & Risk Signals
+Resolve any .eth ENS name forward to its Ethereum address or reverse-resolve an 0x address to its primary ENS name using ENSData + ENSIdeas, enriched with avatar, social/web text records, GoPlus security screening, and Ethereum Mainnet balance. Zero charge on invalid or unresolved inputs.
+
+```json
+{
+  "type": "object",
+  "properties": {
+    "nameOrAddress": {
+      "type": "string",
+      "description": "ENS domain (e.g. \"vitalik.eth\") or Ethereum 0x address."
+    }
+  },
+  "required": [
+    "nameOrAddress"
+  ]
+}
+```
+
+#### `get_evm_gas_and_tx` — Get Multi-Chain EVM Gas Tracker & Transaction Decoder
+Fetch live multi-chain EVM gas prices (Gwei + estimated 21k-gas transfer cost in USD) and latest block heights across Ethereum, Base, Arbitrum, Optimism, Polygon, and Scroll, plus optional 0x transaction hash decoding via Blockscout v2 or public EVM JSON-RPC.
+
+```json
+{
+  "type": "object",
+  "properties": {
+    "txHash": {
+      "type": "string",
+      "description": "Optional 0x + 64-hex EVM transaction hash to decode."
+    },
+    "chain": {
+      "type": "string",
+      "default": "ethereum",
+      "description": "Chain for txHash decoding: ethereum, base, arbitrum, optimism, polygon, or scroll (default ethereum)."
+    }
+  }
+}
+```
+
+### 1-Click MCP Client Configs (Direct Standby `/mcp`)
+
+**Claude Desktop (`claude_desktop_config.json`)**:
+```json
+{
+  "mcpServers": {
+    "onchain-wallet-gas-security-mcp": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "mcp-remote",
+        "https://salmon-chaparral--onchain-wallet-gas-security-mcp.apify.actor/mcp",
+        "--header",
+        "Authorization: Bearer YOUR_APIFY_TOKEN"
+      ]
+    }
+  }
+}
+```
+
+**Cursor (`.cursor/mcp.json`)**:
+```json
+{
+  "mcpServers": {
+    "onchain-wallet-gas-security-mcp": {
+      "url": "https://salmon-chaparral--onchain-wallet-gas-security-mcp.apify.actor/mcp",
+      "headers": {
+        "Authorization": "Bearer YOUR_APIFY_TOKEN"
+      }
+    }
+  }
+}
+```
+
+**Windsurf (`~/.codeium/windsurf/mcp_config.json`)**:
+```json
+{
+  "mcpServers": {
+    "onchain-wallet-gas-security-mcp": {
+      "serverUrl": "https://salmon-chaparral--onchain-wallet-gas-security-mcp.apify.actor/mcp",
+      "headers": {
+        "Authorization": "Bearer YOUR_APIFY_TOKEN"
+      }
+    }
+  }
+}
+```
+
+**VS Code Copilot (`.vscode/mcp.json`)**:
+```json
+{
+  "inputs": [
+    {
+      "id": "apify_token",
+      "type": "promptString",
+      "description": "Apify API Token",
+      "password": true
+    }
+  ],
+  "servers": {
+    "onchain-wallet-gas-security-mcp": {
+      "type": "http",
+      "url": "https://salmon-chaparral--onchain-wallet-gas-security-mcp.apify.actor/mcp",
+      "headers": {
+        "Authorization": "Bearer ${input:apify_token}"
+      }
+    }
+  }
+}
+```
+
+**Cline (`cline_mcp_settings.json`)**:
+```json
+{
+  "mcpServers": {
+    "onchain-wallet-gas-security-mcp": {
+      "type": "streamableHttp",
+      "url": "https://salmon-chaparral--onchain-wallet-gas-security-mcp.apify.actor/mcp",
+      "headers": {
+        "Authorization": "Bearer YOUR_APIFY_TOKEN"
+      }
+    }
+  }
+}
+```
+
+**Claude Code CLI / Stdio Bridge**:
+```bash
+claude mcp add --transport http onchain-wallet-gas-security-mcp "https://salmon-chaparral--onchain-wallet-gas-security-mcp.apify.actor/mcp" --header "Authorization: Bearer YOUR_APIFY_TOKEN"
+APIFY_TOKEN=apify_api_... npx -y github:CraftCamp1/apify-mcp-servers onchain-wallet-gas-security-mcp --direct
+```
+
+### Pre-Built Apify Store Task Templates
+
+- [Mempool.space Bitcoin Fees, Mempool & Address UTXO API](https://apify.com/salmon_chaparral/onchain-wallet-gas-security-mcp/examples/mempool-bitcoin-fees-address-utxo-tracker)
+- [GoPlus & Honeypot.is ERC-20 Token Security Audit API](https://apify.com/salmon_chaparral/onchain-wallet-gas-security-mcp/examples/goplus-honeypot-erc20-token-security-audit)
+- [ENS Identity Resolution, EVM Wallet & Gas Tracker API](https://apify.com/salmon_chaparral/onchain-wallet-gas-security-mcp/examples/multichain-evm-wallet-ens-gas-tracker-api)
+
+---
+
+## 62. Biotech Chemistry, ChEMBL, UniProt, PDB & Ensembl MCP (`biotech-chem-protein-intel-mcp`)
+
+- **Official MCP Registry ID:** `io.github.CraftCamp1/biotech-chem-protein-intel-mcp`
+- **Category:** `DeveloperApplication`
+- **Direct Standby MCP URL (Streamable HTTP):** `https://salmon-chaparral--biotech-chem-protein-intel-mcp.apify.actor/mcp`
+- **Apify OAuth 2.1 MCP URL:** `https://mcp.apify.com/?tools=salmon_chaparral/biotech-chem-protein-intel-mcp`
+- **Apify Store:** https://apify.com/salmon_chaparral/biotech-chem-protein-intel-mcp
+- **Docs Page:** https://craftcamp1.github.io/apify-mcp-servers/servers/biotech-chem-protein-intel-mcp.html
+- **Glama Connector:** https://glama.ai/mcp/connectors/io.github.CraftCamp1/biotech-chem-protein-intel-mcp
+- **Pay-Per-Event Pricing:** $0.0012-$0.0005 per PubChem, ChEMBL, UniProt, or RCSB PDB query, $0.0025-$0.0010 per Ensembl gene-to-protein-to-structure genomics dossier (404s and invalid IDs never billed).
+- **Exposed MCP Tools (5):** `lookup_pubchem_compound`, `search_chembl_bioactivity`, `search_uniprot_proteins`, `get_rcsb_pdb_structure`, `lookup_ensembl_gene`
+
+### Tool Input Schemas
+
+#### `lookup_pubchem_compound` — Lookup PubChem Compound Chemistry, Lipinski Ro5 & BioAssays
+Resolve any chemical compound name, PubChem CID, or InChIKey via NIH/NCBI PubChem PUG-REST into molecular formula, MW, SMILES, InChIKey, IUPAC name, XLogP, TPSA, H-bond counts, Lipinski Rule of 5 evaluation, synonyms, and BioAssay active/inactive counts. Zero charge on invalid inputs or 404s.
+
+```json
+{
+  "type": "object",
+  "properties": {
+    "query": {
+      "type": "string",
+      "description": "Compound name (e.g. \"aspirin\", \"imatinib\"), PubChem CID (e.g. \"2244\"), or InChIKey."
+    },
+    "includeBioassays": {
+      "type": "boolean",
+      "default": true,
+      "description": "Include PubChem BioAssay active/inactive counts and sample active assays (default true)."
+    }
+  },
+  "required": [
+    "query"
+  ]
+}
+```
+
+#### `search_chembl_bioactivity` — Search EMBL-EBI ChEMBL Bioactivity (IC50/Ki/pChEMBL) & Mechanisms
+Query EMBL-EBI ChEMBL REST v3 for a drug/molecule (e.g. "imatinib", "CHEMBL941") or protein target (e.g. "EGFR", searchType="target") to retrieve clinical approval phase, mechanisms of action, molecular properties, and quantitative IC50/Ki/Kd/EC50/pChEMBL bioactivity measurements.
+
+```json
+{
+  "type": "object",
+  "properties": {
+    "query": {
+      "type": "string",
+      "description": "Molecule name, ChEMBL ID (e.g. \"CHEMBL941\"), or target name (e.g. \"EGFR\")."
+    },
+    "searchType": {
+      "type": "string",
+      "enum": [
+        "molecule",
+        "target"
+      ],
+      "default": "molecule",
+      "description": "Search for a small molecule/drug (\"molecule\") or biological target (\"target\")."
+    },
+    "limit": {
+      "type": "integer",
+      "minimum": 1,
+      "maximum": 25,
+      "default": 8,
+      "description": "Max bioactivity measurements returned (1-25, default 8)."
+    }
+  },
+  "required": [
+    "query"
+  ]
+}
+```
+
+#### `search_uniprot_proteins` — Search UniProtKB Reviewed Proteins, Functions, Diseases & PDB Links
+Search UniProtKB REST API by accession (e.g. "P04637") or gene/protein query (e.g. "TP53", "EGFR") returning reviewed Swiss-Prot metadata, sequence length/mass, functional summary, disease associations, subcellular locations, GO terms, and linked RCSB PDB structure IDs.
+
+```json
+{
+  "type": "object",
+  "properties": {
+    "query": {
+      "type": "string",
+      "description": "UniProt accession (e.g. \"P04637\") or gene/protein name (e.g. \"TP53\", \"BRCA1\")."
+    },
+    "organismId": {
+      "type": "string",
+      "default": "9606",
+      "description": "NCBI taxonomy ID filter (default \"9606\" for human, or \"all\")."
+    },
+    "reviewedOnly": {
+      "type": "boolean",
+      "default": true,
+      "description": "Restrict search to Swiss-Prot reviewed entries (default true)."
+    },
+    "limit": {
+      "type": "integer",
+      "minimum": 1,
+      "maximum": 25,
+      "default": 5,
+      "description": "Max protein entries returned (1-25, default 5)."
+    }
+  },
+  "required": [
+    "query"
+  ]
+}
+```
+
+#### `get_rcsb_pdb_structure` — Inspect RCSB PDB 3D Macromolecular Structure & Polymer Sequence
+Retrieve RCSB Protein Data Bank 3D structure metadata by 4-character PDB ID (e.g. "4HHB", "6VXX") or full-text search query (e.g. "CRISPR Cas9"), returning experimental method, resolution (Angstrom), R-work/R-free, polymer sequence & organism, ligand counts, and primary PubMed citation.
+
+```json
+{
+  "type": "object",
+  "properties": {
+    "queryOrPdbId": {
+      "type": "string",
+      "description": "4-character PDB ID (e.g. \"4HHB\") or full-text structure search query (e.g. \"CRISPR Cas9\")."
+    },
+    "limit": {
+      "type": "integer",
+      "minimum": 1,
+      "maximum": 15,
+      "default": 5,
+      "description": "Max search hit IDs returned when searching by text (1-15, default 5)."
+    }
+  },
+  "required": [
+    "queryOrPdbId"
+  ]
+}
+```
+
+#### `lookup_ensembl_gene` — Build Unified Ensembl Gene-to-Protein-to-Structure Genomics Dossier
+Lookup any gene symbol (e.g. "BRCA1", "TP53", "EGFR") or Ensembl gene ID (e.g. "ENSG00000012048") via Ensembl REST API and cross-reference disease phenotypes, human UniProtKB protein annotations, linked RCSB PDB structures, and ChEMBL target druggability with a 0-100 druggability score.
+
+```json
+{
+  "type": "object",
+  "properties": {
+    "geneOrId": {
+      "type": "string",
+      "description": "Gene symbol (e.g. \"BRCA1\", \"TP53\") or Ensembl Gene ID (e.g. \"ENSG00000012048\")."
+    },
+    "species": {
+      "type": "string",
+      "default": "homo_sapiens",
+      "description": "Ensembl species name (default \"homo_sapiens\")."
+    }
+  },
+  "required": [
+    "geneOrId"
+  ]
+}
+```
+
+### 1-Click MCP Client Configs (Direct Standby `/mcp`)
+
+**Claude Desktop (`claude_desktop_config.json`)**:
+```json
+{
+  "mcpServers": {
+    "biotech-chem-protein-intel-mcp": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "mcp-remote",
+        "https://salmon-chaparral--biotech-chem-protein-intel-mcp.apify.actor/mcp",
+        "--header",
+        "Authorization: Bearer YOUR_APIFY_TOKEN"
+      ]
+    }
+  }
+}
+```
+
+**Cursor (`.cursor/mcp.json`)**:
+```json
+{
+  "mcpServers": {
+    "biotech-chem-protein-intel-mcp": {
+      "url": "https://salmon-chaparral--biotech-chem-protein-intel-mcp.apify.actor/mcp",
+      "headers": {
+        "Authorization": "Bearer YOUR_APIFY_TOKEN"
+      }
+    }
+  }
+}
+```
+
+**Windsurf (`~/.codeium/windsurf/mcp_config.json`)**:
+```json
+{
+  "mcpServers": {
+    "biotech-chem-protein-intel-mcp": {
+      "serverUrl": "https://salmon-chaparral--biotech-chem-protein-intel-mcp.apify.actor/mcp",
+      "headers": {
+        "Authorization": "Bearer YOUR_APIFY_TOKEN"
+      }
+    }
+  }
+}
+```
+
+**VS Code Copilot (`.vscode/mcp.json`)**:
+```json
+{
+  "inputs": [
+    {
+      "id": "apify_token",
+      "type": "promptString",
+      "description": "Apify API Token",
+      "password": true
+    }
+  ],
+  "servers": {
+    "biotech-chem-protein-intel-mcp": {
+      "type": "http",
+      "url": "https://salmon-chaparral--biotech-chem-protein-intel-mcp.apify.actor/mcp",
+      "headers": {
+        "Authorization": "Bearer ${input:apify_token}"
+      }
+    }
+  }
+}
+```
+
+**Cline (`cline_mcp_settings.json`)**:
+```json
+{
+  "mcpServers": {
+    "biotech-chem-protein-intel-mcp": {
+      "type": "streamableHttp",
+      "url": "https://salmon-chaparral--biotech-chem-protein-intel-mcp.apify.actor/mcp",
+      "headers": {
+        "Authorization": "Bearer YOUR_APIFY_TOKEN"
+      }
+    }
+  }
+}
+```
+
+**Claude Code CLI / Stdio Bridge**:
+```bash
+claude mcp add --transport http biotech-chem-protein-intel-mcp "https://salmon-chaparral--biotech-chem-protein-intel-mcp.apify.actor/mcp" --header "Authorization: Bearer YOUR_APIFY_TOKEN"
+APIFY_TOKEN=apify_api_... npx -y github:CraftCamp1/apify-mcp-servers biotech-chem-protein-intel-mcp --direct
+```
+
+### Pre-Built Apify Store Task Templates
+
+- [PubChem Compound Chemistry, SMILES & Lipinski Ro5 API](https://apify.com/salmon_chaparral/biotech-chem-protein-intel-mcp/examples/pubchem-chembl-compound-lipinski-bioactivity)
+- [RCSB PDB 3D Protein Structure & Resolution JSON API](https://apify.com/salmon_chaparral/biotech-chem-protein-intel-mcp/examples/uniprot-rcsb-pdb-protein-3d-structure-api)
+- [Ensembl REST Gene Coordinates & Phenotype Lookup API](https://apify.com/salmon_chaparral/biotech-chem-protein-intel-mcp/examples/ensembl-gene-transcript-phenotype-lookup-api)

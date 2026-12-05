@@ -7,7 +7,7 @@
 - GitHub & Stdio Bridge CLI (MIT): https://github.com/CraftCamp1/apify-mcp-servers
 - Apify Store Profile: https://apify.com/salmon_chaparral
 - Official MCP Registry: https://registry.modelcontextprotocol.io/v0/servers?search=CraftCamp1
-- All-in-One 58-Server OAuth MCP Bundle: `https://mcp.apify.com/?tools=salmon_chaparral/ats-career-jobs-mcp,salmon_chaparral/domain-contact-tech-enricher,salmon_chaparral/shopify-store-intel,salmon_chaparral/seo-llms-auditor,salmon_chaparral/mobile-app-store-intel,salmon_chaparral/news-rss-article-mcp,salmon_chaparral/prediction-markets-mcp,salmon_chaparral/sec-edgar-filings-mcp,salmon_chaparral/substack-podcast-intel,salmon_chaparral/extension-plugin-intel,salmon_chaparral/events-discovery-mcp,salmon_chaparral/startup-company-registry-mcp,salmon_chaparral/pdf-document-markdown-mcp,salmon_chaparral/crypto-defi-markets-mcp,salmon_chaparral/github-repo-health-mcp,salmon_chaparral/npm-pypi-package-intel-mcp,salmon_chaparral/saas-pricing-changelog-mcp,salmon_chaparral/academic-papers-patents-mcp,salmon_chaparral/government-grants-tenders-mcp,salmon_chaparral/api-status-changelog-mcp,salmon_chaparral/ecommerce-price-stock-watch-mcp,salmon_chaparral/domain-whois-ssl-security-mcp,salmon_chaparral/cloud-pricing-gpu-rates-mcp,salmon_chaparral/cve-exploit-advisory-mcp,salmon_chaparral/sanctions-pep-compliance-mcp,salmon_chaparral/company-tech-hiring-signals-mcp,salmon_chaparral/hn-reddit-producthunt-pulse-mcp,salmon_chaparral/real-estate-macro-rates-mcp,salmon_chaparral/docker-helm-k8s-registry-mcp,salmon_chaparral/flights-weather-geodata-mcp,salmon_chaparral/fda-clinical-trials-drugs-mcp,salmon_chaparral/sports-scores-schedules-stats-mcp,salmon_chaparral/open-data-census-demographics-mcp,salmon_chaparral/legal-court-dockets-legislation-mcp,salmon_chaparral/email-dns-deliverability-mcp,salmon_chaparral/fx-commodities-central-banks-mcp,salmon_chaparral/open-science-arxiv-pubmed-mcp,salmon_chaparral/carbon-esg-energy-grid-mcp,salmon_chaparral/geospatial-osm-routing-mcp,salmon_chaparral/media-podcasts-books-movies-mcp,salmon_chaparral/supply-chain-maritime-trade-mcp,salmon_chaparral/ai-models-benchmarks-pricing-mcp,salmon_chaparral/cybersecurity-threat-ioc-mcp,salmon_chaparral/b2b-entity-lei-registry-mcp,salmon_chaparral/patent-trademark-ip-intel-mcp,salmon_chaparral/nonprofit-charity-990-intel-mcp,salmon_chaparral/consumer-product-recall-safety-mcp,salmon_chaparral/web3-dao-treasury-contracts-mcp,salmon_chaparral/us-uk-gov-lobbying-rules-mcp,salmon_chaparral/food-nutrition-allergen-intel-mcp,salmon_chaparral/eu-uk-company-insolvency-tenders-mcp,salmon_chaparral/aviation-maritime-transport-mcp,salmon_chaparral/global-holidays-timezones-workdays-mcp,salmon_chaparral/open-models-datasets-hf-intel-mcp,salmon_chaparral/education-universities-courses-mcp,salmon_chaparral/telecom-asn-bgp-peering-intel-mcp,salmon_chaparral/clinical-pharma-rx-interactions-mcp,salmon_chaparral/earth-climate-disasters-mcp`
+- All-in-One 62-Server OAuth MCP Bundle: `https://mcp.apify.com/?tools=salmon_chaparral/ats-career-jobs-mcp,salmon_chaparral/domain-contact-tech-enricher,salmon_chaparral/shopify-store-intel,salmon_chaparral/seo-llms-auditor,salmon_chaparral/mobile-app-store-intel,salmon_chaparral/news-rss-article-mcp,salmon_chaparral/prediction-markets-mcp,salmon_chaparral/sec-edgar-filings-mcp,salmon_chaparral/substack-podcast-intel,salmon_chaparral/extension-plugin-intel,salmon_chaparral/events-discovery-mcp,salmon_chaparral/startup-company-registry-mcp,salmon_chaparral/pdf-document-markdown-mcp,salmon_chaparral/crypto-defi-markets-mcp,salmon_chaparral/github-repo-health-mcp,salmon_chaparral/npm-pypi-package-intel-mcp,salmon_chaparral/saas-pricing-changelog-mcp,salmon_chaparral/academic-papers-patents-mcp,salmon_chaparral/government-grants-tenders-mcp,salmon_chaparral/api-status-changelog-mcp,salmon_chaparral/ecommerce-price-stock-watch-mcp,salmon_chaparral/domain-whois-ssl-security-mcp,salmon_chaparral/cloud-pricing-gpu-rates-mcp,salmon_chaparral/cve-exploit-advisory-mcp,salmon_chaparral/sanctions-pep-compliance-mcp,salmon_chaparral/company-tech-hiring-signals-mcp,salmon_chaparral/hn-reddit-producthunt-pulse-mcp,salmon_chaparral/real-estate-macro-rates-mcp,salmon_chaparral/docker-helm-k8s-registry-mcp,salmon_chaparral/flights-weather-geodata-mcp,salmon_chaparral/fda-clinical-trials-drugs-mcp,salmon_chaparral/sports-scores-schedules-stats-mcp,salmon_chaparral/open-data-census-demographics-mcp,salmon_chaparral/legal-court-dockets-legislation-mcp,salmon_chaparral/email-dns-deliverability-mcp,salmon_chaparral/fx-commodities-central-banks-mcp,salmon_chaparral/open-science-arxiv-pubmed-mcp,salmon_chaparral/carbon-esg-energy-grid-mcp,salmon_chaparral/geospatial-osm-routing-mcp,salmon_chaparral/media-podcasts-books-movies-mcp,salmon_chaparral/supply-chain-maritime-trade-mcp,salmon_chaparral/ai-models-benchmarks-pricing-mcp,salmon_chaparral/cybersecurity-threat-ioc-mcp,salmon_chaparral/b2b-entity-lei-registry-mcp,salmon_chaparral/patent-trademark-ip-intel-mcp,salmon_chaparral/nonprofit-charity-990-intel-mcp,salmon_chaparral/consumer-product-recall-safety-mcp,salmon_chaparral/web3-dao-treasury-contracts-mcp,salmon_chaparral/us-uk-gov-lobbying-rules-mcp,salmon_chaparral/food-nutrition-allergen-intel-mcp,salmon_chaparral/eu-uk-company-insolvency-tenders-mcp,salmon_chaparral/aviation-maritime-transport-mcp,salmon_chaparral/global-holidays-timezones-workdays-mcp,salmon_chaparral/open-models-datasets-hf-intel-mcp,salmon_chaparral/education-universities-courses-mcp,salmon_chaparral/telecom-asn-bgp-peering-intel-mcp,salmon_chaparral/clinical-pharma-rx-interactions-mcp,salmon_chaparral/earth-climate-disasters-mcp,salmon_chaparral/software-licenses-oss-sbom-mcp,salmon_chaparral/wayback-web-archive-diff-mcp,salmon_chaparral/onchain-wallet-gas-security-mcp,salmon_chaparral/biotech-chem-protein-intel-mcp`
 
 ## Runnable Zero-Auth Starter Templates (6)
 
@@ -824,3 +824,55 @@ APIFY_TOKEN=apify_api_... npx -y github:CraftCamp1/apify-mcp-servers <slug>
 - Task: [NASA EONET Natural Disasters & USGS Earthquakes JSON API](https://apify.com/salmon_chaparral/earth-climate-disasters-mcp/examples/nasa-eonet-usgs-disasters-earthquakes-api)
 - Task: [NOAA NWS Severe Weather Alerts & USGS Streamflow API](https://apify.com/salmon_chaparral/earth-climate-disasters-mcp/examples/noaa-nws-severe-weather-usgs-streamflow-api)
 - Task: [Location AQI, GloFAS Flood & Multi-Hazard Climate Risk](https://apify.com/salmon_chaparral/earth-climate-disasters-mcp/examples/open-meteo-aqi-glofas-flood-climate-risk)
+
+### 59. OSS License, SBOM, OSV CVE & OpenSSF Scorecard MCP
+- Docs Page: https://craftcamp1.github.io/apify-mcp-servers/servers/software-licenses-oss-sbom-mcp.html
+- Apify Store: https://apify.com/salmon_chaparral/software-licenses-oss-sbom-mcp
+- OAuth MCP Endpoint: `https://mcp.apify.com/?tools=salmon_chaparral/software-licenses-oss-sbom-mcp`
+- Direct Standby MCP Endpoint: `https://salmon-chaparral--software-licenses-oss-sbom-mcp.apify.actor/mcp`
+- Glama Connector: https://glama.ai/mcp/connectors/io.github.CraftCamp1/software-licenses-oss-sbom-mcp
+- Official Registry ID: `io.github.CraftCamp1/software-licenses-oss-sbom-mcp`
+- Tools: `audit_package_compliance`, `check_osv_vulnerabilities`, `get_openssf_scorecard`, `lookup_spdx_license`, `analyze_sbom_dependencies`
+- Pricing: $0.0012-$0.0005 per OSS package audit, OSV check, OpenSSF Scorecard, or SPDX lookup, $0.0025-$0.0010 per multi-package SBOM & transitive dependency audit (404s and invalid coordinates never billed).
+- Task: [deps.dev SBOM, OSV CVE & OSS License Compliance API](https://apify.com/salmon_chaparral/software-licenses-oss-sbom-mcp/examples/depsdev-sbom-package-license-compliance-api)
+- Task: [OpenSSF Security Scorecard Supply-Chain Audit JSON API](https://apify.com/salmon_chaparral/software-licenses-oss-sbom-mcp/examples/openssf-scorecard-osv-supply-chain-audit)
+- Task: [SPDX OSS License Classifier & Copyleft Compliance API](https://apify.com/salmon_chaparral/software-licenses-oss-sbom-mcp/examples/spdx-oss-license-copyleft-compliance-lookup)
+
+### 60. Wayback Machine, Web Archive Diff & Common Crawl MCP
+- Docs Page: https://craftcamp1.github.io/apify-mcp-servers/servers/wayback-web-archive-diff-mcp.html
+- Apify Store: https://apify.com/salmon_chaparral/wayback-web-archive-diff-mcp
+- OAuth MCP Endpoint: `https://mcp.apify.com/?tools=salmon_chaparral/wayback-web-archive-diff-mcp`
+- Direct Standby MCP Endpoint: `https://salmon-chaparral--wayback-web-archive-diff-mcp.apify.actor/mcp`
+- Glama Connector: https://glama.ai/mcp/connectors/io.github.CraftCamp1/wayback-web-archive-diff-mcp
+- Official Registry ID: `io.github.CraftCamp1/wayback-web-archive-diff-mcp`
+- Tools: `list_wayback_snapshots`, `get_closest_snapshot`, `diff_archived_pages`, `search_commoncrawl_index`, `discover_historical_subdomains`
+- Pricing: $0.0012-$0.0005 per Wayback CDX, closest snapshot, Common Crawl, or CT subdomain query, $0.0025-$0.0010 per historical page diff & SHA-256 evidence report (SSRF/unarchived targets never billed).
+- Task: [Internet Archive Wayback Machine CDX Snapshot API](https://apify.com/salmon_chaparral/wayback-web-archive-diff-mcp/examples/wayback-machine-cdx-snapshot-history-api)
+- Task: [Wayback Machine Historical Webpage HTML Diff & Hash API](https://apify.com/salmon_chaparral/wayback-web-archive-diff-mcp/examples/wayback-archived-webpage-html-diff-evidence)
+- Task: [CertSpotter & crt.sh Historical Subdomain Discovery API](https://apify.com/salmon_chaparral/wayback-web-archive-diff-mcp/examples/commoncrawl-index-certspotter-subdomain-api)
+
+### 61. Onchain Wallet, BTC Mempool, Gas & Token Security MCP
+- Docs Page: https://craftcamp1.github.io/apify-mcp-servers/servers/onchain-wallet-gas-security-mcp.html
+- Apify Store: https://apify.com/salmon_chaparral/onchain-wallet-gas-security-mcp
+- OAuth MCP Endpoint: `https://mcp.apify.com/?tools=salmon_chaparral/onchain-wallet-gas-security-mcp`
+- Direct Standby MCP Endpoint: `https://salmon-chaparral--onchain-wallet-gas-security-mcp.apify.actor/mcp`
+- Glama Connector: https://glama.ai/mcp/connectors/io.github.CraftCamp1/onchain-wallet-gas-security-mcp
+- Official Registry ID: `io.github.CraftCamp1/onchain-wallet-gas-security-mcp`
+- Tools: `get_bitcoin_mempool_and_address`, `inspect_evm_wallet_portfolio`, `check_token_contract_security`, `resolve_ens_identity`, `get_evm_gas_and_tx`
+- Pricing: $0.0012-$0.0005 per Bitcoin mempool, EVM wallet, ENS, or gas/tx query, $0.0025-$0.0010 per multi-chain token honeypot & contract security audit (invalid 0x/BTC addresses never billed).
+- Task: [Mempool.space Bitcoin Fees, Mempool & Address UTXO API](https://apify.com/salmon_chaparral/onchain-wallet-gas-security-mcp/examples/mempool-bitcoin-fees-address-utxo-tracker)
+- Task: [GoPlus & Honeypot.is ERC-20 Token Security Audit API](https://apify.com/salmon_chaparral/onchain-wallet-gas-security-mcp/examples/goplus-honeypot-erc20-token-security-audit)
+- Task: [ENS Identity Resolution, EVM Wallet & Gas Tracker API](https://apify.com/salmon_chaparral/onchain-wallet-gas-security-mcp/examples/multichain-evm-wallet-ens-gas-tracker-api)
+
+### 62. Biotech Chemistry, ChEMBL, UniProt, PDB & Ensembl MCP
+- Docs Page: https://craftcamp1.github.io/apify-mcp-servers/servers/biotech-chem-protein-intel-mcp.html
+- Apify Store: https://apify.com/salmon_chaparral/biotech-chem-protein-intel-mcp
+- OAuth MCP Endpoint: `https://mcp.apify.com/?tools=salmon_chaparral/biotech-chem-protein-intel-mcp`
+- Direct Standby MCP Endpoint: `https://salmon-chaparral--biotech-chem-protein-intel-mcp.apify.actor/mcp`
+- Glama Connector: https://glama.ai/mcp/connectors/io.github.CraftCamp1/biotech-chem-protein-intel-mcp
+- Official Registry ID: `io.github.CraftCamp1/biotech-chem-protein-intel-mcp`
+- Tools: `lookup_pubchem_compound`, `search_chembl_bioactivity`, `search_uniprot_proteins`, `get_rcsb_pdb_structure`, `lookup_ensembl_gene`
+- Pricing: $0.0012-$0.0005 per PubChem, ChEMBL, UniProt, or RCSB PDB query, $0.0025-$0.0010 per Ensembl gene-to-protein-to-structure genomics dossier (404s and invalid IDs never billed).
+- Task: [PubChem Compound Chemistry, SMILES & Lipinski Ro5 API](https://apify.com/salmon_chaparral/biotech-chem-protein-intel-mcp/examples/pubchem-chembl-compound-lipinski-bioactivity)
+- Task: [RCSB PDB 3D Protein Structure & Resolution JSON API](https://apify.com/salmon_chaparral/biotech-chem-protein-intel-mcp/examples/uniprot-rcsb-pdb-protein-3d-structure-api)
+- Task: [Ensembl REST Gene Coordinates & Phenotype Lookup API](https://apify.com/salmon_chaparral/biotech-chem-protein-intel-mcp/examples/ensembl-gene-transcript-phenotype-lookup-api)

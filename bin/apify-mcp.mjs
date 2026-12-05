@@ -529,6 +529,42 @@ export const SERVERS = {
     glamaUrl: 'https://glama.ai/mcp/connectors/io.github.CraftCamp1/earth-climate-disasters-mcp',
     tools: ['monitor_natural_disasters', 'get_weather_streamflow_alerts', 'analyze_air_flood_marine_risk', 'assess_location_climate_risk'],
   },
+  'software-licenses-oss-sbom-mcp': {
+    title: 'OSS License, SBOM, OSV CVE & OpenSSF Scorecard MCP',
+    description: 'Audit npm, PyPI, Go, Cargo, Maven, NuGet, and RubyGems packages across Google deps.dev SBOM graphs, OSV.dev CVEs, OpenSSF Security Scorecards, SPDX copyleft rules, and ClearlyDefined over pure HTTP.',
+    oauthUrl: 'https://mcp.apify.com/?tools=salmon_chaparral/software-licenses-oss-sbom-mcp',
+    standbyUrl: 'https://salmon-chaparral--software-licenses-oss-sbom-mcp.apify.actor/mcp',
+    storeUrl: 'https://apify.com/salmon_chaparral/software-licenses-oss-sbom-mcp',
+    glamaUrl: 'https://glama.ai/mcp/connectors/io.github.CraftCamp1/software-licenses-oss-sbom-mcp',
+    tools: ['audit_package_compliance', 'check_osv_vulnerabilities', 'get_openssf_scorecard', 'lookup_spdx_license', 'analyze_sbom_dependencies'],
+  },
+  'wayback-web-archive-diff-mcp': {
+    title: 'Wayback Machine, Web Archive Diff & Common Crawl MCP',
+    description: 'Query Internet Archive Wayback Machine CDX snapshots, diff historical webpages with SHA-256 evidence hashes, search Common Crawl CDX indexes, and discover historical subdomains via CT logs over pure HTTP.',
+    oauthUrl: 'https://mcp.apify.com/?tools=salmon_chaparral/wayback-web-archive-diff-mcp',
+    standbyUrl: 'https://salmon-chaparral--wayback-web-archive-diff-mcp.apify.actor/mcp',
+    storeUrl: 'https://apify.com/salmon_chaparral/wayback-web-archive-diff-mcp',
+    glamaUrl: 'https://glama.ai/mcp/connectors/io.github.CraftCamp1/wayback-web-archive-diff-mcp',
+    tools: ['list_wayback_snapshots', 'get_closest_snapshot', 'diff_archived_pages', 'search_commoncrawl_index', 'discover_historical_subdomains'],
+  },
+  'onchain-wallet-gas-security-mcp': {
+    title: 'Onchain Wallet, BTC Mempool, Gas & Token Security MCP',
+    description: 'Query Mempool.space Bitcoin fees & UTXOs, inspect multi-chain EVM wallet portfolios, audit ERC-20/BEP-20 tokens with GoPlus & Honeypot.is, resolve ENS identities, and track EVM gas over pure HTTP.',
+    oauthUrl: 'https://mcp.apify.com/?tools=salmon_chaparral/onchain-wallet-gas-security-mcp',
+    standbyUrl: 'https://salmon-chaparral--onchain-wallet-gas-security-mcp.apify.actor/mcp',
+    storeUrl: 'https://apify.com/salmon_chaparral/onchain-wallet-gas-security-mcp',
+    glamaUrl: 'https://glama.ai/mcp/connectors/io.github.CraftCamp1/onchain-wallet-gas-security-mcp',
+    tools: ['get_bitcoin_mempool_and_address', 'inspect_evm_wallet_portfolio', 'check_token_contract_security', 'resolve_ens_identity', 'get_evm_gas_and_tx'],
+  },
+  'biotech-chem-protein-intel-mcp': {
+    title: 'Biotech Chemistry, ChEMBL, UniProt, PDB & Ensembl MCP',
+    description: 'Resolve NIH PubChem compounds & Lipinski Ro5, query EMBL-EBI ChEMBL IC50/Ki drug bioactivity, inspect UniProt Swiss-Prot proteins, retrieve RCSB PDB 3D structures, and build Ensembl genomics dossiers over pure HTTP.',
+    oauthUrl: 'https://mcp.apify.com/?tools=salmon_chaparral/biotech-chem-protein-intel-mcp',
+    standbyUrl: 'https://salmon-chaparral--biotech-chem-protein-intel-mcp.apify.actor/mcp',
+    storeUrl: 'https://apify.com/salmon_chaparral/biotech-chem-protein-intel-mcp',
+    glamaUrl: 'https://glama.ai/mcp/connectors/io.github.CraftCamp1/biotech-chem-protein-intel-mcp',
+    tools: ['lookup_pubchem_compound', 'search_chembl_bioactivity', 'search_uniprot_proteins', 'get_rcsb_pdb_structure', 'lookup_ensembl_gene'],
+  },
 };
 
 export function resolveEndpoint(slug, { direct = false } = {}) {
@@ -671,7 +707,7 @@ function printHelp() {
     '',
     'Available server slugs:',
     ...Object.entries(SERVERS).map(([slug, info]) => `  ${slug.padEnd(30)} ${info.title}`),
-    '  all                            All 58 servers bundled on mcp.apify.com',
+    '  all                            All 62 servers bundled on mcp.apify.com',
   ];
   process.stdout.write(`${lines.join('\n')}\n`);
 }
