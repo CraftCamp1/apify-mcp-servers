@@ -72,19 +72,29 @@ async function main() {
 
   const results = await runPool(queue);
 
-  // Verify Official MCP Registry
-  const regRes = await fetch('https://registry.modelcontextprotocol.io/v0/servers?search=CraftCamp1', {
-    headers: { 'User-Agent': 'apify-mcp-servers-link-check/1.0' },
-  });
-  if (!regRes.ok) {
-    throw new Error(`Official MCP Registry returned HTTP ${regRes.status}`);
+  // Verify Official MCP Registry (paginate through all version rows via nextCursor)
+  const indexed = new Set();
+  let cursor = null;
+  for (let page = 0; page < 20; page++) {
+    const regUrl = new URL('https://registry.modelcontextprotocol.io/v0/servers');
+    regUrl.searchParams.set('search', 'CraftCamp1');
+    regUrl.searchParams.set('limit', '100');
+    if (cursor) regUrl.searchParams.set('cursor', cursor);
+    const regRes = await fetch(regUrl.toString(), {
+      headers: { 'User-Agent': 'apify-mcp-servers-link-check/1.0' },
+    });
+    if (!regRes.ok) {
+      throw new Error(`Official MCP Registry returned HTTP ${regRes.status}`);
+    }
+    const regJson = await regRes.json();
+    for (const item of regJson.servers || []) {
+      if (item?._meta?.['io.modelcontextprotocol.registry/official']?.isLatest) {
+        indexed.add((item.server || item).name);
+      }
+    }
+    cursor = regJson?.metadata?.nextCursor || null;
+    if (!cursor) break;
   }
-  const regJson = await regRes.json();
-  const indexed = new Set(
-    (regJson.servers || [])
-      .filter((item) => item?._meta?.['io.modelcontextprotocol.registry/official']?.isLatest)
-      .map((item) => (item.server || item).name),
-  );
   const missingRegistry = slugs
     .map((s) => `io.github.CraftCamp1/${s}`)
     .filter((name) => !indexed.has(name));
