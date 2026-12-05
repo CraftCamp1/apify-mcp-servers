@@ -115,6 +115,20 @@ pip install langchain-mcp-adapters langgraph langchain-openai
 APIFY_TOKEN=apify_api_... python templates/greenhouse-lever-ashby-ats-jobs/langchain_agent.py
 ```
 
+### CrewAI (Python)
+
+```bash
+pip install crewai "crewai-tools[mcp]"
+APIFY_TOKEN=apify_api_... OPENAI_API_KEY=sk-... python templates/greenhouse-lever-ashby-ats-jobs/crewai_agent.py
+```
+
+### OpenAI Agents SDK (Python)
+
+```bash
+pip install openai-agents
+APIFY_TOKEN=apify_api_... OPENAI_API_KEY=sk-... python templates/greenhouse-lever-ashby-ats-jobs/openai_agents_sdk.py
+```
+
 ## Why Upgrade from the Single-Board Script to the Hosted MCP Server
 
 | Capability | Local `demo.mjs` | Hosted `ats-career-jobs-mcp` |

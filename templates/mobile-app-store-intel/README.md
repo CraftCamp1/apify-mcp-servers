@@ -115,6 +115,20 @@ pip install langchain-mcp-adapters langgraph langchain-openai
 APIFY_TOKEN=apify_api_... python templates/mobile-app-store-intel/langchain_agent.py
 ```
 
+### CrewAI (Python)
+
+```bash
+pip install crewai "crewai-tools[mcp]"
+APIFY_TOKEN=apify_api_... OPENAI_API_KEY=sk-... python templates/mobile-app-store-intel/crewai_agent.py
+```
+
+### OpenAI Agents SDK (Python)
+
+```bash
+pip install openai-agents
+APIFY_TOKEN=apify_api_... OPENAI_API_KEY=sk-... python templates/mobile-app-store-intel/openai_agents_sdk.py
+```
+
 ## Why Upgrade from the Local Script to the Hosted MCP Server
 
 | Capability | Local `demo.mjs` | Hosted `mobile-app-store-intel` |

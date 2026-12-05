@@ -25,3 +25,15 @@ claude mcp add --transport http seo-llms-auditor \
 ```
 
 Need 1-click JSON configs for **Claude Desktop**, **Cursor**, **Windsurf**, **VS Code Copilot**, or **Cline**? Open the [1-Click MCP Client Config Generator](https://craftcamp1.github.io/apify-mcp-servers/#config-generator).
+
+## Framework Buyer Starters (5 Store-Indexed Actors)
+
+Copy-paste **LangChain**, **CrewAI**, **n8n**, and **OpenAI Agents SDK** starter templates for all 5 Apify Store-indexed Actors ($0 start, `$5/mo` free credits):
+
+| Indexed Actor | LangChain | CrewAI | OpenAI Agents SDK | n8n Workflow | Live Starter Page |
+| :--- | :--- | :--- | :--- | :--- | :--- |
+| **`shopify-store-intel`** | [`langchain_agent.py`](../templates/shopify-store-intel/langchain_agent.py) | [`crewai_agent.py`](../templates/shopify-store-intel/crewai_agent.py) | [`openai_agents_sdk.py`](../templates/shopify-store-intel/openai_agents_sdk.py) | [`n8n-workflow.json`](../templates/shopify-store-intel/n8n-workflow.json) | [Starter](https://craftcamp1.github.io/apify-mcp-servers/templates/shopify-store-intel-starter.html) |
+| **`mobile-app-store-intel`** | [`langchain_agent.py`](../templates/mobile-app-store-intel/langchain_agent.py) | [`crewai_agent.py`](../templates/mobile-app-store-intel/crewai_agent.py) | [`openai_agents_sdk.py`](../templates/mobile-app-store-intel/openai_agents_sdk.py) | [`n8n-workflow.json`](../templates/mobile-app-store-intel/n8n-workflow.json) | [Starter](https://craftcamp1.github.io/apify-mcp-servers/templates/mobile-app-store-intel-starter.html) |
+| **`seo-llms-auditor`** | [`langchain_agent.py`](../templates/seo-llms-auditor/langchain_agent.py) | [`crewai_agent.py`](../templates/seo-llms-auditor/crewai_agent.py) | [`openai_agents_sdk.py`](../templates/seo-llms-auditor/openai_agents_sdk.py) | [`n8n-workflow.json`](../templates/seo-llms-auditor/n8n-workflow.json) | [Starter](https://craftcamp1.github.io/apify-mcp-servers/templates/seo-llms-auditor-starter.html) |
+| **`ats-career-jobs-mcp`** | [`langchain_agent.py`](../templates/greenhouse-lever-ashby-ats-jobs/langchain_agent.py) | [`crewai_agent.py`](../templates/greenhouse-lever-ashby-ats-jobs/crewai_agent.py) | [`openai_agents_sdk.py`](../templates/greenhouse-lever-ashby-ats-jobs/openai_agents_sdk.py) | [`n8n-workflow.json`](../templates/greenhouse-lever-ashby-ats-jobs/n8n-workflow.json) | [Starter](https://craftcamp1.github.io/apify-mcp-servers/templates/greenhouse-lever-ashby-ats-jobs-starter.html) |
+| **`domain-contact-tech-enricher`** | [`langchain_agent.py`](../templates/domain-contact-tech-enricher/langchain_agent.py) | [`crewai_agent.py`](../templates/domain-contact-tech-enricher/crewai_agent.py) | [`openai_agents_sdk.py`](../templates/domain-contact-tech-enricher/openai_agents_sdk.py) | [`n8n-workflow.json`](../templates/domain-contact-tech-enricher/n8n-workflow.json) | [Starter](https://craftcamp1.github.io/apify-mcp-servers/templates/domain-contact-tech-enricher-starter.html) |

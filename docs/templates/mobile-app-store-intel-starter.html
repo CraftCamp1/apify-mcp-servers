@@ -43,7 +43,7 @@
       "name": "Apple App Store & Google Play Intel, Charts & Reviews + MCP Starter",
       "codeRepository": "https://github.com/CraftCamp1/apify-mcp-servers/tree/main/templates/mobile-app-store-intel",
       "programmingLanguage": ["JavaScript", "Python", "JSON"],
-      "runtimePlatform": "Node.js >= 20, Claude Desktop, Cursor, Windsurf, VS Code, Cline, Claude Code, n8n, LangChain",
+      "runtimePlatform": "Node.js >= 20, Claude Desktop, Cursor, Windsurf, VS Code, Cline, Claude Code, n8n, LangChain, CrewAI, OpenAI Agents SDK",
       "license": "https://opensource.org/licenses/MIT"
     },
     {
@@ -158,6 +158,32 @@ client = MultiServerMCPClient({
     }
 })
 tools = await client.get_tools()</code></pre>
+      <h3>CrewAI (Python <code>crewai-tools[mcp]</code>)</h3>
+      <pre><code>from crewai import Agent, Crew, Task
+from crewai_tools import MCPServerAdapter
+
+server_params = {
+    "url": "https://mcp.apify.com/?tools=salmon_chaparral/mobile-app-store-intel",
+    "transport": "streamable-http",
+    "headers": {"Authorization": f"Bearer {APIFY_TOKEN}"},
+}
+with MCPServerAdapter(server_params) as mcp_tools:
+    agent = Agent(role="Mobile ASO Research Analyst", goal="Run live MCP lookups", backstory="Uses Apify MCP", tools=mcp_tools)
+    task = Task(description="Search Apple App Store and Google Play for top 5 US &#x27;habit tracker&#x27; apps and summarize ratings, pricing, and ASO signals.", expected_output="Structured summary", agent=agent)
+    print(Crew(agents=[agent], tasks=[task]).kickoff())</code></pre>
+
+      <h3>OpenAI Agents SDK (Python <code>openai-agents</code>)</h3>
+      <pre><code>from agents import Agent, Runner
+from agents.mcp import MCPServerStreamableHttp
+
+async with MCPServerStreamableHttp(
+    name="mobile-app-store-intel",
+    params={"url": "https://mcp.apify.com/?tools=salmon_chaparral/mobile-app-store-intel", "headers": {"Authorization": f"Bearer {APIFY_TOKEN}"}},
+) as mcp_server:
+    agent = Agent(name="Mobile ASO Research Analyst", instructions="Use Apify MCP tools.", mcp_servers=[mcp_server])
+    result = await Runner.run(agent, "Search Apple App Store and Google Play for top 5 US &#x27;habit tracker&#x27; apps and summarize ratings, pricing, and ASO signals.")
+    print(result.final_output)</code></pre>
+      <p class="note">Full runnable scripts: <a href="https://github.com/CraftCamp1/apify-mcp-servers/blob/main/templates/mobile-app-store-intel/langchain_agent.py" target="_blank" rel="noopener"><code>langchain_agent.py</code></a> &middot; <a href="https://github.com/CraftCamp1/apify-mcp-servers/blob/main/templates/mobile-app-store-intel/crewai_agent.py" target="_blank" rel="noopener"><code>crewai_agent.py</code></a> &middot; <a href="https://github.com/CraftCamp1/apify-mcp-servers/blob/main/templates/mobile-app-store-intel/openai_agents_sdk.py" target="_blank" rel="noopener"><code>openai_agents_sdk.py</code></a> &middot; <a href="https://github.com/CraftCamp1/apify-mcp-servers/blob/main/templates/mobile-app-store-intel/n8n-workflow.json" target="_blank" rel="noopener"><code>n8n-workflow.json</code></a></p>
     </section>
 
     <section class="panel">

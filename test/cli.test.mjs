@@ -135,3 +135,27 @@ test('starter templates contain valid Cursor MCP, n8n workflow JSON, and solutio
     assert.match(html, /<script src="\.\.\/mcp-config\.js"><\/script>/);
   }
 });
+
+test('5 Store-indexed Actors include LangChain, CrewAI, n8n, and OpenAI Agents SDK starters', () => {
+  const indexed5 = [
+    ['shopify-store-intel', 'shopify-store-intel', 'shopify-store-intel-starter.html'],
+    ['mobile-app-store-intel', 'mobile-app-store-intel', 'mobile-app-store-intel-starter.html'],
+    ['seo-llms-auditor', 'seo-llms-auditor', 'seo-llms-auditor-starter.html'],
+    ['greenhouse-lever-ashby-ats-jobs', 'ats-career-jobs-mcp', 'greenhouse-lever-ashby-ats-jobs-starter.html'],
+    ['domain-contact-tech-enricher', 'domain-contact-tech-enricher', 'domain-contact-tech-enricher-starter.html'],
+  ];
+  for (const [dir, slug, htmlFile] of indexed5) {
+    for (const file of ['langchain_agent.py', 'crewai_agent.py', 'openai_agents_sdk.py', 'n8n-workflow.json']) {
+      const content = readFileSync(join('templates', dir, file), 'utf8');
+      assert.match(content, new RegExp(slug), `${dir}/${file} should reference ${slug}`);
+    }
+    const html = readFileSync(join('docs', 'templates', htmlFile), 'utf8');
+    for (const label of ['LangChain', 'CrewAI', 'OpenAI Agents SDK', 'n8n Workflow']) {
+      assert.match(html, new RegExp(label), `${htmlFile} should include ${label}`);
+    }
+  }
+  const recipesReadme = readFileSync(join('recipes', 'README.md'), 'utf8');
+  assert.match(recipesReadme, /Framework Buyer Starters/);
+  assert.match(recipesReadme, /crewai_agent\.py/);
+  assert.match(recipesReadme, /openai_agents_sdk\.py/);
+});
