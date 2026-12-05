@@ -120,8 +120,14 @@ cd apify-mcp-servers
 node templates/seo-llms-auditor/demo.mjs --url https://docs.stripe.com</code></pre>
     </section>
 
+    <section class="panel" id="config-generator" aria-label="Interactive MCP Client Config Generator">
+      <h2>2. 1-Click MCP Client Config Generator</h2>
+      <p class="note" style="margin-bottom:14px;">Pick Claude Desktop, Cursor, Windsurf, VS Code Copilot, Cline, or Claude Code and click <strong>Copy Config</strong>:</p>
+      <div class="cfg-widget" data-mcp-config-generator data-slug="seo-llms-auditor" data-title="Technical SEO &amp; llms.txt AI Auditor"></div>
+    </section>
+
     <section class="panel">
-      <h2>2. Copy-Paste MCP Setups (Scored SEO Audits, AI Readiness &amp; Sitemaps)</h2>
+      <h2>3. Copy-Paste MCP Setups (Scored SEO Audits, AI Readiness &amp; Sitemaps)</h2>
       <h3>Claude Code (Apify OAuth 2.1)</h3>
       <pre><code>claude mcp add --transport http seo-llms-auditor \
   "https://mcp.apify.com/?tools=salmon_chaparral/seo-llms-auditor"</code></pre>
@@ -159,6 +165,7 @@ tools = await client.get_tools()</code></pre>
       <div class="sibling-links">
         <a href="./shopify-store-intel-starter.html">Shopify Store Intel, App Stack &amp; Catalog Scraper + MCP Starter</a>
         <a href="./domain-contact-tech-enricher-starter.html">B2B Domain Contact, DNS MX/SPF/DMARC &amp; Tech-Stack Enricher MCP Starter</a>
+        <a href="./mobile-app-store-intel-starter.html">Apple App Store &amp; Google Play Intel, Charts &amp; Reviews MCP Starter</a>
         <a href="../servers/seo-llms-auditor.html">Technical SEO &amp; llms.txt AI Auditor MCP Full Tool Reference</a>
       </div>
     </section>
@@ -167,5 +174,6 @@ tools = await client.get_tools()</code></pre>
   <footer class="site-footer wrap">
     <span>Published by <a href="https://github.com/CraftCamp1">CraftCamp1</a> &middot; <a href="../">Hub</a> &middot; <a href="../llms.txt">llms.txt</a> &middot; <a href="../llms-full.txt">llms-full.txt</a> &middot; <a href="../sitemap.xml">sitemap.xml</a></span>
   </footer>
+  <script src="../mcp-config.js"></script>
 </body>
 </html>

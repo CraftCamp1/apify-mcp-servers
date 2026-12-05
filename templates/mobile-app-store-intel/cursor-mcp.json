@@ -1,0 +1,10 @@
+{
+  "mcpServers": {
+    "mobile-app-store-intel": {
+      "url": "https://mcp.apify.com/?tools=salmon_chaparral/mobile-app-store-intel",
+      "headers": {
+        "Authorization": "Bearer YOUR_APIFY_TOKEN"
+      }
+    }
+  }
+}

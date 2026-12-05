@@ -15,8 +15,10 @@ node templates/shopify-store-intel/demo.mjs --store allbirds.com --limit 5
 
 - **Apify Store:** https://apify.com/salmon_chaparral/shopify-store-intel
 - **Remote Streamable HTTP Endpoint:** `https://mcp.apify.com/?tools=salmon_chaparral/shopify-store-intel`
+- **Direct Standby Endpoint:** `https://salmon-chaparral--shopify-store-intel.apify.actor/mcp`
 - **Glama Connector:** https://glama.ai/mcp/connectors/io.github.CraftCamp1/shopify-store-intel
 - **Official MCP Registry:** `io.github.CraftCamp1/shopify-store-intel`
+- **1-Click Client Config Generator:** https://craftcamp1.github.io/apify-mcp-servers/templates/shopify-store-intel-starter.html#config-generator
 
 ### Claude Code
 
@@ -24,9 +26,83 @@ node templates/shopify-store-intel/demo.mjs --store allbirds.com --limit 5
 bash templates/shopify-store-intel/claude-code.sh
 ```
 
-### Cursor
+### Claude Desktop (`claude_desktop_config.json`)
+
+```json
+{
+  "mcpServers": {
+    "shopify-store-intel": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "mcp-remote",
+        "https://salmon-chaparral--shopify-store-intel.apify.actor/mcp",
+        "--header",
+        "Authorization: Bearer YOUR_APIFY_TOKEN"
+      ]
+    }
+  }
+}
+```
+
+### Cursor (`.cursor/mcp.json`)
 
 Copy [`cursor-mcp.json`](./cursor-mcp.json) into `.cursor/mcp.json` (or `~/.cursor/mcp.json`) and set your Apify API token.
+
+### Windsurf (`~/.codeium/windsurf/mcp_config.json`)
+
+```json
+{
+  "mcpServers": {
+    "shopify-store-intel": {
+      "serverUrl": "https://salmon-chaparral--shopify-store-intel.apify.actor/mcp",
+      "headers": {
+        "Authorization": "Bearer YOUR_APIFY_TOKEN"
+      }
+    }
+  }
+}
+```
+
+### VS Code (`.vscode/mcp.json`)
+
+```json
+{
+  "inputs": [
+    {
+      "id": "apify_token",
+      "type": "promptString",
+      "description": "Apify API Token",
+      "password": true
+    }
+  ],
+  "servers": {
+    "shopify-store-intel": {
+      "type": "http",
+      "url": "https://salmon-chaparral--shopify-store-intel.apify.actor/mcp",
+      "headers": {
+        "Authorization": "Bearer ${input:apify_token}"
+      }
+    }
+  }
+}
+```
+
+### Cline (`cline_mcp_settings.json`)
+
+```json
+{
+  "mcpServers": {
+    "shopify-store-intel": {
+      "type": "streamableHttp",
+      "url": "https://salmon-chaparral--shopify-store-intel.apify.actor/mcp",
+      "headers": {
+        "Authorization": "Bearer YOUR_APIFY_TOKEN"
+      }
+    }
+  }
+}
+```
 
 ### n8n
 

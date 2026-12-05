@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Greenhouse, Lever &amp; Ashby ATS Jobs Scraper + MCP Starter (Claude Code, Cursor, n8n, LangChain)</title>
+  <meta name="description" content="Zero-auth runnable Node.js starter and copy-paste Claude Code, Cursor, n8n, and LangChain MCP configs for scraping live Greenhouse, Lever, and Ashby career job boards." />
+  <link rel="canonical" href="https://craftcamp1.github.io/apify-mcp-servers/templates/greenhouse-lever-ashby-ats-jobs-starter.html" />
+  <meta property="og:type" content="article" />
+  <meta property="og:site_name" content="CraftCamp1 Apify Remote MCP Servers" />
+  <meta property="og:locale" content="en_US" />
+  <meta property="og:title" content="Greenhouse, Lever &amp; Ashby ATS Jobs Scraper + MCP Starter" />
+  <meta property="og:description" content="Run a zero-auth Node.js ATS jobs extractor right away, then connect Claude Code, Cursor, n8n, or LangChain to Multi-ATS Career Jobs MCP across 7 ATS platforms." />
+  <meta property="og:url" content="https://craftcamp1.github.io/apify-mcp-servers/templates/greenhouse-lever-ashby-ats-jobs-starter.html" />
+  <meta property="og:image" content="https://craftcamp1.github.io/apify-mcp-servers/og-card.png" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:image:alt" content="Greenhouse, Lever &amp; Ashby ATS Jobs Scraper + MCP Starter" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Greenhouse, Lever &amp; Ashby ATS Jobs Scraper + MCP Starter" />
+  <meta name="twitter:description" content="Zero-auth Node.js demo plus copy-paste Claude Code, Cursor, n8n, and LangChain MCP setups for Greenhouse, Lever, and Ashby job boards." />
+  <meta name="twitter:image" content="https://craftcamp1.github.io/apify-mcp-servers/og-card.png" />
+  <link rel="stylesheet" href="../style.css" />
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "TechArticle",
+      "headline": "Greenhouse, Lever & Ashby ATS Jobs Scraper + MCP Starter (Claude Code, Cursor, n8n, LangChain)",
+      "description": "Zero-auth runnable Node.js starter and copy-paste Claude Code, Cursor, n8n, and LangChain MCP configs for scraping live Greenhouse, Lever, and Ashby career job boards.",
+      "url": "https://craftcamp1.github.io/apify-mcp-servers/templates/greenhouse-lever-ashby-ats-jobs-starter.html",
+      "datePublished": "2026-12-05",
+      "dateModified": "2026-12-05",
+      "author": {
+        "@type": "Organization",
+        "name": "CraftCamp1",
+        "url": "https://github.com/CraftCamp1"
+      }
+    },
+    {
+      "@type": "SoftwareSourceCode",
+      "name": "Greenhouse, Lever & Ashby ATS Jobs Scraper + MCP Starter",
+      "codeRepository": "https://github.com/CraftCamp1/apify-mcp-servers/tree/main/templates/greenhouse-lever-ashby-ats-jobs",
+      "programmingLanguage": ["JavaScript", "Python", "JSON"],
+      "runtimePlatform": "Node.js >= 20, Claude Code, Cursor, n8n, LangChain",
+      "license": "https://opensource.org/licenses/MIT"
+    },
+    {
+      "@type": "HowTo",
+      "name": "Run the Greenhouse, Lever & Ashby ATS Jobs Starter and Connect MCP",
+      "step": [
+        {
+          "@type": "HowToStep",
+          "position": 1,
+          "name": "Run the zero-auth Node.js extractor",
+          "text": "Run `node templates/greenhouse-lever-ashby-ats-jobs/demo.mjs --limit 5` to fetch live Stripe Greenhouse and Linear Ashby job JSON with zero API keys."
+        },
+        {
+          "@type": "HowToStep",
+          "position": 2,
+          "name": "Connect Claude Code or Cursor to the hosted MCP server",
+          "text": "Add `https://mcp.apify.com/?tools=salmon_chaparral/ats-career-jobs-mcp` via Apify OAuth or Bearer token to unlock 7-ATS auto-detection."
+        },
+        {
+          "@type": "HowToStep",
+          "position": 3,
+          "name": "Automate in n8n or LangChain",
+          "text": "Import `n8n-workflow.json` or run `langchain_agent.py` with `langchain-mcp-adapters` to query `detect_company_ats`, `extract_company_jobs`, and `search_jobs_across_companies`."
+        }
+      ]
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Apify Remote MCP Servers",
+          "item": "https://craftcamp1.github.io/apify-mcp-servers/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Greenhouse, Lever & Ashby ATS Jobs Starter",
+          "item": "https://craftcamp1.github.io/apify-mcp-servers/templates/greenhouse-lever-ashby-ats-jobs-starter.html"
+        }
+      ]
+    }
+  ]
+}
+  </script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="wrap">
+      <nav class="breadcrumb" aria-label="Breadcrumb">
+        <a href="../">&larr; All Remote MCP Servers</a> &middot;
+        <a href="../servers/ats-career-jobs-mcp.html">Server Reference</a> &middot;
+        <a href="../guides/ats-jobs-api-claude-cursor-mcp-comparison.html">Comparison Guide</a> &middot;
+        <a href="../llms.txt">llms.txt</a>
+      </nav>
+      <div class="eyebrow">Runnable Starter Template &middot; Zero-Auth Demo + MCP Setup</div>
+      <h1>Greenhouse, Lever &amp; Ashby ATS Jobs Scraper + MCP Starter</h1>
+      <p class="lead">Run a zero-dependency Node.js extractor against live Greenhouse, Lever, and Ashby job boards in seconds, then drop the hosted Multi-ATS Career Jobs MCP into Claude Code, Cursor, n8n, or LangChain for 7-ATS domain auto-detection.</p>
+      <div class="header-actions">
+        <a class="btn btn-primary" href="https://apify.com/salmon_chaparral/ats-career-jobs-mcp" target="_blank" rel="noopener">Open on Apify Store</a>
+        <a class="btn btn-secondary" href="https://github.com/CraftCamp1/apify-mcp-servers/tree/main/templates/greenhouse-lever-ashby-ats-jobs" target="_blank" rel="noopener">Template Source Files</a>
+        <a class="btn btn-secondary" href="https://glama.ai/mcp/connectors/io.github.CraftCamp1/ats-career-jobs-mcp" target="_blank" rel="noopener">Glama Connector</a>
+      </div>
+    </div>
+  </header>
+
+  <main class="wrap page-main">
+    <section class="panel">
+      <h2>1. Zero-Auth Local Demo (Node.js &gt;= 20)</h2>
+      <p class="note">No API key, no browser, no npm install. Pulls live JSON directly from Greenhouse and Ashby public job-board APIs:</p>
+      <pre><code>git clone https://github.com/CraftCamp1/apify-mcp-servers.git
+cd apify-mcp-servers
+node templates/greenhouse-lever-ashby-ats-jobs/demo.mjs --query engineer --remote --limit 5</code></pre>
+    </section>
+
+    <section class="panel" id="config-generator" aria-label="Interactive MCP Client Config Generator">
+      <h2>2. 1-Click MCP Client Config Generator</h2>
+      <p class="note" style="margin-bottom:14px;">Pick Claude Desktop, Cursor, Windsurf, VS Code Copilot, Cline, or Claude Code and click <strong>Copy Config</strong>:</p>
+      <div class="cfg-widget" data-mcp-config-generator data-slug="ats-career-jobs-mcp" data-title="Multi-ATS Career Jobs MCP"></div>
+    </section>
+
+    <section class="panel">
+      <h2>3. Copy-Paste MCP Setups (7 ATS Platforms + Domain Auto-Detection)</h2>
+      <h3>Claude Code (Apify OAuth 2.1)</h3>
+      <pre><code>claude mcp add --transport http ats-career-jobs \
+  "https://mcp.apify.com/?tools=salmon_chaparral/ats-career-jobs-mcp"</code></pre>
+
+      <h3>Cursor (<code>.cursor/mcp.json</code>)</h3>
+      <pre><code>{
+  "mcpServers": {
+    "ats-career-jobs-mcp": {
+      "url": "https://mcp.apify.com/?tools=salmon_chaparral/ats-career-jobs-mcp",
+      "headers": {
+        "Authorization": "Bearer YOUR_APIFY_TOKEN"
+      }
+    }
+  }
+}</code></pre>
+
+      <h3>n8n Workflow (Importable JSON)</h3>
+      <p class="note">Download and import <a href="https://github.com/CraftCamp1/apify-mcp-servers/blob/main/templates/greenhouse-lever-ashby-ats-jobs/n8n-workflow.json" target="_blank" rel="noopener"><code>templates/greenhouse-lever-ashby-ats-jobs/n8n-workflow.json</code></a> with an n8n Header Auth credential (<code>Authorization: Bearer YOUR_APIFY_TOKEN</code>).</p>
+
+      <h3>LangChain (Python <code>langchain-mcp-adapters</code>)</h3>
+      <pre><code>from langchain_mcp_adapters.client import MultiServerMCPClient
+
+client = MultiServerMCPClient({
+    "ats-career-jobs": {
+        "transport": "streamable_http",
+        "url": "https://mcp.apify.com/?tools=salmon_chaparral/ats-career-jobs-mcp",
+        "headers": {"Authorization": f"Bearer {APIFY_TOKEN}"},
+    }
+})
+tools = await client.get_tools()</code></pre>
+    </section>
+
+    <section class="panel">
+      <h2>More Runnable MCP Starter Templates</h2>
+      <div class="sibling-links">
+        <a href="./polymarket-kalshi-prediction-markets-mcp-starter.html">Polymarket + Kalshi Prediction Markets Odds &amp; Orderbooks MCP Starter</a>
+        <a href="./sec-edgar-10k-8k-filings-mcp-starter.html">SEC EDGAR 10-K / 8-K Filings, XBRL &amp; Form 4 MCP Starter</a>
+        <a href="./mobile-app-store-intel-starter.html">Apple App Store &amp; Google Play Intel, Charts &amp; Reviews MCP Starter</a>
+        <a href="../servers/ats-career-jobs-mcp.html">Multi-ATS Career Jobs MCP Full Tool Reference</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer wrap">
+    <span>Published by <a href="https://github.com/CraftCamp1">CraftCamp1</a> &middot; <a href="../">Hub</a> &middot; <a href="../llms.txt">llms.txt</a> &middot; <a href="../llms-full.txt">llms-full.txt</a> &middot; <a href="../sitemap.xml">sitemap.xml</a></span>
+  </footer>
+  <script src="../mcp-config.js"></script>
+</body>
+</html>

@@ -126,6 +126,20 @@
         );
       },
     },
+    {
+      id: "claude-code",
+      label: "Claude Code",
+      path: "Terminal (Claude Code CLI)",
+      build: function (slug) {
+        return (
+          "claude mcp add --transport http " +
+          slug +
+          ' \\\n  "https://mcp.apify.com/?tools=salmon_chaparral/' +
+          slug +
+          '"'
+        );
+      },
+    },
   ];
 
   function standbyUrl(slug) {

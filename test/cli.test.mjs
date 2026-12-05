@@ -88,6 +88,7 @@ test('starter templates contain valid Cursor MCP, n8n workflow JSON, and solutio
     ['shopify-store-intel', 'shopify-store-intel', 'shopify-store-intel-starter.html'],
     ['seo-llms-auditor', 'seo-llms-auditor', 'seo-llms-auditor-starter.html'],
     ['domain-contact-tech-enricher', 'domain-contact-tech-enricher', 'domain-contact-tech-enricher-starter.html'],
+    ['mobile-app-store-intel', 'mobile-app-store-intel', 'mobile-app-store-intel-starter.html'],
     ['news-rss-article-mcp', 'news-rss-article-mcp', 'news-rss-article-mcp-starter.html'],
     ['substack-podcast-intel', 'substack-podcast-intel', 'substack-podcast-intel-starter.html'],
     ['extension-plugin-intel', 'extension-plugin-intel', 'extension-plugin-intel-starter.html'],
@@ -101,7 +102,25 @@ test('starter templates contain valid Cursor MCP, n8n workflow JSON, and solutio
     assert.match(html, /"@type": "SoftwareSourceCode"/);
     assert.match(html, /"@type": "BreadcrumbList"/);
   }
+  const wave1StarterHtml = [
+    ['shopify-store-intel-starter.html', 'shopify-store-intel'],
+    ['mobile-app-store-intel-starter.html', 'mobile-app-store-intel'],
+    ['seo-llms-auditor-starter.html', 'seo-llms-auditor'],
+    ['greenhouse-lever-ashby-ats-jobs-starter.html', 'ats-career-jobs-mcp'],
+    ['ats-career-jobs-mcp-starter.html', 'ats-career-jobs-mcp'],
+    ['domain-contact-tech-enricher-starter.html', 'domain-contact-tech-enricher'],
+  ];
+  for (const [htmlFile, slug] of wave1StarterHtml) {
+    const html = readFileSync(join('docs', 'templates', htmlFile), 'utf8');
+    assert.match(html, new RegExp(`data-mcp-config-generator data-slug="${slug}"`));
+    assert.match(html, /<script src="\.\.\/mcp-config\.js"><\/script>/);
+  }
+  const mcpConfigJs = readFileSync(join('docs', 'mcp-config.js'), 'utf8');
+  for (const clientId of ['claude-desktop', 'cursor', 'windsurf', 'vscode-copilot', 'cline', 'claude-code']) {
+    assert.match(mcpConfigJs, new RegExp(`id:\\s*"${clientId}"`));
+  }
   const aliasHtmlFiles = [
+    ['ats-career-jobs-mcp-starter.html', 'greenhouse-lever-ashby-ats-jobs-starter.html'],
     ['prediction-markets-mcp-starter.html', 'polymarket-kalshi-prediction-markets-mcp-starter.html'],
     ['sec-edgar-filings-mcp-starter.html', 'sec-edgar-10k-8k-filings-mcp-starter.html'],
   ];

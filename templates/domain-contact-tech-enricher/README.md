@@ -15,8 +15,10 @@ node templates/domain-contact-tech-enricher/demo.mjs --domain linear.app
 
 - **Apify Store:** https://apify.com/salmon_chaparral/domain-contact-tech-enricher
 - **Remote Streamable HTTP Endpoint:** `https://mcp.apify.com/?tools=salmon_chaparral/domain-contact-tech-enricher`
+- **Direct Standby Endpoint:** `https://salmon-chaparral--domain-contact-tech-enricher.apify.actor/mcp`
 - **Glama Connector:** https://glama.ai/mcp/connectors/io.github.CraftCamp1/domain-contact-tech-enricher
 - **Official MCP Registry:** `io.github.CraftCamp1/domain-contact-tech-enricher`
+- **1-Click Client Config Generator:** https://craftcamp1.github.io/apify-mcp-servers/templates/domain-contact-tech-enricher-starter.html#config-generator
 
 ### Claude Code
 
@@ -24,9 +26,83 @@ node templates/domain-contact-tech-enricher/demo.mjs --domain linear.app
 bash templates/domain-contact-tech-enricher/claude-code.sh
 ```
 
-### Cursor
+### Claude Desktop (`claude_desktop_config.json`)
+
+```json
+{
+  "mcpServers": {
+    "domain-contact-tech-enricher": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "mcp-remote",
+        "https://salmon-chaparral--domain-contact-tech-enricher.apify.actor/mcp",
+        "--header",
+        "Authorization: Bearer YOUR_APIFY_TOKEN"
+      ]
+    }
+  }
+}
+```
+
+### Cursor (`.cursor/mcp.json`)
 
 Copy [`cursor-mcp.json`](./cursor-mcp.json) into `.cursor/mcp.json` (or `~/.cursor/mcp.json`) and set your Apify API token.
+
+### Windsurf (`~/.codeium/windsurf/mcp_config.json`)
+
+```json
+{
+  "mcpServers": {
+    "domain-contact-tech-enricher": {
+      "serverUrl": "https://salmon-chaparral--domain-contact-tech-enricher.apify.actor/mcp",
+      "headers": {
+        "Authorization": "Bearer YOUR_APIFY_TOKEN"
+      }
+    }
+  }
+}
+```
+
+### VS Code (`.vscode/mcp.json`)
+
+```json
+{
+  "inputs": [
+    {
+      "id": "apify_token",
+      "type": "promptString",
+      "description": "Apify API Token",
+      "password": true
+    }
+  ],
+  "servers": {
+    "domain-contact-tech-enricher": {
+      "type": "http",
+      "url": "https://salmon-chaparral--domain-contact-tech-enricher.apify.actor/mcp",
+      "headers": {
+        "Authorization": "Bearer ${input:apify_token}"
+      }
+    }
+  }
+}
+```
+
+### Cline (`cline_mcp_settings.json`)
+
+```json
+{
+  "mcpServers": {
+    "domain-contact-tech-enricher": {
+      "type": "streamableHttp",
+      "url": "https://salmon-chaparral--domain-contact-tech-enricher.apify.actor/mcp",
+      "headers": {
+        "Authorization": "Bearer YOUR_APIFY_TOKEN"
+      }
+    }
+  }
+}
+```
 
 ### n8n
 

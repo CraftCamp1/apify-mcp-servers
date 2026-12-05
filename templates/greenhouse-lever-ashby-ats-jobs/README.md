@@ -15,8 +15,10 @@ node templates/greenhouse-lever-ashby-ats-jobs/demo.mjs --greenhouse airbnb --as
 
 - **Apify Store:** https://apify.com/salmon_chaparral/ats-career-jobs-mcp
 - **Remote Streamable HTTP Endpoint:** `https://mcp.apify.com/?tools=salmon_chaparral/ats-career-jobs-mcp`
+- **Direct Standby Endpoint:** `https://salmon-chaparral--ats-career-jobs-mcp.apify.actor/mcp`
 - **Glama Connector:** https://glama.ai/mcp/connectors/io.github.CraftCamp1/ats-career-jobs-mcp
 - **Official MCP Registry:** `io.github.CraftCamp1/ats-career-jobs-mcp`
+- **1-Click Client Config Generator:** https://craftcamp1.github.io/apify-mcp-servers/templates/greenhouse-lever-ashby-ats-jobs-starter.html#config-generator
 
 ### Claude Code
 
@@ -24,9 +26,83 @@ node templates/greenhouse-lever-ashby-ats-jobs/demo.mjs --greenhouse airbnb --as
 bash templates/greenhouse-lever-ashby-ats-jobs/claude-code.sh
 ```
 
-### Cursor
+### Claude Desktop (`claude_desktop_config.json`)
+
+```json
+{
+  "mcpServers": {
+    "ats-career-jobs-mcp": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "mcp-remote",
+        "https://salmon-chaparral--ats-career-jobs-mcp.apify.actor/mcp",
+        "--header",
+        "Authorization: Bearer YOUR_APIFY_TOKEN"
+      ]
+    }
+  }
+}
+```
+
+### Cursor (`.cursor/mcp.json`)
 
 Copy [`cursor-mcp.json`](./cursor-mcp.json) into `.cursor/mcp.json` (or `~/.cursor/mcp.json`) and set your Apify API token.
+
+### Windsurf (`~/.codeium/windsurf/mcp_config.json`)
+
+```json
+{
+  "mcpServers": {
+    "ats-career-jobs-mcp": {
+      "serverUrl": "https://salmon-chaparral--ats-career-jobs-mcp.apify.actor/mcp",
+      "headers": {
+        "Authorization": "Bearer YOUR_APIFY_TOKEN"
+      }
+    }
+  }
+}
+```
+
+### VS Code (`.vscode/mcp.json`)
+
+```json
+{
+  "inputs": [
+    {
+      "id": "apify_token",
+      "type": "promptString",
+      "description": "Apify API Token",
+      "password": true
+    }
+  ],
+  "servers": {
+    "ats-career-jobs-mcp": {
+      "type": "http",
+      "url": "https://salmon-chaparral--ats-career-jobs-mcp.apify.actor/mcp",
+      "headers": {
+        "Authorization": "Bearer ${input:apify_token}"
+      }
+    }
+  }
+}
+```
+
+### Cline (`cline_mcp_settings.json`)
+
+```json
+{
+  "mcpServers": {
+    "ats-career-jobs-mcp": {
+      "type": "streamableHttp",
+      "url": "https://salmon-chaparral--ats-career-jobs-mcp.apify.actor/mcp",
+      "headers": {
+        "Authorization": "Bearer YOUR_APIFY_TOKEN"
+      }
+    }
+  }
+}
+```
 
 ### n8n
 

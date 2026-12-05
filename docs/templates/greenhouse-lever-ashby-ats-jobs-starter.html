@@ -120,8 +120,14 @@ cd apify-mcp-servers
 node templates/greenhouse-lever-ashby-ats-jobs/demo.mjs --query engineer --remote --limit 5</code></pre>
     </section>
 
+    <section class="panel" id="config-generator" aria-label="Interactive MCP Client Config Generator">
+      <h2>2. 1-Click MCP Client Config Generator</h2>
+      <p class="note" style="margin-bottom:14px;">Pick Claude Desktop, Cursor, Windsurf, VS Code Copilot, Cline, or Claude Code and click <strong>Copy Config</strong>:</p>
+      <div class="cfg-widget" data-mcp-config-generator data-slug="ats-career-jobs-mcp" data-title="Multi-ATS Career Jobs MCP"></div>
+    </section>
+
     <section class="panel">
-      <h2>2. Copy-Paste MCP Setups (7 ATS Platforms + Domain Auto-Detection)</h2>
+      <h2>3. Copy-Paste MCP Setups (7 ATS Platforms + Domain Auto-Detection)</h2>
       <h3>Claude Code (Apify OAuth 2.1)</h3>
       <pre><code>claude mcp add --transport http ats-career-jobs \
   "https://mcp.apify.com/?tools=salmon_chaparral/ats-career-jobs-mcp"</code></pre>
@@ -159,6 +165,7 @@ tools = await client.get_tools()</code></pre>
       <div class="sibling-links">
         <a href="./polymarket-kalshi-prediction-markets-mcp-starter.html">Polymarket + Kalshi Prediction Markets Odds &amp; Orderbooks MCP Starter</a>
         <a href="./sec-edgar-10k-8k-filings-mcp-starter.html">SEC EDGAR 10-K / 8-K Filings, XBRL &amp; Form 4 MCP Starter</a>
+        <a href="./mobile-app-store-intel-starter.html">Apple App Store &amp; Google Play Intel, Charts &amp; Reviews MCP Starter</a>
         <a href="../servers/ats-career-jobs-mcp.html">Multi-ATS Career Jobs MCP Full Tool Reference</a>
       </div>
     </section>
@@ -167,5 +174,6 @@ tools = await client.get_tools()</code></pre>
   <footer class="site-footer wrap">
     <span>Published by <a href="https://github.com/CraftCamp1">CraftCamp1</a> &middot; <a href="../">Hub</a> &middot; <a href="../llms.txt">llms.txt</a> &middot; <a href="../llms-full.txt">llms-full.txt</a> &middot; <a href="../sitemap.xml">sitemap.xml</a></span>
   </footer>
+  <script src="../mcp-config.js"></script>
 </body>
 </html>

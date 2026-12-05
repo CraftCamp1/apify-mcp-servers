@@ -15,8 +15,10 @@ node templates/seo-llms-auditor/demo.mjs --url https://docs.stripe.com
 
 - **Apify Store:** https://apify.com/salmon_chaparral/seo-llms-auditor
 - **Remote Streamable HTTP Endpoint:** `https://mcp.apify.com/?tools=salmon_chaparral/seo-llms-auditor`
+- **Direct Standby Endpoint:** `https://salmon-chaparral--seo-llms-auditor.apify.actor/mcp`
 - **Glama Connector:** https://glama.ai/mcp/connectors/io.github.CraftCamp1/seo-llms-auditor
 - **Official MCP Registry:** `io.github.CraftCamp1/seo-llms-auditor`
+- **1-Click Client Config Generator:** https://craftcamp1.github.io/apify-mcp-servers/templates/seo-llms-auditor-starter.html#config-generator
 
 ### Claude Code
 
@@ -24,9 +26,83 @@ node templates/seo-llms-auditor/demo.mjs --url https://docs.stripe.com
 bash templates/seo-llms-auditor/claude-code.sh
 ```
 
-### Cursor
+### Claude Desktop (`claude_desktop_config.json`)
+
+```json
+{
+  "mcpServers": {
+    "seo-llms-auditor": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "mcp-remote",
+        "https://salmon-chaparral--seo-llms-auditor.apify.actor/mcp",
+        "--header",
+        "Authorization: Bearer YOUR_APIFY_TOKEN"
+      ]
+    }
+  }
+}
+```
+
+### Cursor (`.cursor/mcp.json`)
 
 Copy [`cursor-mcp.json`](./cursor-mcp.json) into `.cursor/mcp.json` (or `~/.cursor/mcp.json`) and set your Apify API token.
+
+### Windsurf (`~/.codeium/windsurf/mcp_config.json`)
+
+```json
+{
+  "mcpServers": {
+    "seo-llms-auditor": {
+      "serverUrl": "https://salmon-chaparral--seo-llms-auditor.apify.actor/mcp",
+      "headers": {
+        "Authorization": "Bearer YOUR_APIFY_TOKEN"
+      }
+    }
+  }
+}
+```
+
+### VS Code (`.vscode/mcp.json`)
+
+```json
+{
+  "inputs": [
+    {
+      "id": "apify_token",
+      "type": "promptString",
+      "description": "Apify API Token",
+      "password": true
+    }
+  ],
+  "servers": {
+    "seo-llms-auditor": {
+      "type": "http",
+      "url": "https://salmon-chaparral--seo-llms-auditor.apify.actor/mcp",
+      "headers": {
+        "Authorization": "Bearer ${input:apify_token}"
+      }
+    }
+  }
+}
+```
+
+### Cline (`cline_mcp_settings.json`)
+
+```json
+{
+  "mcpServers": {
+    "seo-llms-auditor": {
+      "type": "streamableHttp",
+      "url": "https://salmon-chaparral--seo-llms-auditor.apify.actor/mcp",
+      "headers": {
+        "Authorization": "Bearer YOUR_APIFY_TOKEN"
+      }
+    }
+  }
+}
+```
 
 ### n8n
 
