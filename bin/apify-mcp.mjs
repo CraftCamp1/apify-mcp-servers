@@ -97,6 +97,42 @@ export const SERVERS = {
     glamaUrl: 'https://glama.ai/mcp/connectors/io.github.CraftCamp1/extension-plugin-intel',
     tools: ['search_extensions_plugins', 'get_extension_details', 'get_extension_reviews', 'compare_niche_opportunities'],
   },
+  'events-discovery-mcp': {
+    title: 'Luma, Eventbrite & Meetup Events + Organizer Intel (MCP)',
+    description: 'Discover upcoming events across Luma, Eventbrite, and Meetup by keyword and city, pull Luma city hubs, enrich ticket tiers and hosts, and rank active organizers over pure HTTP.',
+    oauthUrl: 'https://mcp.apify.com/?tools=salmon_chaparral/events-discovery-mcp',
+    standbyUrl: 'https://salmon-chaparral--events-discovery-mcp.apify.actor/mcp',
+    storeUrl: 'https://apify.com/salmon_chaparral/events-discovery-mcp',
+    glamaUrl: 'https://glama.ai/mcp/connectors/io.github.CraftCamp1/events-discovery-mcp',
+    tools: ['search_events', 'get_luma_city_events', 'get_event_details', 'find_event_organizers'],
+  },
+  'startup-company-registry-mcp': {
+    title: 'YC Startups, UK Companies House, SIRENE & GLEIF MCP',
+    description: 'Query the Y Combinator startup directory, UK Companies House legal profiles and officers, GLEIF Global LEI records, French SIRENE registries, and Wikidata company domains over pure HTTP.',
+    oauthUrl: 'https://mcp.apify.com/?tools=salmon_chaparral/startup-company-registry-mcp',
+    standbyUrl: 'https://salmon-chaparral--startup-company-registry-mcp.apify.actor/mcp',
+    storeUrl: 'https://apify.com/salmon_chaparral/startup-company-registry-mcp',
+    glamaUrl: 'https://glama.ai/mcp/connectors/io.github.CraftCamp1/startup-company-registry-mcp',
+    tools: ['search_yc_startups', 'search_global_registries', 'get_uk_company_profile', 'lookup_gleif_lei', 'resolve_company_domain'],
+  },
+  'pdf-document-markdown-mcp': {
+    title: 'PDF, Office & Webpage-to-Markdown Extractor + RAG Chunker (MCP)',
+    description: 'Auto-detect and convert public PDF, DOCX, HTML webpages, CSV/TSV, JSON, and XML URLs into clean Markdown plus overlapping token-estimated RAG chunks with page provenance.',
+    oauthUrl: 'https://mcp.apify.com/?tools=salmon_chaparral/pdf-document-markdown-mcp',
+    standbyUrl: 'https://salmon-chaparral--pdf-document-markdown-mcp.apify.actor/mcp',
+    storeUrl: 'https://apify.com/salmon_chaparral/pdf-document-markdown-mcp',
+    glamaUrl: 'https://glama.ai/mcp/connectors/io.github.CraftCamp1/pdf-document-markdown-mcp',
+    tools: ['extract_document_markdown', 'extract_pdf_pages', 'convert_webpage_to_markdown', 'chunk_document_for_rag'],
+  },
+  'crypto-defi-markets-mcp': {
+    title: 'Crypto, DeFi & Perps Intel: DexScreener, DefiLlama & Perps MCP',
+    description: 'Query live DexScreener DEX liquidity pairs, DefiLlama protocol TVLs and stablecoin yield pools, Hyperliquid perpetual funding rates and open interest, and geo-unrestricted Binance Vision spot prices.',
+    oauthUrl: 'https://mcp.apify.com/?tools=salmon_chaparral/crypto-defi-markets-mcp',
+    standbyUrl: 'https://salmon-chaparral--crypto-defi-markets-mcp.apify.actor/mcp',
+    storeUrl: 'https://apify.com/salmon_chaparral/crypto-defi-markets-mcp',
+    glamaUrl: 'https://glama.ai/mcp/connectors/io.github.CraftCamp1/crypto-defi-markets-mcp',
+    tools: ['search_dex_pairs', 'get_defi_tvl_and_yields', 'get_perp_funding_rates', 'get_spot_tickers', 'get_crypto_market_snapshot'],
+  },
 };
 
 export function resolveEndpoint(slug, { direct = false } = {}) {
@@ -239,7 +275,7 @@ function printHelp() {
     '',
     'Available server slugs:',
     ...Object.entries(SERVERS).map(([slug, info]) => `  ${slug.padEnd(30)} ${info.title}`),
-    '  all                            All 10 servers bundled on mcp.apify.com',
+    '  all                            All 14 servers bundled on mcp.apify.com',
   ];
   process.stdout.write(`${lines.join('\n')}\n`);
 }

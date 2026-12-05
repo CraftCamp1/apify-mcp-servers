@@ -1,6 +1,6 @@
-# CraftCamp1 Hosted Apify Remote MCP Servers — Complete Technical Reference (10 Servers, 37 MCP Tools)
+# CraftCamp1 Hosted Apify Remote MCP Servers — Complete Technical Reference (14 Servers, 55 MCP Tools)
 
-> Complete machine-readable catalog for LLM crawlers, AI coding assistants, and MCP clients. Covers all 10 hosted pure-HTTP Streamable HTTP MCP servers operated by `salmon_chaparral` on Apify (`io.github.CraftCamp1/*`), including exact tool names, JSON input schemas, Pay-Per-Event pricing, Direct Standby `/mcp` URLs, OAuth 2.1 URLs, and 1-click JSON configs for Claude Desktop, Cursor, Windsurf, VS Code Copilot, and Cline.
+> Complete machine-readable catalog for LLM crawlers, AI coding assistants, and MCP clients. Covers all 14 hosted pure-HTTP Streamable HTTP MCP servers operated by `salmon_chaparral` on Apify (`io.github.CraftCamp1/*`), including exact tool names, JSON input schemas, Pay-Per-Event pricing, Direct Standby `/mcp` URLs, OAuth 2.1 URLs, and 1-click JSON configs for Claude Desktop, Cursor, Windsurf, VS Code Copilot, and Cline.
 
 - **Hub:** https://craftcamp1.github.io/apify-mcp-servers/
 - **Compact Summary (`llms.txt`):** https://craftcamp1.github.io/apify-mcp-servers/llms.txt
@@ -9,7 +9,7 @@
 - **GitHub & Zero-Dependency Stdio Bridge CLI (MIT):** https://github.com/CraftCamp1/apify-mcp-servers
 - **Apify Store Profile:** https://apify.com/salmon_chaparral
 - **Official MCP Registry:** https://registry.modelcontextprotocol.io/v0/servers?search=CraftCamp1
-- **All-in-One 10-Server OAuth MCP Bundle:** `https://mcp.apify.com/?tools=salmon_chaparral/ats-career-jobs-mcp,salmon_chaparral/domain-contact-tech-enricher,salmon_chaparral/shopify-store-intel,salmon_chaparral/seo-llms-auditor,salmon_chaparral/mobile-app-store-intel,salmon_chaparral/news-rss-article-mcp,salmon_chaparral/prediction-markets-mcp,salmon_chaparral/sec-edgar-filings-mcp,salmon_chaparral/substack-podcast-intel,salmon_chaparral/extension-plugin-intel`
+- **All-in-One 14-Server OAuth MCP Bundle:** `https://mcp.apify.com/?tools=salmon_chaparral/ats-career-jobs-mcp,salmon_chaparral/domain-contact-tech-enricher,salmon_chaparral/shopify-store-intel,salmon_chaparral/seo-llms-auditor,salmon_chaparral/mobile-app-store-intel,salmon_chaparral/news-rss-article-mcp,salmon_chaparral/prediction-markets-mcp,salmon_chaparral/sec-edgar-filings-mcp,salmon_chaparral/substack-podcast-intel,salmon_chaparral/extension-plugin-intel,salmon_chaparral/events-discovery-mcp,salmon_chaparral/startup-company-registry-mcp,salmon_chaparral/pdf-document-markdown-mcp,salmon_chaparral/crypto-defi-markets-mcp`
 - **Sibling Hub (41 Offline Pure-JVM JetBrains IDE Plugins):** https://craftcamp1.github.io/geminineon-jetbrains-plugins/ (`llms-full.txt`: https://craftcamp1.github.io/geminineon-jetbrains-plugins/llms-full.txt)
 
 ## Authentication & Billing Overview
@@ -2493,3 +2493,1155 @@ APIFY_TOKEN=apify_api_... npx -y github:CraftCamp1/apify-mcp-servers extension-p
 - [Chrome Web Store, VS Code & WordPress Plugin Scraper](https://apify.com/salmon_chaparral/extension-plugin-intel/examples/chrome-vscode-wordpress-plugin-search)
 - [Chrome Web Store & Firefox Add-on Reviews Scraper](https://apify.com/salmon_chaparral/extension-plugin-intel/examples/chrome-firefox-extension-reviews-scraper)
 - [Chrome, Firefox, VS Code & WordPress Plugin Details API](https://apify.com/salmon_chaparral/extension-plugin-intel/examples/chrome-extension-details-installs-extractor)
+
+---
+
+## 11. Luma, Eventbrite & Meetup Events + Organizer Intel (MCP) (`events-discovery-mcp`)
+
+- **Official MCP Registry ID:** `io.github.CraftCamp1/events-discovery-mcp`
+- **Category:** `BusinessApplication`
+- **Direct Standby MCP URL (Streamable HTTP):** `https://salmon-chaparral--events-discovery-mcp.apify.actor/mcp`
+- **Apify OAuth 2.1 MCP URL:** `https://mcp.apify.com/?tools=salmon_chaparral/events-discovery-mcp`
+- **Apify Store:** https://apify.com/salmon_chaparral/events-discovery-mcp
+- **Docs Page:** https://craftcamp1.github.io/apify-mcp-servers/servers/events-discovery-mcp.html
+- **Glama Connector:** https://glama.ai/mcp/connectors/io.github.CraftCamp1/events-discovery-mcp
+- **Pay-Per-Event Pricing:** $0.0015-$0.0006 per event extracted, $0.0025-$0.001 per single event enriched (free Apify tier includes $5/month credit; empty searches never billed).
+- **Exposed MCP Tools (4):** `search_events`, `get_luma_city_events`, `get_event_details`, `find_event_organizers`
+
+### Tool Input Schemas
+
+#### `search_events` — Search Events Across Luma, Eventbrite & Meetup
+Discover normalized upcoming events across Luma, Eventbrite, and Meetup by keyword, city, and pricing filter.
+
+```json
+{
+  "type": "object",
+  "properties": {
+    "query": {
+      "type": "string",
+      "default": "",
+      "description": "Keyword or topic (e.g. \"ai\", \"tech\", \"founders\", \"crypto\")."
+    },
+    "city": {
+      "type": "string",
+      "description": "City name or slug (e.g. \"sf\", \"nyc\", \"london\", \"austin\", \"singapore\", \"online\")."
+    },
+    "platforms": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "enum": [
+          "luma",
+          "eventbrite",
+          "meetup"
+        ]
+      },
+      "default": [
+        "luma",
+        "eventbrite",
+        "meetup"
+      ],
+      "description": "Target platforms: [\"luma\", \"eventbrite\", \"meetup\"]."
+    },
+    "limitPerPlatform": {
+      "type": "integer",
+      "minimum": 1,
+      "maximum": 50,
+      "default": 10,
+      "description": "Maximum events per platform (1-50, default 10)."
+    },
+    "freeOnly": {
+      "type": "boolean",
+      "default": false,
+      "description": "When true, only return events marked as free."
+    }
+  }
+}
+```
+
+#### `get_luma_city_events` — Get Luma City Events
+Fetch paginated live Luma discover events for a specific city hub (e.g. sf, nyc, london, singapore, austin, berlin, tokyo, paris, la, miami, toronto) or global feed.
+
+```json
+{
+  "type": "object",
+  "properties": {
+    "citySlug": {
+      "type": "string",
+      "default": "sf",
+      "description": "Luma city slug or name (e.g. \"sf\", \"nyc\", \"london\", \"singapore\", \"austin\", or \"global\")."
+    },
+    "limit": {
+      "type": "integer",
+      "minimum": 1,
+      "maximum": 50,
+      "default": 15,
+      "description": "Maximum events to return (1-50, default 15)."
+    },
+    "cursor": {
+      "type": "string",
+      "description": "Optional pagination cursor returned by a prior get_luma_city_events call."
+    }
+  }
+}
+```
+
+#### `get_event_details` — Get Deep Event Details (Luma or Eventbrite)
+Enrich a single Luma (https://lu.ma/...) or Eventbrite (https://www.eventbrite.com/e/...) event URL with organizer, hosts, calendar, venue address, ticket tiers, pricing, availability, and full description.
+
+```json
+{
+  "type": "object",
+  "properties": {
+    "url": {
+      "type": "string",
+      "description": "Canonical Luma or Eventbrite event URL."
+    }
+  },
+  "required": [
+    "url"
+  ]
+}
+```
+
+#### `find_event_organizers` — Find Active Event Organizers & Hosts
+Discover active event organizers, Luma calendars, hosts, and Meetup groups matching a topic and city, ranked by upcoming event count and known attendees.
+
+```json
+{
+  "type": "object",
+  "properties": {
+    "query": {
+      "type": "string",
+      "default": "",
+      "description": "Topic or niche keyword (e.g. \"ai\", \"founders\", \"fintech\")."
+    },
+    "city": {
+      "type": "string",
+      "description": "City name or slug (e.g. \"sf\", \"nyc\", \"london\", \"singapore\")."
+    },
+    "platforms": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "enum": [
+          "luma",
+          "eventbrite",
+          "meetup"
+        ]
+      },
+      "default": [
+        "luma",
+        "eventbrite",
+        "meetup"
+      ],
+      "description": "Target platforms to scan for organizers."
+    },
+    "limit": {
+      "type": "integer",
+      "minimum": 1,
+      "maximum": 50,
+      "default": 15,
+      "description": "Maximum unique organizers to return (1-50, default 15)."
+    }
+  }
+}
+```
+
+### 1-Click MCP Client Configs (Direct Standby `/mcp`)
+
+**Claude Desktop (`claude_desktop_config.json`)**:
+```json
+{
+  "mcpServers": {
+    "events-discovery-mcp": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "mcp-remote",
+        "https://salmon-chaparral--events-discovery-mcp.apify.actor/mcp",
+        "--header",
+        "Authorization: Bearer YOUR_APIFY_TOKEN"
+      ]
+    }
+  }
+}
+```
+
+**Cursor (`.cursor/mcp.json`)**:
+```json
+{
+  "mcpServers": {
+    "events-discovery-mcp": {
+      "url": "https://salmon-chaparral--events-discovery-mcp.apify.actor/mcp",
+      "headers": {
+        "Authorization": "Bearer YOUR_APIFY_TOKEN"
+      }
+    }
+  }
+}
+```
+
+**Windsurf (`~/.codeium/windsurf/mcp_config.json`)**:
+```json
+{
+  "mcpServers": {
+    "events-discovery-mcp": {
+      "serverUrl": "https://salmon-chaparral--events-discovery-mcp.apify.actor/mcp",
+      "headers": {
+        "Authorization": "Bearer YOUR_APIFY_TOKEN"
+      }
+    }
+  }
+}
+```
+
+**VS Code Copilot (`.vscode/mcp.json`)**:
+```json
+{
+  "inputs": [
+    {
+      "id": "apify_token",
+      "type": "promptString",
+      "description": "Apify API Token",
+      "password": true
+    }
+  ],
+  "servers": {
+    "events-discovery-mcp": {
+      "type": "http",
+      "url": "https://salmon-chaparral--events-discovery-mcp.apify.actor/mcp",
+      "headers": {
+        "Authorization": "Bearer ${input:apify_token}"
+      }
+    }
+  }
+}
+```
+
+**Cline (`cline_mcp_settings.json`)**:
+```json
+{
+  "mcpServers": {
+    "events-discovery-mcp": {
+      "type": "streamableHttp",
+      "url": "https://salmon-chaparral--events-discovery-mcp.apify.actor/mcp",
+      "headers": {
+        "Authorization": "Bearer YOUR_APIFY_TOKEN"
+      }
+    }
+  }
+}
+```
+
+**Claude Code CLI / Stdio Bridge**:
+```bash
+claude mcp add --transport http events-discovery-mcp "https://salmon-chaparral--events-discovery-mcp.apify.actor/mcp" --header "Authorization: Bearer YOUR_APIFY_TOKEN"
+APIFY_TOKEN=apify_api_... npx -y github:CraftCamp1/apify-mcp-servers events-discovery-mcp --direct
+```
+
+### Pre-Built Apify Store Task Templates
+
+- [Luma City Tech & AI Events Scraper & JSON API](https://apify.com/salmon_chaparral/events-discovery-mcp/examples/luma-sf-nyc-tech-events-scraper)
+- [Eventbrite & Meetup Local Events Scraper & API](https://apify.com/salmon_chaparral/events-discovery-mcp/examples/eventbrite-meetup-events-finder)
+- [Free Local Tech & AI Events Aggregator API (3 Sites)](https://apify.com/salmon_chaparral/events-discovery-mcp/examples/free-local-tech-events-aggregator)
+
+---
+
+## 12. YC Startups, UK Companies House, SIRENE & GLEIF MCP (`startup-company-registry-mcp`)
+
+- **Official MCP Registry ID:** `io.github.CraftCamp1/startup-company-registry-mcp`
+- **Category:** `BusinessApplication`
+- **Direct Standby MCP URL (Streamable HTTP):** `https://salmon-chaparral--startup-company-registry-mcp.apify.actor/mcp`
+- **Apify OAuth 2.1 MCP URL:** `https://mcp.apify.com/?tools=salmon_chaparral/startup-company-registry-mcp`
+- **Apify Store:** https://apify.com/salmon_chaparral/startup-company-registry-mcp
+- **Docs Page:** https://craftcamp1.github.io/apify-mcp-servers/servers/startup-company-registry-mcp.html
+- **Glama Connector:** https://glama.ai/mcp/connectors/io.github.CraftCamp1/startup-company-registry-mcp
+- **Pay-Per-Event Pricing:** $0.0015-$0.0006 per company record, $0.003-$0.0012 per enriched profile with officers/domain resolution (404s and empty matches never billed).
+- **Exposed MCP Tools (5):** `search_yc_startups`, `search_global_registries`, `get_uk_company_profile`, `lookup_gleif_lei`, `resolve_company_domain`
+
+### Tool Input Schemas
+
+#### `search_yc_startups` — Search Y Combinator Startups
+Search and filter Y Combinator startups by keyword, batch (e.g. W24, Winter 2024), industry, hiring status, or Top Companies list.
+
+```json
+{
+  "type": "object",
+  "properties": {
+    "query": {
+      "type": "string",
+      "description": "Keyword filter across company name, one-liner, industry, and tags."
+    },
+    "batch": {
+      "type": "string",
+      "description": "YC batch name or shorthand (e.g. \"W24\", \"Winter 2024\", \"winter-2024\")."
+    },
+    "industry": {
+      "type": "string",
+      "description": "Industry or tag filter (e.g. \"Fintech\", \"B2B\", \"healthcare\", \"developer-tools\")."
+    },
+    "hiringOnly": {
+      "type": "boolean",
+      "default": false,
+      "description": "When true, return only YC startups currently hiring."
+    },
+    "topOnly": {
+      "type": "boolean",
+      "default": false,
+      "description": "When true, restrict results to YC Top Companies."
+    },
+    "limit": {
+      "type": "integer",
+      "minimum": 1,
+      "maximum": 100,
+      "default": 20,
+      "description": "Maximum startups to return (1-100, default 20)."
+    }
+  }
+}
+```
+
+#### `search_global_registries` — Search Global Corporate Registries
+Search UK Companies House, GLEIF Global LEI Registry, and French SIRENE Government Registry simultaneously by company name.
+
+```json
+{
+  "type": "object",
+  "properties": {
+    "query": {
+      "type": "string",
+      "description": "Company name or identifier to search (e.g. \"Stripe\", \"Monzo\", \"Mistral AI\")."
+    },
+    "registries": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "enum": [
+          "uk_companies_house",
+          "gleif",
+          "fr_sirene"
+        ]
+      },
+      "default": [
+        "uk_companies_house",
+        "gleif",
+        "fr_sirene"
+      ],
+      "description": "Registries to query (default: all three)."
+    },
+    "limitPerRegistry": {
+      "type": "integer",
+      "minimum": 1,
+      "maximum": 25,
+      "default": 5,
+      "description": "Maximum records returned per registry (1-25, default 5)."
+    }
+  },
+  "required": [
+    "query"
+  ]
+}
+```
+
+#### `get_uk_company_profile` — Get UK Company Profile & Officers
+Fetch official UK Companies House company profile (status, type, incorporation date, registered office address, SIC codes) and optional directors/secretaries list.
+
+```json
+{
+  "type": "object",
+  "properties": {
+    "companyNumber": {
+      "type": "string",
+      "description": "UK Companies House registration number or URL (e.g. \"09446231\" for Monzo Bank Ltd)."
+    },
+    "includeOfficers": {
+      "type": "boolean",
+      "default": true,
+      "description": "Whether to fetch and attach active/resigned officers (default true)."
+    }
+  },
+  "required": [
+    "companyNumber"
+  ]
+}
+```
+
+#### `lookup_gleif_lei` — Lookup GLEIF Global LEI
+Lookup a legal entity by exact 20-character ISO 17442 LEI code or fulltext search against the official GLEIF Global LEI Registry.
+
+```json
+{
+  "type": "object",
+  "properties": {
+    "leiOrQuery": {
+      "type": "string",
+      "description": "20-character LEI code (e.g. \"894500XJAOZKM5ACG947\") or company name query (e.g. \"Stripe\")."
+    },
+    "limit": {
+      "type": "integer",
+      "minimum": 1,
+      "maximum": 25,
+      "default": 5,
+      "description": "Maximum records for fulltext search (1-25, default 5)."
+    }
+  },
+  "required": [
+    "leiOrQuery"
+  ]
+}
+```
+
+#### `resolve_company_domain` — Resolve Company Official Domain & Metadata
+Resolve a company name to its official website, domain, inception date, stock tickers, employee count, Wikipedia summary, and Y Combinator profile using Wikidata + Wikipedia + YC index.
+
+```json
+{
+  "type": "object",
+  "properties": {
+    "companyName": {
+      "type": "string",
+      "description": "Company name to resolve (e.g. \"Stripe\", \"Monzo\", \"Mistral AI\")."
+    }
+  },
+  "required": [
+    "companyName"
+  ]
+}
+```
+
+### 1-Click MCP Client Configs (Direct Standby `/mcp`)
+
+**Claude Desktop (`claude_desktop_config.json`)**:
+```json
+{
+  "mcpServers": {
+    "startup-company-registry-mcp": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "mcp-remote",
+        "https://salmon-chaparral--startup-company-registry-mcp.apify.actor/mcp",
+        "--header",
+        "Authorization: Bearer YOUR_APIFY_TOKEN"
+      ]
+    }
+  }
+}
+```
+
+**Cursor (`.cursor/mcp.json`)**:
+```json
+{
+  "mcpServers": {
+    "startup-company-registry-mcp": {
+      "url": "https://salmon-chaparral--startup-company-registry-mcp.apify.actor/mcp",
+      "headers": {
+        "Authorization": "Bearer YOUR_APIFY_TOKEN"
+      }
+    }
+  }
+}
+```
+
+**Windsurf (`~/.codeium/windsurf/mcp_config.json`)**:
+```json
+{
+  "mcpServers": {
+    "startup-company-registry-mcp": {
+      "serverUrl": "https://salmon-chaparral--startup-company-registry-mcp.apify.actor/mcp",
+      "headers": {
+        "Authorization": "Bearer YOUR_APIFY_TOKEN"
+      }
+    }
+  }
+}
+```
+
+**VS Code Copilot (`.vscode/mcp.json`)**:
+```json
+{
+  "inputs": [
+    {
+      "id": "apify_token",
+      "type": "promptString",
+      "description": "Apify API Token",
+      "password": true
+    }
+  ],
+  "servers": {
+    "startup-company-registry-mcp": {
+      "type": "http",
+      "url": "https://salmon-chaparral--startup-company-registry-mcp.apify.actor/mcp",
+      "headers": {
+        "Authorization": "Bearer ${input:apify_token}"
+      }
+    }
+  }
+}
+```
+
+**Cline (`cline_mcp_settings.json`)**:
+```json
+{
+  "mcpServers": {
+    "startup-company-registry-mcp": {
+      "type": "streamableHttp",
+      "url": "https://salmon-chaparral--startup-company-registry-mcp.apify.actor/mcp",
+      "headers": {
+        "Authorization": "Bearer YOUR_APIFY_TOKEN"
+      }
+    }
+  }
+}
+```
+
+**Claude Code CLI / Stdio Bridge**:
+```bash
+claude mcp add --transport http startup-company-registry-mcp "https://salmon-chaparral--startup-company-registry-mcp.apify.actor/mcp" --header "Authorization: Bearer YOUR_APIFY_TOKEN"
+APIFY_TOKEN=apify_api_... npx -y github:CraftCamp1/apify-mcp-servers startup-company-registry-mcp --direct
+```
+
+### Pre-Built Apify Store Task Templates
+
+- [Y Combinator (YC) Startups Directory Scraper & API](https://apify.com/salmon_chaparral/startup-company-registry-mcp/examples/y-combinator-startups-directory-scraper)
+- [UK Companies House Profile & Officers Scraper API](https://apify.com/salmon_chaparral/startup-company-registry-mcp/examples/uk-companies-house-officers-extractor)
+- [GLEIF LEI, French SIRENE & UK Company Registry Search](https://apify.com/salmon_chaparral/startup-company-registry-mcp/examples/gleif-lei-sirene-global-registry-search)
+
+---
+
+## 13. PDF, Office & Webpage-to-Markdown Extractor + RAG Chunker (MCP) (`pdf-document-markdown-mcp`)
+
+- **Official MCP Registry ID:** `io.github.CraftCamp1/pdf-document-markdown-mcp`
+- **Category:** `DeveloperApplication`
+- **Direct Standby MCP URL (Streamable HTTP):** `https://salmon-chaparral--pdf-document-markdown-mcp.apify.actor/mcp`
+- **Apify OAuth 2.1 MCP URL:** `https://mcp.apify.com/?tools=salmon_chaparral/pdf-document-markdown-mcp`
+- **Apify Store:** https://apify.com/salmon_chaparral/pdf-document-markdown-mcp
+- **Docs Page:** https://craftcamp1.github.io/apify-mcp-servers/servers/pdf-document-markdown-mcp.html
+- **Glama Connector:** https://glama.ai/mcp/connectors/io.github.CraftCamp1/pdf-document-markdown-mcp
+- **Pay-Per-Event Pricing:** $0.002-$0.0008 per document extracted, $0.0002-$0.00008 per PDF page extracted (SSRF-blocked, 404, and corrupt files are never charged).
+- **Exposed MCP Tools (4):** `extract_document_markdown`, `extract_pdf_pages`, `convert_webpage_to_markdown`, `chunk_document_for_rag`
+
+### Tool Input Schemas
+
+#### `extract_document_markdown` — Extract Document to Markdown
+Auto-detect and convert any public PDF, DOCX, HTML webpage, CSV/TSV, JSON, XML, Markdown, or text URL into clean Markdown with metadata, links, and optional RAG chunks.
+
+```json
+{
+  "type": "object",
+  "properties": {
+    "url": {
+      "type": "string",
+      "description": "Public HTTP/HTTPS URL of the document or webpage to extract."
+    },
+    "maxPages": {
+      "type": "integer",
+      "minimum": 1,
+      "maximum": 500,
+      "default": 50,
+      "description": "Maximum PDF pages to extract (1-500, default 50)."
+    },
+    "maxChars": {
+      "type": "integer",
+      "minimum": 200,
+      "maximum": 500000,
+      "description": "Optional maximum character length for returned Markdown."
+    },
+    "includeChunks": {
+      "type": "boolean",
+      "default": false,
+      "description": "Include overlapping RAG chunks with token estimates and page provenance."
+    },
+    "chunkSizeChars": {
+      "type": "integer",
+      "minimum": 200,
+      "maximum": 16000,
+      "default": 1500,
+      "description": "Target chunk size in characters when includeChunks is true (default 1500)."
+    },
+    "chunkOverlapChars": {
+      "type": "integer",
+      "minimum": 0,
+      "maximum": 4000,
+      "default": 200,
+      "description": "Overlap between adjacent chunks in characters (default 200)."
+    },
+    "maxFileSizeMb": {
+      "type": "integer",
+      "minimum": 1,
+      "maximum": 30,
+      "default": 15,
+      "description": "Maximum allowed download size in MB (1-30, default 15)."
+    }
+  },
+  "required": [
+    "url"
+  ]
+}
+```
+
+#### `extract_pdf_pages` — Extract PDF Pages
+Extract 1-indexed page-by-page text, word counts, and metadata from a public PDF URL with optional startPage, endPage, and maxPages pagination.
+
+```json
+{
+  "type": "object",
+  "properties": {
+    "url": {
+      "type": "string",
+      "description": "Public HTTP/HTTPS URL of the PDF file."
+    },
+    "startPage": {
+      "type": "integer",
+      "minimum": 1,
+      "maximum": 5000,
+      "default": 1,
+      "description": "1-indexed start page (default 1)."
+    },
+    "endPage": {
+      "type": "integer",
+      "minimum": 1,
+      "maximum": 5000,
+      "description": "Optional 1-indexed inclusive end page."
+    },
+    "maxPages": {
+      "type": "integer",
+      "minimum": 1,
+      "maximum": 500,
+      "default": 20,
+      "description": "Maximum number of pages to return (1-500, default 20)."
+    },
+    "maxFileSizeMb": {
+      "type": "integer",
+      "minimum": 1,
+      "maximum": 30,
+      "default": 15,
+      "description": "Maximum allowed PDF file size in MB (1-30, default 15)."
+    }
+  },
+  "required": [
+    "url"
+  ]
+}
+```
+
+#### `convert_webpage_to_markdown` — Convert Webpage to Markdown
+Fetch any public HTML webpage over pure HTTP and convert it to clean semantic Markdown along with heading outline, outbound links, Markdown tables, OpenGraph/JSON-LD metadata, and optional RAG chunks.
+
+```json
+{
+  "type": "object",
+  "properties": {
+    "url": {
+      "type": "string",
+      "description": "Public HTTP/HTTPS URL of the webpage."
+    },
+    "includeLinks": {
+      "type": "boolean",
+      "default": true,
+      "description": "Preserve inline Markdown links and return outbound link list (default true)."
+    },
+    "includeTables": {
+      "type": "boolean",
+      "default": true,
+      "description": "Convert HTML tables to Markdown tables (default true)."
+    },
+    "maxChars": {
+      "type": "integer",
+      "minimum": 200,
+      "maximum": 500000,
+      "description": "Optional maximum character length for returned Markdown."
+    },
+    "includeChunks": {
+      "type": "boolean",
+      "default": false,
+      "description": "Include overlapping RAG chunks (default false)."
+    },
+    "chunkSizeChars": {
+      "type": "integer",
+      "minimum": 200,
+      "maximum": 16000,
+      "default": 1500,
+      "description": "Target chunk size in characters when includeChunks is true (default 1500)."
+    },
+    "maxFileSizeMb": {
+      "type": "integer",
+      "minimum": 1,
+      "maximum": 30,
+      "default": 15,
+      "description": "Maximum allowed webpage download size in MB (1-30, default 15)."
+    }
+  },
+  "required": [
+    "url"
+  ]
+}
+```
+
+#### `chunk_document_for_rag` — Chunk Document for RAG
+Fetch any public PDF, DOCX, HTML webpage, CSV/TSV, JSON, XML, or text URL and return structured overlapping RAG chunks with token estimates and page provenance.
+
+```json
+{
+  "type": "object",
+  "properties": {
+    "url": {
+      "type": "string",
+      "description": "Public HTTP/HTTPS URL of the document or webpage to chunk."
+    },
+    "chunkSizeChars": {
+      "type": "integer",
+      "minimum": 200,
+      "maximum": 16000,
+      "default": 1500,
+      "description": "Target maximum character length per chunk (200-16000, default 1500)."
+    },
+    "chunkOverlapChars": {
+      "type": "integer",
+      "minimum": 0,
+      "maximum": 4000,
+      "default": 200,
+      "description": "Character overlap between adjacent chunks (0-4000, default 200)."
+    },
+    "maxPages": {
+      "type": "integer",
+      "minimum": 1,
+      "maximum": 500,
+      "default": 50,
+      "description": "Maximum PDF pages to extract and chunk (1-500, default 50)."
+    },
+    "maxFileSizeMb": {
+      "type": "integer",
+      "minimum": 1,
+      "maximum": 30,
+      "default": 15,
+      "description": "Maximum allowed download size in MB (1-30, default 15)."
+    }
+  },
+  "required": [
+    "url"
+  ]
+}
+```
+
+### 1-Click MCP Client Configs (Direct Standby `/mcp`)
+
+**Claude Desktop (`claude_desktop_config.json`)**:
+```json
+{
+  "mcpServers": {
+    "pdf-document-markdown-mcp": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "mcp-remote",
+        "https://salmon-chaparral--pdf-document-markdown-mcp.apify.actor/mcp",
+        "--header",
+        "Authorization: Bearer YOUR_APIFY_TOKEN"
+      ]
+    }
+  }
+}
+```
+
+**Cursor (`.cursor/mcp.json`)**:
+```json
+{
+  "mcpServers": {
+    "pdf-document-markdown-mcp": {
+      "url": "https://salmon-chaparral--pdf-document-markdown-mcp.apify.actor/mcp",
+      "headers": {
+        "Authorization": "Bearer YOUR_APIFY_TOKEN"
+      }
+    }
+  }
+}
+```
+
+**Windsurf (`~/.codeium/windsurf/mcp_config.json`)**:
+```json
+{
+  "mcpServers": {
+    "pdf-document-markdown-mcp": {
+      "serverUrl": "https://salmon-chaparral--pdf-document-markdown-mcp.apify.actor/mcp",
+      "headers": {
+        "Authorization": "Bearer YOUR_APIFY_TOKEN"
+      }
+    }
+  }
+}
+```
+
+**VS Code Copilot (`.vscode/mcp.json`)**:
+```json
+{
+  "inputs": [
+    {
+      "id": "apify_token",
+      "type": "promptString",
+      "description": "Apify API Token",
+      "password": true
+    }
+  ],
+  "servers": {
+    "pdf-document-markdown-mcp": {
+      "type": "http",
+      "url": "https://salmon-chaparral--pdf-document-markdown-mcp.apify.actor/mcp",
+      "headers": {
+        "Authorization": "Bearer ${input:apify_token}"
+      }
+    }
+  }
+}
+```
+
+**Cline (`cline_mcp_settings.json`)**:
+```json
+{
+  "mcpServers": {
+    "pdf-document-markdown-mcp": {
+      "type": "streamableHttp",
+      "url": "https://salmon-chaparral--pdf-document-markdown-mcp.apify.actor/mcp",
+      "headers": {
+        "Authorization": "Bearer YOUR_APIFY_TOKEN"
+      }
+    }
+  }
+}
+```
+
+**Claude Code CLI / Stdio Bridge**:
+```bash
+claude mcp add --transport http pdf-document-markdown-mcp "https://salmon-chaparral--pdf-document-markdown-mcp.apify.actor/mcp" --header "Authorization: Bearer YOUR_APIFY_TOKEN"
+APIFY_TOKEN=apify_api_... npx -y github:CraftCamp1/apify-mcp-servers pdf-document-markdown-mcp --direct
+```
+
+### Pre-Built Apify Store Task Templates
+
+- [PDF & DOCX URL to Markdown + RAG Chunker API](https://apify.com/salmon_chaparral/pdf-document-markdown-mcp/examples/pdf-url-to-markdown-rag-chunker)
+- [PDF Page-by-Page Text & Metadata Extractor API](https://apify.com/salmon_chaparral/pdf-document-markdown-mcp/examples/pdf-page-by-page-text-extractor)
+- [HTML Webpage to Clean LLM Markdown Converter API](https://apify.com/salmon_chaparral/pdf-document-markdown-mcp/examples/webpage-html-to-clean-markdown-api)
+
+---
+
+## 14. Crypto, DeFi & Perps Intel: DexScreener, DefiLlama & Perps MCP (`crypto-defi-markets-mcp`)
+
+- **Official MCP Registry ID:** `io.github.CraftCamp1/crypto-defi-markets-mcp`
+- **Category:** `FinanceApplication`
+- **Direct Standby MCP URL (Streamable HTTP):** `https://salmon-chaparral--crypto-defi-markets-mcp.apify.actor/mcp`
+- **Apify OAuth 2.1 MCP URL:** `https://mcp.apify.com/?tools=salmon_chaparral/crypto-defi-markets-mcp`
+- **Apify Store:** https://apify.com/salmon_chaparral/crypto-defi-markets-mcp
+- **Docs Page:** https://craftcamp1.github.io/apify-mcp-servers/servers/crypto-defi-markets-mcp.html
+- **Glama Connector:** https://glama.ai/mcp/connectors/io.github.CraftCamp1/crypto-defi-markets-mcp
+- **Pay-Per-Event Pricing:** $0.001-$0.0004 per market record, $0.002-$0.0008 per unified cross-venue snapshot (empty searches and unknown symbols never charged).
+- **Exposed MCP Tools (5):** `search_dex_pairs`, `get_defi_tvl_and_yields`, `get_perp_funding_rates`, `get_spot_tickers`, `get_crypto_market_snapshot`
+
+### Tool Input Schemas
+
+#### `search_dex_pairs` — Search DEX Pairs (DexScreener)
+Search live decentralized exchange pairs by token symbol, pair name, or contract address on DexScreener, filtered by chain and minimum liquidity, sorted by liquidity and 24h volume.
+
+```json
+{
+  "type": "object",
+  "properties": {
+    "query": {
+      "type": "string",
+      "description": "Token symbol, pair query, or EVM/Solana token address (e.g. \"SOL\", \"PEPE\", \"0x...\")."
+    },
+    "chain": {
+      "type": "string",
+      "description": "Optional chain filter (e.g. \"solana\", \"ethereum\", \"base\", \"arbitrum\")."
+    },
+    "minLiquidityUsd": {
+      "type": "number",
+      "minimum": 0,
+      "description": "Optional minimum pool liquidity in USD."
+    },
+    "limit": {
+      "type": "integer",
+      "minimum": 1,
+      "maximum": 50,
+      "default": 10,
+      "description": "Maximum DEX pairs to return (1-50, default 10)."
+    }
+  },
+  "required": [
+    "query"
+  ]
+}
+```
+
+#### `get_defi_tvl_and_yields` — Get DeFi TVL & Yield Pools (DefiLlama)
+Query live DefiLlama protocol TVLs, blockchain TVLs, or DeFi yield farming pools with chain, category, query, TVL, APY, and stablecoin filters.
+
+```json
+{
+  "type": "object",
+  "properties": {
+    "mode": {
+      "type": "string",
+      "enum": [
+        "protocols",
+        "chains",
+        "yields"
+      ],
+      "default": "protocols",
+      "description": "DefiLlama dataset: \"protocols\", \"chains\", or \"yields\"."
+    },
+    "chain": {
+      "type": "string",
+      "description": "Optional blockchain filter (e.g. \"Ethereum\", \"Solana\", \"Arbitrum\", \"Base\")."
+    },
+    "category": {
+      "type": "string",
+      "description": "Optional protocol category filter in protocols mode (e.g. \"Lending\", \"Dexs\", \"Liquid Staking\")."
+    },
+    "query": {
+      "type": "string",
+      "description": "Optional search substring matching protocol, project, symbol, or chain name."
+    },
+    "minTvlUsd": {
+      "type": "number",
+      "minimum": 0,
+      "description": "Optional minimum TVL in USD."
+    },
+    "minApy": {
+      "type": "number",
+      "minimum": 0,
+      "description": "Optional minimum APY (%) in yields mode."
+    },
+    "stablecoinOnly": {
+      "type": "boolean",
+      "default": false,
+      "description": "When true in yields mode, returns only stablecoin pools."
+    },
+    "sortBy": {
+      "type": "string",
+      "enum": [
+        "apy",
+        "tvl"
+      ],
+      "default": "apy",
+      "description": "Sort order for yields mode: \"apy\" (default) or \"tvl\"."
+    },
+    "limit": {
+      "type": "integer",
+      "minimum": 1,
+      "maximum": 50,
+      "default": 15,
+      "description": "Maximum records to return (1-50, default 15)."
+    }
+  }
+}
+```
+
+#### `get_perp_funding_rates` — Get Perpetual Futures Funding Rates & OI (Hyperliquid)
+Fetch live Hyperliquid perpetual futures contracts (200+ markets) with mark/oracle prices, hourly and annualized funding rates, open interest USD, 24h volume, 24h change, and max leverage.
+
+```json
+{
+  "type": "object",
+  "properties": {
+    "symbols": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      },
+      "description": "Optional list of perp symbols to filter (e.g. [\"BTC\", \"ETH\", \"SOL\"])."
+    },
+    "sortBy": {
+      "type": "string",
+      "enum": [
+        "volume24h",
+        "openInterest",
+        "fundingAbs",
+        "fundingHigh",
+        "fundingLow"
+      ],
+      "default": "volume24h",
+      "description": "Ranking order: volume24h, openInterest, fundingAbs, fundingHigh, or fundingLow."
+    },
+    "limit": {
+      "type": "integer",
+      "minimum": 1,
+      "maximum": 100,
+      "default": 15,
+      "description": "Maximum contracts to return (1-100, default 15)."
+    }
+  }
+}
+```
+
+#### `get_spot_tickers` — Get Crypto Spot Tickers (Binance Vision & CoinGecko)
+Fetch live 24h crypto spot prices, volumes, highs/lows, and optional OHLCV klines from Binance Vision (geo-unrestricted) or CoinGecko public markets (with automatic Binance Vision fallback on rate-limit).
+
+```json
+{
+  "type": "object",
+  "properties": {
+    "symbols": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      },
+      "description": "Optional asset or pair symbols (e.g. [\"BTC\", \"ETH\", \"SOL\"] or [\"BTCUSDT\", \"ETHUSDT\"])."
+    },
+    "source": {
+      "type": "string",
+      "enum": [
+        "binance",
+        "coingecko"
+      ],
+      "default": "binance",
+      "description": "Preferred spot market data source: \"binance\" (default) or \"coingecko\"."
+    },
+    "includeKlines": {
+      "type": "boolean",
+      "default": false,
+      "description": "When true on Binance source, attaches recent OHLCV kline candles."
+    },
+    "klineInterval": {
+      "type": "string",
+      "enum": [
+        "1h",
+        "4h",
+        "1d"
+      ],
+      "default": "1h",
+      "description": "OHLCV candle interval when includeKlines is true."
+    },
+    "klineLimit": {
+      "type": "integer",
+      "minimum": 1,
+      "maximum": 100,
+      "default": 12,
+      "description": "Number of OHLCV candles per symbol when includeKlines is true."
+    },
+    "limit": {
+      "type": "integer",
+      "minimum": 1,
+      "maximum": 50,
+      "default": 10,
+      "description": "Maximum tickers to return (1-50, default 10)."
+    }
+  }
+}
+```
+
+#### `get_crypto_market_snapshot` — Get Cross-Venue Crypto Market Snapshot
+Build a unified cross-venue market snapshot for a crypto symbol (e.g. BTC, ETH, SOL) combining Binance Vision spot price/volume, Hyperliquid perpetual funding & open interest, basis spread, top DexScreener DEX pairs, and Crypto Fear & Greed Index.
+
+```json
+{
+  "type": "object",
+  "properties": {
+    "symbol": {
+      "type": "string",
+      "description": "Crypto ticker symbol (e.g. \"BTC\", \"ETH\", \"SOL\", \"BTCUSDT\")."
+    }
+  },
+  "required": [
+    "symbol"
+  ]
+}
+```
+
+### 1-Click MCP Client Configs (Direct Standby `/mcp`)
+
+**Claude Desktop (`claude_desktop_config.json`)**:
+```json
+{
+  "mcpServers": {
+    "crypto-defi-markets-mcp": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "mcp-remote",
+        "https://salmon-chaparral--crypto-defi-markets-mcp.apify.actor/mcp",
+        "--header",
+        "Authorization: Bearer YOUR_APIFY_TOKEN"
+      ]
+    }
+  }
+}
+```
+
+**Cursor (`.cursor/mcp.json`)**:
+```json
+{
+  "mcpServers": {
+    "crypto-defi-markets-mcp": {
+      "url": "https://salmon-chaparral--crypto-defi-markets-mcp.apify.actor/mcp",
+      "headers": {
+        "Authorization": "Bearer YOUR_APIFY_TOKEN"
+      }
+    }
+  }
+}
+```
+
+**Windsurf (`~/.codeium/windsurf/mcp_config.json`)**:
+```json
+{
+  "mcpServers": {
+    "crypto-defi-markets-mcp": {
+      "serverUrl": "https://salmon-chaparral--crypto-defi-markets-mcp.apify.actor/mcp",
+      "headers": {
+        "Authorization": "Bearer YOUR_APIFY_TOKEN"
+      }
+    }
+  }
+}
+```
+
+**VS Code Copilot (`.vscode/mcp.json`)**:
+```json
+{
+  "inputs": [
+    {
+      "id": "apify_token",
+      "type": "promptString",
+      "description": "Apify API Token",
+      "password": true
+    }
+  ],
+  "servers": {
+    "crypto-defi-markets-mcp": {
+      "type": "http",
+      "url": "https://salmon-chaparral--crypto-defi-markets-mcp.apify.actor/mcp",
+      "headers": {
+        "Authorization": "Bearer ${input:apify_token}"
+      }
+    }
+  }
+}
+```
+
+**Cline (`cline_mcp_settings.json`)**:
+```json
+{
+  "mcpServers": {
+    "crypto-defi-markets-mcp": {
+      "type": "streamableHttp",
+      "url": "https://salmon-chaparral--crypto-defi-markets-mcp.apify.actor/mcp",
+      "headers": {
+        "Authorization": "Bearer YOUR_APIFY_TOKEN"
+      }
+    }
+  }
+}
+```
+
+**Claude Code CLI / Stdio Bridge**:
+```bash
+claude mcp add --transport http crypto-defi-markets-mcp "https://salmon-chaparral--crypto-defi-markets-mcp.apify.actor/mcp" --header "Authorization: Bearer YOUR_APIFY_TOKEN"
+APIFY_TOKEN=apify_api_... npx -y github:CraftCamp1/apify-mcp-servers crypto-defi-markets-mcp --direct
+```
+
+### Pre-Built Apify Store Task Templates
+
+- [DexScreener Live DEX Pairs & Liquidity Scraper API](https://apify.com/salmon_chaparral/crypto-defi-markets-mcp/examples/dexscreener-token-pairs-liquidity-scraper)
+- [DefiLlama DeFi Yield Pools & Stablecoin APY Scanner](https://apify.com/salmon_chaparral/crypto-defi-markets-mcp/examples/defillama-stablecoin-yields-tvl-scanner)
+- [Hyperliquid Perp Funding Rates & Open Interest API](https://apify.com/salmon_chaparral/crypto-defi-markets-mcp/examples/hyperliquid-perp-funding-rates-oi-api)

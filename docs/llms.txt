@@ -7,7 +7,7 @@
 - GitHub & Stdio Bridge CLI (MIT): https://github.com/CraftCamp1/apify-mcp-servers
 - Apify Store Profile: https://apify.com/salmon_chaparral
 - Official MCP Registry: https://registry.modelcontextprotocol.io/v0/servers?search=CraftCamp1
-- All-in-One 10-Server OAuth MCP Bundle: `https://mcp.apify.com/?tools=salmon_chaparral/ats-career-jobs-mcp,salmon_chaparral/domain-contact-tech-enricher,salmon_chaparral/shopify-store-intel,salmon_chaparral/seo-llms-auditor,salmon_chaparral/mobile-app-store-intel,salmon_chaparral/news-rss-article-mcp,salmon_chaparral/prediction-markets-mcp,salmon_chaparral/sec-edgar-filings-mcp,salmon_chaparral/substack-podcast-intel,salmon_chaparral/extension-plugin-intel`
+- All-in-One 14-Server OAuth MCP Bundle: `https://mcp.apify.com/?tools=salmon_chaparral/ats-career-jobs-mcp,salmon_chaparral/domain-contact-tech-enricher,salmon_chaparral/shopify-store-intel,salmon_chaparral/seo-llms-auditor,salmon_chaparral/mobile-app-store-intel,salmon_chaparral/news-rss-article-mcp,salmon_chaparral/prediction-markets-mcp,salmon_chaparral/sec-edgar-filings-mcp,salmon_chaparral/substack-podcast-intel,salmon_chaparral/extension-plugin-intel,salmon_chaparral/events-discovery-mcp,salmon_chaparral/startup-company-registry-mcp,salmon_chaparral/pdf-document-markdown-mcp,salmon_chaparral/crypto-defi-markets-mcp`
 
 ## Runnable Zero-Auth Starter Templates (6)
 
@@ -200,3 +200,55 @@ Stdio-only clients (zero-dependency Node >= 20 bridge):
 ```bash
 APIFY_TOKEN=apify_api_... npx -y github:CraftCamp1/apify-mcp-servers <slug>
 ```
+
+### 11. Luma, Eventbrite & Meetup Events + Organizer Intel (MCP)
+- Docs Page: https://craftcamp1.github.io/apify-mcp-servers/servers/events-discovery-mcp.html
+- Apify Store: https://apify.com/salmon_chaparral/events-discovery-mcp
+- OAuth MCP Endpoint: `https://mcp.apify.com/?tools=salmon_chaparral/events-discovery-mcp`
+- Direct Standby MCP Endpoint: `https://salmon-chaparral--events-discovery-mcp.apify.actor/mcp`
+- Glama Connector: https://glama.ai/mcp/connectors/io.github.CraftCamp1/events-discovery-mcp
+- Official Registry ID: `io.github.CraftCamp1/events-discovery-mcp`
+- Tools: `search_events`, `get_luma_city_events`, `get_event_details`, `find_event_organizers`
+- Pricing: $0.0015-$0.0006 per event extracted, $0.0025-$0.001 per single event enriched (free Apify tier includes $5/month credit; empty searches never billed).
+- Task: [Luma City Tech & AI Events Scraper & JSON API](https://apify.com/salmon_chaparral/events-discovery-mcp/examples/luma-sf-nyc-tech-events-scraper)
+- Task: [Eventbrite & Meetup Local Events Scraper & API](https://apify.com/salmon_chaparral/events-discovery-mcp/examples/eventbrite-meetup-events-finder)
+- Task: [Free Local Tech & AI Events Aggregator API (3 Sites)](https://apify.com/salmon_chaparral/events-discovery-mcp/examples/free-local-tech-events-aggregator)
+
+### 12. YC Startups, UK Companies House, SIRENE & GLEIF MCP
+- Docs Page: https://craftcamp1.github.io/apify-mcp-servers/servers/startup-company-registry-mcp.html
+- Apify Store: https://apify.com/salmon_chaparral/startup-company-registry-mcp
+- OAuth MCP Endpoint: `https://mcp.apify.com/?tools=salmon_chaparral/startup-company-registry-mcp`
+- Direct Standby MCP Endpoint: `https://salmon-chaparral--startup-company-registry-mcp.apify.actor/mcp`
+- Glama Connector: https://glama.ai/mcp/connectors/io.github.CraftCamp1/startup-company-registry-mcp
+- Official Registry ID: `io.github.CraftCamp1/startup-company-registry-mcp`
+- Tools: `search_yc_startups`, `search_global_registries`, `get_uk_company_profile`, `lookup_gleif_lei`, `resolve_company_domain`
+- Pricing: $0.0015-$0.0006 per company record, $0.003-$0.0012 per enriched profile with officers/domain resolution (404s and empty matches never billed).
+- Task: [Y Combinator (YC) Startups Directory Scraper & API](https://apify.com/salmon_chaparral/startup-company-registry-mcp/examples/y-combinator-startups-directory-scraper)
+- Task: [UK Companies House Profile & Officers Scraper API](https://apify.com/salmon_chaparral/startup-company-registry-mcp/examples/uk-companies-house-officers-extractor)
+- Task: [GLEIF LEI, French SIRENE & UK Company Registry Search](https://apify.com/salmon_chaparral/startup-company-registry-mcp/examples/gleif-lei-sirene-global-registry-search)
+
+### 13. PDF, Office & Webpage-to-Markdown Extractor + RAG Chunker (MCP)
+- Docs Page: https://craftcamp1.github.io/apify-mcp-servers/servers/pdf-document-markdown-mcp.html
+- Apify Store: https://apify.com/salmon_chaparral/pdf-document-markdown-mcp
+- OAuth MCP Endpoint: `https://mcp.apify.com/?tools=salmon_chaparral/pdf-document-markdown-mcp`
+- Direct Standby MCP Endpoint: `https://salmon-chaparral--pdf-document-markdown-mcp.apify.actor/mcp`
+- Glama Connector: https://glama.ai/mcp/connectors/io.github.CraftCamp1/pdf-document-markdown-mcp
+- Official Registry ID: `io.github.CraftCamp1/pdf-document-markdown-mcp`
+- Tools: `extract_document_markdown`, `extract_pdf_pages`, `convert_webpage_to_markdown`, `chunk_document_for_rag`
+- Pricing: $0.002-$0.0008 per document extracted, $0.0002-$0.00008 per PDF page extracted (SSRF-blocked, 404, and corrupt files are never charged).
+- Task: [PDF & DOCX URL to Markdown + RAG Chunker API](https://apify.com/salmon_chaparral/pdf-document-markdown-mcp/examples/pdf-url-to-markdown-rag-chunker)
+- Task: [PDF Page-by-Page Text & Metadata Extractor API](https://apify.com/salmon_chaparral/pdf-document-markdown-mcp/examples/pdf-page-by-page-text-extractor)
+- Task: [HTML Webpage to Clean LLM Markdown Converter API](https://apify.com/salmon_chaparral/pdf-document-markdown-mcp/examples/webpage-html-to-clean-markdown-api)
+
+### 14. Crypto, DeFi & Perps Intel: DexScreener, DefiLlama & Perps MCP
+- Docs Page: https://craftcamp1.github.io/apify-mcp-servers/servers/crypto-defi-markets-mcp.html
+- Apify Store: https://apify.com/salmon_chaparral/crypto-defi-markets-mcp
+- OAuth MCP Endpoint: `https://mcp.apify.com/?tools=salmon_chaparral/crypto-defi-markets-mcp`
+- Direct Standby MCP Endpoint: `https://salmon-chaparral--crypto-defi-markets-mcp.apify.actor/mcp`
+- Glama Connector: https://glama.ai/mcp/connectors/io.github.CraftCamp1/crypto-defi-markets-mcp
+- Official Registry ID: `io.github.CraftCamp1/crypto-defi-markets-mcp`
+- Tools: `search_dex_pairs`, `get_defi_tvl_and_yields`, `get_perp_funding_rates`, `get_spot_tickers`, `get_crypto_market_snapshot`
+- Pricing: $0.001-$0.0004 per market record, $0.002-$0.0008 per unified cross-venue snapshot (empty searches and unknown symbols never charged).
+- Task: [DexScreener Live DEX Pairs & Liquidity Scraper API](https://apify.com/salmon_chaparral/crypto-defi-markets-mcp/examples/dexscreener-token-pairs-liquidity-scraper)
+- Task: [DefiLlama DeFi Yield Pools & Stablecoin APY Scanner](https://apify.com/salmon_chaparral/crypto-defi-markets-mcp/examples/defillama-stablecoin-yields-tvl-scanner)
+- Task: [Hyperliquid Perp Funding Rates & Open Interest API](https://apify.com/salmon_chaparral/crypto-defi-markets-mcp/examples/hyperliquid-perp-funding-rates-oi-api)

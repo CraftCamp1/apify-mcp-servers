@@ -1,0 +1,268 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>PDF, DOCX &amp; Webpage to Clean Markdown + RAG Chunker MCP Server</title>
+  <meta name="description" content="Pure-Node Streamable HTTP MCP server to convert public PDF, DOCX, HTML, CSV, JSON, and XML URLs into clean Markdown and overlapping RAG chunks with page citations." />
+  <link rel="canonical" href="https://craftcamp1.github.io/apify-mcp-servers/servers/pdf-document-markdown-mcp.html" />
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="CraftCamp1 Apify Remote MCP Servers" />
+  <meta property="og:locale" content="en_US" />
+  <meta property="og:title" content="PDF, DOCX &amp; Webpage to Clean Markdown + RAG Chunker MCP Server" />
+  <meta property="og:description" content="Pure-Node Streamable HTTP MCP server to convert public PDF, DOCX, HTML, CSV, JSON, and XML URLs into clean Markdown and overlapping RAG chunks with page citations." />
+  <meta property="og:url" content="https://craftcamp1.github.io/apify-mcp-servers/servers/pdf-document-markdown-mcp.html" />
+  <meta property="og:image" content="https://craftcamp1.github.io/apify-mcp-servers/og-card.png" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:image:alt" content="PDF, DOCX &amp; Webpage to Clean Markdown + RAG Chunker MCP Server" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="PDF, DOCX &amp; Webpage to Clean Markdown + RAG Chunker MCP Server" />
+  <meta name="twitter:description" content="Pure-Node Streamable HTTP MCP server to convert public PDF, DOCX, HTML, CSV, JSON, and XML URLs into clean Markdown and overlapping RAG chunks with page citations." />
+  <meta name="twitter:image" content="https://craftcamp1.github.io/apify-mcp-servers/og-card.png" />
+  <link rel="stylesheet" href="../style.css" />
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "SoftwareApplication",
+      "name": "PDF, Office & Webpage-to-Markdown Extractor + RAG Chunker (MCP)",
+      "applicationCategory": "DeveloperApplication",
+      "operatingSystem": "Web, Cloud (Streamable HTTP MCP)",
+      "url": "https://craftcamp1.github.io/apify-mcp-servers/servers/pdf-document-markdown-mcp.html",
+      "downloadUrl": "https://apify.com/salmon_chaparral/pdf-document-markdown-mcp",
+      "installUrl": "https://salmon-chaparral--pdf-document-markdown-mcp.apify.actor/mcp",
+      "softwareVersion": "1.0.1",
+      "description": "Pure-Node Streamable HTTP MCP server to convert public PDF, DOCX, HTML, CSV, JSON, and XML URLs into clean Markdown and overlapping RAG chunks with page citations.",
+      "author": {
+        "@type": "Organization",
+        "name": "CraftCamp1",
+        "url": "https://github.com/CraftCamp1"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "CraftCamp1",
+        "url": "https://github.com/CraftCamp1"
+      },
+      "featureList": [
+        "extract_document_markdown: Auto-detect and convert any public PDF, DOCX, HTML webpage, CSV/TSV, JSON, XML, Markdown, or text URL into clean Markdown with metadata, links, and optional RAG chunks.",
+        "extract_pdf_pages: Extract 1-indexed page-by-page text, word counts, and metadata from a public PDF URL with optional startPage, endPage, and maxPages pagination.",
+        "convert_webpage_to_markdown: Fetch any public HTML webpage over pure HTTP and convert it to clean semantic Markdown along with heading outline, outbound links, Markdown tables, OpenGraph/JSON-LD metadata, and optional RAG chunks.",
+        "chunk_document_for_rag: Fetch any public PDF, DOCX, HTML webpage, CSV/TSV, JSON, XML, or text URL and return structured overlapping RAG chunks with token estimates and page provenance."
+      ],
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "USD",
+        "availability": "https://schema.org/InStock",
+        "description": "$0.002-$0.0008 per document extracted, $0.0002-$0.00008 per PDF page extracted (SSRF-blocked, 404, and corrupt files are never charged)."
+      }
+    },
+    {
+      "@type": "ItemList",
+      "name": "PDF, Office & Webpage-to-Markdown Extractor + RAG Chunker (MCP) \u2014 MCP Tools (4)",
+      "numberOfItems": 4,
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "extract_document_markdown",
+          "description": "Auto-detect and convert any public PDF, DOCX, HTML webpage, CSV/TSV, JSON, XML, Markdown, or text URL into clean Markdown with metadata, links, and optional RAG chunks.",
+          "url": "https://craftcamp1.github.io/apify-mcp-servers/servers/pdf-document-markdown-mcp.html#tools"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "extract_pdf_pages",
+          "description": "Extract 1-indexed page-by-page text, word counts, and metadata from a public PDF URL with optional startPage, endPage, and maxPages pagination.",
+          "url": "https://craftcamp1.github.io/apify-mcp-servers/servers/pdf-document-markdown-mcp.html#tools"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "convert_webpage_to_markdown",
+          "description": "Fetch any public HTML webpage over pure HTTP and convert it to clean semantic Markdown along with heading outline, outbound links, Markdown tables, OpenGraph/JSON-LD metadata, and optional RAG chunks.",
+          "url": "https://craftcamp1.github.io/apify-mcp-servers/servers/pdf-document-markdown-mcp.html#tools"
+        },
+        {
+          "@type": "ListItem",
+          "position": 4,
+          "name": "chunk_document_for_rag",
+          "description": "Fetch any public PDF, DOCX, HTML webpage, CSV/TSV, JSON, XML, or text URL and return structured overlapping RAG chunks with token estimates and page provenance.",
+          "url": "https://craftcamp1.github.io/apify-mcp-servers/servers/pdf-document-markdown-mcp.html#tools"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Which file formats are auto-detected?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "PDF, DOCX, HTML webpages, CSV/TSV, JSON, XML, Markdown, and plain text via magic bytes, Content-Type headers, and URL extensions."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Do RAG chunks preserve PDF page numbers?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. Every chunk includes chunkIndex, charStart, charEnd, estimatedTokens, pageStart, and pageEnd for grounded citations."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How is SSRF prevented for arbitrary URLs?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Private IP ranges, loopback hosts, cloud metadata endpoints, and unsafe redirects are blocked cleanly with zero billing."
+          }
+        }
+      ]
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Apify Remote MCP Servers",
+          "item": "https://craftcamp1.github.io/apify-mcp-servers/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "PDF, Office & Webpage-to-Markdown Extractor + RAG Chunker (MCP)",
+          "item": "https://craftcamp1.github.io/apify-mcp-servers/servers/pdf-document-markdown-mcp.html"
+        }
+      ]
+    }
+  ]
+}
+  </script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="wrap">
+      <nav class="breadcrumb" aria-label="Breadcrumb">
+        <a href="../">&larr; All Remote MCP Servers</a> &middot;
+        <a href="../llms.txt">llms.txt</a> &middot;
+        <a href="../llms-full.txt">llms-full.txt</a>
+      </nav>
+      <div class="card-top">
+        <div>
+          <div class="eyebrow">Hosted Streamable HTTP MCP &middot; Official Registry <code>io.github.CraftCamp1/pdf-document-markdown-mcp</code></div>
+          <h1>PDF, Office &amp; Webpage-to-Markdown Extractor + RAG Chunker (MCP)</h1>
+        </div>
+        <a href="https://glama.ai/mcp/connectors/io.github.CraftCamp1/pdf-document-markdown-mcp" target="_blank" rel="noopener">
+          <img src="https://glama.ai/mcp/connectors/io.github.CraftCamp1/pdf-document-markdown-mcp/badges/score.svg" alt="PDF, Office &amp; Webpage-to-Markdown Extractor + RAG Chunker (MCP) Glama connector score" height="24" />
+        </a>
+      </div>
+      <p class="lead">Auto-detect and convert public PDF, DOCX, HTML webpages, CSV/TSV, JSON, and XML URLs into clean Markdown plus overlapping token-estimated RAG chunks with page provenance.</p>
+      <div class="header-actions">
+        <a class="btn btn-primary" href="https://apify.com/salmon_chaparral/pdf-document-markdown-mcp" target="_blank" rel="noopener">Open on Apify Store</a>
+        <a class="btn btn-secondary" href="https://glama.ai/mcp/connectors/io.github.CraftCamp1/pdf-document-markdown-mcp" target="_blank" rel="noopener">Glama Connector</a>
+        <a class="btn btn-secondary" href="https://github.com/CraftCamp1/apify-mcp-servers" target="_blank" rel="noopener">GitHub &amp; CLI Bridge</a>
+      </div>
+    </div>
+  </header>
+
+  <main class="wrap page-main">
+    <section class="panel">
+      <h2>Endpoints &amp; Pricing</h2>
+      <p><strong>Direct Standby Endpoint (Bearer Token):</strong></p>
+      <div class="endpoint"><code>https://salmon-chaparral--pdf-document-markdown-mcp.apify.actor/mcp</code></div>
+      <p style="margin-top:12px;"><strong>OAuth / Apify Proxy Endpoint:</strong></p>
+      <div class="endpoint"><code>https://mcp.apify.com/?tools=salmon_chaparral/pdf-document-markdown-mcp</code></div>
+      <p class="note" style="margin-top:12px;"><strong>Pay-Per-Event Pricing:</strong> $0.002-$0.0008 per document extracted, $0.0002-$0.00008 per PDF page extracted (SSRF-blocked, 404, and corrupt files are never charged).</p>
+    </section>
+
+    <section class="panel" id="tools">
+      <h2>MCP Tools</h2>
+      <div class="table-wrap">
+        <table class="tool-table">
+          <thead>
+            <tr><th>Tool</th><th>Key Parameters</th><th>Description</th></tr>
+          </thead>
+          <tbody>
+          <tr><td><code>extract_document_markdown</code></td><td><code>url, maxPages, includeChunks, chunkSizeChars, maxChars</code></td><td>Auto-detect and convert any public PDF, DOCX, HTML, CSV/TSV, JSON, XML, or text URL into clean Markdown with metadata and optional RAG chunks.</td></tr>
+          <tr><td><code>extract_pdf_pages</code></td><td><code>url, startPage, endPage, maxPages</code></td><td>Extract 1-indexed page-by-page text, word counts, and metadata from a public PDF URL with pagination.</td></tr>
+          <tr><td><code>convert_webpage_to_markdown</code></td><td><code>url, maxChars, includeChunks</code></td><td>Fetch any public HTML webpage over pure HTTP and return clean semantic Markdown, heading outline, tables, links, and JSON-LD metadata.</td></tr>
+          <tr><td><code>chunk_document_for_rag</code></td><td><code>url, chunkSizeChars, chunkOverlapChars, maxPages</code></td><td>Convert any supported document URL into overlapping RAG chunks with token estimates and PDF pageStart/pageEnd provenance.</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+<!-- MCP-CONFIG-GENERATOR -->
+    <section class="panel" id="config-generator" aria-label="Interactive MCP Client Config Generator">
+      <h2>1-Click MCP Client Config Generator</h2>
+      <p class="note" style="margin-bottom:14px;">Select your AI client and click <strong>Copy Config</strong> to connect directly to <code>https://salmon-chaparral--pdf-document-markdown-mcp.apify.actor/mcp</code>.</p>
+      <div class="cfg-widget" data-mcp-config-generator data-slug="pdf-document-markdown-mcp" data-title="PDF, Office &amp; Webpage-to-Markdown Extractor + RAG Chunker (MCP)"></div>
+    </section>
+
+    <section class="panel">
+      <h2>CLI &amp; Advanced Connect Options</h2>
+      <h3>Claude Code</h3>
+      <pre><code>claude mcp add --transport http pdf-document-markdown \
+  "https://salmon-chaparral--pdf-document-markdown-mcp.apify.actor/mcp" --header "Authorization: Bearer YOUR_APIFY_TOKEN"</code></pre>
+      <h3>Stdio-Only Clients (Zero-Dependency CLI Bridge)</h3>
+      <pre><code>APIFY_TOKEN=apify_api_... npx -y github:CraftCamp1/apify-mcp-servers pdf-document-markdown-mcp --direct</code></pre>
+    </section>
+
+    <section class="panel">
+      <h2>Ready-to-Run Apify Task Templates</h2>
+      <p class="note">Pre-configured Apify Store tasks you can run in one click or invoke via API:</p>
+      <ul class="task-list">
+        <li><a href="https://apify.com/salmon_chaparral/pdf-document-markdown-mcp/examples/pdf-url-to-markdown-rag-chunker" target="_blank" rel="noopener">PDF &amp; DOCX URL to Markdown + RAG Chunker API</a></li>
+        <li><a href="https://apify.com/salmon_chaparral/pdf-document-markdown-mcp/examples/pdf-page-by-page-text-extractor" target="_blank" rel="noopener">PDF Page-by-Page Text &amp; Metadata Extractor API</a></li>
+        <li><a href="https://apify.com/salmon_chaparral/pdf-document-markdown-mcp/examples/webpage-html-to-clean-markdown-api" target="_blank" rel="noopener">HTML Webpage to Clean LLM Markdown Converter API</a></li>
+      </ul>
+    </section>
+
+    <section class="panel">
+      <h2>FAQ</h2>
+      <details class="faq-item"><summary>Which file formats are auto-detected?</summary><p>PDF, DOCX, HTML webpages, CSV/TSV, JSON, XML, Markdown, and plain text via magic bytes, Content-Type headers, and URL extensions.</p></details>
+      <details class="faq-item"><summary>Do RAG chunks preserve PDF page numbers?</summary><p>Yes. Every chunk includes chunkIndex, charStart, charEnd, estimatedTokens, pageStart, and pageEnd for grounded citations.</p></details>
+      <details class="faq-item"><summary>How is SSRF prevented for arbitrary URLs?</summary><p>Private IP ranges, loopback hosts, cloud metadata endpoints, and unsafe redirects are blocked cleanly with zero billing.</p></details>
+    </section>
+
+    <section class="panel">
+      <h2>More Hosted MCP Servers</h2>
+      <div class="sibling-links">
+        <a href="./ats-career-jobs-mcp.html">Multi-ATS Career Jobs MCP</a>
+        <a href="./domain-contact-tech-enricher.html">Domain Contact &amp; Tech Stack Enricher</a>
+        <a href="./shopify-store-intel.html">Shopify Store Intel</a>
+        <a href="./seo-llms-auditor.html">Technical SEO &amp; llms.txt AI Auditor</a>
+        <a href="./mobile-app-store-intel.html">Mobile App Store Intel (iOS &amp; Android)</a>
+        <a href="./news-rss-article-mcp.html">Google News, RSS/Atom Feeds &amp; Article Extractor (MCP)</a>
+        <a href="./prediction-markets-mcp.html">Polymarket, Kalshi &amp; Prediction Markets Odds MCP</a>
+        <a href="./sec-edgar-filings-mcp.html">SEC EDGAR Filings, XBRL, Form 4 &amp; Form D Intel (MCP)</a>
+        <a href="./substack-podcast-intel.html">Substack Newsletters &amp; Podcast Creator Intel (MCP)</a>
+        <a href="./extension-plugin-intel.html">Chrome, Firefox, VS Code &amp; WordPress Plugin Intel (MCP)</a>
+        <a href="./events-discovery-mcp.html">Luma, Eventbrite &amp; Meetup Events + Organizer Intel (MCP)</a>
+        <a href="./startup-company-registry-mcp.html">YC Startups, UK Companies House, SIRENE &amp; GLEIF MCP</a>
+        <a href="./crypto-defi-markets-mcp.html">Crypto, DeFi &amp; Perps Intel: DexScreener, DefiLlama &amp; Perps MCP</a>
+      </div>
+    </section>
+
+    <!-- GEMININEON-CROSS-LINK -->
+    <section class="cross-promo" aria-label="GeminiNeon JetBrains Marketplace Plugins">
+      <div class="cross-promo-copy">
+        <div class="cross-promo-kicker">Sibling Developer Tools &middot; GeminiNeon</div>
+        <h2>Building in IntelliJ IDEA, WebStorm, PyCharm, GoLand, or Rider?</h2>
+        <p>Explore our <strong>41 offline, pure-JVM JetBrains Marketplace plugins</strong> for OpenAPI, Docker/K8s, Terraform, CloudFormation, CI/CD, and security linting &mdash; free core tier + 30-day Pro trial.</p>
+      </div>
+      <a class="btn btn-primary" href="https://craftcamp1.github.io/geminineon-jetbrains-plugins/" target="_blank" rel="noopener">Browse 41 JetBrains Plugins &rarr;</a>
+    </section>
+  </main>
+
+  <footer class="site-footer wrap">
+    <span>Published by <a href="https://github.com/CraftCamp1">CraftCamp1</a> &middot; <a href="../">Hub</a> &middot; <a href="../llms.txt">llms.txt</a> &middot; <a href="../llms-full.txt">llms-full.txt</a> &middot; <a href="../sitemap.xml">sitemap.xml</a> &middot; <a href="https://craftcamp1.github.io/geminineon-jetbrains-plugins/" target="_blank" rel="noopener">GeminiNeon JetBrains Plugins (41)</a></span>
+  </footer>
+  <script src="../mcp-config.js"></script>
+</body>
+</html>
