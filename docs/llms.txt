@@ -7,7 +7,7 @@
 - GitHub & Stdio Bridge CLI (MIT): https://github.com/CraftCamp1/apify-mcp-servers
 - Apify Store Profile: https://apify.com/salmon_chaparral
 - Official MCP Registry: https://registry.modelcontextprotocol.io/v0/servers?search=CraftCamp1
-- All-in-One 38-Server OAuth MCP Bundle: `https://mcp.apify.com/?tools=salmon_chaparral/ats-career-jobs-mcp,salmon_chaparral/domain-contact-tech-enricher,salmon_chaparral/shopify-store-intel,salmon_chaparral/seo-llms-auditor,salmon_chaparral/mobile-app-store-intel,salmon_chaparral/news-rss-article-mcp,salmon_chaparral/prediction-markets-mcp,salmon_chaparral/sec-edgar-filings-mcp,salmon_chaparral/substack-podcast-intel,salmon_chaparral/extension-plugin-intel,salmon_chaparral/events-discovery-mcp,salmon_chaparral/startup-company-registry-mcp,salmon_chaparral/pdf-document-markdown-mcp,salmon_chaparral/crypto-defi-markets-mcp,salmon_chaparral/github-repo-health-mcp,salmon_chaparral/npm-pypi-package-intel-mcp,salmon_chaparral/saas-pricing-changelog-mcp,salmon_chaparral/academic-papers-patents-mcp,salmon_chaparral/government-grants-tenders-mcp,salmon_chaparral/api-status-changelog-mcp,salmon_chaparral/ecommerce-price-stock-watch-mcp,salmon_chaparral/domain-whois-ssl-security-mcp,salmon_chaparral/cloud-pricing-gpu-rates-mcp,salmon_chaparral/cve-exploit-advisory-mcp,salmon_chaparral/sanctions-pep-compliance-mcp,salmon_chaparral/company-tech-hiring-signals-mcp,salmon_chaparral/hn-reddit-producthunt-pulse-mcp,salmon_chaparral/real-estate-macro-rates-mcp,salmon_chaparral/docker-helm-k8s-registry-mcp,salmon_chaparral/flights-weather-geodata-mcp,salmon_chaparral/fda-clinical-trials-drugs-mcp,salmon_chaparral/sports-scores-schedules-stats-mcp,salmon_chaparral/open-data-census-demographics-mcp,salmon_chaparral/legal-court-dockets-legislation-mcp,salmon_chaparral/email-dns-deliverability-mcp,salmon_chaparral/fx-commodities-central-banks-mcp,salmon_chaparral/open-science-arxiv-pubmed-mcp,salmon_chaparral/carbon-esg-energy-grid-mcp`
+- All-in-One 42-Server OAuth MCP Bundle: `https://mcp.apify.com/?tools=salmon_chaparral/ats-career-jobs-mcp,salmon_chaparral/domain-contact-tech-enricher,salmon_chaparral/shopify-store-intel,salmon_chaparral/seo-llms-auditor,salmon_chaparral/mobile-app-store-intel,salmon_chaparral/news-rss-article-mcp,salmon_chaparral/prediction-markets-mcp,salmon_chaparral/sec-edgar-filings-mcp,salmon_chaparral/substack-podcast-intel,salmon_chaparral/extension-plugin-intel,salmon_chaparral/events-discovery-mcp,salmon_chaparral/startup-company-registry-mcp,salmon_chaparral/pdf-document-markdown-mcp,salmon_chaparral/crypto-defi-markets-mcp,salmon_chaparral/github-repo-health-mcp,salmon_chaparral/npm-pypi-package-intel-mcp,salmon_chaparral/saas-pricing-changelog-mcp,salmon_chaparral/academic-papers-patents-mcp,salmon_chaparral/government-grants-tenders-mcp,salmon_chaparral/api-status-changelog-mcp,salmon_chaparral/ecommerce-price-stock-watch-mcp,salmon_chaparral/domain-whois-ssl-security-mcp,salmon_chaparral/cloud-pricing-gpu-rates-mcp,salmon_chaparral/cve-exploit-advisory-mcp,salmon_chaparral/sanctions-pep-compliance-mcp,salmon_chaparral/company-tech-hiring-signals-mcp,salmon_chaparral/hn-reddit-producthunt-pulse-mcp,salmon_chaparral/real-estate-macro-rates-mcp,salmon_chaparral/docker-helm-k8s-registry-mcp,salmon_chaparral/flights-weather-geodata-mcp,salmon_chaparral/fda-clinical-trials-drugs-mcp,salmon_chaparral/sports-scores-schedules-stats-mcp,salmon_chaparral/open-data-census-demographics-mcp,salmon_chaparral/legal-court-dockets-legislation-mcp,salmon_chaparral/email-dns-deliverability-mcp,salmon_chaparral/fx-commodities-central-banks-mcp,salmon_chaparral/open-science-arxiv-pubmed-mcp,salmon_chaparral/carbon-esg-energy-grid-mcp,salmon_chaparral/geospatial-osm-routing-mcp,salmon_chaparral/media-podcasts-books-movies-mcp,salmon_chaparral/supply-chain-maritime-trade-mcp,salmon_chaparral/ai-models-benchmarks-pricing-mcp`
 
 ## Runnable Zero-Auth Starter Templates (6)
 
@@ -564,3 +564,55 @@ APIFY_TOKEN=apify_api_... npx -y github:CraftCamp1/apify-mcp-servers <slug>
 - Task: [UK National Grid Carbon Intensity & Fuel Mix JSON API](https://apify.com/salmon_chaparral/carbon-esg-energy-grid-mcp/examples/uk-national-grid-carbon-intensity-fuel-mix)
 - Task: [EU Live Power Mix, Renewables & Eurostat GHG ESG API](https://apify.com/salmon_chaparral/carbon-esg-energy-grid-mcp/examples/eu-energy-charts-eurostat-esg-renewable-ghg)
 - Task: [Global Air Quality, NASA POWER Solar & ESG Snapshot API](https://apify.com/salmon_chaparral/carbon-esg-energy-grid-mcp/examples/global-air-quality-solar-nasa-power-esg-snapshot)
+
+### 39. Geospatial OSM Routing, Geocoding, POI & Holidays MCP
+- Docs Page: https://craftcamp1.github.io/apify-mcp-servers/servers/geospatial-osm-routing-mcp.html
+- Apify Store: https://apify.com/salmon_chaparral/geospatial-osm-routing-mcp
+- OAuth MCP Endpoint: `https://mcp.apify.com/?tools=salmon_chaparral/geospatial-osm-routing-mcp`
+- Direct Standby MCP Endpoint: `https://salmon-chaparral--geospatial-osm-routing-mcp.apify.actor/mcp`
+- Glama Connector: https://glama.ai/mcp/connectors/io.github.CraftCamp1/geospatial-osm-routing-mcp
+- Official Registry ID: `io.github.CraftCamp1/geospatial-osm-routing-mcp`
+- Tools: `calculate_route_and_matrix`, `geocode_and_poi_lookup`, `get_public_holidays_timezone`, `build_location_ops_brief`
+- Pricing: $0.0012-$0.0005 per driving route, geocoded place, or public holiday record, $0.0020-$0.0008 per unified location operations brief (invalid coordinates, unknown country codes, 404s, and upstream errors never billed).
+- Task: [OSRM Driving Route & N x N Distance Matrix JSON API](https://apify.com/salmon_chaparral/geospatial-osm-routing-mcp/examples/osrm-driving-route-distance-matrix-api)
+- Task: [OpenStreetMap Nominatim & Photon Geocoding + POI API](https://apify.com/salmon_chaparral/geospatial-osm-routing-mcp/examples/osm-nominatim-photon-geocoder-poi-search)
+- Task: [City Ops Brief, Timezone, POIs & Public Holidays API](https://apify.com/salmon_chaparral/geospatial-osm-routing-mcp/examples/global-public-holidays-location-ops-brief)
+
+### 40. Books, Podcasts, TV, Music & Wikipedia Knowledge MCP
+- Docs Page: https://craftcamp1.github.io/apify-mcp-servers/servers/media-podcasts-books-movies-mcp.html
+- Apify Store: https://apify.com/salmon_chaparral/media-podcasts-books-movies-mcp
+- OAuth MCP Endpoint: `https://mcp.apify.com/?tools=salmon_chaparral/media-podcasts-books-movies-mcp`
+- Direct Standby MCP Endpoint: `https://salmon-chaparral--media-podcasts-books-movies-mcp.apify.actor/mcp`
+- Glama Connector: https://glama.ai/mcp/connectors/io.github.CraftCamp1/media-podcasts-books-movies-mcp
+- Official Registry ID: `io.github.CraftCamp1/media-podcasts-books-movies-mcp`
+- Tools: `search_books_isbn`, `search_podcasts_and_audio`, `search_tv_shows_schedule`, `lookup_music_and_wiki_entity`
+- Pricing: $0.0012-$0.0005 per book, podcast/audio, or TV show/schedule record, $0.0020-$0.0008 per unified Wikipedia + Wikidata + MusicBrainz entity dossier (invalid inputs, empty searches, and 404s never billed).
+- Task: [Open Library Books & ISBN Metadata JSON API](https://apify.com/salmon_chaparral/media-podcasts-books-movies-mcp/examples/open-library-books-isbn-metadata-extractor)
+- Task: [Apple Podcasts RSS Feed & Audiobooks Search JSON API](https://apify.com/salmon_chaparral/media-podcasts-books-movies-mcp/examples/apple-podcasts-rss-audiobooks-search-api)
+- Task: [Wikipedia, Wikidata, MusicBrainz & TVMaze Dossier API](https://apify.com/salmon_chaparral/media-podcasts-books-movies-mcp/examples/tvmaze-shows-musicbrainz-wikipedia-dossier)
+
+### 41. Supply Chain, Tariffs, Maritime Ports & Trade MCP
+- Docs Page: https://craftcamp1.github.io/apify-mcp-servers/servers/supply-chain-maritime-trade-mcp.html
+- Apify Store: https://apify.com/salmon_chaparral/supply-chain-maritime-trade-mcp
+- OAuth MCP Endpoint: `https://mcp.apify.com/?tools=salmon_chaparral/supply-chain-maritime-trade-mcp`
+- Direct Standby MCP Endpoint: `https://salmon-chaparral--supply-chain-maritime-trade-mcp.apify.actor/mcp`
+- Glama Connector: https://glama.ai/mcp/connectors/io.github.CraftCamp1/supply-chain-maritime-trade-mcp
+- Official Registry ID: `io.github.CraftCamp1/supply-chain-maritime-trade-mcp`
+- Tools: `lookup_tariff_hs_code`, `get_country_logistics_trade`, `search_ports_corridors`, `estimate_landed_cost`
+- Pricing: $0.0012-$0.0005 per USITC HTS tariff line, UN/LOCODE port, or country logistics profile, $0.0025-$0.0010 per live landed-cost duty calculation or maritime corridor analysis (invalid codes and zero matches never billed).
+- Task: [USITC HTS & UK Trade Tariff HS Code Lookup JSON API](https://apify.com/salmon_chaparral/supply-chain-maritime-trade-mcp/examples/usitc-hts-uk-trade-tariff-hs-code-lookup)
+- Task: [World Bank LPI, Container Ports & UN Comtrade API](https://apify.com/salmon_chaparral/supply-chain-maritime-trade-mcp/examples/worldbank-lpi-container-ports-comtrade-profile)
+- Task: [US Import Landed Cost, HTS Duty & Live ECB FX API](https://apify.com/salmon_chaparral/supply-chain-maritime-trade-mcp/examples/import-landed-cost-customs-duty-fx-calculator)
+
+### 42. AI Models, LLM Pricing, HuggingFace & Benchmarks MCP
+- Docs Page: https://craftcamp1.github.io/apify-mcp-servers/servers/ai-models-benchmarks-pricing-mcp.html
+- Apify Store: https://apify.com/salmon_chaparral/ai-models-benchmarks-pricing-mcp
+- OAuth MCP Endpoint: `https://mcp.apify.com/?tools=salmon_chaparral/ai-models-benchmarks-pricing-mcp`
+- Direct Standby MCP Endpoint: `https://salmon-chaparral--ai-models-benchmarks-pricing-mcp.apify.actor/mcp`
+- Glama Connector: https://glama.ai/mcp/connectors/io.github.CraftCamp1/ai-models-benchmarks-pricing-mcp
+- Official Registry ID: `io.github.CraftCamp1/ai-models-benchmarks-pricing-mcp`
+- Tools: `search_llm_models_pricing`, `compare_model_costs`, `search_huggingface_models`, `build_ai_stack_recommendation`
+- Pricing: $0.0012-$0.0005 per LLM pricing record or HuggingFace Hub model entry, $0.0025-$0.0010 per multi-model workload TCO comparison or unified AI stack recommendation (nonexistent models and invalid budgets never billed).
+- Task: [Live OpenRouter & LiteLLM LLM Token Pricing JSON API](https://apify.com/salmon_chaparral/ai-models-benchmarks-pricing-mcp/examples/live-openrouter-litellm-llm-pricing-catalog)
+- Task: [Multi-Model LLM Monthly TCO & Cache Savings API](https://apify.com/salmon_chaparral/ai-models-benchmarks-pricing-mcp/examples/llm-monthly-tco-prompt-cache-cost-comparison)
+- Task: [HuggingFace Trending Models & AI Stack Advisor API](https://apify.com/salmon_chaparral/ai-models-benchmarks-pricing-mcp/examples/huggingface-trending-models-ai-stack-advisor)

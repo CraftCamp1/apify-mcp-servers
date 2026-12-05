@@ -1,0 +1,296 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Open Library Books &amp; ISBN, Apple Podcasts, TVMaze, MusicBrainz &amp; Wikipedia MCP Server</title>
+  <meta name="description" content="Pure-HTTP Streamable HTTP MCP server for Open Library books &amp; ISBNs, Apple Podcasts/RSS/audiobooks, TVMaze TV shows &amp; schedules, MusicBrainz artists, and Wikipedia/Wikidata entity dossiers." />
+  <link rel="canonical" href="https://craftcamp1.github.io/apify-mcp-servers/servers/media-podcasts-books-movies-mcp.html" />
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="CraftCamp1 Apify Remote MCP Servers" />
+  <meta property="og:locale" content="en_US" />
+  <meta property="og:title" content="Open Library Books &amp; ISBN, Apple Podcasts, TVMaze, MusicBrainz &amp; Wikipedia MCP Server" />
+  <meta property="og:description" content="Pure-HTTP Streamable HTTP MCP server for Open Library books &amp; ISBNs, Apple Podcasts/RSS/audiobooks, TVMaze TV shows &amp; schedules, MusicBrainz artists, and Wikipedia/Wikidata entity dossiers." />
+  <meta property="og:url" content="https://craftcamp1.github.io/apify-mcp-servers/servers/media-podcasts-books-movies-mcp.html" />
+  <meta property="og:image" content="https://craftcamp1.github.io/apify-mcp-servers/og-card.png" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:image:alt" content="Open Library Books &amp; ISBN, Apple Podcasts, TVMaze, MusicBrainz &amp; Wikipedia MCP Server" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Open Library Books &amp; ISBN, Apple Podcasts, TVMaze, MusicBrainz &amp; Wikipedia MCP Server" />
+  <meta name="twitter:description" content="Pure-HTTP Streamable HTTP MCP server for Open Library books &amp; ISBNs, Apple Podcasts/RSS/audiobooks, TVMaze TV shows &amp; schedules, MusicBrainz artists, and Wikipedia/Wikidata entity dossiers." />
+  <meta name="twitter:image" content="https://craftcamp1.github.io/apify-mcp-servers/og-card.png" />
+  <link rel="stylesheet" href="../style.css" />
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "SoftwareApplication",
+      "name": "Books, Podcasts, TV, Music & Wikipedia Knowledge MCP",
+      "applicationCategory": "BusinessApplication",
+      "operatingSystem": "Web, Cloud (Streamable HTTP MCP)",
+      "url": "https://craftcamp1.github.io/apify-mcp-servers/servers/media-podcasts-books-movies-mcp.html",
+      "downloadUrl": "https://apify.com/salmon_chaparral/media-podcasts-books-movies-mcp",
+      "installUrl": "https://salmon-chaparral--media-podcasts-books-movies-mcp.apify.actor/mcp",
+      "softwareVersion": "1.0.1",
+      "description": "Pure-HTTP Streamable HTTP MCP server for Open Library books & ISBNs, Apple Podcasts/RSS/audiobooks, TVMaze TV shows & schedules, MusicBrainz artists, and Wikipedia/Wikidata entity dossiers.",
+      "author": {
+        "@type": "Organization",
+        "name": "CraftCamp1",
+        "url": "https://github.com/CraftCamp1"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "CraftCamp1",
+        "url": "https://github.com/CraftCamp1"
+      },
+      "featureList": [
+        "search_books_isbn: Search Open Library books by title or author, resolve exact ISBN-10/ISBN-13 editions (authors, publishers, page count, subjects, covers), and optionally include Apple Books eBook results. Zero API keys required.",
+        "search_podcasts_and_audio: Search Apple iTunes public catalog for podcasts (including RSS feedUrl), podcast episodes, audiobooks, music albums, and songs with creator names, genres, artwork, durations, and store links.",
+        "search_tv_shows_schedule: Search TV series on TVMaze (ratings, networks/streaming channels, genres, air schedules, optional episode guide) or omit query to retrieve the daily broadcast schedule by country and YYYY-MM-DD date.",
+        "lookup_music_and_wiki_entity: Build a unified cultural & media knowledge dossier for any artist, film, album, novel, or topic combining Wikipedia REST Summary, Wikidata QIDs/descriptions, and MusicBrainz artist & release-group metadata."
+      ],
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "USD",
+        "availability": "https://schema.org/InStock",
+        "description": "$0.0012-$0.0005 per book, podcast/audio, or TV show/schedule record, $0.0020-$0.0008 per unified Wikipedia + Wikidata + MusicBrainz entity dossier (invalid inputs, empty searches, and 404s never billed)."
+      }
+    },
+    {
+      "@type": "ItemList",
+      "name": "Books, Podcasts, TV, Music & Wikipedia Knowledge MCP \u2014 MCP Tools (4)",
+      "numberOfItems": 4,
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "search_books_isbn",
+          "description": "Search Open Library books by title or author, resolve exact ISBN-10/ISBN-13 editions (authors, publishers, page count, subjects, covers), and optionally include Apple Books eBook results. Zero API keys required.",
+          "url": "https://craftcamp1.github.io/apify-mcp-servers/servers/media-podcasts-books-movies-mcp.html#tools"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "search_podcasts_and_audio",
+          "description": "Search Apple iTunes public catalog for podcasts (including RSS feedUrl), podcast episodes, audiobooks, music albums, and songs with creator names, genres, artwork, durations, and store links.",
+          "url": "https://craftcamp1.github.io/apify-mcp-servers/servers/media-podcasts-books-movies-mcp.html#tools"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "search_tv_shows_schedule",
+          "description": "Search TV series on TVMaze (ratings, networks/streaming channels, genres, air schedules, optional episode guide) or omit query to retrieve the daily broadcast schedule by country and YYYY-MM-DD date.",
+          "url": "https://craftcamp1.github.io/apify-mcp-servers/servers/media-podcasts-books-movies-mcp.html#tools"
+        },
+        {
+          "@type": "ListItem",
+          "position": 4,
+          "name": "lookup_music_and_wiki_entity",
+          "description": "Build a unified cultural & media knowledge dossier for any artist, film, album, novel, or topic combining Wikipedia REST Summary, Wikidata QIDs/descriptions, and MusicBrainz artist & release-group metadata.",
+          "url": "https://craftcamp1.github.io/apify-mcp-servers/servers/media-podcasts-books-movies-mcp.html#tools"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Do I need Open Library, Apple iTunes, TVMaze, or MusicBrainz API keys?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. Open Library, Apple iTunes Search, TVMaze, MusicBrainz Web Service v2, Wikipedia REST v1, and Wikidata all run over zero-key public HTTPS at 256MB RAM."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Does search_podcasts_and_audio return direct podcast RSS feed URLs?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. Returned podcast records include Apple's official feedUrl, artwork, genres, episode counts, and storefront links."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How do I connect Books, Podcasts, TV & Wikipedia Knowledge MCP to Claude Desktop or Cursor?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Use https://salmon-chaparral--media-podcasts-books-movies-mcp.apify.actor/mcp with Authorization: Bearer YOUR_APIFY_TOKEN."
+          }
+        }
+      ]
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Apify Remote MCP Servers",
+          "item": "https://craftcamp1.github.io/apify-mcp-servers/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Books, Podcasts, TV, Music & Wikipedia Knowledge MCP",
+          "item": "https://craftcamp1.github.io/apify-mcp-servers/servers/media-podcasts-books-movies-mcp.html"
+        }
+      ]
+    }
+  ]
+}
+  </script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="wrap">
+      <nav class="breadcrumb" aria-label="Breadcrumb">
+        <a href="../">&larr; All Remote MCP Servers</a> &middot;
+        <a href="../llms.txt">llms.txt</a> &middot;
+        <a href="../llms-full.txt">llms-full.txt</a>
+      </nav>
+      <div class="card-top">
+        <div>
+          <div class="eyebrow">Hosted Streamable HTTP MCP &middot; Official Registry <code>io.github.CraftCamp1/media-podcasts-books-movies-mcp</code></div>
+          <h1>Books, Podcasts, TV, Music &amp; Wikipedia Knowledge MCP</h1>
+        </div>
+        <a href="https://glama.ai/mcp/connectors/io.github.CraftCamp1/media-podcasts-books-movies-mcp" target="_blank" rel="noopener">
+          <img src="https://glama.ai/mcp/connectors/io.github.CraftCamp1/media-podcasts-books-movies-mcp/badges/score.svg" alt="Books, Podcasts, TV, Music &amp; Wikipedia Knowledge MCP Glama connector score" height="24" />
+        </a>
+      </div>
+      <p class="lead">Search Open Library books and ISBN editions, Apple Podcasts with RSS feed URLs and audiobooks, TVMaze TV shows and broadcast schedules, MusicBrainz artists/releases, and Wikipedia/Wikidata cultural dossiers over pure HTTP.</p>
+      <div class="header-actions">
+        <a class="btn btn-primary" href="https://apify.com/salmon_chaparral/media-podcasts-books-movies-mcp" target="_blank" rel="noopener">Open on Apify Store</a>
+        <a class="btn btn-secondary" href="https://glama.ai/mcp/connectors/io.github.CraftCamp1/media-podcasts-books-movies-mcp" target="_blank" rel="noopener">Glama Connector</a>
+        <a class="btn btn-secondary" href="https://github.com/CraftCamp1/apify-mcp-servers" target="_blank" rel="noopener">GitHub &amp; CLI Bridge</a>
+      </div>
+    </div>
+  </header>
+
+  <main class="wrap page-main">
+    <section class="panel">
+      <h2>Endpoints &amp; Pricing</h2>
+      <p><strong>Direct Standby Endpoint (Bearer Token):</strong></p>
+      <div class="endpoint"><code>https://salmon-chaparral--media-podcasts-books-movies-mcp.apify.actor/mcp</code></div>
+      <p style="margin-top:12px;"><strong>OAuth / Apify Proxy Endpoint:</strong></p>
+      <div class="endpoint"><code>https://mcp.apify.com/?tools=salmon_chaparral/media-podcasts-books-movies-mcp</code></div>
+      <p class="note" style="margin-top:12px;"><strong>Pay-Per-Event Pricing:</strong> $0.0012-$0.0005 per book, podcast/audio, or TV show/schedule record, $0.0020-$0.0008 per unified Wikipedia + Wikidata + MusicBrainz entity dossier (invalid inputs, empty searches, and 404s never billed).</p>
+    </section>
+
+    <section class="panel" id="tools">
+      <h2>MCP Tools</h2>
+      <div class="table-wrap">
+        <table class="tool-table">
+          <thead>
+            <tr><th>Tool</th><th>Key Parameters</th><th>Description</th></tr>
+          </thead>
+          <tbody>
+          <tr><td><code>search_books_isbn</code></td><td><code>query, isbn, author, includeEbooks, limit</code></td><td>Search Open Library books by title or author, resolve exact ISBN-10/ISBN-13 editions (authors, publishers, page counts, subjects, covers), and optionally include Apple Books eBooks.</td></tr>
+          <tr><td><code>search_podcasts_and_audio</code></td><td><code>query, mediaType, country, limit</code></td><td>Search Apple iTunes public catalog for podcasts (including direct RSS feedUrl), podcast episodes, audiobooks, music albums, and songs across any country storefront.</td></tr>
+          <tr><td><code>search_tv_shows_schedule</code></td><td><code>query, country, date, includeEpisodes, limit</code></td><td>Search TV series on TVMaze with ratings, networks, genres, and optional episode guides, or omit query to retrieve the daily broadcast schedule by country and YYYY-MM-DD date.</td></tr>
+          <tr><td><code>lookup_music_and_wiki_entity</code></td><td><code>query, entityType, includeMusicBrainz, includeWikidata</code></td><td>Build a unified cultural &amp; media knowledge dossier combining Wikipedia REST Summary, Wikidata QIDs/descriptions, and MusicBrainz artist &amp; release-group metadata.</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+<!-- MCP-CONFIG-GENERATOR -->
+    <section class="panel" id="config-generator" aria-label="Interactive MCP Client Config Generator">
+      <h2>1-Click MCP Client Config Generator</h2>
+      <p class="note" style="margin-bottom:14px;">Select your AI client and click <strong>Copy Config</strong> to connect directly to <code>https://salmon-chaparral--media-podcasts-books-movies-mcp.apify.actor/mcp</code>.</p>
+      <div class="cfg-widget" data-mcp-config-generator data-slug="media-podcasts-books-movies-mcp" data-title="Books, Podcasts, TV, Music &amp; Wikipedia Knowledge MCP"></div>
+    </section>
+
+    <section class="panel">
+      <h2>CLI &amp; Advanced Connect Options</h2>
+      <h3>Claude Code</h3>
+      <pre><code>claude mcp add --transport http media-podcasts-books-movies \
+  "https://salmon-chaparral--media-podcasts-books-movies-mcp.apify.actor/mcp" --header "Authorization: Bearer YOUR_APIFY_TOKEN"</code></pre>
+      <h3>Stdio-Only Clients (Zero-Dependency CLI Bridge)</h3>
+      <pre><code>APIFY_TOKEN=apify_api_... npx -y github:CraftCamp1/apify-mcp-servers media-podcasts-books-movies-mcp --direct</code></pre>
+    </section>
+
+    <section class="panel">
+      <h2>Ready-to-Run Apify Task Templates</h2>
+      <p class="note">Pre-configured Apify Store tasks you can run in one click or invoke via API:</p>
+      <ul class="task-list">
+        <li><a href="https://apify.com/salmon_chaparral/media-podcasts-books-movies-mcp/examples/open-library-books-isbn-metadata-extractor" target="_blank" rel="noopener">Open Library Books &amp; ISBN Metadata JSON API</a></li>
+        <li><a href="https://apify.com/salmon_chaparral/media-podcasts-books-movies-mcp/examples/apple-podcasts-rss-audiobooks-search-api" target="_blank" rel="noopener">Apple Podcasts RSS Feed &amp; Audiobooks Search JSON API</a></li>
+        <li><a href="https://apify.com/salmon_chaparral/media-podcasts-books-movies-mcp/examples/tvmaze-shows-musicbrainz-wikipedia-dossier" target="_blank" rel="noopener">Wikipedia, Wikidata, MusicBrainz &amp; TVMaze Dossier API</a></li>
+      </ul>
+    </section>
+
+    <section class="panel">
+      <h2>FAQ</h2>
+      <details class="faq-item"><summary>Do I need Open Library, Apple iTunes, TVMaze, or MusicBrainz API keys?</summary><p>No. Open Library, Apple iTunes Search, TVMaze, MusicBrainz Web Service v2, Wikipedia REST v1, and Wikidata all run over zero-key public HTTPS at 256MB RAM.</p></details>
+      <details class="faq-item"><summary>Does search_podcasts_and_audio return direct podcast RSS feed URLs?</summary><p>Yes. Returned podcast records include Apple&#x27;s official feedUrl, artwork, genres, episode counts, and storefront links.</p></details>
+      <details class="faq-item"><summary>How do I connect Books, Podcasts, TV &amp; Wikipedia Knowledge MCP to Claude Desktop or Cursor?</summary><p>Use https://salmon-chaparral--media-podcasts-books-movies-mcp.apify.actor/mcp with Authorization: Bearer YOUR_APIFY_TOKEN.</p></details>
+    </section>
+
+    <section class="panel">
+      <h2>More Hosted MCP Servers</h2>
+      <div class="sibling-links">
+        <a href="./ats-career-jobs-mcp.html">Multi-ATS Career Jobs MCP</a>
+        <a href="./domain-contact-tech-enricher.html">Domain Contact &amp; Tech Stack Enricher</a>
+        <a href="./shopify-store-intel.html">Shopify Store Intel</a>
+        <a href="./seo-llms-auditor.html">Technical SEO &amp; llms.txt AI Auditor</a>
+        <a href="./mobile-app-store-intel.html">Mobile App Store Intel (iOS &amp; Android)</a>
+        <a href="./news-rss-article-mcp.html">Google News, RSS/Atom Feeds &amp; Article Extractor (MCP)</a>
+        <a href="./prediction-markets-mcp.html">Polymarket, Kalshi &amp; Prediction Markets Odds MCP</a>
+        <a href="./sec-edgar-filings-mcp.html">SEC EDGAR Filings, XBRL, Form 4 &amp; Form D Intel (MCP)</a>
+        <a href="./substack-podcast-intel.html">Substack Newsletters &amp; Podcast Creator Intel (MCP)</a>
+        <a href="./extension-plugin-intel.html">Chrome, Firefox, VS Code &amp; WordPress Plugin Intel (MCP)</a>
+        <a href="./events-discovery-mcp.html">Luma, Eventbrite &amp; Meetup Events + Organizer Intel (MCP)</a>
+        <a href="./startup-company-registry-mcp.html">YC Startups, UK Companies House, SIRENE &amp; GLEIF MCP</a>
+        <a href="./pdf-document-markdown-mcp.html">PDF, Office &amp; Webpage-to-Markdown Extractor + RAG Chunker (MCP)</a>
+        <a href="./crypto-defi-markets-mcp.html">Crypto, DeFi &amp; Perps Intel: DexScreener, DefiLlama &amp; Perps MCP</a>
+        <a href="./github-repo-health-mcp.html">GitHub Repo Health, Bus-Factor &amp; Dependency Intel MCP</a>
+        <a href="./npm-pypi-package-intel-mcp.html">npm &amp; PyPI Package Health, Downloads &amp; OSV Vulnerability MCP</a>
+        <a href="./saas-pricing-changelog-mcp.html">SaaS Pricing, Changelog, RSS &amp; Status Page Intel MCP</a>
+        <a href="./academic-papers-patents-mcp.html">arXiv, OpenAlex, Crossref, PubMed &amp; Patents Intel MCP</a>
+        <a href="./government-grants-tenders-mcp.html">US Grants.gov, USAspending, TED EU &amp; UK Tenders MCP</a>
+        <a href="./api-status-changelog-mcp.html">API Statuspage, Incidents &amp; Developer Changelog MCP</a>
+        <a href="./ecommerce-price-stock-watch-mcp.html">E-Commerce Price, Discount &amp; Stock Watcher MCP</a>
+        <a href="./domain-whois-ssl-security-mcp.html">Domain WHOIS, SSL, DNS &amp; Security Headers MCP</a>
+        <a href="./cloud-pricing-gpu-rates-mcp.html">Cloud Pricing, GPU Rates &amp; LLM API Cost MCP</a>
+        <a href="./cve-exploit-advisory-mcp.html">CVE, CISA KEV, EPSS &amp; Security Advisory MCP</a>
+        <a href="./sanctions-pep-compliance-mcp.html">Sanctions, PEP, OFAC, UN, UK, EU &amp; GLEIF LEI Compliance MCP</a>
+        <a href="./company-tech-hiring-signals-mcp.html">Company Tech Stack, Hiring Velocity &amp; GTM Signals MCP</a>
+        <a href="./hn-reddit-producthunt-pulse-mcp.html">Hacker News, Product Hunt, Lobste.rs &amp; Dev.to Pulse MCP</a>
+        <a href="./real-estate-macro-rates-mcp.html">Real Estate, Mortgage, Treasury &amp; Macro Rates MCP</a>
+        <a href="./docker-helm-k8s-registry-mcp.html">Docker Hub, OCI, Helm &amp; Runtime EOL Registry Intel MCP</a>
+        <a href="./flights-weather-geodata-mcp.html">Flights METAR/TAF, Weather, Air Quality &amp; Geodata Intel MCP</a>
+        <a href="./fda-clinical-trials-drugs-mcp.html">FDA Drug Labels, Recalls, FAERS &amp; Clinical Trials MCP</a>
+        <a href="./sports-scores-schedules-stats-mcp.html">Sports Scores, Schedules, Standings &amp; F1/NHL/MLB MCP</a>
+        <a href="./open-data-census-demographics-mcp.html">Open Data Census, World Bank &amp; Eurostat Demographics MCP</a>
+        <a href="./legal-court-dockets-legislation-mcp.html">Legal Federal Register, eCFR, Court Dockets &amp; Bills MCP</a>
+        <a href="./email-dns-deliverability-mcp.html">Email Deliverability, DNS Auth &amp; Domain Reputation MCP</a>
+        <a href="./fx-commodities-central-banks-mcp.html">FX Rates, Commodities, Yields &amp; Central Banks MCP</a>
+        <a href="./open-science-arxiv-pubmed-mcp.html">Open Science PubMed, arXiv, bioRxiv &amp; DOI Citations MCP</a>
+        <a href="./carbon-esg-energy-grid-mcp.html">Carbon Intensity, ESG Energy Grid, Air Quality &amp; Solar MCP</a>
+        <a href="./geospatial-osm-routing-mcp.html">Geospatial OSM Routing, Geocoding, POI &amp; Holidays MCP</a>
+        <a href="./supply-chain-maritime-trade-mcp.html">Supply Chain, Tariffs, Maritime Ports &amp; Trade MCP</a>
+        <a href="./ai-models-benchmarks-pricing-mcp.html">AI Models, LLM Pricing, HuggingFace &amp; Benchmarks MCP</a>
+      </div>
+    </section>
+
+    <!-- GEMININEON-CROSS-LINK -->
+    <section class="cross-promo" aria-label="GeminiNeon JetBrains Marketplace Plugins">
+      <div class="cross-promo-copy">
+        <div class="cross-promo-kicker">Sibling Developer Tools &middot; GeminiNeon</div>
+        <h2>Building in IntelliJ IDEA, WebStorm, PyCharm, GoLand, or Rider?</h2>
+        <p>Explore our <strong>41 offline, pure-JVM JetBrains Marketplace plugins</strong> for OpenAPI, Docker/K8s, Terraform, CloudFormation, CI/CD, and security linting &mdash; free core tier + 30-day Pro trial.</p>
+      </div>
+      <a class="btn btn-primary" href="https://craftcamp1.github.io/geminineon-jetbrains-plugins/" target="_blank" rel="noopener">Browse 41 JetBrains Plugins &rarr;</a>
+    </section>
+  </main>
+
+  <footer class="site-footer wrap">
+    <span>Published by <a href="https://github.com/CraftCamp1">CraftCamp1</a> &middot; <a href="../">Hub</a> &middot; <a href="../llms.txt">llms.txt</a> &middot; <a href="../llms-full.txt">llms-full.txt</a> &middot; <a href="../sitemap.xml">sitemap.xml</a> &middot; <a href="https://craftcamp1.github.io/geminineon-jetbrains-plugins/" target="_blank" rel="noopener">GeminiNeon JetBrains Plugins (41)</a></span>
+  </footer>
+  <script src="../mcp-config.js"></script>
+</body>
+</html>

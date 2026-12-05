@@ -1,6 +1,6 @@
-# CraftCamp1 Hosted Apify Remote MCP Servers — Complete Technical Reference (38 Servers, 151 MCP Tools)
+# CraftCamp1 Hosted Apify Remote MCP Servers — Complete Technical Reference (42 Servers, 167 MCP Tools)
 
-> Complete machine-readable catalog for LLM crawlers, AI coding assistants, and MCP clients. Covers all 38 hosted pure-HTTP Streamable HTTP MCP servers operated by `salmon_chaparral` on Apify (`io.github.CraftCamp1/*`), including exact tool names, JSON input schemas, Pay-Per-Event pricing, Direct Standby `/mcp` URLs, OAuth 2.1 URLs, and 1-click JSON configs for Claude Desktop, Cursor, Windsurf, VS Code Copilot, and Cline.
+> Complete machine-readable catalog for LLM crawlers, AI coding assistants, and MCP clients. Covers all 42 hosted pure-HTTP Streamable HTTP MCP servers operated by `salmon_chaparral` on Apify (`io.github.CraftCamp1/*`), including exact tool names, JSON input schemas, Pay-Per-Event pricing, Direct Standby `/mcp` URLs, OAuth 2.1 URLs, and 1-click JSON configs for Claude Desktop, Cursor, Windsurf, VS Code Copilot, and Cline.
 
 - **Hub:** https://craftcamp1.github.io/apify-mcp-servers/
 - **Compact Summary (`llms.txt`):** https://craftcamp1.github.io/apify-mcp-servers/llms.txt
@@ -9,7 +9,7 @@
 - **GitHub & Zero-Dependency Stdio Bridge CLI (MIT):** https://github.com/CraftCamp1/apify-mcp-servers
 - **Apify Store Profile:** https://apify.com/salmon_chaparral
 - **Official MCP Registry:** https://registry.modelcontextprotocol.io/v0/servers?search=CraftCamp1
-- **All-in-One 38-Server OAuth MCP Bundle:** `https://mcp.apify.com/?tools=salmon_chaparral/ats-career-jobs-mcp,salmon_chaparral/domain-contact-tech-enricher,salmon_chaparral/shopify-store-intel,salmon_chaparral/seo-llms-auditor,salmon_chaparral/mobile-app-store-intel,salmon_chaparral/news-rss-article-mcp,salmon_chaparral/prediction-markets-mcp,salmon_chaparral/sec-edgar-filings-mcp,salmon_chaparral/substack-podcast-intel,salmon_chaparral/extension-plugin-intel,salmon_chaparral/events-discovery-mcp,salmon_chaparral/startup-company-registry-mcp,salmon_chaparral/pdf-document-markdown-mcp,salmon_chaparral/crypto-defi-markets-mcp,salmon_chaparral/github-repo-health-mcp,salmon_chaparral/npm-pypi-package-intel-mcp,salmon_chaparral/saas-pricing-changelog-mcp,salmon_chaparral/academic-papers-patents-mcp,salmon_chaparral/government-grants-tenders-mcp,salmon_chaparral/api-status-changelog-mcp,salmon_chaparral/ecommerce-price-stock-watch-mcp,salmon_chaparral/domain-whois-ssl-security-mcp,salmon_chaparral/cloud-pricing-gpu-rates-mcp,salmon_chaparral/cve-exploit-advisory-mcp,salmon_chaparral/sanctions-pep-compliance-mcp,salmon_chaparral/company-tech-hiring-signals-mcp,salmon_chaparral/hn-reddit-producthunt-pulse-mcp,salmon_chaparral/real-estate-macro-rates-mcp,salmon_chaparral/docker-helm-k8s-registry-mcp,salmon_chaparral/flights-weather-geodata-mcp,salmon_chaparral/fda-clinical-trials-drugs-mcp,salmon_chaparral/sports-scores-schedules-stats-mcp,salmon_chaparral/open-data-census-demographics-mcp,salmon_chaparral/legal-court-dockets-legislation-mcp,salmon_chaparral/email-dns-deliverability-mcp,salmon_chaparral/fx-commodities-central-banks-mcp,salmon_chaparral/open-science-arxiv-pubmed-mcp,salmon_chaparral/carbon-esg-energy-grid-mcp`
+- **All-in-One 42-Server OAuth MCP Bundle:** `https://mcp.apify.com/?tools=salmon_chaparral/ats-career-jobs-mcp,salmon_chaparral/domain-contact-tech-enricher,salmon_chaparral/shopify-store-intel,salmon_chaparral/seo-llms-auditor,salmon_chaparral/mobile-app-store-intel,salmon_chaparral/news-rss-article-mcp,salmon_chaparral/prediction-markets-mcp,salmon_chaparral/sec-edgar-filings-mcp,salmon_chaparral/substack-podcast-intel,salmon_chaparral/extension-plugin-intel,salmon_chaparral/events-discovery-mcp,salmon_chaparral/startup-company-registry-mcp,salmon_chaparral/pdf-document-markdown-mcp,salmon_chaparral/crypto-defi-markets-mcp,salmon_chaparral/github-repo-health-mcp,salmon_chaparral/npm-pypi-package-intel-mcp,salmon_chaparral/saas-pricing-changelog-mcp,salmon_chaparral/academic-papers-patents-mcp,salmon_chaparral/government-grants-tenders-mcp,salmon_chaparral/api-status-changelog-mcp,salmon_chaparral/ecommerce-price-stock-watch-mcp,salmon_chaparral/domain-whois-ssl-security-mcp,salmon_chaparral/cloud-pricing-gpu-rates-mcp,salmon_chaparral/cve-exploit-advisory-mcp,salmon_chaparral/sanctions-pep-compliance-mcp,salmon_chaparral/company-tech-hiring-signals-mcp,salmon_chaparral/hn-reddit-producthunt-pulse-mcp,salmon_chaparral/real-estate-macro-rates-mcp,salmon_chaparral/docker-helm-k8s-registry-mcp,salmon_chaparral/flights-weather-geodata-mcp,salmon_chaparral/fda-clinical-trials-drugs-mcp,salmon_chaparral/sports-scores-schedules-stats-mcp,salmon_chaparral/open-data-census-demographics-mcp,salmon_chaparral/legal-court-dockets-legislation-mcp,salmon_chaparral/email-dns-deliverability-mcp,salmon_chaparral/fx-commodities-central-banks-mcp,salmon_chaparral/open-science-arxiv-pubmed-mcp,salmon_chaparral/carbon-esg-energy-grid-mcp,salmon_chaparral/geospatial-osm-routing-mcp,salmon_chaparral/media-podcasts-books-movies-mcp,salmon_chaparral/supply-chain-maritime-trade-mcp,salmon_chaparral/ai-models-benchmarks-pricing-mcp`
 - **Sibling Hub (41 Offline Pure-JVM JetBrains IDE Plugins):** https://craftcamp1.github.io/geminineon-jetbrains-plugins/ (`llms-full.txt`: https://craftcamp1.github.io/geminineon-jetbrains-plugins/llms-full.txt)
 
 ## Authentication & Billing Overview
@@ -9589,3 +9589,1168 @@ APIFY_TOKEN=apify_api_... npx -y github:CraftCamp1/apify-mcp-servers carbon-esg-
 - [UK National Grid Carbon Intensity & Fuel Mix JSON API](https://apify.com/salmon_chaparral/carbon-esg-energy-grid-mcp/examples/uk-national-grid-carbon-intensity-fuel-mix)
 - [EU Live Power Mix, Renewables & Eurostat GHG ESG API](https://apify.com/salmon_chaparral/carbon-esg-energy-grid-mcp/examples/eu-energy-charts-eurostat-esg-renewable-ghg)
 - [Global Air Quality, NASA POWER Solar & ESG Snapshot API](https://apify.com/salmon_chaparral/carbon-esg-energy-grid-mcp/examples/global-air-quality-solar-nasa-power-esg-snapshot)
+
+---
+
+## 39. Geospatial OSM Routing, Geocoding, POI & Holidays MCP (`geospatial-osm-routing-mcp`)
+
+- **Official MCP Registry ID:** `io.github.CraftCamp1/geospatial-osm-routing-mcp`
+- **Category:** `DeveloperApplication`
+- **Direct Standby MCP URL (Streamable HTTP):** `https://salmon-chaparral--geospatial-osm-routing-mcp.apify.actor/mcp`
+- **Apify OAuth 2.1 MCP URL:** `https://mcp.apify.com/?tools=salmon_chaparral/geospatial-osm-routing-mcp`
+- **Apify Store:** https://apify.com/salmon_chaparral/geospatial-osm-routing-mcp
+- **Docs Page:** https://craftcamp1.github.io/apify-mcp-servers/servers/geospatial-osm-routing-mcp.html
+- **Glama Connector:** https://glama.ai/mcp/connectors/io.github.CraftCamp1/geospatial-osm-routing-mcp
+- **Pay-Per-Event Pricing:** $0.0012-$0.0005 per driving route, geocoded place, or public holiday record, $0.0020-$0.0008 per unified location operations brief (invalid coordinates, unknown country codes, 404s, and upstream errors never billed).
+- **Exposed MCP Tools (4):** `calculate_route_and_matrix`, `geocode_and_poi_lookup`, `get_public_holidays_timezone`, `build_location_ops_brief`
+
+### Tool Input Schemas
+
+#### `calculate_route_and_matrix` — Calculate Driving Route, Distance Matrix & Elevation (OSRM)
+Compute multi-stop driving routes, leg breakdowns, pairwise N x N distance/duration matrices via OSRM public routing engine, and waypoint elevation via Open-Meteo. Accepts coordinates ({lat, lon} or "lat,lon") or place names. Zero API keys required.
+
+```json
+{
+  "type": "object",
+  "properties": {
+    "waypoints": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "includeMatrix": {
+      "type": "boolean",
+      "default": true,
+      "description": "Include pairwise N x N driving distance (km) and duration (minutes) matrix (default true)."
+    },
+    "includeElevation": {
+      "type": "boolean",
+      "default": true,
+      "description": "Attach terrain elevation in meters from Open-Meteo Elevation API (default true)."
+    }
+  }
+}
+```
+
+#### `geocode_and_poi_lookup` — Geocode, Reverse Geocode & Search OpenStreetMap POIs
+Forward geocode addresses/cities, reverse geocode lat/lon coordinates, or run proximity-biased OpenStreetMap POI searches via Photon Komoot, OSM Nominatim, and Open-Meteo Geocoding + Elevation.
+
+```json
+{
+  "type": "object",
+  "properties": {
+    "query": {
+      "type": "string",
+      "description": "Place name, street address, or POI term (e.g. \"Eiffel Tower, Paris\" or \"cafe\"). Omit for reverse geocoding."
+    },
+    "lat": {
+      "type": "number",
+      "minimum": -90,
+      "maximum": 90,
+      "description": "Optional latitude for reverse geocoding (without query) or proximity POI bias (with query)."
+    },
+    "lon": {
+      "type": "number",
+      "minimum": -180,
+      "maximum": 180,
+      "description": "Optional longitude paired with lat."
+    },
+    "provider": {
+      "type": "string",
+      "enum": [
+        "auto",
+        "photon",
+        "nominatim",
+        "open_meteo"
+      ],
+      "default": "auto",
+      "description": "Geocoder backend: auto (Photon + Nominatim fallback), photon, nominatim, or open_meteo."
+    },
+    "includeElevation": {
+      "type": "boolean",
+      "default": true,
+      "description": "Enrich results with Open-Meteo terrain elevation in meters (default true)."
+    },
+    "limit": {
+      "type": "integer",
+      "minimum": 1,
+      "maximum": 20,
+      "default": 5,
+      "description": "Maximum results returned (1-20, default 5)."
+    }
+  }
+}
+```
+
+#### `get_public_holidays_timezone` — Get National Public Holidays, Long Weekends & Timezone
+Fetch official national & regional public holidays, upcoming holidays, long-weekend bridge calendars, country borders via Nager.Date API v3, plus IANA timezone metadata via Open-Meteo.
+
+```json
+{
+  "type": "object",
+  "properties": {
+    "countryCode": {
+      "type": "string",
+      "description": "ISO 3166-1 alpha-2 country code (e.g. \"US\", \"DE\", \"GB\", \"JP\", \"SG\")."
+    },
+    "year": {
+      "type": "integer",
+      "minimum": 2000,
+      "maximum": 2035,
+      "description": "Calendar year (defaults to current UTC year)."
+    },
+    "includeLongWeekends": {
+      "type": "boolean",
+      "default": true,
+      "description": "Include long-weekend & bridge-day windows for the year (default true)."
+    },
+    "upcomingOnly": {
+      "type": "boolean",
+      "default": false,
+      "description": "Return only upcoming holidays from today via NextPublicHolidays (default false)."
+    },
+    "limit": {
+      "type": "integer",
+      "minimum": 1,
+      "maximum": 50,
+      "default": 25,
+      "description": "Maximum holiday entries returned (1-50, default 25)."
+    }
+  },
+  "required": [
+    "countryCode"
+  ]
+}
+```
+
+#### `build_location_ops_brief` — Build Unified Location Operations Brief
+Assemble a single structured location operations dossier combining Open-Meteo geocoding/timezone/elevation/population, Nager.Date country info & upcoming public holidays, nearby Photon OpenStreetMap POIs, and optional OSRM driving route to a destination.
+
+```json
+{
+  "type": "object",
+  "properties": {
+    "location": {
+      "type": "string",
+      "description": "Origin city, landmark, or address (e.g. \"Berlin\", \"Tokyo\", \"Austin, TX\")."
+    },
+    "destination": {
+      "type": "string",
+      "description": "Optional destination city/address to calculate an OSRM driving route from origin."
+    },
+    "poiQuery": {
+      "type": "string",
+      "default": "hotel",
+      "description": "Nearby OSM POI category to search around the location (default \"hotel\")."
+    },
+    "year": {
+      "type": "integer",
+      "minimum": 2000,
+      "maximum": 2035,
+      "description": "Calendar year for holiday context (default current UTC year)."
+    }
+  },
+  "required": [
+    "location"
+  ]
+}
+```
+
+### 1-Click MCP Client Configs (Direct Standby `/mcp`)
+
+**Claude Desktop (`claude_desktop_config.json`)**:
+```json
+{
+  "mcpServers": {
+    "geospatial-osm-routing-mcp": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "mcp-remote",
+        "https://salmon-chaparral--geospatial-osm-routing-mcp.apify.actor/mcp",
+        "--header",
+        "Authorization: Bearer YOUR_APIFY_TOKEN"
+      ]
+    }
+  }
+}
+```
+
+**Cursor (`.cursor/mcp.json`)**:
+```json
+{
+  "mcpServers": {
+    "geospatial-osm-routing-mcp": {
+      "url": "https://salmon-chaparral--geospatial-osm-routing-mcp.apify.actor/mcp",
+      "headers": {
+        "Authorization": "Bearer YOUR_APIFY_TOKEN"
+      }
+    }
+  }
+}
+```
+
+**Windsurf (`~/.codeium/windsurf/mcp_config.json`)**:
+```json
+{
+  "mcpServers": {
+    "geospatial-osm-routing-mcp": {
+      "serverUrl": "https://salmon-chaparral--geospatial-osm-routing-mcp.apify.actor/mcp",
+      "headers": {
+        "Authorization": "Bearer YOUR_APIFY_TOKEN"
+      }
+    }
+  }
+}
+```
+
+**VS Code Copilot (`.vscode/mcp.json`)**:
+```json
+{
+  "inputs": [
+    {
+      "id": "apify_token",
+      "type": "promptString",
+      "description": "Apify API Token",
+      "password": true
+    }
+  ],
+  "servers": {
+    "geospatial-osm-routing-mcp": {
+      "type": "http",
+      "url": "https://salmon-chaparral--geospatial-osm-routing-mcp.apify.actor/mcp",
+      "headers": {
+        "Authorization": "Bearer ${input:apify_token}"
+      }
+    }
+  }
+}
+```
+
+**Cline (`cline_mcp_settings.json`)**:
+```json
+{
+  "mcpServers": {
+    "geospatial-osm-routing-mcp": {
+      "type": "streamableHttp",
+      "url": "https://salmon-chaparral--geospatial-osm-routing-mcp.apify.actor/mcp",
+      "headers": {
+        "Authorization": "Bearer YOUR_APIFY_TOKEN"
+      }
+    }
+  }
+}
+```
+
+**Claude Code CLI / Stdio Bridge**:
+```bash
+claude mcp add --transport http geospatial-osm-routing-mcp "https://salmon-chaparral--geospatial-osm-routing-mcp.apify.actor/mcp" --header "Authorization: Bearer YOUR_APIFY_TOKEN"
+APIFY_TOKEN=apify_api_... npx -y github:CraftCamp1/apify-mcp-servers geospatial-osm-routing-mcp --direct
+```
+
+### Pre-Built Apify Store Task Templates
+
+- [OSRM Driving Route & N x N Distance Matrix JSON API](https://apify.com/salmon_chaparral/geospatial-osm-routing-mcp/examples/osrm-driving-route-distance-matrix-api)
+- [OpenStreetMap Nominatim & Photon Geocoding + POI API](https://apify.com/salmon_chaparral/geospatial-osm-routing-mcp/examples/osm-nominatim-photon-geocoder-poi-search)
+- [City Ops Brief, Timezone, POIs & Public Holidays API](https://apify.com/salmon_chaparral/geospatial-osm-routing-mcp/examples/global-public-holidays-location-ops-brief)
+
+---
+
+## 40. Books, Podcasts, TV, Music & Wikipedia Knowledge MCP (`media-podcasts-books-movies-mcp`)
+
+- **Official MCP Registry ID:** `io.github.CraftCamp1/media-podcasts-books-movies-mcp`
+- **Category:** `BusinessApplication`
+- **Direct Standby MCP URL (Streamable HTTP):** `https://salmon-chaparral--media-podcasts-books-movies-mcp.apify.actor/mcp`
+- **Apify OAuth 2.1 MCP URL:** `https://mcp.apify.com/?tools=salmon_chaparral/media-podcasts-books-movies-mcp`
+- **Apify Store:** https://apify.com/salmon_chaparral/media-podcasts-books-movies-mcp
+- **Docs Page:** https://craftcamp1.github.io/apify-mcp-servers/servers/media-podcasts-books-movies-mcp.html
+- **Glama Connector:** https://glama.ai/mcp/connectors/io.github.CraftCamp1/media-podcasts-books-movies-mcp
+- **Pay-Per-Event Pricing:** $0.0012-$0.0005 per book, podcast/audio, or TV show/schedule record, $0.0020-$0.0008 per unified Wikipedia + Wikidata + MusicBrainz entity dossier (invalid inputs, empty searches, and 404s never billed).
+- **Exposed MCP Tools (4):** `search_books_isbn`, `search_podcasts_and_audio`, `search_tv_shows_schedule`, `lookup_music_and_wiki_entity`
+
+### Tool Input Schemas
+
+#### `search_books_isbn` — Search Books & Lookup ISBN Metadata (Open Library + Apple Books)
+Search Open Library books by title or author, resolve exact ISBN-10/ISBN-13 editions (authors, publishers, page count, subjects, covers), and optionally include Apple Books eBook results. Zero API keys required.
+
+```json
+{
+  "type": "object",
+  "properties": {
+    "query": {
+      "type": "string",
+      "description": "Book title or keyword search query (e.g. \"Dune Frank Herbert\")."
+    },
+    "isbn": {
+      "type": "string",
+      "description": "Exact ISBN-10 or ISBN-13 (e.g. \"9780441172719\")."
+    },
+    "author": {
+      "type": "string",
+      "description": "Optional author name filter for Open Library search."
+    },
+    "includeEbooks": {
+      "type": "boolean",
+      "default": false,
+      "description": "Also include Apple Books ebook results via iTunes Search API (default false)."
+    },
+    "limit": {
+      "type": "integer",
+      "minimum": 1,
+      "maximum": 25,
+      "default": 10,
+      "description": "Maximum books returned (1-25, default 10)."
+    }
+  }
+}
+```
+
+#### `search_podcasts_and_audio` — Search Podcasts, Episodes, Audiobooks & Music (Apple iTunes API)
+Search Apple iTunes public catalog for podcasts (including RSS feedUrl), podcast episodes, audiobooks, music albums, and songs with creator names, genres, artwork, durations, and store links.
+
+```json
+{
+  "type": "object",
+  "properties": {
+    "query": {
+      "type": "string",
+      "description": "Search term (e.g. \"artificial intelligence\", \"Lex Fridman\", \"Daft Punk\")."
+    },
+    "mediaType": {
+      "type": "string",
+      "enum": [
+        "podcast",
+        "podcastEpisode",
+        "audiobook",
+        "album",
+        "song"
+      ],
+      "default": "podcast",
+      "description": "Media catalog type: podcast, podcastEpisode, audiobook, album, or song."
+    },
+    "country": {
+      "type": "string",
+      "default": "US",
+      "description": "2-letter ISO store country code (default \"US\")."
+    },
+    "limit": {
+      "type": "integer",
+      "minimum": 1,
+      "maximum": 25,
+      "default": 10,
+      "description": "Maximum results returned (1-25, default 10)."
+    }
+  },
+  "required": [
+    "query"
+  ]
+}
+```
+
+#### `search_tv_shows_schedule` — Search TV Shows, Episodes & Daily Broadcast Schedule (TVMaze)
+Search TV series on TVMaze (ratings, networks/streaming channels, genres, air schedules, optional episode guide) or omit query to retrieve the daily broadcast schedule by country and YYYY-MM-DD date.
+
+```json
+{
+  "type": "object",
+  "properties": {
+    "query": {
+      "type": "string",
+      "description": "Show title to search (e.g. \"Severance\"). Omit to pull daily broadcast schedule."
+    },
+    "country": {
+      "type": "string",
+      "default": "US",
+      "description": "2-letter ISO country code for schedule mode (default \"US\")."
+    },
+    "date": {
+      "type": "string",
+      "description": "Optional YYYY-MM-DD date for broadcast schedule mode (defaults to today)."
+    },
+    "includeEpisodes": {
+      "type": "boolean",
+      "default": false,
+      "description": "Attach up to 25 episodes for the top matched TV show (default false)."
+    },
+    "limit": {
+      "type": "integer",
+      "minimum": 1,
+      "maximum": 25,
+      "default": 10,
+      "description": "Maximum shows or schedule episodes returned (1-25, default 10)."
+    }
+  }
+}
+```
+
+#### `lookup_music_and_wiki_entity` — Lookup MusicBrainz, Wikipedia & Wikidata Media Entity Dossier
+Build a unified cultural & media knowledge dossier for any artist, film, album, novel, or topic combining Wikipedia REST Summary, Wikidata QIDs/descriptions, and MusicBrainz artist & release-group metadata.
+
+```json
+{
+  "type": "object",
+  "properties": {
+    "query": {
+      "type": "string",
+      "description": "Entity name (e.g. \"Daft Punk\", \"Dune (novel)\", \"Inception\")."
+    },
+    "entityType": {
+      "type": "string",
+      "enum": [
+        "auto",
+        "music_artist",
+        "release_group",
+        "film_media"
+      ],
+      "default": "auto",
+      "description": "Focus hint: auto, music_artist, release_group, or film_media."
+    },
+    "includeMusicBrainz": {
+      "type": "boolean",
+      "default": true,
+      "description": "Enrich with MusicBrainz Web Service v2 artist/release-group data (default true)."
+    },
+    "includeWikidata": {
+      "type": "boolean",
+      "default": true,
+      "description": "Enrich with Wikidata entity matches and QIDs (default true)."
+    }
+  },
+  "required": [
+    "query"
+  ]
+}
+```
+
+### 1-Click MCP Client Configs (Direct Standby `/mcp`)
+
+**Claude Desktop (`claude_desktop_config.json`)**:
+```json
+{
+  "mcpServers": {
+    "media-podcasts-books-movies-mcp": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "mcp-remote",
+        "https://salmon-chaparral--media-podcasts-books-movies-mcp.apify.actor/mcp",
+        "--header",
+        "Authorization: Bearer YOUR_APIFY_TOKEN"
+      ]
+    }
+  }
+}
+```
+
+**Cursor (`.cursor/mcp.json`)**:
+```json
+{
+  "mcpServers": {
+    "media-podcasts-books-movies-mcp": {
+      "url": "https://salmon-chaparral--media-podcasts-books-movies-mcp.apify.actor/mcp",
+      "headers": {
+        "Authorization": "Bearer YOUR_APIFY_TOKEN"
+      }
+    }
+  }
+}
+```
+
+**Windsurf (`~/.codeium/windsurf/mcp_config.json`)**:
+```json
+{
+  "mcpServers": {
+    "media-podcasts-books-movies-mcp": {
+      "serverUrl": "https://salmon-chaparral--media-podcasts-books-movies-mcp.apify.actor/mcp",
+      "headers": {
+        "Authorization": "Bearer YOUR_APIFY_TOKEN"
+      }
+    }
+  }
+}
+```
+
+**VS Code Copilot (`.vscode/mcp.json`)**:
+```json
+{
+  "inputs": [
+    {
+      "id": "apify_token",
+      "type": "promptString",
+      "description": "Apify API Token",
+      "password": true
+    }
+  ],
+  "servers": {
+    "media-podcasts-books-movies-mcp": {
+      "type": "http",
+      "url": "https://salmon-chaparral--media-podcasts-books-movies-mcp.apify.actor/mcp",
+      "headers": {
+        "Authorization": "Bearer ${input:apify_token}"
+      }
+    }
+  }
+}
+```
+
+**Cline (`cline_mcp_settings.json`)**:
+```json
+{
+  "mcpServers": {
+    "media-podcasts-books-movies-mcp": {
+      "type": "streamableHttp",
+      "url": "https://salmon-chaparral--media-podcasts-books-movies-mcp.apify.actor/mcp",
+      "headers": {
+        "Authorization": "Bearer YOUR_APIFY_TOKEN"
+      }
+    }
+  }
+}
+```
+
+**Claude Code CLI / Stdio Bridge**:
+```bash
+claude mcp add --transport http media-podcasts-books-movies-mcp "https://salmon-chaparral--media-podcasts-books-movies-mcp.apify.actor/mcp" --header "Authorization: Bearer YOUR_APIFY_TOKEN"
+APIFY_TOKEN=apify_api_... npx -y github:CraftCamp1/apify-mcp-servers media-podcasts-books-movies-mcp --direct
+```
+
+### Pre-Built Apify Store Task Templates
+
+- [Open Library Books & ISBN Metadata JSON API](https://apify.com/salmon_chaparral/media-podcasts-books-movies-mcp/examples/open-library-books-isbn-metadata-extractor)
+- [Apple Podcasts RSS Feed & Audiobooks Search JSON API](https://apify.com/salmon_chaparral/media-podcasts-books-movies-mcp/examples/apple-podcasts-rss-audiobooks-search-api)
+- [Wikipedia, Wikidata, MusicBrainz & TVMaze Dossier API](https://apify.com/salmon_chaparral/media-podcasts-books-movies-mcp/examples/tvmaze-shows-musicbrainz-wikipedia-dossier)
+
+---
+
+## 41. Supply Chain, Tariffs, Maritime Ports & Trade MCP (`supply-chain-maritime-trade-mcp`)
+
+- **Official MCP Registry ID:** `io.github.CraftCamp1/supply-chain-maritime-trade-mcp`
+- **Category:** `BusinessApplication`
+- **Direct Standby MCP URL (Streamable HTTP):** `https://salmon-chaparral--supply-chain-maritime-trade-mcp.apify.actor/mcp`
+- **Apify OAuth 2.1 MCP URL:** `https://mcp.apify.com/?tools=salmon_chaparral/supply-chain-maritime-trade-mcp`
+- **Apify Store:** https://apify.com/salmon_chaparral/supply-chain-maritime-trade-mcp
+- **Docs Page:** https://craftcamp1.github.io/apify-mcp-servers/servers/supply-chain-maritime-trade-mcp.html
+- **Glama Connector:** https://glama.ai/mcp/connectors/io.github.CraftCamp1/supply-chain-maritime-trade-mcp
+- **Pay-Per-Event Pricing:** $0.0012-$0.0005 per USITC HTS tariff line, UN/LOCODE port, or country logistics profile, $0.0025-$0.0010 per live landed-cost duty calculation or maritime corridor analysis (invalid codes and zero matches never billed).
+- **Exposed MCP Tools (4):** `lookup_tariff_hs_code`, `get_country_logistics_trade`, `search_ports_corridors`, `estimate_landed_cost`
+
+### Tool Input Schemas
+
+#### `lookup_tariff_hs_code` — Lookup USITC HTS & UK Trade Tariff Codes
+Search official USITC Harmonized Tariff Schedule (hts.usitc.gov) lines and optional UK Trade Tariff v2 headings by HS code or product keyword. Returns MFN general duty rates, FTA special programs, column 2 rates, and units.
+
+```json
+{
+  "type": "object",
+  "properties": {
+    "query": {
+      "type": "string",
+      "description": "HS/HTS code (e.g. \"8507.60\", \"8541.43\") or product keyword (e.g. \"lithium\", \"solar\")."
+    },
+    "includeUkCrossCheck": {
+      "type": "boolean",
+      "default": true,
+      "description": "Cross-check 4-digit HS heading against official UK Trade Tariff API v2 (default true)."
+    },
+    "limit": {
+      "type": "integer",
+      "minimum": 1,
+      "maximum": 30,
+      "default": 10,
+      "description": "Maximum tariff lines to return (1-30, default 10)."
+    }
+  },
+  "required": [
+    "query"
+  ]
+}
+```
+
+#### `get_country_logistics_trade` — Get Country Logistics Performance (LPI), Ports & UN Comtrade Flows
+Fetch live World Bank Logistics Performance Index (all 7 LPI pillars), Container Port Traffic (TEU), Liner Shipping Connectivity Index (LSCI), merchandise exports/imports, applied tariff %, and optional UN Comtrade bilateral HS trade flows.
+
+```json
+{
+  "type": "object",
+  "properties": {
+    "country": {
+      "type": "string",
+      "description": "Country ISO-3 (\"SGP\", \"NLD\", \"USA\", \"CHN\"), ISO-2 (\"SG\", \"NL\"), or country name."
+    },
+    "comtradeHsCode": {
+      "type": "string",
+      "description": "Optional 2-6 digit HS code (e.g. \"8507\") to attach live UN Comtrade annual import/export totals and top partners."
+    }
+  },
+  "required": [
+    "country"
+  ]
+}
+```
+
+#### `search_ports_corridors` — Search UN/LOCODE Global Ports & Analyze Maritime Corridors
+Search official UNECE UN/LOCODE seaports, airports, rail, and road terminals by code ("NLRTM", "SGSIN"), name ("Rotterdam"), or ISO-2 country. Supply originPort & destinationPort to compute sea distance (NM), vessel transit days, and LPI/LSCI comparison.
+
+```json
+{
+  "type": "object",
+  "properties": {
+    "query": {
+      "type": "string",
+      "description": "UN/LOCODE code (\"NLRTM\", \"USLAX\") or port/city name (\"Rotterdam\", \"Shanghai\")."
+    },
+    "countryCode": {
+      "type": "string",
+      "description": "Optional 2-letter ISO country code filter (\"SG\", \"NL\", \"US\", \"CN\")."
+    },
+    "functionFilter": {
+      "type": "string",
+      "enum": [
+        "port",
+        "airport",
+        "rail",
+        "road",
+        "any"
+      ],
+      "default": "port",
+      "description": "Transport function filter (default \"port\" for seaports)."
+    },
+    "originPort": {
+      "type": "string",
+      "description": "Optional origin port UN/LOCODE or name (e.g. \"SGSIN\") for corridor analysis."
+    },
+    "destinationPort": {
+      "type": "string",
+      "description": "Optional destination port UN/LOCODE or name (e.g. \"NLRTM\") for corridor analysis."
+    },
+    "limit": {
+      "type": "integer",
+      "minimum": 1,
+      "maximum": 30,
+      "default": 10,
+      "description": "Max port matches returned (1-30, default 10)."
+    }
+  }
+}
+```
+
+#### `estimate_landed_cost` — Estimate Import Landed Cost & Customs Duties
+Compute full import landed cost using LIVE USITC HTS MFN/FTA duty rates, LIVE ECB Frankfurter FX conversion, CIF value, US CBP MPF (0.3464% capped) & ocean HMF (0.125%), optional VAT/GST, effective duty+tax %, and unit landed cost.
+
+```json
+{
+  "type": "object",
+  "properties": {
+    "hsCode": {
+      "type": "string",
+      "description": "US HTS code or keyword (e.g. \"8507.60\", \"6109.10\")."
+    },
+    "goodsValue": {
+      "type": "number",
+      "description": "Commercial invoice FOB goods value in invoiceCurrency."
+    },
+    "invoiceCurrency": {
+      "type": "string",
+      "default": "USD",
+      "description": "3-letter ISO-4217 currency code (default \"USD\")."
+    },
+    "freightUsd": {
+      "type": "number",
+      "minimum": 0,
+      "default": 0,
+      "description": "International freight cost in USD."
+    },
+    "insuranceUsd": {
+      "type": "number",
+      "minimum": 0,
+      "default": 0,
+      "description": "Cargo insurance cost in USD."
+    },
+    "originCountry": {
+      "type": "string",
+      "description": "Origin country ISO-2 code (e.g. \"KR\", \"SG\", \"MX\", \"CN\") for US FTA check."
+    },
+    "transportMode": {
+      "type": "string",
+      "enum": [
+        "ocean",
+        "air",
+        "truck",
+        "rail"
+      ],
+      "default": "ocean",
+      "description": "Transport mode (ocean adds 0.125% US HMF)."
+    },
+    "units": {
+      "type": "integer",
+      "minimum": 1,
+      "default": 1,
+      "description": "Shipment unit count for per-unit landed cost."
+    },
+    "vatRatePct": {
+      "type": "number",
+      "minimum": 0,
+      "maximum": 50,
+      "default": 0,
+      "description": "Optional destination import VAT/GST % (default 0)."
+    }
+  },
+  "required": [
+    "hsCode",
+    "goodsValue"
+  ]
+}
+```
+
+### 1-Click MCP Client Configs (Direct Standby `/mcp`)
+
+**Claude Desktop (`claude_desktop_config.json`)**:
+```json
+{
+  "mcpServers": {
+    "supply-chain-maritime-trade-mcp": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "mcp-remote",
+        "https://salmon-chaparral--supply-chain-maritime-trade-mcp.apify.actor/mcp",
+        "--header",
+        "Authorization: Bearer YOUR_APIFY_TOKEN"
+      ]
+    }
+  }
+}
+```
+
+**Cursor (`.cursor/mcp.json`)**:
+```json
+{
+  "mcpServers": {
+    "supply-chain-maritime-trade-mcp": {
+      "url": "https://salmon-chaparral--supply-chain-maritime-trade-mcp.apify.actor/mcp",
+      "headers": {
+        "Authorization": "Bearer YOUR_APIFY_TOKEN"
+      }
+    }
+  }
+}
+```
+
+**Windsurf (`~/.codeium/windsurf/mcp_config.json`)**:
+```json
+{
+  "mcpServers": {
+    "supply-chain-maritime-trade-mcp": {
+      "serverUrl": "https://salmon-chaparral--supply-chain-maritime-trade-mcp.apify.actor/mcp",
+      "headers": {
+        "Authorization": "Bearer YOUR_APIFY_TOKEN"
+      }
+    }
+  }
+}
+```
+
+**VS Code Copilot (`.vscode/mcp.json`)**:
+```json
+{
+  "inputs": [
+    {
+      "id": "apify_token",
+      "type": "promptString",
+      "description": "Apify API Token",
+      "password": true
+    }
+  ],
+  "servers": {
+    "supply-chain-maritime-trade-mcp": {
+      "type": "http",
+      "url": "https://salmon-chaparral--supply-chain-maritime-trade-mcp.apify.actor/mcp",
+      "headers": {
+        "Authorization": "Bearer ${input:apify_token}"
+      }
+    }
+  }
+}
+```
+
+**Cline (`cline_mcp_settings.json`)**:
+```json
+{
+  "mcpServers": {
+    "supply-chain-maritime-trade-mcp": {
+      "type": "streamableHttp",
+      "url": "https://salmon-chaparral--supply-chain-maritime-trade-mcp.apify.actor/mcp",
+      "headers": {
+        "Authorization": "Bearer YOUR_APIFY_TOKEN"
+      }
+    }
+  }
+}
+```
+
+**Claude Code CLI / Stdio Bridge**:
+```bash
+claude mcp add --transport http supply-chain-maritime-trade-mcp "https://salmon-chaparral--supply-chain-maritime-trade-mcp.apify.actor/mcp" --header "Authorization: Bearer YOUR_APIFY_TOKEN"
+APIFY_TOKEN=apify_api_... npx -y github:CraftCamp1/apify-mcp-servers supply-chain-maritime-trade-mcp --direct
+```
+
+### Pre-Built Apify Store Task Templates
+
+- [USITC HTS & UK Trade Tariff HS Code Lookup JSON API](https://apify.com/salmon_chaparral/supply-chain-maritime-trade-mcp/examples/usitc-hts-uk-trade-tariff-hs-code-lookup)
+- [World Bank LPI, Container Ports & UN Comtrade API](https://apify.com/salmon_chaparral/supply-chain-maritime-trade-mcp/examples/worldbank-lpi-container-ports-comtrade-profile)
+- [US Import Landed Cost, HTS Duty & Live ECB FX API](https://apify.com/salmon_chaparral/supply-chain-maritime-trade-mcp/examples/import-landed-cost-customs-duty-fx-calculator)
+
+---
+
+## 42. AI Models, LLM Pricing, HuggingFace & Benchmarks MCP (`ai-models-benchmarks-pricing-mcp`)
+
+- **Official MCP Registry ID:** `io.github.CraftCamp1/ai-models-benchmarks-pricing-mcp`
+- **Category:** `DeveloperApplication`
+- **Direct Standby MCP URL (Streamable HTTP):** `https://salmon-chaparral--ai-models-benchmarks-pricing-mcp.apify.actor/mcp`
+- **Apify OAuth 2.1 MCP URL:** `https://mcp.apify.com/?tools=salmon_chaparral/ai-models-benchmarks-pricing-mcp`
+- **Apify Store:** https://apify.com/salmon_chaparral/ai-models-benchmarks-pricing-mcp
+- **Docs Page:** https://craftcamp1.github.io/apify-mcp-servers/servers/ai-models-benchmarks-pricing-mcp.html
+- **Glama Connector:** https://glama.ai/mcp/connectors/io.github.CraftCamp1/ai-models-benchmarks-pricing-mcp
+- **Pay-Per-Event Pricing:** $0.0012-$0.0005 per LLM pricing record or HuggingFace Hub model entry, $0.0025-$0.0010 per multi-model workload TCO comparison or unified AI stack recommendation (nonexistent models and invalid budgets never billed).
+- **Exposed MCP Tools (4):** `search_llm_models_pricing`, `compare_model_costs`, `search_huggingface_models`, `build_ai_stack_recommendation`
+
+### Tool Input Schemas
+
+#### `search_llm_models_pricing` — Search Live LLM Pricing, Context Windows & Capabilities
+Search and filter live OpenRouter & LiteLLM model pricing ($/1M input, output, cache read), context windows, modalities, tool-calling support, and open-weight status.
+
+```json
+{
+  "type": "object",
+  "properties": {
+    "query": {
+      "type": "string",
+      "description": "Model name, family, or ID keyword (e.g. \"gpt-4o\", \"claude\", \"gemini\", \"deepseek\", \"qwen\")."
+    },
+    "provider": {
+      "type": "string",
+      "description": "Optional provider filter (e.g. \"openai\", \"anthropic\", \"google\", \"deepseek\", \"meta-llama\")."
+    },
+    "source": {
+      "type": "string",
+      "enum": [
+        "openrouter",
+        "litellm",
+        "both"
+      ],
+      "default": "openrouter",
+      "description": "Live catalog source: openrouter (default), litellm, or both."
+    },
+    "minContextLength": {
+      "type": "integer",
+      "minimum": 0,
+      "description": "Minimum context window tokens (e.g. 128000)."
+    },
+    "maxInputCostPer1M": {
+      "type": "number",
+      "minimum": 0,
+      "description": "Maximum input price in USD per 1M tokens."
+    },
+    "modality": {
+      "type": "string",
+      "enum": [
+        "any",
+        "text",
+        "image",
+        "audio",
+        "file"
+      ],
+      "default": "any",
+      "description": "Required input modality (default \"any\")."
+    },
+    "openWeightOnly": {
+      "type": "boolean",
+      "default": false,
+      "description": "Return only open-weight models."
+    },
+    "supportsTools": {
+      "type": "boolean",
+      "default": false,
+      "description": "Return only models supporting tool/function calling."
+    },
+    "sortBy": {
+      "type": "string",
+      "enum": [
+        "cheapest",
+        "context_desc",
+        "newest",
+        "name"
+      ],
+      "default": "cheapest",
+      "description": "Sort order (default \"cheapest\")."
+    },
+    "includeTopEndpoints": {
+      "type": "boolean",
+      "default": false,
+      "description": "Attach live OpenRouter inference provider endpoints & 1d uptime to the top match."
+    },
+    "limit": {
+      "type": "integer",
+      "minimum": 1,
+      "maximum": 30,
+      "default": 10,
+      "description": "Maximum models returned (1-30, default 10)."
+    }
+  }
+}
+```
+
+#### `compare_model_costs` — Compare Multi-Model Monthly TCO & Prompt-Cache Savings
+Calculate exact monthly & annual TCO, prompt-cache savings, and live OpenRouter provider uptime across 2 to 10 LLM models for a given request volume and token profile.
+
+```json
+{
+  "type": "object",
+  "properties": {
+    "models": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      },
+      "description": "2 to 10 model IDs or search names (e.g. [\"openai/gpt-4o-mini\", \"google/gemini-2.5-flash\", \"deepseek/deepseek-chat\"])."
+    },
+    "monthlyRequests": {
+      "type": "integer",
+      "description": "Monthly API request volume (default 100000)."
+    },
+    "avgInputTokens": {
+      "type": "integer",
+      "description": "Mean prompt tokens per request (default 2000)."
+    },
+    "avgOutputTokens": {
+      "type": "integer",
+      "default": 500,
+      "description": "Mean output tokens per request (default 500)."
+    },
+    "cacheHitRatePct": {
+      "type": "number",
+      "minimum": 0,
+      "maximum": 95,
+      "default": 30,
+      "description": "Prompt cache hit rate percentage 0-95 (default 30)."
+    }
+  },
+  "required": [
+    "models"
+  ]
+}
+```
+
+#### `search_huggingface_models` — Search HuggingFace Hub Models, Trending Weights & Ollama Matches
+Search HuggingFace Hub models, fetch live trending open-weight models, or inspect a single repo parameter count, downloads, likes, license, and Ollama catalog presence.
+
+```json
+{
+  "type": "object",
+  "properties": {
+    "mode": {
+      "type": "string",
+      "enum": [
+        "search",
+        "trending",
+        "model_info"
+      ],
+      "default": "trending",
+      "description": "Query mode: trending (default), search, or model_info (exact repo ID in query)."
+    },
+    "query": {
+      "type": "string",
+      "description": "Search keyword (e.g. \"qwen\", \"llama\") or exact HF repo ID for model_info."
+    },
+    "pipelineTag": {
+      "type": "string",
+      "description": "Optional HF pipeline tag (e.g. \"text-generation\", \"image-text-to-text\", \"feature-extraction\")."
+    },
+    "author": {
+      "type": "string",
+      "description": "Optional HuggingFace org/author filter (e.g. \"Qwen\", \"meta-llama\", \"deepseek-ai\")."
+    },
+    "sortBy": {
+      "type": "string",
+      "enum": [
+        "downloads",
+        "likes",
+        "lastModified"
+      ],
+      "default": "downloads",
+      "description": "Sort order for search mode (default \"downloads\")."
+    },
+    "includeOllamaCheck": {
+      "type": "boolean",
+      "default": true,
+      "description": "Cross-check live Ollama public library for matching local models (default true)."
+    },
+    "limit": {
+      "type": "integer",
+      "minimum": 1,
+      "maximum": 30,
+      "default": 10,
+      "description": "Maximum models returned (1-30, default 10)."
+    }
+  }
+}
+```
+
+#### `build_ai_stack_recommendation` — Build Data-Backed AI Stack Recommendation (Cloud + Open Weights + Ollama)
+Recommend a primary, budget fallback, open-weight, and local Ollama model stack backed by live OpenRouter, LiteLLM, HuggingFace, and Ollama catalogs with exact monthly cost projections.
+
+```json
+{
+  "type": "object",
+  "properties": {
+    "useCase": {
+      "type": "string",
+      "enum": [
+        "coding",
+        "rag_long_context",
+        "vision_multimodal",
+        "agentic_tools",
+        "high_volume_extraction",
+        "local_open_weight",
+        "reasoning"
+      ],
+      "description": "Target workload profile."
+    },
+    "monthlyRequests": {
+      "type": "integer",
+      "description": "Projected monthly API requests (default 100000)."
+    },
+    "avgInputTokens": {
+      "type": "integer",
+      "description": "Average input tokens per request (default 2000)."
+    },
+    "avgOutputTokens": {
+      "type": "integer",
+      "default": 500,
+      "description": "Average output tokens per request (default 500)."
+    },
+    "maxMonthlyBudgetUsd": {
+      "type": "number",
+      "minimum": 0,
+      "description": "Optional maximum monthly spend USD ceiling."
+    },
+    "requireVision": {
+      "type": "boolean",
+      "default": false,
+      "description": "Require multimodal image input support."
+    },
+    "requireTools": {
+      "type": "boolean",
+      "default": false,
+      "description": "Require function/tool calling support."
+    },
+    "preferOpenWeight": {
+      "type": "boolean",
+      "default": false,
+      "description": "Prefer open-weight models for primary recommendation."
+    }
+  },
+  "required": [
+    "useCase"
+  ]
+}
+```
+
+### 1-Click MCP Client Configs (Direct Standby `/mcp`)
+
+**Claude Desktop (`claude_desktop_config.json`)**:
+```json
+{
+  "mcpServers": {
+    "ai-models-benchmarks-pricing-mcp": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "mcp-remote",
+        "https://salmon-chaparral--ai-models-benchmarks-pricing-mcp.apify.actor/mcp",
+        "--header",
+        "Authorization: Bearer YOUR_APIFY_TOKEN"
+      ]
+    }
+  }
+}
+```
+
+**Cursor (`.cursor/mcp.json`)**:
+```json
+{
+  "mcpServers": {
+    "ai-models-benchmarks-pricing-mcp": {
+      "url": "https://salmon-chaparral--ai-models-benchmarks-pricing-mcp.apify.actor/mcp",
+      "headers": {
+        "Authorization": "Bearer YOUR_APIFY_TOKEN"
+      }
+    }
+  }
+}
+```
+
+**Windsurf (`~/.codeium/windsurf/mcp_config.json`)**:
+```json
+{
+  "mcpServers": {
+    "ai-models-benchmarks-pricing-mcp": {
+      "serverUrl": "https://salmon-chaparral--ai-models-benchmarks-pricing-mcp.apify.actor/mcp",
+      "headers": {
+        "Authorization": "Bearer YOUR_APIFY_TOKEN"
+      }
+    }
+  }
+}
+```
+
+**VS Code Copilot (`.vscode/mcp.json`)**:
+```json
+{
+  "inputs": [
+    {
+      "id": "apify_token",
+      "type": "promptString",
+      "description": "Apify API Token",
+      "password": true
+    }
+  ],
+  "servers": {
+    "ai-models-benchmarks-pricing-mcp": {
+      "type": "http",
+      "url": "https://salmon-chaparral--ai-models-benchmarks-pricing-mcp.apify.actor/mcp",
+      "headers": {
+        "Authorization": "Bearer ${input:apify_token}"
+      }
+    }
+  }
+}
+```
+
+**Cline (`cline_mcp_settings.json`)**:
+```json
+{
+  "mcpServers": {
+    "ai-models-benchmarks-pricing-mcp": {
+      "type": "streamableHttp",
+      "url": "https://salmon-chaparral--ai-models-benchmarks-pricing-mcp.apify.actor/mcp",
+      "headers": {
+        "Authorization": "Bearer YOUR_APIFY_TOKEN"
+      }
+    }
+  }
+}
+```
+
+**Claude Code CLI / Stdio Bridge**:
+```bash
+claude mcp add --transport http ai-models-benchmarks-pricing-mcp "https://salmon-chaparral--ai-models-benchmarks-pricing-mcp.apify.actor/mcp" --header "Authorization: Bearer YOUR_APIFY_TOKEN"
+APIFY_TOKEN=apify_api_... npx -y github:CraftCamp1/apify-mcp-servers ai-models-benchmarks-pricing-mcp --direct
+```
+
+### Pre-Built Apify Store Task Templates
+
+- [Live OpenRouter & LiteLLM LLM Token Pricing JSON API](https://apify.com/salmon_chaparral/ai-models-benchmarks-pricing-mcp/examples/live-openrouter-litellm-llm-pricing-catalog)
+- [Multi-Model LLM Monthly TCO & Cache Savings API](https://apify.com/salmon_chaparral/ai-models-benchmarks-pricing-mcp/examples/llm-monthly-tco-prompt-cache-cost-comparison)
+- [HuggingFace Trending Models & AI Stack Advisor API](https://apify.com/salmon_chaparral/ai-models-benchmarks-pricing-mcp/examples/huggingface-trending-models-ai-stack-advisor)

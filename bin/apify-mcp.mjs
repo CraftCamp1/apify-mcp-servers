@@ -349,6 +349,42 @@ export const SERVERS = {
     glamaUrl: 'https://glama.ai/mcp/connectors/io.github.CraftCamp1/carbon-esg-energy-grid-mcp',
     tools: ['get_uk_grid_carbon_intensity', 'get_solar_wind_air_quality', 'get_country_esg_energy_mix', 'build_esg_carbon_snapshot'],
   },
+  'geospatial-osm-routing-mcp': {
+    title: 'Geospatial OSM Routing, Geocoding, POI & Holidays MCP',
+    description: 'Compute multi-stop OSRM driving routes and N x N travel matrices, geocode and reverse-geocode OpenStreetMap POIs via Photon/Nominatim, enrich Open-Meteo elevation and timezones, and query Nager.Date national holidays over pure HTTP.',
+    oauthUrl: 'https://mcp.apify.com/?tools=salmon_chaparral/geospatial-osm-routing-mcp',
+    standbyUrl: 'https://salmon-chaparral--geospatial-osm-routing-mcp.apify.actor/mcp',
+    storeUrl: 'https://apify.com/salmon_chaparral/geospatial-osm-routing-mcp',
+    glamaUrl: 'https://glama.ai/mcp/connectors/io.github.CraftCamp1/geospatial-osm-routing-mcp',
+    tools: ['calculate_route_and_matrix', 'geocode_and_poi_lookup', 'get_public_holidays_timezone', 'build_location_ops_brief'],
+  },
+  'media-podcasts-books-movies-mcp': {
+    title: 'Books, Podcasts, TV, Music & Wikipedia Knowledge MCP',
+    description: 'Search Open Library books and ISBN editions, Apple Podcasts with RSS feed URLs and audiobooks, TVMaze TV shows and broadcast schedules, MusicBrainz artists/releases, and Wikipedia/Wikidata cultural dossiers over pure HTTP.',
+    oauthUrl: 'https://mcp.apify.com/?tools=salmon_chaparral/media-podcasts-books-movies-mcp',
+    standbyUrl: 'https://salmon-chaparral--media-podcasts-books-movies-mcp.apify.actor/mcp',
+    storeUrl: 'https://apify.com/salmon_chaparral/media-podcasts-books-movies-mcp',
+    glamaUrl: 'https://glama.ai/mcp/connectors/io.github.CraftCamp1/media-podcasts-books-movies-mcp',
+    tools: ['search_books_isbn', 'search_podcasts_and_audio', 'search_tv_shows_schedule', 'lookup_music_and_wiki_entity'],
+  },
+  'supply-chain-maritime-trade-mcp': {
+    title: 'Supply Chain, Tariffs, Maritime Ports & Trade MCP',
+    description: 'Lookup USITC HTS and UK Trade Tariff v2 duty schedules, pull World Bank 7-dimension LPI, container TEU & UN Comtrade flows, analyze UN/LOCODE maritime corridors, and calculate landed-cost duties with live ECB FX over pure HTTP.',
+    oauthUrl: 'https://mcp.apify.com/?tools=salmon_chaparral/supply-chain-maritime-trade-mcp',
+    standbyUrl: 'https://salmon-chaparral--supply-chain-maritime-trade-mcp.apify.actor/mcp',
+    storeUrl: 'https://apify.com/salmon_chaparral/supply-chain-maritime-trade-mcp',
+    glamaUrl: 'https://glama.ai/mcp/connectors/io.github.CraftCamp1/supply-chain-maritime-trade-mcp',
+    tools: ['lookup_tariff_hs_code', 'get_country_logistics_trade', 'search_ports_corridors', 'estimate_landed_cost'],
+  },
+  'ai-models-benchmarks-pricing-mcp': {
+    title: 'AI Models, LLM Pricing, HuggingFace & Benchmarks MCP',
+    description: 'Search live OpenRouter and LiteLLM LLM token pricing and context windows, calculate multi-model monthly TCO and prompt-cache savings, discover HuggingFace Hub trending open weights, and generate Ollama-backed AI stack recommendations over pure HTTP.',
+    oauthUrl: 'https://mcp.apify.com/?tools=salmon_chaparral/ai-models-benchmarks-pricing-mcp',
+    standbyUrl: 'https://salmon-chaparral--ai-models-benchmarks-pricing-mcp.apify.actor/mcp',
+    storeUrl: 'https://apify.com/salmon_chaparral/ai-models-benchmarks-pricing-mcp',
+    glamaUrl: 'https://glama.ai/mcp/connectors/io.github.CraftCamp1/ai-models-benchmarks-pricing-mcp',
+    tools: ['search_llm_models_pricing', 'compare_model_costs', 'search_huggingface_models', 'build_ai_stack_recommendation'],
+  },
 };
 
 export function resolveEndpoint(slug, { direct = false } = {}) {
@@ -491,7 +527,7 @@ function printHelp() {
     '',
     'Available server slugs:',
     ...Object.entries(SERVERS).map(([slug, info]) => `  ${slug.padEnd(30)} ${info.title}`),
-    '  all                            All 38 servers bundled on mcp.apify.com',
+    '  all                            All 42 servers bundled on mcp.apify.com',
   ];
   process.stdout.write(`${lines.join('\n')}\n`);
 }

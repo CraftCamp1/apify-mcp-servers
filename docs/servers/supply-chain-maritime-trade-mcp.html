@@ -1,0 +1,296 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>USITC HTS &amp; UK Tariffs, World Bank LPI, UN Comtrade, UN/LOCODE Ports &amp; Landed Cost MCP Server</title>
+  <meta name="description" content="Pure-HTTP Streamable HTTP MCP server for USITC HTS &amp; UK Trade Tariff v2 lookups, World Bank LPI/TEU/LSCI, UN Comtrade bilateral flows, UN/LOCODE ports &amp; sea corridors, and ECB FX landed-cost duties." />
+  <link rel="canonical" href="https://craftcamp1.github.io/apify-mcp-servers/servers/supply-chain-maritime-trade-mcp.html" />
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="CraftCamp1 Apify Remote MCP Servers" />
+  <meta property="og:locale" content="en_US" />
+  <meta property="og:title" content="USITC HTS &amp; UK Tariffs, World Bank LPI, UN Comtrade, UN/LOCODE Ports &amp; Landed Cost MCP Server" />
+  <meta property="og:description" content="Pure-HTTP Streamable HTTP MCP server for USITC HTS &amp; UK Trade Tariff v2 lookups, World Bank LPI/TEU/LSCI, UN Comtrade bilateral flows, UN/LOCODE ports &amp; sea corridors, and ECB FX landed-cost duties." />
+  <meta property="og:url" content="https://craftcamp1.github.io/apify-mcp-servers/servers/supply-chain-maritime-trade-mcp.html" />
+  <meta property="og:image" content="https://craftcamp1.github.io/apify-mcp-servers/og-card.png" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:image:alt" content="USITC HTS &amp; UK Tariffs, World Bank LPI, UN Comtrade, UN/LOCODE Ports &amp; Landed Cost MCP Server" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="USITC HTS &amp; UK Tariffs, World Bank LPI, UN Comtrade, UN/LOCODE Ports &amp; Landed Cost MCP Server" />
+  <meta name="twitter:description" content="Pure-HTTP Streamable HTTP MCP server for USITC HTS &amp; UK Trade Tariff v2 lookups, World Bank LPI/TEU/LSCI, UN Comtrade bilateral flows, UN/LOCODE ports &amp; sea corridors, and ECB FX landed-cost duties." />
+  <meta name="twitter:image" content="https://craftcamp1.github.io/apify-mcp-servers/og-card.png" />
+  <link rel="stylesheet" href="../style.css" />
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "SoftwareApplication",
+      "name": "Supply Chain, Tariffs, Maritime Ports & Trade MCP",
+      "applicationCategory": "BusinessApplication",
+      "operatingSystem": "Web, Cloud (Streamable HTTP MCP)",
+      "url": "https://craftcamp1.github.io/apify-mcp-servers/servers/supply-chain-maritime-trade-mcp.html",
+      "downloadUrl": "https://apify.com/salmon_chaparral/supply-chain-maritime-trade-mcp",
+      "installUrl": "https://salmon-chaparral--supply-chain-maritime-trade-mcp.apify.actor/mcp",
+      "softwareVersion": "1.0.1",
+      "description": "Pure-HTTP Streamable HTTP MCP server for USITC HTS & UK Trade Tariff v2 lookups, World Bank LPI/TEU/LSCI, UN Comtrade bilateral flows, UN/LOCODE ports & sea corridors, and ECB FX landed-cost duties.",
+      "author": {
+        "@type": "Organization",
+        "name": "CraftCamp1",
+        "url": "https://github.com/CraftCamp1"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "CraftCamp1",
+        "url": "https://github.com/CraftCamp1"
+      },
+      "featureList": [
+        "lookup_tariff_hs_code: Search official USITC Harmonized Tariff Schedule (hts.usitc.gov) lines and optional UK Trade Tariff v2 headings by HS code or product keyword. Returns MFN general duty rates, FTA special programs, column 2 rates, and units.",
+        "get_country_logistics_trade: Fetch live World Bank Logistics Performance Index (all 7 LPI pillars), Container Port Traffic (TEU), Liner Shipping Connectivity Index (LSCI), merchandise exports/imports, applied tariff %, and optional UN Comtrade bilateral HS trade flows.",
+        "search_ports_corridors: Search official UNECE UN/LOCODE seaports, airports, rail, and road terminals by code (\"NLRTM\", \"SGSIN\"), name (\"Rotterdam\"), or ISO-2 country. Supply originPort & destinationPort to compute sea distance (NM), vessel transit days, and LPI/LSCI comparison.",
+        "estimate_landed_cost: Compute full import landed cost using LIVE USITC HTS MFN/FTA duty rates, LIVE ECB Frankfurter FX conversion, CIF value, US CBP MPF (0.3464% capped) & ocean HMF (0.125%), optional VAT/GST, effective duty+tax %, and unit landed cost."
+      ],
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "USD",
+        "availability": "https://schema.org/InStock",
+        "description": "$0.0012-$0.0005 per USITC HTS tariff line, UN/LOCODE port, or country logistics profile, $0.0025-$0.0010 per live landed-cost duty calculation or maritime corridor analysis (invalid codes and zero matches never billed)."
+      }
+    },
+    {
+      "@type": "ItemList",
+      "name": "Supply Chain, Tariffs, Maritime Ports & Trade MCP \u2014 MCP Tools (4)",
+      "numberOfItems": 4,
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "lookup_tariff_hs_code",
+          "description": "Search official USITC Harmonized Tariff Schedule (hts.usitc.gov) lines and optional UK Trade Tariff v2 headings by HS code or product keyword. Returns MFN general duty rates, FTA special programs, column 2 rates, and units.",
+          "url": "https://craftcamp1.github.io/apify-mcp-servers/servers/supply-chain-maritime-trade-mcp.html#tools"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "get_country_logistics_trade",
+          "description": "Fetch live World Bank Logistics Performance Index (all 7 LPI pillars), Container Port Traffic (TEU), Liner Shipping Connectivity Index (LSCI), merchandise exports/imports, applied tariff %, and optional UN Comtrade bilateral HS trade flows.",
+          "url": "https://craftcamp1.github.io/apify-mcp-servers/servers/supply-chain-maritime-trade-mcp.html#tools"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "search_ports_corridors",
+          "description": "Search official UNECE UN/LOCODE seaports, airports, rail, and road terminals by code (\"NLRTM\", \"SGSIN\"), name (\"Rotterdam\"), or ISO-2 country. Supply originPort & destinationPort to compute sea distance (NM), vessel transit days, and LPI/LSCI comparison.",
+          "url": "https://craftcamp1.github.io/apify-mcp-servers/servers/supply-chain-maritime-trade-mcp.html#tools"
+        },
+        {
+          "@type": "ListItem",
+          "position": 4,
+          "name": "estimate_landed_cost",
+          "description": "Compute full import landed cost using LIVE USITC HTS MFN/FTA duty rates, LIVE ECB Frankfurter FX conversion, CIF value, US CBP MPF (0.3464% capped) & ocean HMF (0.125%), optional VAT/GST, effective duty+tax %, and unit landed cost.",
+          "url": "https://craftcamp1.github.io/apify-mcp-servers/servers/supply-chain-maritime-trade-mcp.html#tools"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Do I need USITC, UK Gov, World Bank, UN Comtrade, or FX API keys?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. USITC HTS, UK Trade Tariff v2, World Bank Indicators v2, UN Comtrade Preview, UNECE UN/LOCODE, and Frankfurter ECB FX all run over zero-key public HTTPS at 256MB RAM."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Does estimate_landed_cost check US Free Trade Agreement duty and MPF waivers?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. It parses USITC HTS special program indicators (KR, SG, AU, S/USMCA, CL, IL, etc.) to apply 0% duty and waive US MPF for qualifying origins while reporting exact MFN savings."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How do I connect Supply Chain, Tariffs & Maritime Trade MCP to Claude Desktop, Cursor, or Cline?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Use https://salmon-chaparral--supply-chain-maritime-trade-mcp.apify.actor/mcp with Authorization: Bearer YOUR_APIFY_TOKEN."
+          }
+        }
+      ]
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Apify Remote MCP Servers",
+          "item": "https://craftcamp1.github.io/apify-mcp-servers/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Supply Chain, Tariffs, Maritime Ports & Trade MCP",
+          "item": "https://craftcamp1.github.io/apify-mcp-servers/servers/supply-chain-maritime-trade-mcp.html"
+        }
+      ]
+    }
+  ]
+}
+  </script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="wrap">
+      <nav class="breadcrumb" aria-label="Breadcrumb">
+        <a href="../">&larr; All Remote MCP Servers</a> &middot;
+        <a href="../llms.txt">llms.txt</a> &middot;
+        <a href="../llms-full.txt">llms-full.txt</a>
+      </nav>
+      <div class="card-top">
+        <div>
+          <div class="eyebrow">Hosted Streamable HTTP MCP &middot; Official Registry <code>io.github.CraftCamp1/supply-chain-maritime-trade-mcp</code></div>
+          <h1>Supply Chain, Tariffs, Maritime Ports &amp; Trade MCP</h1>
+        </div>
+        <a href="https://glama.ai/mcp/connectors/io.github.CraftCamp1/supply-chain-maritime-trade-mcp" target="_blank" rel="noopener">
+          <img src="https://glama.ai/mcp/connectors/io.github.CraftCamp1/supply-chain-maritime-trade-mcp/badges/score.svg" alt="Supply Chain, Tariffs, Maritime Ports &amp; Trade MCP Glama connector score" height="24" />
+        </a>
+      </div>
+      <p class="lead">Lookup USITC HTS and UK Trade Tariff v2 duty schedules, pull World Bank 7-dimension LPI, container TEU &amp; UN Comtrade flows, analyze UN/LOCODE maritime corridors, and calculate landed-cost duties with live ECB FX over pure HTTP.</p>
+      <div class="header-actions">
+        <a class="btn btn-primary" href="https://apify.com/salmon_chaparral/supply-chain-maritime-trade-mcp" target="_blank" rel="noopener">Open on Apify Store</a>
+        <a class="btn btn-secondary" href="https://glama.ai/mcp/connectors/io.github.CraftCamp1/supply-chain-maritime-trade-mcp" target="_blank" rel="noopener">Glama Connector</a>
+        <a class="btn btn-secondary" href="https://github.com/CraftCamp1/apify-mcp-servers" target="_blank" rel="noopener">GitHub &amp; CLI Bridge</a>
+      </div>
+    </div>
+  </header>
+
+  <main class="wrap page-main">
+    <section class="panel">
+      <h2>Endpoints &amp; Pricing</h2>
+      <p><strong>Direct Standby Endpoint (Bearer Token):</strong></p>
+      <div class="endpoint"><code>https://salmon-chaparral--supply-chain-maritime-trade-mcp.apify.actor/mcp</code></div>
+      <p style="margin-top:12px;"><strong>OAuth / Apify Proxy Endpoint:</strong></p>
+      <div class="endpoint"><code>https://mcp.apify.com/?tools=salmon_chaparral/supply-chain-maritime-trade-mcp</code></div>
+      <p class="note" style="margin-top:12px;"><strong>Pay-Per-Event Pricing:</strong> $0.0012-$0.0005 per USITC HTS tariff line, UN/LOCODE port, or country logistics profile, $0.0025-$0.0010 per live landed-cost duty calculation or maritime corridor analysis (invalid codes and zero matches never billed).</p>
+    </section>
+
+    <section class="panel" id="tools">
+      <h2>MCP Tools</h2>
+      <div class="table-wrap">
+        <table class="tool-table">
+          <thead>
+            <tr><th>Tool</th><th>Key Parameters</th><th>Description</th></tr>
+          </thead>
+          <tbody>
+          <tr><td><code>lookup_tariff_hs_code</code></td><td><code>query, includeUkCrossCheck, limit</code></td><td>Search official USITC Harmonized Tariff Schedule (HTS) lines and optional UK Trade Tariff v2 headings by HS code or keyword, returning MFN duties, FTA special programs, and Column 2 rates.</td></tr>
+          <tr><td><code>get_country_logistics_trade</code></td><td><code>country, comtradeHsCode</code></td><td>Fetch live World Bank Logistics Performance Index (all 7 LPI sub-scores), Container Port Traffic (TEU), Liner Shipping Connectivity Index (LSCI), applied tariff %, and optional UN Comtrade HS flows.</td></tr>
+          <tr><td><code>search_ports_corridors</code></td><td><code>portQuery, countryCode, functionFilter, originPort, destinationPort, limit</code></td><td>Search the official UNECE UN/LOCODE global port directory by code, name, country, or transport function, and compute sea corridor nautical miles, transit days, and origin/destination LPI.</td></tr>
+          <tr><td><code>estimate_landed_cost</code></td><td><code>hsCode, goodsValue, invoiceCurrency, freightUsd, insuranceUsd, originCountry, transportMode, units, vatRatePct</code></td><td>Calculate CIF value, live USITC HTS customs duty (MFN &amp; US FTA eligibility check), US MPF/HMF fees, live ECB FX conversion, optional VAT/GST, total landed cost, and per-unit landed cost.</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+<!-- MCP-CONFIG-GENERATOR -->
+    <section class="panel" id="config-generator" aria-label="Interactive MCP Client Config Generator">
+      <h2>1-Click MCP Client Config Generator</h2>
+      <p class="note" style="margin-bottom:14px;">Select your AI client and click <strong>Copy Config</strong> to connect directly to <code>https://salmon-chaparral--supply-chain-maritime-trade-mcp.apify.actor/mcp</code>.</p>
+      <div class="cfg-widget" data-mcp-config-generator data-slug="supply-chain-maritime-trade-mcp" data-title="Supply Chain, Tariffs, Maritime Ports &amp; Trade MCP"></div>
+    </section>
+
+    <section class="panel">
+      <h2>CLI &amp; Advanced Connect Options</h2>
+      <h3>Claude Code</h3>
+      <pre><code>claude mcp add --transport http supply-chain-maritime-trade \
+  "https://salmon-chaparral--supply-chain-maritime-trade-mcp.apify.actor/mcp" --header "Authorization: Bearer YOUR_APIFY_TOKEN"</code></pre>
+      <h3>Stdio-Only Clients (Zero-Dependency CLI Bridge)</h3>
+      <pre><code>APIFY_TOKEN=apify_api_... npx -y github:CraftCamp1/apify-mcp-servers supply-chain-maritime-trade-mcp --direct</code></pre>
+    </section>
+
+    <section class="panel">
+      <h2>Ready-to-Run Apify Task Templates</h2>
+      <p class="note">Pre-configured Apify Store tasks you can run in one click or invoke via API:</p>
+      <ul class="task-list">
+        <li><a href="https://apify.com/salmon_chaparral/supply-chain-maritime-trade-mcp/examples/usitc-hts-uk-trade-tariff-hs-code-lookup" target="_blank" rel="noopener">USITC HTS &amp; UK Trade Tariff HS Code Lookup JSON API</a></li>
+        <li><a href="https://apify.com/salmon_chaparral/supply-chain-maritime-trade-mcp/examples/worldbank-lpi-container-ports-comtrade-profile" target="_blank" rel="noopener">World Bank LPI, Container Ports &amp; UN Comtrade API</a></li>
+        <li><a href="https://apify.com/salmon_chaparral/supply-chain-maritime-trade-mcp/examples/import-landed-cost-customs-duty-fx-calculator" target="_blank" rel="noopener">US Import Landed Cost, HTS Duty &amp; Live ECB FX API</a></li>
+      </ul>
+    </section>
+
+    <section class="panel">
+      <h2>FAQ</h2>
+      <details class="faq-item"><summary>Do I need USITC, UK Gov, World Bank, UN Comtrade, or FX API keys?</summary><p>No. USITC HTS, UK Trade Tariff v2, World Bank Indicators v2, UN Comtrade Preview, UNECE UN/LOCODE, and Frankfurter ECB FX all run over zero-key public HTTPS at 256MB RAM.</p></details>
+      <details class="faq-item"><summary>Does estimate_landed_cost check US Free Trade Agreement duty and MPF waivers?</summary><p>Yes. It parses USITC HTS special program indicators (KR, SG, AU, S/USMCA, CL, IL, etc.) to apply 0% duty and waive US MPF for qualifying origins while reporting exact MFN savings.</p></details>
+      <details class="faq-item"><summary>How do I connect Supply Chain, Tariffs &amp; Maritime Trade MCP to Claude Desktop, Cursor, or Cline?</summary><p>Use https://salmon-chaparral--supply-chain-maritime-trade-mcp.apify.actor/mcp with Authorization: Bearer YOUR_APIFY_TOKEN.</p></details>
+    </section>
+
+    <section class="panel">
+      <h2>More Hosted MCP Servers</h2>
+      <div class="sibling-links">
+        <a href="./ats-career-jobs-mcp.html">Multi-ATS Career Jobs MCP</a>
+        <a href="./domain-contact-tech-enricher.html">Domain Contact &amp; Tech Stack Enricher</a>
+        <a href="./shopify-store-intel.html">Shopify Store Intel</a>
+        <a href="./seo-llms-auditor.html">Technical SEO &amp; llms.txt AI Auditor</a>
+        <a href="./mobile-app-store-intel.html">Mobile App Store Intel (iOS &amp; Android)</a>
+        <a href="./news-rss-article-mcp.html">Google News, RSS/Atom Feeds &amp; Article Extractor (MCP)</a>
+        <a href="./prediction-markets-mcp.html">Polymarket, Kalshi &amp; Prediction Markets Odds MCP</a>
+        <a href="./sec-edgar-filings-mcp.html">SEC EDGAR Filings, XBRL, Form 4 &amp; Form D Intel (MCP)</a>
+        <a href="./substack-podcast-intel.html">Substack Newsletters &amp; Podcast Creator Intel (MCP)</a>
+        <a href="./extension-plugin-intel.html">Chrome, Firefox, VS Code &amp; WordPress Plugin Intel (MCP)</a>
+        <a href="./events-discovery-mcp.html">Luma, Eventbrite &amp; Meetup Events + Organizer Intel (MCP)</a>
+        <a href="./startup-company-registry-mcp.html">YC Startups, UK Companies House, SIRENE &amp; GLEIF MCP</a>
+        <a href="./pdf-document-markdown-mcp.html">PDF, Office &amp; Webpage-to-Markdown Extractor + RAG Chunker (MCP)</a>
+        <a href="./crypto-defi-markets-mcp.html">Crypto, DeFi &amp; Perps Intel: DexScreener, DefiLlama &amp; Perps MCP</a>
+        <a href="./github-repo-health-mcp.html">GitHub Repo Health, Bus-Factor &amp; Dependency Intel MCP</a>
+        <a href="./npm-pypi-package-intel-mcp.html">npm &amp; PyPI Package Health, Downloads &amp; OSV Vulnerability MCP</a>
+        <a href="./saas-pricing-changelog-mcp.html">SaaS Pricing, Changelog, RSS &amp; Status Page Intel MCP</a>
+        <a href="./academic-papers-patents-mcp.html">arXiv, OpenAlex, Crossref, PubMed &amp; Patents Intel MCP</a>
+        <a href="./government-grants-tenders-mcp.html">US Grants.gov, USAspending, TED EU &amp; UK Tenders MCP</a>
+        <a href="./api-status-changelog-mcp.html">API Statuspage, Incidents &amp; Developer Changelog MCP</a>
+        <a href="./ecommerce-price-stock-watch-mcp.html">E-Commerce Price, Discount &amp; Stock Watcher MCP</a>
+        <a href="./domain-whois-ssl-security-mcp.html">Domain WHOIS, SSL, DNS &amp; Security Headers MCP</a>
+        <a href="./cloud-pricing-gpu-rates-mcp.html">Cloud Pricing, GPU Rates &amp; LLM API Cost MCP</a>
+        <a href="./cve-exploit-advisory-mcp.html">CVE, CISA KEV, EPSS &amp; Security Advisory MCP</a>
+        <a href="./sanctions-pep-compliance-mcp.html">Sanctions, PEP, OFAC, UN, UK, EU &amp; GLEIF LEI Compliance MCP</a>
+        <a href="./company-tech-hiring-signals-mcp.html">Company Tech Stack, Hiring Velocity &amp; GTM Signals MCP</a>
+        <a href="./hn-reddit-producthunt-pulse-mcp.html">Hacker News, Product Hunt, Lobste.rs &amp; Dev.to Pulse MCP</a>
+        <a href="./real-estate-macro-rates-mcp.html">Real Estate, Mortgage, Treasury &amp; Macro Rates MCP</a>
+        <a href="./docker-helm-k8s-registry-mcp.html">Docker Hub, OCI, Helm &amp; Runtime EOL Registry Intel MCP</a>
+        <a href="./flights-weather-geodata-mcp.html">Flights METAR/TAF, Weather, Air Quality &amp; Geodata Intel MCP</a>
+        <a href="./fda-clinical-trials-drugs-mcp.html">FDA Drug Labels, Recalls, FAERS &amp; Clinical Trials MCP</a>
+        <a href="./sports-scores-schedules-stats-mcp.html">Sports Scores, Schedules, Standings &amp; F1/NHL/MLB MCP</a>
+        <a href="./open-data-census-demographics-mcp.html">Open Data Census, World Bank &amp; Eurostat Demographics MCP</a>
+        <a href="./legal-court-dockets-legislation-mcp.html">Legal Federal Register, eCFR, Court Dockets &amp; Bills MCP</a>
+        <a href="./email-dns-deliverability-mcp.html">Email Deliverability, DNS Auth &amp; Domain Reputation MCP</a>
+        <a href="./fx-commodities-central-banks-mcp.html">FX Rates, Commodities, Yields &amp; Central Banks MCP</a>
+        <a href="./open-science-arxiv-pubmed-mcp.html">Open Science PubMed, arXiv, bioRxiv &amp; DOI Citations MCP</a>
+        <a href="./carbon-esg-energy-grid-mcp.html">Carbon Intensity, ESG Energy Grid, Air Quality &amp; Solar MCP</a>
+        <a href="./geospatial-osm-routing-mcp.html">Geospatial OSM Routing, Geocoding, POI &amp; Holidays MCP</a>
+        <a href="./media-podcasts-books-movies-mcp.html">Books, Podcasts, TV, Music &amp; Wikipedia Knowledge MCP</a>
+        <a href="./ai-models-benchmarks-pricing-mcp.html">AI Models, LLM Pricing, HuggingFace &amp; Benchmarks MCP</a>
+      </div>
+    </section>
+
+    <!-- GEMININEON-CROSS-LINK -->
+    <section class="cross-promo" aria-label="GeminiNeon JetBrains Marketplace Plugins">
+      <div class="cross-promo-copy">
+        <div class="cross-promo-kicker">Sibling Developer Tools &middot; GeminiNeon</div>
+        <h2>Building in IntelliJ IDEA, WebStorm, PyCharm, GoLand, or Rider?</h2>
+        <p>Explore our <strong>41 offline, pure-JVM JetBrains Marketplace plugins</strong> for OpenAPI, Docker/K8s, Terraform, CloudFormation, CI/CD, and security linting &mdash; free core tier + 30-day Pro trial.</p>
+      </div>
+      <a class="btn btn-primary" href="https://craftcamp1.github.io/geminineon-jetbrains-plugins/" target="_blank" rel="noopener">Browse 41 JetBrains Plugins &rarr;</a>
+    </section>
+  </main>
+
+  <footer class="site-footer wrap">
+    <span>Published by <a href="https://github.com/CraftCamp1">CraftCamp1</a> &middot; <a href="../">Hub</a> &middot; <a href="../llms.txt">llms.txt</a> &middot; <a href="../llms-full.txt">llms-full.txt</a> &middot; <a href="../sitemap.xml">sitemap.xml</a> &middot; <a href="https://craftcamp1.github.io/geminineon-jetbrains-plugins/" target="_blank" rel="noopener">GeminiNeon JetBrains Plugins (41)</a></span>
+  </footer>
+  <script src="../mcp-config.js"></script>
+</body>
+</html>
