@@ -31,7 +31,7 @@
       "description": "Scrape Chrome Web Store extensions, Firefox Add-ons, VS Code Marketplace & WordPress.org plugins: installs, ratings, versions & reviews. $0 start, $0.30/1K.",
       "url": "https://craftcamp1.github.io/apify-mcp-servers/templates/extension-plugin-intel-starter.html",
       "datePublished": "2026-12-05",
-      "dateModified": "2026-12-05",
+      "dateModified": "2026-12-06",
       "author": {
         "@type": "Organization",
         "name": "CraftCamp1",
@@ -43,7 +43,7 @@
       "name": "Chrome, Firefox, VS Code & WordPress Extension / Plugin Intel + MCP Starter",
       "codeRepository": "https://github.com/CraftCamp1/apify-mcp-servers/tree/main/templates/extension-plugin-intel",
       "programmingLanguage": ["JavaScript", "Python", "JSON"],
-      "runtimePlatform": "Node.js >= 20, Claude Desktop, Cursor, Windsurf, VS Code, Cline, Claude Code, n8n, LangChain",
+      "runtimePlatform": "Node.js >= 20, Claude Desktop, Cursor, Windsurf, VS Code, Cline, Claude Code, n8n, LangChain, CrewAI, OpenAI Agents SDK",
       "license": "https://opensource.org/licenses/MIT"
     },
     {
@@ -158,6 +158,32 @@ client = MultiServerMCPClient({
     }
 })
 tools = await client.get_tools()</code></pre>
+      <h3>CrewAI (Python <code>crewai-tools[mcp]</code>)</h3>
+      <pre><code>from crewai import Agent, Crew, Task
+from crewai_tools import MCPServerAdapter
+
+server_params = {
+    "url": "https://mcp.apify.com/?tools=salmon_chaparral/extension-plugin-intel",
+    "transport": "streamable-http",
+    "headers": {"Authorization": f"Bearer {APIFY_TOKEN}"},
+}
+with MCPServerAdapter(server_params) as mcp_tools:
+    agent = Agent(role="Extension &amp; Plugin Market Analyst", goal="Run live MCP lookups", backstory="Uses Apify MCP", tools=mcp_tools)
+    task = Task(description="Compare &#x27;seo&#x27; extension opportunities across Chrome Web Store, VS Code Marketplace, and WordPress.org with installs and ratings.", expected_output="Structured summary", agent=agent)
+    print(Crew(agents=[agent], tasks=[task]).kickoff())</code></pre>
+
+      <h3>OpenAI Agents SDK (Python <code>openai-agents</code>)</h3>
+      <pre><code>from agents import Agent, Runner
+from agents.mcp import MCPServerStreamableHttp
+
+async with MCPServerStreamableHttp(
+    name="extension-plugin-intel",
+    params={"url": "https://mcp.apify.com/?tools=salmon_chaparral/extension-plugin-intel", "headers": {"Authorization": f"Bearer {APIFY_TOKEN}"}},
+) as mcp_server:
+    agent = Agent(name="Extension &amp; Plugin Market Analyst", instructions="Use Apify MCP tools.", mcp_servers=[mcp_server])
+    result = await Runner.run(agent, "Compare &#x27;seo&#x27; extension opportunities across Chrome Web Store, VS Code Marketplace, and WordPress.org with installs and ratings.")
+    print(result.final_output)</code></pre>
+      <p class="note">Full runnable scripts: <a href="https://github.com/CraftCamp1/apify-mcp-servers/blob/main/templates/extension-plugin-intel/langchain_agent.py" target="_blank" rel="noopener"><code>langchain_agent.py</code></a> &middot; <a href="https://github.com/CraftCamp1/apify-mcp-servers/blob/main/templates/extension-plugin-intel/crewai_agent.py" target="_blank" rel="noopener"><code>crewai_agent.py</code></a> &middot; <a href="https://github.com/CraftCamp1/apify-mcp-servers/blob/main/templates/extension-plugin-intel/openai_agents_sdk.py" target="_blank" rel="noopener"><code>openai_agents_sdk.py</code></a> &middot; <a href="https://github.com/CraftCamp1/apify-mcp-servers/blob/main/templates/extension-plugin-intel/n8n-workflow.json" target="_blank" rel="noopener"><code>n8n-workflow.json</code></a></p>
     </section>
 
     <section class="panel">

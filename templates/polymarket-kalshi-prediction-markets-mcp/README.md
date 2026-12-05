@@ -121,3 +121,17 @@ APIFY_TOKEN=apify_api_... python templates/polymarket-kalshi-prediction-markets-
 - `compare_cross_venue_odds` — Match equivalent markets across venues and compute `spreadPct` and `grossArbBps`.
 - `get_market_orderbook` — Inspect live L2 bid/ask levels and top-of-book liquidity depth.
 - `get_top_movers_and_volume` — Rank highest-volume and fastest-moving prediction markets.
+
+### CrewAI (Python)
+
+```bash
+pip install crewai "crewai-tools[mcp]"
+APIFY_TOKEN=apify_api_... OPENAI_API_KEY=sk-... python templates/polymarket-kalshi-prediction-markets-mcp/crewai_agent.py
+```
+
+### OpenAI Agents SDK (Python)
+
+```bash
+pip install openai-agents
+APIFY_TOKEN=apify_api_... OPENAI_API_KEY=sk-... python templates/polymarket-kalshi-prediction-markets-mcp/openai_agents_sdk.py
+```

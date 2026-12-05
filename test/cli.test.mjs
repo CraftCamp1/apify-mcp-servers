@@ -136,15 +136,20 @@ test('starter templates contain valid Cursor MCP, n8n workflow JSON, and solutio
   }
 });
 
-test('5 Store-indexed Actors include LangChain, CrewAI, n8n, and OpenAI Agents SDK starters', () => {
-  const indexed5 = [
-    ['shopify-store-intel', 'shopify-store-intel', 'shopify-store-intel-starter.html'],
-    ['mobile-app-store-intel', 'mobile-app-store-intel', 'mobile-app-store-intel-starter.html'],
-    ['seo-llms-auditor', 'seo-llms-auditor', 'seo-llms-auditor-starter.html'],
+test('all 10 live public Actors include LangChain, CrewAI, n8n, and OpenAI Agents SDK starters', () => {
+  const all10 = [
     ['greenhouse-lever-ashby-ats-jobs', 'ats-career-jobs-mcp', 'greenhouse-lever-ashby-ats-jobs-starter.html'],
     ['domain-contact-tech-enricher', 'domain-contact-tech-enricher', 'domain-contact-tech-enricher-starter.html'],
+    ['shopify-store-intel', 'shopify-store-intel', 'shopify-store-intel-starter.html'],
+    ['seo-llms-auditor', 'seo-llms-auditor', 'seo-llms-auditor-starter.html'],
+    ['mobile-app-store-intel', 'mobile-app-store-intel', 'mobile-app-store-intel-starter.html'],
+    ['news-rss-article-mcp', 'news-rss-article-mcp', 'news-rss-article-mcp-starter.html'],
+    ['polymarket-kalshi-prediction-markets-mcp', 'prediction-markets-mcp', 'polymarket-kalshi-prediction-markets-mcp-starter.html'],
+    ['sec-edgar-10k-8k-filings-mcp', 'sec-edgar-filings-mcp', 'sec-edgar-10k-8k-filings-mcp-starter.html'],
+    ['substack-podcast-intel', 'substack-podcast-intel', 'substack-podcast-intel-starter.html'],
+    ['extension-plugin-intel', 'extension-plugin-intel', 'extension-plugin-intel-starter.html'],
   ];
-  for (const [dir, slug, htmlFile] of indexed5) {
+  for (const [dir, slug, htmlFile] of all10) {
     for (const file of ['langchain_agent.py', 'crewai_agent.py', 'openai_agents_sdk.py', 'n8n-workflow.json']) {
       const content = readFileSync(join('templates', dir, file), 'utf8');
       assert.match(content, new RegExp(slug), `${dir}/${file} should reference ${slug}`);
@@ -153,9 +158,20 @@ test('5 Store-indexed Actors include LangChain, CrewAI, n8n, and OpenAI Agents S
     for (const label of ['LangChain', 'CrewAI', 'OpenAI Agents SDK', 'n8n Workflow']) {
       assert.match(html, new RegExp(label), `${htmlFile} should include ${label}`);
     }
+    assert.match(html, /n8n, LangChain, CrewAI, OpenAI Agents SDK/, `${htmlFile} JSON-LD runtimePlatform should list all 4 frameworks`);
+    const serverHtml = readFileSync(join('docs', 'servers', `${slug}.html`), 'utf8');
+    assert.match(serverHtml, new RegExp(`\.\./templates/${htmlFile}`), `servers/${slug}.html should link to its starter page`);
   }
   const recipesReadme = readFileSync(join('recipes', 'README.md'), 'utf8');
-  assert.match(recipesReadme, /Framework Buyer Starters/);
-  assert.match(recipesReadme, /crewai_agent\.py/);
-  assert.match(recipesReadme, /openai_agents_sdk\.py/);
+  assert.match(recipesReadme, /All 10 Live Public Actors/);
+  assert.equal((recipesReadme.match(/crewai_agent\.py/g) || []).length, 20);
+  assert.equal((recipesReadme.match(/openai_agents_sdk\.py/g) || []).length, 20);
+  const llmsTxt = readFileSync(join('docs', 'llms.txt'), 'utf8');
+  assert.equal((llmsTxt.match(/CrewAI, OpenAI Agents SDK setups/g) || []).length, 10);
+  const indexHtml = readFileSync(join('docs', 'index.html'), 'utf8');
+  assert.match(indexHtml, /LangChain, CrewAI, n8n &amp; OpenAI Agents SDK/);
+  const sitemapXml = readFileSync(join('docs', 'sitemap.xml'), 'utf8');
+  for (const [, , htmlFile] of all10) {
+    assert.match(sitemapXml, new RegExp(`templates/${htmlFile}`), `sitemap.xml should include ${htmlFile}`);
+  }
 });

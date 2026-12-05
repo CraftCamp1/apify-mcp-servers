@@ -122,3 +122,17 @@ APIFY_TOKEN=apify_api_... python templates/sec-edgar-10k-8k-filings-mcp/langchai
 - `get_insider_form4_trades` — Track Form 4 executive/director buys, sells, prices, and share counts.
 - `search_formd_funding` — Query private Reg D / Form D startup funding notices.
 - `search_sec_filings_fulltext` — Run SEC EFTS full-text queries across filings.
+
+### CrewAI (Python)
+
+```bash
+pip install crewai "crewai-tools[mcp]"
+APIFY_TOKEN=apify_api_... OPENAI_API_KEY=sk-... python templates/sec-edgar-10k-8k-filings-mcp/crewai_agent.py
+```
+
+### OpenAI Agents SDK (Python)
+
+```bash
+pip install openai-agents
+APIFY_TOKEN=apify_api_... OPENAI_API_KEY=sk-... python templates/sec-edgar-10k-8k-filings-mcp/openai_agents_sdk.py
+```
