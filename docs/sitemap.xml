@@ -163,6 +163,30 @@
     <priority>0.9</priority>
   </url>
   <url>
+    <loc>https://craftcamp1.github.io/apify-mcp-servers/servers/hn-reddit-producthunt-pulse-mcp.html</loc>
+    <lastmod>2026-12-05</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://craftcamp1.github.io/apify-mcp-servers/servers/real-estate-macro-rates-mcp.html</loc>
+    <lastmod>2026-12-05</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://craftcamp1.github.io/apify-mcp-servers/servers/docker-helm-k8s-registry-mcp.html</loc>
+    <lastmod>2026-12-05</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://craftcamp1.github.io/apify-mcp-servers/servers/flights-weather-geodata-mcp.html</loc>
+    <lastmod>2026-12-05</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
     <loc>https://craftcamp1.github.io/apify-mcp-servers/guides/app-store-google-play-aso-intel-mcp-guide.html</loc>
     <lastmod>2026-12-05</lastmod>
     <changefreq>weekly</changefreq>

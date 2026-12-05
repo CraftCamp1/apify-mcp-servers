@@ -1,6 +1,6 @@
-# CraftCamp1 Hosted Apify Remote MCP Servers — Complete Technical Reference (26 Servers, 103 MCP Tools)
+# CraftCamp1 Hosted Apify Remote MCP Servers — Complete Technical Reference (30 Servers, 119 MCP Tools)
 
-> Complete machine-readable catalog for LLM crawlers, AI coding assistants, and MCP clients. Covers all 26 hosted pure-HTTP Streamable HTTP MCP servers operated by `salmon_chaparral` on Apify (`io.github.CraftCamp1/*`), including exact tool names, JSON input schemas, Pay-Per-Event pricing, Direct Standby `/mcp` URLs, OAuth 2.1 URLs, and 1-click JSON configs for Claude Desktop, Cursor, Windsurf, VS Code Copilot, and Cline.
+> Complete machine-readable catalog for LLM crawlers, AI coding assistants, and MCP clients. Covers all 30 hosted pure-HTTP Streamable HTTP MCP servers operated by `salmon_chaparral` on Apify (`io.github.CraftCamp1/*`), including exact tool names, JSON input schemas, Pay-Per-Event pricing, Direct Standby `/mcp` URLs, OAuth 2.1 URLs, and 1-click JSON configs for Claude Desktop, Cursor, Windsurf, VS Code Copilot, and Cline.
 
 - **Hub:** https://craftcamp1.github.io/apify-mcp-servers/
 - **Compact Summary (`llms.txt`):** https://craftcamp1.github.io/apify-mcp-servers/llms.txt
@@ -9,7 +9,7 @@
 - **GitHub & Zero-Dependency Stdio Bridge CLI (MIT):** https://github.com/CraftCamp1/apify-mcp-servers
 - **Apify Store Profile:** https://apify.com/salmon_chaparral
 - **Official MCP Registry:** https://registry.modelcontextprotocol.io/v0/servers?search=CraftCamp1
-- **All-in-One 26-Server OAuth MCP Bundle:** `https://mcp.apify.com/?tools=salmon_chaparral/ats-career-jobs-mcp,salmon_chaparral/domain-contact-tech-enricher,salmon_chaparral/shopify-store-intel,salmon_chaparral/seo-llms-auditor,salmon_chaparral/mobile-app-store-intel,salmon_chaparral/news-rss-article-mcp,salmon_chaparral/prediction-markets-mcp,salmon_chaparral/sec-edgar-filings-mcp,salmon_chaparral/substack-podcast-intel,salmon_chaparral/extension-plugin-intel,salmon_chaparral/events-discovery-mcp,salmon_chaparral/startup-company-registry-mcp,salmon_chaparral/pdf-document-markdown-mcp,salmon_chaparral/crypto-defi-markets-mcp,salmon_chaparral/github-repo-health-mcp,salmon_chaparral/npm-pypi-package-intel-mcp,salmon_chaparral/saas-pricing-changelog-mcp,salmon_chaparral/academic-papers-patents-mcp,salmon_chaparral/government-grants-tenders-mcp,salmon_chaparral/api-status-changelog-mcp,salmon_chaparral/ecommerce-price-stock-watch-mcp,salmon_chaparral/domain-whois-ssl-security-mcp,salmon_chaparral/cloud-pricing-gpu-rates-mcp,salmon_chaparral/cve-exploit-advisory-mcp,salmon_chaparral/sanctions-pep-compliance-mcp,salmon_chaparral/company-tech-hiring-signals-mcp`
+- **All-in-One 30-Server OAuth MCP Bundle:** `https://mcp.apify.com/?tools=salmon_chaparral/ats-career-jobs-mcp,salmon_chaparral/domain-contact-tech-enricher,salmon_chaparral/shopify-store-intel,salmon_chaparral/seo-llms-auditor,salmon_chaparral/mobile-app-store-intel,salmon_chaparral/news-rss-article-mcp,salmon_chaparral/prediction-markets-mcp,salmon_chaparral/sec-edgar-filings-mcp,salmon_chaparral/substack-podcast-intel,salmon_chaparral/extension-plugin-intel,salmon_chaparral/events-discovery-mcp,salmon_chaparral/startup-company-registry-mcp,salmon_chaparral/pdf-document-markdown-mcp,salmon_chaparral/crypto-defi-markets-mcp,salmon_chaparral/github-repo-health-mcp,salmon_chaparral/npm-pypi-package-intel-mcp,salmon_chaparral/saas-pricing-changelog-mcp,salmon_chaparral/academic-papers-patents-mcp,salmon_chaparral/government-grants-tenders-mcp,salmon_chaparral/api-status-changelog-mcp,salmon_chaparral/ecommerce-price-stock-watch-mcp,salmon_chaparral/domain-whois-ssl-security-mcp,salmon_chaparral/cloud-pricing-gpu-rates-mcp,salmon_chaparral/cve-exploit-advisory-mcp,salmon_chaparral/sanctions-pep-compliance-mcp,salmon_chaparral/company-tech-hiring-signals-mcp,salmon_chaparral/hn-reddit-producthunt-pulse-mcp,salmon_chaparral/real-estate-macro-rates-mcp,salmon_chaparral/docker-helm-k8s-registry-mcp,salmon_chaparral/flights-weather-geodata-mcp`
 - **Sibling Hub (41 Offline Pure-JVM JetBrains IDE Plugins):** https://craftcamp1.github.io/geminineon-jetbrains-plugins/ (`llms-full.txt`: https://craftcamp1.github.io/geminineon-jetbrains-plugins/llms-full.txt)
 
 ## Authentication & Billing Overview
@@ -6573,3 +6573,1033 @@ APIFY_TOKEN=apify_api_... npx -y github:CraftCamp1/apify-mcp-servers company-tec
 - [B2B Company GTM Growth, Tech Stack & Hiring API](https://apify.com/salmon_chaparral/company-tech-hiring-signals-mcp/examples/b2b-company-gtm-growth-signals-profiler)
 - [Greenhouse, Ashby & Lever ATS Hiring Velocity API](https://apify.com/salmon_chaparral/company-tech-hiring-signals-mcp/examples/greenhouse-lever-ashby-hiring-velocity-api)
 - [Company DNS MX/SPF/TXT SaaS Tech Stack Detector API](https://apify.com/salmon_chaparral/company-tech-hiring-signals-mcp/examples/company-dns-mx-spf-saas-stack-detector)
+
+---
+
+## 27. Hacker News, Product Hunt, Lobste.rs & Dev.to Pulse MCP (`hn-reddit-producthunt-pulse-mcp`)
+
+- **Official MCP Registry ID:** `io.github.CraftCamp1/hn-reddit-producthunt-pulse-mcp`
+- **Category:** `DeveloperApplication`
+- **Direct Standby MCP URL (Streamable HTTP):** `https://salmon-chaparral--hn-reddit-producthunt-pulse-mcp.apify.actor/mcp`
+- **Apify OAuth 2.1 MCP URL:** `https://mcp.apify.com/?tools=salmon_chaparral/hn-reddit-producthunt-pulse-mcp`
+- **Apify Store:** https://apify.com/salmon_chaparral/hn-reddit-producthunt-pulse-mcp
+- **Docs Page:** https://craftcamp1.github.io/apify-mcp-servers/servers/hn-reddit-producthunt-pulse-mcp.html
+- **Glama Connector:** https://glama.ai/mcp/connectors/io.github.CraftCamp1/hn-reddit-producthunt-pulse-mcp
+- **Pay-Per-Event Pricing:** $0.0015-$0.0006 per HN story, Product Hunt launch, or dev community item, $0.0025-$0.0010 per cross-platform tech trend pulse report (empty searches and errors never billed).
+- **Exposed MCP Tools (4):** `get_tech_trend_pulse`, `search_hn_discussions`, `get_producthunt_launches`, `get_dev_community_feed`
+
+### Tool Input Schemas
+
+#### `get_tech_trend_pulse` — Get Cross-Platform Tech Trend Pulse
+Compute a 0-100 velocity score, momentum tier (breakout/rising/steady/quiet), and cross-platform signal breakdown for any developer or startup topic across Hacker News (Algolia), Product Hunt Atom, Lobste.rs, Dev.to, and GitHub trending repos. Zero API keys required.
+
+```json
+{
+  "type": "object",
+  "properties": {
+    "topic": {
+      "type": "string",
+      "description": "Keyword or technology topic to score (e.g. \"mcp\", \"rust\", \"ai agents\")."
+    },
+    "hoursAgo": {
+      "type": "integer",
+      "minimum": 1,
+      "maximum": 8760,
+      "default": 168,
+      "description": "Lookback window in hours (default 168 = 7 days)."
+    },
+    "productHuntCategory": {
+      "type": "string",
+      "description": "Optional Product Hunt category slug (e.g. \"ai\", \"tech\", \"developer-tools\")."
+    },
+    "language": {
+      "type": "string",
+      "description": "Optional GitHub language filter (e.g. \"TypeScript\", \"Python\", \"Rust\")."
+    },
+    "githubToken": {
+      "type": "string",
+      "description": "Optional GitHub PAT to raise GitHub Search API rate limits."
+    }
+  },
+  "required": [
+    "topic"
+  ]
+}
+```
+
+#### `search_hn_discussions` — Search Hacker News Stories & Discussions
+Query Hacker News via Algolia API for front-page stories, Show HN, Ask HN, or keyword discussions with computed points-per-hour velocity and comment-to-point ratios.
+
+```json
+{
+  "type": "object",
+  "properties": {
+    "query": {
+      "type": "string",
+      "default": "",
+      "description": "Search keyword (leave blank with front_page tag for top stories)."
+    },
+    "tags": {
+      "type": "string",
+      "enum": [
+        "story",
+        "front_page",
+        "show_hn",
+        "ask_hn",
+        "comment"
+      ],
+      "description": "Algolia tag filter (default \"story\" when query is given, else \"front_page\")."
+    },
+    "sortBy": {
+      "type": "string",
+      "enum": [
+        "relevance",
+        "date"
+      ],
+      "default": "relevance",
+      "description": "Sort order: \"relevance\" or \"date\"."
+    },
+    "minPoints": {
+      "type": "integer",
+      "minimum": 0,
+      "description": "Minimum points/upvotes filter."
+    },
+    "hoursAgo": {
+      "type": "integer",
+      "minimum": 0,
+      "maximum": 8760,
+      "description": "Optional lookback window in hours (0 disables window)."
+    },
+    "limit": {
+      "type": "integer",
+      "minimum": 1,
+      "maximum": 50,
+      "default": 15,
+      "description": "Max stories (1-50, default 15)."
+    }
+  }
+}
+```
+
+#### `get_producthunt_launches` — Get Product Hunt Launches
+Fetch live Product Hunt product launches directly from the official Product Hunt Atom feed with optional category slug and keyword filter.
+
+```json
+{
+  "type": "object",
+  "properties": {
+    "category": {
+      "type": "string",
+      "description": "Optional category slug (e.g. \"ai\", \"tech\", \"developer-tools\"). Omit for main feed."
+    },
+    "query": {
+      "type": "string",
+      "description": "Optional keyword filter across product title, tagline, and maker."
+    },
+    "limit": {
+      "type": "integer",
+      "minimum": 1,
+      "maximum": 50,
+      "default": 15,
+      "description": "Max launches (1-50, default 15)."
+    }
+  }
+}
+```
+
+#### `get_dev_community_feed` — Get Lobste.rs, Dev.to & GitHub Trending Feed
+Aggregate live developer discussions and trending repositories across Lobste.rs JSON API, Dev.to API, and GitHub Search sorted by velocity score.
+
+```json
+{
+  "type": "object",
+  "properties": {
+    "sources": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "enum": [
+          "lobsters",
+          "devto",
+          "github"
+        ]
+      },
+      "default": [
+        "lobsters",
+        "devto",
+        "github"
+      ],
+      "description": "Sources to query (default all three)."
+    },
+    "query": {
+      "type": "string",
+      "description": "Optional keyword filter across titles, summaries, and tags."
+    },
+    "lobstersFeed": {
+      "type": "string",
+      "enum": [
+        "hottest",
+        "newest"
+      ],
+      "default": "hottest",
+      "description": "Lobste.rs feed type when no tag is given."
+    },
+    "tag": {
+      "type": "string",
+      "description": "Optional single-word tag for Lobste.rs & Dev.to (e.g. \"ai\", \"rust\", \"security\")."
+    },
+    "language": {
+      "type": "string",
+      "description": "Optional GitHub language filter (e.g. \"TypeScript\", \"Python\")."
+    },
+    "createdWithinDays": {
+      "type": "integer",
+      "minimum": 1,
+      "maximum": 365,
+      "default": 30,
+      "description": "Lookback days for newly created GitHub trending repos (default 30)."
+    },
+    "limit": {
+      "type": "integer",
+      "minimum": 1,
+      "maximum": 50,
+      "default": 15,
+      "description": "Max combined items (1-50, default 15)."
+    },
+    "githubToken": {
+      "type": "string",
+      "description": "Optional GitHub PAT for higher search rate limits."
+    }
+  }
+}
+```
+
+### 1-Click MCP Client Configs (Direct Standby `/mcp`)
+
+**Claude Desktop (`claude_desktop_config.json`)**:
+```json
+{
+  "mcpServers": {
+    "hn-reddit-producthunt-pulse-mcp": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "mcp-remote",
+        "https://salmon-chaparral--hn-reddit-producthunt-pulse-mcp.apify.actor/mcp",
+        "--header",
+        "Authorization: Bearer YOUR_APIFY_TOKEN"
+      ]
+    }
+  }
+}
+```
+
+**Cursor (`.cursor/mcp.json`)**:
+```json
+{
+  "mcpServers": {
+    "hn-reddit-producthunt-pulse-mcp": {
+      "url": "https://salmon-chaparral--hn-reddit-producthunt-pulse-mcp.apify.actor/mcp",
+      "headers": {
+        "Authorization": "Bearer YOUR_APIFY_TOKEN"
+      }
+    }
+  }
+}
+```
+
+**Windsurf (`~/.codeium/windsurf/mcp_config.json`)**:
+```json
+{
+  "mcpServers": {
+    "hn-reddit-producthunt-pulse-mcp": {
+      "serverUrl": "https://salmon-chaparral--hn-reddit-producthunt-pulse-mcp.apify.actor/mcp",
+      "headers": {
+        "Authorization": "Bearer YOUR_APIFY_TOKEN"
+      }
+    }
+  }
+}
+```
+
+**VS Code Copilot (`.vscode/mcp.json`)**:
+```json
+{
+  "inputs": [
+    {
+      "id": "apify_token",
+      "type": "promptString",
+      "description": "Apify API Token",
+      "password": true
+    }
+  ],
+  "servers": {
+    "hn-reddit-producthunt-pulse-mcp": {
+      "type": "http",
+      "url": "https://salmon-chaparral--hn-reddit-producthunt-pulse-mcp.apify.actor/mcp",
+      "headers": {
+        "Authorization": "Bearer ${input:apify_token}"
+      }
+    }
+  }
+}
+```
+
+**Cline (`cline_mcp_settings.json`)**:
+```json
+{
+  "mcpServers": {
+    "hn-reddit-producthunt-pulse-mcp": {
+      "type": "streamableHttp",
+      "url": "https://salmon-chaparral--hn-reddit-producthunt-pulse-mcp.apify.actor/mcp",
+      "headers": {
+        "Authorization": "Bearer YOUR_APIFY_TOKEN"
+      }
+    }
+  }
+}
+```
+
+**Claude Code CLI / Stdio Bridge**:
+```bash
+claude mcp add --transport http hn-reddit-producthunt-pulse-mcp "https://salmon-chaparral--hn-reddit-producthunt-pulse-mcp.apify.actor/mcp" --header "Authorization: Bearer YOUR_APIFY_TOKEN"
+APIFY_TOKEN=apify_api_... npx -y github:CraftCamp1/apify-mcp-servers hn-reddit-producthunt-pulse-mcp --direct
+```
+
+### Pre-Built Apify Store Task Templates
+
+- [HN, Product Hunt & GitHub Tech Trend Velocity API](https://apify.com/salmon_chaparral/hn-reddit-producthunt-pulse-mcp/examples/hn-producthunt-tech-trend-velocity-pulse)
+- [Hacker News Algolia Story & Show HN Search API](https://apify.com/salmon_chaparral/hn-reddit-producthunt-pulse-mcp/examples/hacker-news-show-hn-frontpage-search-api)
+- [Product Hunt Launches & Dev Community Feed API](https://apify.com/salmon_chaparral/hn-reddit-producthunt-pulse-mcp/examples/producthunt-launches-lobsters-devto-feed)
+
+---
+
+## 28. Real Estate, Mortgage, Treasury & Macro Rates MCP (`real-estate-macro-rates-mcp`)
+
+- **Official MCP Registry ID:** `io.github.CraftCamp1/real-estate-macro-rates-mcp`
+- **Category:** `FinanceApplication`
+- **Direct Standby MCP URL (Streamable HTTP):** `https://salmon-chaparral--real-estate-macro-rates-mcp.apify.actor/mcp`
+- **Apify OAuth 2.1 MCP URL:** `https://mcp.apify.com/?tools=salmon_chaparral/real-estate-macro-rates-mcp`
+- **Apify Store:** https://apify.com/salmon_chaparral/real-estate-macro-rates-mcp
+- **Docs Page:** https://craftcamp1.github.io/apify-mcp-servers/servers/real-estate-macro-rates-mcp.html
+- **Glama Connector:** https://glama.ai/mcp/connectors/io.github.CraftCamp1/real-estate-macro-rates-mcp
+- **Pay-Per-Event Pricing:** $0.0015-$0.0006 per FRED series, FX lookup, or World Bank country series, $0.0025-$0.0010 per composite US real estate & Treasury rates snapshot (404s and invalid series never billed).
+- **Exposed MCP Tools (4):** `get_housing_rates_snapshot`, `get_fred_series`, `get_fx_rates`, `get_country_macro_indicators`
+
+### Tool Input Schemas
+
+#### `get_housing_rates_snapshot` — Get US Real Estate, Mortgage & Treasury Rates Snapshot
+Fetch a live composite US real estate and macro rates snapshot from St. Louis Fed FRED and US Treasury Fiscal Data: 30Y/15Y mortgage rates, 10Y/2Y Treasury yields, yield curve status, mortgage-to-10Y spread (bps), Fed Funds, CPI YoY, Case-Shiller HPI YoY, housing starts, median home price, and monthly P&I affordability math. Zero API keys required.
+
+```json
+{
+  "type": "object",
+  "properties": {
+    "homePriceUsd": {
+      "type": "number",
+      "minimum": 10000,
+      "maximum": 50000000,
+      "default": 450000,
+      "description": "Sample home price in USD for monthly P&I affordability math (default 450000)."
+    },
+    "downPaymentPct": {
+      "type": "number",
+      "minimum": 0,
+      "maximum": 95,
+      "default": 20,
+      "description": "Down payment percentage (default 20)."
+    }
+  }
+}
+```
+
+#### `get_fred_series` — Get St. Louis Fed FRED Time Series
+Fetch any public St. Louis Fed FRED CSV series (e.g. MORTGAGE30US, MORTGAGE15US, FEDFUNDS, DGS10, CPIAUCSL, CSUSHPINSA, HOUST, MSPUS, UNRATE) with latest value, change, YoY %, min/max/avg, and observation history.
+
+```json
+{
+  "type": "object",
+  "properties": {
+    "seriesId": {
+      "type": "string",
+      "description": "FRED series ID (e.g. \"MORTGAGE30US\", \"FEDFUNDS\", \"DGS10\", \"CPIAUCSL\")."
+    },
+    "startDate": {
+      "type": "string",
+      "description": "Optional start date (YYYY-MM-DD). Defaults to 5 years ago."
+    },
+    "endDate": {
+      "type": "string",
+      "description": "Optional end date (YYYY-MM-DD)."
+    },
+    "limit": {
+      "type": "integer",
+      "minimum": 1,
+      "maximum": 120,
+      "default": 24,
+      "description": "Max recent observations (1-120, default 24)."
+    }
+  },
+  "required": [
+    "seriesId"
+  ]
+}
+```
+
+#### `get_fx_rates` — Get Live & Historical ECB FX Rates (Frankfurter)
+Query European Central Bank reference exchange rates via Frankfurter API with currency conversion and optional historical range return/min/max stats.
+
+```json
+{
+  "type": "object",
+  "properties": {
+    "base": {
+      "type": "string",
+      "default": "USD",
+      "description": "3-letter ISO-4217 base currency (default \"USD\")."
+    },
+    "symbols": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      },
+      "description": "Target 3-letter ISO-4217 currency codes (e.g. [\"EUR\",\"GBP\",\"JPY\"])."
+    },
+    "amount": {
+      "type": "number",
+      "default": 1,
+      "description": "Base amount to convert (default 1)."
+    },
+    "startDate": {
+      "type": "string",
+      "description": "Optional historical range start date (YYYY-MM-DD)."
+    },
+    "endDate": {
+      "type": "string",
+      "description": "Optional historical range end date (YYYY-MM-DD)."
+    }
+  }
+}
+```
+
+#### `get_country_macro_indicators` — Get World Bank Country Macro & US Treasury Fiscal Data
+Compare annual macroeconomic indicators across countries via World Bank API v2 (GDP growth NY.GDP.MKTP.KD.ZG, CPI inflation FP.CPI.TOTL.ZG, unemployment SL.UEM.TOTL.ZS) plus optional US Treasury Fiscal Data (average interest rates & debt to the penny).
+
+```json
+{
+  "type": "object",
+  "properties": {
+    "countries": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      },
+      "default": [
+        "USA",
+        "GBR",
+        "DEU"
+      ],
+      "description": "ISO-3 country codes (e.g. [\"USA\",\"GBR\",\"DEU\",\"JPN\"])."
+    },
+    "indicator": {
+      "type": "string",
+      "default": "NY.GDP.MKTP.KD.ZG",
+      "description": "World Bank indicator ID (default \"NY.GDP.MKTP.KD.ZG\")."
+    },
+    "mrv": {
+      "type": "integer",
+      "minimum": 1,
+      "maximum": 20,
+      "default": 5,
+      "description": "Most recent values per country (1-20, default 5)."
+    },
+    "includeTreasuryFiscal": {
+      "type": "boolean",
+      "default": false,
+      "description": "Attach US Treasury Fiscal Data average interest rates & debt to the penny."
+    }
+  }
+}
+```
+
+### 1-Click MCP Client Configs (Direct Standby `/mcp`)
+
+**Claude Desktop (`claude_desktop_config.json`)**:
+```json
+{
+  "mcpServers": {
+    "real-estate-macro-rates-mcp": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "mcp-remote",
+        "https://salmon-chaparral--real-estate-macro-rates-mcp.apify.actor/mcp",
+        "--header",
+        "Authorization: Bearer YOUR_APIFY_TOKEN"
+      ]
+    }
+  }
+}
+```
+
+**Cursor (`.cursor/mcp.json`)**:
+```json
+{
+  "mcpServers": {
+    "real-estate-macro-rates-mcp": {
+      "url": "https://salmon-chaparral--real-estate-macro-rates-mcp.apify.actor/mcp",
+      "headers": {
+        "Authorization": "Bearer YOUR_APIFY_TOKEN"
+      }
+    }
+  }
+}
+```
+
+**Windsurf (`~/.codeium/windsurf/mcp_config.json`)**:
+```json
+{
+  "mcpServers": {
+    "real-estate-macro-rates-mcp": {
+      "serverUrl": "https://salmon-chaparral--real-estate-macro-rates-mcp.apify.actor/mcp",
+      "headers": {
+        "Authorization": "Bearer YOUR_APIFY_TOKEN"
+      }
+    }
+  }
+}
+```
+
+**VS Code Copilot (`.vscode/mcp.json`)**:
+```json
+{
+  "inputs": [
+    {
+      "id": "apify_token",
+      "type": "promptString",
+      "description": "Apify API Token",
+      "password": true
+    }
+  ],
+  "servers": {
+    "real-estate-macro-rates-mcp": {
+      "type": "http",
+      "url": "https://salmon-chaparral--real-estate-macro-rates-mcp.apify.actor/mcp",
+      "headers": {
+        "Authorization": "Bearer ${input:apify_token}"
+      }
+    }
+  }
+}
+```
+
+**Cline (`cline_mcp_settings.json`)**:
+```json
+{
+  "mcpServers": {
+    "real-estate-macro-rates-mcp": {
+      "type": "streamableHttp",
+      "url": "https://salmon-chaparral--real-estate-macro-rates-mcp.apify.actor/mcp",
+      "headers": {
+        "Authorization": "Bearer YOUR_APIFY_TOKEN"
+      }
+    }
+  }
+}
+```
+
+**Claude Code CLI / Stdio Bridge**:
+```bash
+claude mcp add --transport http real-estate-macro-rates-mcp "https://salmon-chaparral--real-estate-macro-rates-mcp.apify.actor/mcp" --header "Authorization: Bearer YOUR_APIFY_TOKEN"
+APIFY_TOKEN=apify_api_... npx -y github:CraftCamp1/apify-mcp-servers real-estate-macro-rates-mcp --direct
+```
+
+### Pre-Built Apify Store Task Templates
+
+- [US 30Y/15Y Mortgage, Treasury & Housing Rates API](https://apify.com/salmon_chaparral/real-estate-macro-rates-mcp/examples/us-mortgage-treasury-housing-rates-snapshot)
+- [FRED Economic & Housing Time Series JSON API](https://apify.com/salmon_chaparral/real-estate-macro-rates-mcp/examples/fred-economic-housing-time-series-extractor)
+- [ECB FX Exchange Rates & World Bank Macro JSON API](https://apify.com/salmon_chaparral/real-estate-macro-rates-mcp/examples/ecb-fx-rates-worldbank-macro-indicators)
+
+---
+
+## 29. Docker Hub, OCI, Helm & Runtime EOL Registry Intel MCP (`docker-helm-k8s-registry-mcp`)
+
+- **Official MCP Registry ID:** `io.github.CraftCamp1/docker-helm-k8s-registry-mcp`
+- **Category:** `DeveloperApplication`
+- **Direct Standby MCP URL (Streamable HTTP):** `https://salmon-chaparral--docker-helm-k8s-registry-mcp.apify.actor/mcp`
+- **Apify OAuth 2.1 MCP URL:** `https://mcp.apify.com/?tools=salmon_chaparral/docker-helm-k8s-registry-mcp`
+- **Apify Store:** https://apify.com/salmon_chaparral/docker-helm-k8s-registry-mcp
+- **Docs Page:** https://craftcamp1.github.io/apify-mcp-servers/servers/docker-helm-k8s-registry-mcp.html
+- **Glama Connector:** https://glama.ai/mcp/connectors/io.github.CraftCamp1/docker-helm-k8s-registry-mcp
+- **Pay-Per-Event Pricing:** $0.0015-$0.0006 per Helm search result or runtime EOL lookup, $0.0025-$0.0010 per container image OCI manifest report or deep Helm chart audit (404s and blocked hosts never billed).
+- **Exposed MCP Tools (4):** `inspect_container_image`, `search_helm_charts`, `inspect_helm_chart`, `check_runtime_eol`
+
+### Tool Input Schemas
+
+#### `inspect_container_image` — Inspect Docker Hub or OCI Container Image
+Inspect a Docker Hub, GHCR, Quay, registry.k8s.io, GCR, MCR, or ECR Public container image for pull counts, stars, recent tags, live OCI multi-arch manifest platforms, digests, base-image annotations, and a 0-100 health score.
+
+```json
+{
+  "type": "object",
+  "properties": {
+    "image": {
+      "type": "string",
+      "description": "Image reference, e.g. \"nginx:latest\", \"library/postgres:16\", \"ghcr.io/astral-sh/uv:latest\"."
+    },
+    "tag": {
+      "type": "string",
+      "description": "Optional tag override (defaults to tag in image or \"latest\")."
+    },
+    "tagsLimit": {
+      "type": "integer",
+      "minimum": 1,
+      "maximum": 25,
+      "default": 8,
+      "description": "Max recent Docker Hub tags to return (1-25, default 8)."
+    },
+    "includeOciManifest": {
+      "type": "boolean",
+      "default": true,
+      "description": "Fetch live OCI v2 manifest index for multi-arch verification (default true)."
+    }
+  },
+  "required": [
+    "image"
+  ]
+}
+```
+
+#### `search_helm_charts` — Search Artifact Hub Helm Charts
+Search Kubernetes Helm charts on Artifact Hub by keyword with optional verified-publisher and official-chart filters, returning versions, appVersion, stars, signing flags, and CVE counts.
+
+```json
+{
+  "type": "object",
+  "properties": {
+    "query": {
+      "type": "string",
+      "description": "Helm chart search keyword (e.g. \"ingress-nginx\", \"prometheus\")."
+    },
+    "limit": {
+      "type": "integer",
+      "minimum": 1,
+      "maximum": 50,
+      "default": 10,
+      "description": "Max charts to return (1-50, default 10)."
+    },
+    "verifiedOnly": {
+      "type": "boolean",
+      "default": false,
+      "description": "Return only verified publishers."
+    },
+    "officialOnly": {
+      "type": "boolean",
+      "default": false,
+      "description": "Return only official repositories."
+    }
+  },
+  "required": [
+    "query"
+  ]
+}
+```
+
+#### `inspect_helm_chart` — Inspect Artifact Hub Helm Chart
+Deep-audit an Artifact Hub Kubernetes Helm chart ("repo/chart") including version history, appVersion, security CVE breakdown, signing status, referenced container images, and health score.
+
+```json
+{
+  "type": "object",
+  "properties": {
+    "chart": {
+      "type": "string",
+      "description": "Helm chart as \"repo/chart\" (e.g. \"ingress-nginx/ingress-nginx\") or Artifact Hub URL."
+    },
+    "repository": {
+      "type": "string",
+      "description": "Optional Artifact Hub repository name if chart has no slash."
+    }
+  },
+  "required": [
+    "chart"
+  ]
+}
+```
+
+#### `check_runtime_eol` — Check Runtime & Kubernetes EOL Lifecycle
+Check live endoflife.date release support and EOL dates for Kubernetes, Node.js, Python, Alpine, PostgreSQL, Go, Ubuntu, Docker Engine, and 350+ runtimes with upgrade recommendations.
+
+```json
+{
+  "type": "object",
+  "properties": {
+    "product": {
+      "type": "string",
+      "description": "Product slug or alias (e.g. \"kubernetes\", \"k8s\", \"nodejs\", \"python\", \"alpine\", \"postgres\", \"kubernetes:1.31\")."
+    },
+    "cycle": {
+      "type": "string",
+      "description": "Optional release cycle to check specifically (e.g. \"1.31\", \"20\", \"3.12\")."
+    },
+    "includeAllCycles": {
+      "type": "boolean",
+      "default": false,
+      "description": "Return all historical cycles instead of capping to the latest 12 (default false)."
+    }
+  },
+  "required": [
+    "product"
+  ]
+}
+```
+
+### 1-Click MCP Client Configs (Direct Standby `/mcp`)
+
+**Claude Desktop (`claude_desktop_config.json`)**:
+```json
+{
+  "mcpServers": {
+    "docker-helm-k8s-registry-mcp": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "mcp-remote",
+        "https://salmon-chaparral--docker-helm-k8s-registry-mcp.apify.actor/mcp",
+        "--header",
+        "Authorization: Bearer YOUR_APIFY_TOKEN"
+      ]
+    }
+  }
+}
+```
+
+**Cursor (`.cursor/mcp.json`)**:
+```json
+{
+  "mcpServers": {
+    "docker-helm-k8s-registry-mcp": {
+      "url": "https://salmon-chaparral--docker-helm-k8s-registry-mcp.apify.actor/mcp",
+      "headers": {
+        "Authorization": "Bearer YOUR_APIFY_TOKEN"
+      }
+    }
+  }
+}
+```
+
+**Windsurf (`~/.codeium/windsurf/mcp_config.json`)**:
+```json
+{
+  "mcpServers": {
+    "docker-helm-k8s-registry-mcp": {
+      "serverUrl": "https://salmon-chaparral--docker-helm-k8s-registry-mcp.apify.actor/mcp",
+      "headers": {
+        "Authorization": "Bearer YOUR_APIFY_TOKEN"
+      }
+    }
+  }
+}
+```
+
+**VS Code Copilot (`.vscode/mcp.json`)**:
+```json
+{
+  "inputs": [
+    {
+      "id": "apify_token",
+      "type": "promptString",
+      "description": "Apify API Token",
+      "password": true
+    }
+  ],
+  "servers": {
+    "docker-helm-k8s-registry-mcp": {
+      "type": "http",
+      "url": "https://salmon-chaparral--docker-helm-k8s-registry-mcp.apify.actor/mcp",
+      "headers": {
+        "Authorization": "Bearer ${input:apify_token}"
+      }
+    }
+  }
+}
+```
+
+**Cline (`cline_mcp_settings.json`)**:
+```json
+{
+  "mcpServers": {
+    "docker-helm-k8s-registry-mcp": {
+      "type": "streamableHttp",
+      "url": "https://salmon-chaparral--docker-helm-k8s-registry-mcp.apify.actor/mcp",
+      "headers": {
+        "Authorization": "Bearer YOUR_APIFY_TOKEN"
+      }
+    }
+  }
+}
+```
+
+**Claude Code CLI / Stdio Bridge**:
+```bash
+claude mcp add --transport http docker-helm-k8s-registry-mcp "https://salmon-chaparral--docker-helm-k8s-registry-mcp.apify.actor/mcp" --header "Authorization: Bearer YOUR_APIFY_TOKEN"
+APIFY_TOKEN=apify_api_... npx -y github:CraftCamp1/apify-mcp-servers docker-helm-k8s-registry-mcp --direct
+```
+
+### Pre-Built Apify Store Task Templates
+
+- [Docker Hub & OCI Multi-Arch Image Inspector API](https://apify.com/salmon_chaparral/docker-helm-k8s-registry-mcp/examples/docker-hub-oci-multiarch-image-inspector)
+- [Kubernetes Helm Chart Security & Version Audit API](https://apify.com/salmon_chaparral/docker-helm-k8s-registry-mcp/examples/artifacthub-kubernetes-helm-chart-auditor)
+- [Kubernetes, Node.js & Runtime EOL Lifecycle API](https://apify.com/salmon_chaparral/docker-helm-k8s-registry-mcp/examples/kubernetes-nodejs-runtime-eol-lifecycle-checker)
+
+---
+
+## 30. Flights METAR/TAF, Weather, Air Quality & Geodata Intel MCP (`flights-weather-geodata-mcp`)
+
+- **Official MCP Registry ID:** `io.github.CraftCamp1/flights-weather-geodata-mcp`
+- **Category:** `BusinessApplication`
+- **Direct Standby MCP URL (Streamable HTTP):** `https://salmon-chaparral--flights-weather-geodata-mcp.apify.actor/mcp`
+- **Apify OAuth 2.1 MCP URL:** `https://mcp.apify.com/?tools=salmon_chaparral/flights-weather-geodata-mcp`
+- **Apify Store:** https://apify.com/salmon_chaparral/flights-weather-geodata-mcp
+- **Docs Page:** https://craftcamp1.github.io/apify-mcp-servers/servers/flights-weather-geodata-mcp.html
+- **Glama Connector:** https://glama.ai/mcp/connectors/io.github.CraftCamp1/flights-weather-geodata-mcp
+- **Pay-Per-Event Pricing:** $0.0012-$0.0005 per geocoding match or country geodata lookup, $0.0020-$0.0008 per live weather + AQI or aviation METAR/TAF report (invalid coords, unknown ICAO codes, and 404s never billed).
+- **Exposed MCP Tools (4):** `get_weather_and_air_quality`, `get_aviation_weather`, `geocode_and_elevation`, `get_country_geodata`
+
+### Tool Input Schemas
+
+#### `get_weather_and_air_quality` — Get Live Weather Forecast & Air Quality (AQI)
+Fetch live Open-Meteo current weather, multi-day forecast, WMO condition text, elevation, timezone, and US/EU AQI + PM2.5/PM10/O3/NO2 air quality for any city name or lat/lon. Zero API key required.
+
+```json
+{
+  "type": "object",
+  "properties": {
+    "location": {
+      "type": "string",
+      "description": "City/place name (e.g. \"Tokyo\", \"New York\") or \"lat,lon\" string (e.g. \"40.7128,-74.006\")."
+    },
+    "latitude": {
+      "type": "number",
+      "minimum": -90,
+      "maximum": 90,
+      "description": "Explicit latitude in degrees."
+    },
+    "longitude": {
+      "type": "number",
+      "minimum": -180,
+      "maximum": 180,
+      "description": "Explicit longitude in degrees."
+    },
+    "forecastDays": {
+      "type": "integer",
+      "minimum": 1,
+      "maximum": 14,
+      "default": 5,
+      "description": "Forecast days (1-14, default 5)."
+    },
+    "includeAirQuality": {
+      "type": "boolean",
+      "default": true,
+      "description": "Include US/EU AQI and pollutants (default true)."
+    },
+    "temperatureUnit": {
+      "type": "string",
+      "enum": [
+        "celsius",
+        "fahrenheit"
+      ],
+      "default": "celsius",
+      "description": "Temperature unit (celsius or fahrenheit)."
+    }
+  }
+}
+```
+
+#### `get_aviation_weather` — Get Live Aviation METAR & TAF Weather
+Fetch live AviationWeather.gov METAR observations, TAF terminal aerodrome forecasts, official FAA flight category (VFR/MVFR/IFR/LIFR), ceiling, winds, altimeter, and airport station metadata.
+
+```json
+{
+  "type": "object",
+  "properties": {
+    "station": {
+      "type": "string",
+      "description": "ICAO airport code (e.g. \"KJFK\", \"EGLL\", \"RJTT\", \"KSFO\") or major IATA code (e.g. \"JFK\", \"LHR\")."
+    },
+    "includeTaf": {
+      "type": "boolean",
+      "default": true,
+      "description": "Include TAF forecast (default true)."
+    },
+    "includeStationInfo": {
+      "type": "boolean",
+      "default": true,
+      "description": "Include airport metadata (default true)."
+    }
+  },
+  "required": [
+    "station"
+  ]
+}
+```
+
+#### `geocode_and_elevation` — Geocode Place & Fetch Elevation
+Geocode any city or place name via Open-Meteo Geocoding + Elevation APIs to return coordinates, elevation in meters, IANA timezone, administrative regions, and population.
+
+```json
+{
+  "type": "object",
+  "properties": {
+    "query": {
+      "type": "string",
+      "description": "Place or city name (e.g. \"Zurich\", \"San Francisco\")."
+    },
+    "limit": {
+      "type": "integer",
+      "minimum": 1,
+      "maximum": 20,
+      "default": 5,
+      "description": "Max matches (1-20, default 5)."
+    },
+    "countryCode": {
+      "type": "string",
+      "description": "Optional ISO-2 country filter (e.g. \"US\", \"CH\", \"JP\")."
+    },
+    "language": {
+      "type": "string",
+      "default": "en",
+      "description": "Result language code (default \"en\")."
+    }
+  },
+  "required": [
+    "query"
+  ]
+}
+```
+
+#### `get_country_geodata` — Get Country, Timezone & World Bank Geodata
+Retrieve structured country metadata (ISO-2/ISO-3 codes, capital, currencies, languages, calling code, borders, area, World Bank income level, live capital timezone/UTC offset/elevation, and optional capital weather).
+
+```json
+{
+  "type": "object",
+  "properties": {
+    "country": {
+      "type": "string",
+      "description": "Country name (e.g. \"Japan\", \"Germany\") or ISO-2/ISO-3 code (e.g. \"US\", \"JPN\", \"DEU\")."
+    },
+    "includeCapitalWeather": {
+      "type": "boolean",
+      "default": false,
+      "description": "Attach live Open-Meteo current weather for the capital city (default false)."
+    },
+    "includeWorldBank": {
+      "type": "boolean",
+      "default": true,
+      "description": "Attach live World Bank region and income level classification (default true)."
+    }
+  },
+  "required": [
+    "country"
+  ]
+}
+```
+
+### 1-Click MCP Client Configs (Direct Standby `/mcp`)
+
+**Claude Desktop (`claude_desktop_config.json`)**:
+```json
+{
+  "mcpServers": {
+    "flights-weather-geodata-mcp": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "mcp-remote",
+        "https://salmon-chaparral--flights-weather-geodata-mcp.apify.actor/mcp",
+        "--header",
+        "Authorization: Bearer YOUR_APIFY_TOKEN"
+      ]
+    }
+  }
+}
+```
+
+**Cursor (`.cursor/mcp.json`)**:
+```json
+{
+  "mcpServers": {
+    "flights-weather-geodata-mcp": {
+      "url": "https://salmon-chaparral--flights-weather-geodata-mcp.apify.actor/mcp",
+      "headers": {
+        "Authorization": "Bearer YOUR_APIFY_TOKEN"
+      }
+    }
+  }
+}
+```
+
+**Windsurf (`~/.codeium/windsurf/mcp_config.json`)**:
+```json
+{
+  "mcpServers": {
+    "flights-weather-geodata-mcp": {
+      "serverUrl": "https://salmon-chaparral--flights-weather-geodata-mcp.apify.actor/mcp",
+      "headers": {
+        "Authorization": "Bearer YOUR_APIFY_TOKEN"
+      }
+    }
+  }
+}
+```
+
+**VS Code Copilot (`.vscode/mcp.json`)**:
+```json
+{
+  "inputs": [
+    {
+      "id": "apify_token",
+      "type": "promptString",
+      "description": "Apify API Token",
+      "password": true
+    }
+  ],
+  "servers": {
+    "flights-weather-geodata-mcp": {
+      "type": "http",
+      "url": "https://salmon-chaparral--flights-weather-geodata-mcp.apify.actor/mcp",
+      "headers": {
+        "Authorization": "Bearer ${input:apify_token}"
+      }
+    }
+  }
+}
+```
+
+**Cline (`cline_mcp_settings.json`)**:
+```json
+{
+  "mcpServers": {
+    "flights-weather-geodata-mcp": {
+      "type": "streamableHttp",
+      "url": "https://salmon-chaparral--flights-weather-geodata-mcp.apify.actor/mcp",
+      "headers": {
+        "Authorization": "Bearer YOUR_APIFY_TOKEN"
+      }
+    }
+  }
+}
+```
+
+**Claude Code CLI / Stdio Bridge**:
+```bash
+claude mcp add --transport http flights-weather-geodata-mcp "https://salmon-chaparral--flights-weather-geodata-mcp.apify.actor/mcp" --header "Authorization: Bearer YOUR_APIFY_TOKEN"
+APIFY_TOKEN=apify_api_... npx -y github:CraftCamp1/apify-mcp-servers flights-weather-geodata-mcp --direct
+```
+
+### Pre-Built Apify Store Task Templates
+
+- [Live Weather Forecast & US/EU AQI Air Quality API](https://apify.com/salmon_chaparral/flights-weather-geodata-mcp/examples/open-meteo-weather-forecast-aqi-extractor)
+- [Live Aviation METAR, TAF & FAA Flight Category API](https://apify.com/salmon_chaparral/flights-weather-geodata-mcp/examples/aviation-metar-taf-airport-weather-monitor)
+- [Country Geodata, Timezone, Currency & World Bank API](https://apify.com/salmon_chaparral/flights-weather-geodata-mcp/examples/global-country-timezone-geocode-elevation-api)

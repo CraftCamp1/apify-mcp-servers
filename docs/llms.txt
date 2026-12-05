@@ -7,7 +7,7 @@
 - GitHub & Stdio Bridge CLI (MIT): https://github.com/CraftCamp1/apify-mcp-servers
 - Apify Store Profile: https://apify.com/salmon_chaparral
 - Official MCP Registry: https://registry.modelcontextprotocol.io/v0/servers?search=CraftCamp1
-- All-in-One 26-Server OAuth MCP Bundle: `https://mcp.apify.com/?tools=salmon_chaparral/ats-career-jobs-mcp,salmon_chaparral/domain-contact-tech-enricher,salmon_chaparral/shopify-store-intel,salmon_chaparral/seo-llms-auditor,salmon_chaparral/mobile-app-store-intel,salmon_chaparral/news-rss-article-mcp,salmon_chaparral/prediction-markets-mcp,salmon_chaparral/sec-edgar-filings-mcp,salmon_chaparral/substack-podcast-intel,salmon_chaparral/extension-plugin-intel,salmon_chaparral/events-discovery-mcp,salmon_chaparral/startup-company-registry-mcp,salmon_chaparral/pdf-document-markdown-mcp,salmon_chaparral/crypto-defi-markets-mcp,salmon_chaparral/github-repo-health-mcp,salmon_chaparral/npm-pypi-package-intel-mcp,salmon_chaparral/saas-pricing-changelog-mcp,salmon_chaparral/academic-papers-patents-mcp,salmon_chaparral/government-grants-tenders-mcp,salmon_chaparral/api-status-changelog-mcp,salmon_chaparral/ecommerce-price-stock-watch-mcp,salmon_chaparral/domain-whois-ssl-security-mcp,salmon_chaparral/cloud-pricing-gpu-rates-mcp,salmon_chaparral/cve-exploit-advisory-mcp,salmon_chaparral/sanctions-pep-compliance-mcp,salmon_chaparral/company-tech-hiring-signals-mcp`
+- All-in-One 30-Server OAuth MCP Bundle: `https://mcp.apify.com/?tools=salmon_chaparral/ats-career-jobs-mcp,salmon_chaparral/domain-contact-tech-enricher,salmon_chaparral/shopify-store-intel,salmon_chaparral/seo-llms-auditor,salmon_chaparral/mobile-app-store-intel,salmon_chaparral/news-rss-article-mcp,salmon_chaparral/prediction-markets-mcp,salmon_chaparral/sec-edgar-filings-mcp,salmon_chaparral/substack-podcast-intel,salmon_chaparral/extension-plugin-intel,salmon_chaparral/events-discovery-mcp,salmon_chaparral/startup-company-registry-mcp,salmon_chaparral/pdf-document-markdown-mcp,salmon_chaparral/crypto-defi-markets-mcp,salmon_chaparral/github-repo-health-mcp,salmon_chaparral/npm-pypi-package-intel-mcp,salmon_chaparral/saas-pricing-changelog-mcp,salmon_chaparral/academic-papers-patents-mcp,salmon_chaparral/government-grants-tenders-mcp,salmon_chaparral/api-status-changelog-mcp,salmon_chaparral/ecommerce-price-stock-watch-mcp,salmon_chaparral/domain-whois-ssl-security-mcp,salmon_chaparral/cloud-pricing-gpu-rates-mcp,salmon_chaparral/cve-exploit-advisory-mcp,salmon_chaparral/sanctions-pep-compliance-mcp,salmon_chaparral/company-tech-hiring-signals-mcp,salmon_chaparral/hn-reddit-producthunt-pulse-mcp,salmon_chaparral/real-estate-macro-rates-mcp,salmon_chaparral/docker-helm-k8s-registry-mcp,salmon_chaparral/flights-weather-geodata-mcp`
 
 ## Runnable Zero-Auth Starter Templates (6)
 
@@ -408,3 +408,55 @@ APIFY_TOKEN=apify_api_... npx -y github:CraftCamp1/apify-mcp-servers <slug>
 - Task: [B2B Company GTM Growth, Tech Stack & Hiring API](https://apify.com/salmon_chaparral/company-tech-hiring-signals-mcp/examples/b2b-company-gtm-growth-signals-profiler)
 - Task: [Greenhouse, Ashby & Lever ATS Hiring Velocity API](https://apify.com/salmon_chaparral/company-tech-hiring-signals-mcp/examples/greenhouse-lever-ashby-hiring-velocity-api)
 - Task: [Company DNS MX/SPF/TXT SaaS Tech Stack Detector API](https://apify.com/salmon_chaparral/company-tech-hiring-signals-mcp/examples/company-dns-mx-spf-saas-stack-detector)
+
+### 27. Hacker News, Product Hunt, Lobste.rs & Dev.to Pulse MCP
+- Docs Page: https://craftcamp1.github.io/apify-mcp-servers/servers/hn-reddit-producthunt-pulse-mcp.html
+- Apify Store: https://apify.com/salmon_chaparral/hn-reddit-producthunt-pulse-mcp
+- OAuth MCP Endpoint: `https://mcp.apify.com/?tools=salmon_chaparral/hn-reddit-producthunt-pulse-mcp`
+- Direct Standby MCP Endpoint: `https://salmon-chaparral--hn-reddit-producthunt-pulse-mcp.apify.actor/mcp`
+- Glama Connector: https://glama.ai/mcp/connectors/io.github.CraftCamp1/hn-reddit-producthunt-pulse-mcp
+- Official Registry ID: `io.github.CraftCamp1/hn-reddit-producthunt-pulse-mcp`
+- Tools: `get_tech_trend_pulse`, `search_hn_discussions`, `get_producthunt_launches`, `get_dev_community_feed`
+- Pricing: $0.0015-$0.0006 per HN story, Product Hunt launch, or dev community item, $0.0025-$0.0010 per cross-platform tech trend pulse report (empty searches and errors never billed).
+- Task: [HN, Product Hunt & GitHub Tech Trend Velocity API](https://apify.com/salmon_chaparral/hn-reddit-producthunt-pulse-mcp/examples/hn-producthunt-tech-trend-velocity-pulse)
+- Task: [Hacker News Algolia Story & Show HN Search API](https://apify.com/salmon_chaparral/hn-reddit-producthunt-pulse-mcp/examples/hacker-news-show-hn-frontpage-search-api)
+- Task: [Product Hunt Launches & Dev Community Feed API](https://apify.com/salmon_chaparral/hn-reddit-producthunt-pulse-mcp/examples/producthunt-launches-lobsters-devto-feed)
+
+### 28. Real Estate, Mortgage, Treasury & Macro Rates MCP
+- Docs Page: https://craftcamp1.github.io/apify-mcp-servers/servers/real-estate-macro-rates-mcp.html
+- Apify Store: https://apify.com/salmon_chaparral/real-estate-macro-rates-mcp
+- OAuth MCP Endpoint: `https://mcp.apify.com/?tools=salmon_chaparral/real-estate-macro-rates-mcp`
+- Direct Standby MCP Endpoint: `https://salmon-chaparral--real-estate-macro-rates-mcp.apify.actor/mcp`
+- Glama Connector: https://glama.ai/mcp/connectors/io.github.CraftCamp1/real-estate-macro-rates-mcp
+- Official Registry ID: `io.github.CraftCamp1/real-estate-macro-rates-mcp`
+- Tools: `get_housing_rates_snapshot`, `get_fred_series`, `get_fx_rates`, `get_country_macro_indicators`
+- Pricing: $0.0015-$0.0006 per FRED series, FX lookup, or World Bank country series, $0.0025-$0.0010 per composite US real estate & Treasury rates snapshot (404s and invalid series never billed).
+- Task: [US 30Y/15Y Mortgage, Treasury & Housing Rates API](https://apify.com/salmon_chaparral/real-estate-macro-rates-mcp/examples/us-mortgage-treasury-housing-rates-snapshot)
+- Task: [FRED Economic & Housing Time Series JSON API](https://apify.com/salmon_chaparral/real-estate-macro-rates-mcp/examples/fred-economic-housing-time-series-extractor)
+- Task: [ECB FX Exchange Rates & World Bank Macro JSON API](https://apify.com/salmon_chaparral/real-estate-macro-rates-mcp/examples/ecb-fx-rates-worldbank-macro-indicators)
+
+### 29. Docker Hub, OCI, Helm & Runtime EOL Registry Intel MCP
+- Docs Page: https://craftcamp1.github.io/apify-mcp-servers/servers/docker-helm-k8s-registry-mcp.html
+- Apify Store: https://apify.com/salmon_chaparral/docker-helm-k8s-registry-mcp
+- OAuth MCP Endpoint: `https://mcp.apify.com/?tools=salmon_chaparral/docker-helm-k8s-registry-mcp`
+- Direct Standby MCP Endpoint: `https://salmon-chaparral--docker-helm-k8s-registry-mcp.apify.actor/mcp`
+- Glama Connector: https://glama.ai/mcp/connectors/io.github.CraftCamp1/docker-helm-k8s-registry-mcp
+- Official Registry ID: `io.github.CraftCamp1/docker-helm-k8s-registry-mcp`
+- Tools: `inspect_container_image`, `search_helm_charts`, `inspect_helm_chart`, `check_runtime_eol`
+- Pricing: $0.0015-$0.0006 per Helm search result or runtime EOL lookup, $0.0025-$0.0010 per container image OCI manifest report or deep Helm chart audit (404s and blocked hosts never billed).
+- Task: [Docker Hub & OCI Multi-Arch Image Inspector API](https://apify.com/salmon_chaparral/docker-helm-k8s-registry-mcp/examples/docker-hub-oci-multiarch-image-inspector)
+- Task: [Kubernetes Helm Chart Security & Version Audit API](https://apify.com/salmon_chaparral/docker-helm-k8s-registry-mcp/examples/artifacthub-kubernetes-helm-chart-auditor)
+- Task: [Kubernetes, Node.js & Runtime EOL Lifecycle API](https://apify.com/salmon_chaparral/docker-helm-k8s-registry-mcp/examples/kubernetes-nodejs-runtime-eol-lifecycle-checker)
+
+### 30. Flights METAR/TAF, Weather, Air Quality & Geodata Intel MCP
+- Docs Page: https://craftcamp1.github.io/apify-mcp-servers/servers/flights-weather-geodata-mcp.html
+- Apify Store: https://apify.com/salmon_chaparral/flights-weather-geodata-mcp
+- OAuth MCP Endpoint: `https://mcp.apify.com/?tools=salmon_chaparral/flights-weather-geodata-mcp`
+- Direct Standby MCP Endpoint: `https://salmon-chaparral--flights-weather-geodata-mcp.apify.actor/mcp`
+- Glama Connector: https://glama.ai/mcp/connectors/io.github.CraftCamp1/flights-weather-geodata-mcp
+- Official Registry ID: `io.github.CraftCamp1/flights-weather-geodata-mcp`
+- Tools: `get_weather_and_air_quality`, `get_aviation_weather`, `geocode_and_elevation`, `get_country_geodata`
+- Pricing: $0.0012-$0.0005 per geocoding match or country geodata lookup, $0.0020-$0.0008 per live weather + AQI or aviation METAR/TAF report (invalid coords, unknown ICAO codes, and 404s never billed).
+- Task: [Live Weather Forecast & US/EU AQI Air Quality API](https://apify.com/salmon_chaparral/flights-weather-geodata-mcp/examples/open-meteo-weather-forecast-aqi-extractor)
+- Task: [Live Aviation METAR, TAF & FAA Flight Category API](https://apify.com/salmon_chaparral/flights-weather-geodata-mcp/examples/aviation-metar-taf-airport-weather-monitor)
+- Task: [Country Geodata, Timezone, Currency & World Bank API](https://apify.com/salmon_chaparral/flights-weather-geodata-mcp/examples/global-country-timezone-geocode-elevation-api)

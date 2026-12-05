@@ -241,6 +241,42 @@ export const SERVERS = {
     glamaUrl: 'https://glama.ai/mcp/connectors/io.github.CraftCamp1/company-tech-hiring-signals-mcp',
     tools: ['analyze_hiring_signals', 'fingerprint_dns_saas_stack', 'analyze_github_org_activity', 'build_company_gtm_profile'],
   },
+  'hn-reddit-producthunt-pulse-mcp': {
+    title: 'Hacker News, Product Hunt, Lobste.rs & Dev.to Pulse MCP',
+    description: 'Score developer and startup topic momentum 0-100 across Hacker News Algolia, Product Hunt Atom launches, Lobste.rs, Dev.to, and GitHub trending repositories with velocity metrics over pure HTTP.',
+    oauthUrl: 'https://mcp.apify.com/?tools=salmon_chaparral/hn-reddit-producthunt-pulse-mcp',
+    standbyUrl: 'https://salmon-chaparral--hn-reddit-producthunt-pulse-mcp.apify.actor/mcp',
+    storeUrl: 'https://apify.com/salmon_chaparral/hn-reddit-producthunt-pulse-mcp',
+    glamaUrl: 'https://glama.ai/mcp/connectors/io.github.CraftCamp1/hn-reddit-producthunt-pulse-mcp',
+    tools: ['get_tech_trend_pulse', 'search_hn_discussions', 'get_producthunt_launches', 'get_dev_community_feed'],
+  },
+  'real-estate-macro-rates-mcp': {
+    title: 'Real Estate, Mortgage, Treasury & Macro Rates MCP',
+    description: 'Fetch composite US 30Y/15Y mortgage rates, Treasury yields, Case-Shiller HPI, monthly P&I affordability math, any public FRED CSV series, Frankfurter ECB FX rates, and World Bank country macro indicators over pure HTTP.',
+    oauthUrl: 'https://mcp.apify.com/?tools=salmon_chaparral/real-estate-macro-rates-mcp',
+    standbyUrl: 'https://salmon-chaparral--real-estate-macro-rates-mcp.apify.actor/mcp',
+    storeUrl: 'https://apify.com/salmon_chaparral/real-estate-macro-rates-mcp',
+    glamaUrl: 'https://glama.ai/mcp/connectors/io.github.CraftCamp1/real-estate-macro-rates-mcp',
+    tools: ['get_housing_rates_snapshot', 'get_fred_series', 'get_fx_rates', 'get_country_macro_indicators'],
+  },
+  'docker-helm-k8s-registry-mcp': {
+    title: 'Docker Hub, OCI, Helm & Runtime EOL Registry Intel MCP',
+    description: 'Inspect Docker Hub, GHCR, Quay, registry.k8s.io, GCR, MCR, and ECR Public container images for live OCI multi-arch manifests, audit Artifact Hub Helm charts for Trivy CVEs, and check 350+ runtime EOL dates on endoflife.date over pure HTTP.',
+    oauthUrl: 'https://mcp.apify.com/?tools=salmon_chaparral/docker-helm-k8s-registry-mcp',
+    standbyUrl: 'https://salmon-chaparral--docker-helm-k8s-registry-mcp.apify.actor/mcp',
+    storeUrl: 'https://apify.com/salmon_chaparral/docker-helm-k8s-registry-mcp',
+    glamaUrl: 'https://glama.ai/mcp/connectors/io.github.CraftCamp1/docker-helm-k8s-registry-mcp',
+    tools: ['inspect_container_image', 'search_helm_charts', 'inspect_helm_chart', 'check_runtime_eol'],
+  },
+  'flights-weather-geodata-mcp': {
+    title: 'Flights METAR/TAF, Weather, Air Quality & Geodata Intel MCP',
+    description: 'Query live Open-Meteo weather forecasts and US/EU Air Quality Index, NOAA AviationWeather.gov METAR/TAF airport flight categories, global geocoding with elevation, and structured country/timezone geodata over pure HTTP.',
+    oauthUrl: 'https://mcp.apify.com/?tools=salmon_chaparral/flights-weather-geodata-mcp',
+    standbyUrl: 'https://salmon-chaparral--flights-weather-geodata-mcp.apify.actor/mcp',
+    storeUrl: 'https://apify.com/salmon_chaparral/flights-weather-geodata-mcp',
+    glamaUrl: 'https://glama.ai/mcp/connectors/io.github.CraftCamp1/flights-weather-geodata-mcp',
+    tools: ['get_weather_and_air_quality', 'get_aviation_weather', 'geocode_and_elevation', 'get_country_geodata'],
+  },
 };
 
 export function resolveEndpoint(slug, { direct = false } = {}) {
@@ -383,7 +419,7 @@ function printHelp() {
     '',
     'Available server slugs:',
     ...Object.entries(SERVERS).map(([slug, info]) => `  ${slug.padEnd(30)} ${info.title}`),
-    '  all                            All 26 servers bundled on mcp.apify.com',
+    '  all                            All 30 servers bundled on mcp.apify.com',
   ];
   process.stdout.write(`${lines.join('\n')}\n`);
 }
