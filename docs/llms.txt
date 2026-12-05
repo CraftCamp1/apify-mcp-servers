@@ -7,7 +7,7 @@
 - GitHub & Stdio Bridge CLI (MIT): https://github.com/CraftCamp1/apify-mcp-servers
 - Apify Store Profile: https://apify.com/salmon_chaparral
 - Official MCP Registry: https://registry.modelcontextprotocol.io/v0/servers?search=CraftCamp1
-- All-in-One 54-Server OAuth MCP Bundle: `https://mcp.apify.com/?tools=salmon_chaparral/ats-career-jobs-mcp,salmon_chaparral/domain-contact-tech-enricher,salmon_chaparral/shopify-store-intel,salmon_chaparral/seo-llms-auditor,salmon_chaparral/mobile-app-store-intel,salmon_chaparral/news-rss-article-mcp,salmon_chaparral/prediction-markets-mcp,salmon_chaparral/sec-edgar-filings-mcp,salmon_chaparral/substack-podcast-intel,salmon_chaparral/extension-plugin-intel,salmon_chaparral/events-discovery-mcp,salmon_chaparral/startup-company-registry-mcp,salmon_chaparral/pdf-document-markdown-mcp,salmon_chaparral/crypto-defi-markets-mcp,salmon_chaparral/github-repo-health-mcp,salmon_chaparral/npm-pypi-package-intel-mcp,salmon_chaparral/saas-pricing-changelog-mcp,salmon_chaparral/academic-papers-patents-mcp,salmon_chaparral/government-grants-tenders-mcp,salmon_chaparral/api-status-changelog-mcp,salmon_chaparral/ecommerce-price-stock-watch-mcp,salmon_chaparral/domain-whois-ssl-security-mcp,salmon_chaparral/cloud-pricing-gpu-rates-mcp,salmon_chaparral/cve-exploit-advisory-mcp,salmon_chaparral/sanctions-pep-compliance-mcp,salmon_chaparral/company-tech-hiring-signals-mcp,salmon_chaparral/hn-reddit-producthunt-pulse-mcp,salmon_chaparral/real-estate-macro-rates-mcp,salmon_chaparral/docker-helm-k8s-registry-mcp,salmon_chaparral/flights-weather-geodata-mcp,salmon_chaparral/fda-clinical-trials-drugs-mcp,salmon_chaparral/sports-scores-schedules-stats-mcp,salmon_chaparral/open-data-census-demographics-mcp,salmon_chaparral/legal-court-dockets-legislation-mcp,salmon_chaparral/email-dns-deliverability-mcp,salmon_chaparral/fx-commodities-central-banks-mcp,salmon_chaparral/open-science-arxiv-pubmed-mcp,salmon_chaparral/carbon-esg-energy-grid-mcp,salmon_chaparral/geospatial-osm-routing-mcp,salmon_chaparral/media-podcasts-books-movies-mcp,salmon_chaparral/supply-chain-maritime-trade-mcp,salmon_chaparral/ai-models-benchmarks-pricing-mcp,salmon_chaparral/cybersecurity-threat-ioc-mcp,salmon_chaparral/b2b-entity-lei-registry-mcp,salmon_chaparral/patent-trademark-ip-intel-mcp,salmon_chaparral/nonprofit-charity-990-intel-mcp,salmon_chaparral/consumer-product-recall-safety-mcp,salmon_chaparral/web3-dao-treasury-contracts-mcp,salmon_chaparral/us-uk-gov-lobbying-rules-mcp,salmon_chaparral/food-nutrition-allergen-intel-mcp,salmon_chaparral/eu-uk-company-insolvency-tenders-mcp,salmon_chaparral/aviation-maritime-transport-mcp,salmon_chaparral/global-holidays-timezones-workdays-mcp,salmon_chaparral/open-models-datasets-hf-intel-mcp`
+- All-in-One 58-Server OAuth MCP Bundle: `https://mcp.apify.com/?tools=salmon_chaparral/ats-career-jobs-mcp,salmon_chaparral/domain-contact-tech-enricher,salmon_chaparral/shopify-store-intel,salmon_chaparral/seo-llms-auditor,salmon_chaparral/mobile-app-store-intel,salmon_chaparral/news-rss-article-mcp,salmon_chaparral/prediction-markets-mcp,salmon_chaparral/sec-edgar-filings-mcp,salmon_chaparral/substack-podcast-intel,salmon_chaparral/extension-plugin-intel,salmon_chaparral/events-discovery-mcp,salmon_chaparral/startup-company-registry-mcp,salmon_chaparral/pdf-document-markdown-mcp,salmon_chaparral/crypto-defi-markets-mcp,salmon_chaparral/github-repo-health-mcp,salmon_chaparral/npm-pypi-package-intel-mcp,salmon_chaparral/saas-pricing-changelog-mcp,salmon_chaparral/academic-papers-patents-mcp,salmon_chaparral/government-grants-tenders-mcp,salmon_chaparral/api-status-changelog-mcp,salmon_chaparral/ecommerce-price-stock-watch-mcp,salmon_chaparral/domain-whois-ssl-security-mcp,salmon_chaparral/cloud-pricing-gpu-rates-mcp,salmon_chaparral/cve-exploit-advisory-mcp,salmon_chaparral/sanctions-pep-compliance-mcp,salmon_chaparral/company-tech-hiring-signals-mcp,salmon_chaparral/hn-reddit-producthunt-pulse-mcp,salmon_chaparral/real-estate-macro-rates-mcp,salmon_chaparral/docker-helm-k8s-registry-mcp,salmon_chaparral/flights-weather-geodata-mcp,salmon_chaparral/fda-clinical-trials-drugs-mcp,salmon_chaparral/sports-scores-schedules-stats-mcp,salmon_chaparral/open-data-census-demographics-mcp,salmon_chaparral/legal-court-dockets-legislation-mcp,salmon_chaparral/email-dns-deliverability-mcp,salmon_chaparral/fx-commodities-central-banks-mcp,salmon_chaparral/open-science-arxiv-pubmed-mcp,salmon_chaparral/carbon-esg-energy-grid-mcp,salmon_chaparral/geospatial-osm-routing-mcp,salmon_chaparral/media-podcasts-books-movies-mcp,salmon_chaparral/supply-chain-maritime-trade-mcp,salmon_chaparral/ai-models-benchmarks-pricing-mcp,salmon_chaparral/cybersecurity-threat-ioc-mcp,salmon_chaparral/b2b-entity-lei-registry-mcp,salmon_chaparral/patent-trademark-ip-intel-mcp,salmon_chaparral/nonprofit-charity-990-intel-mcp,salmon_chaparral/consumer-product-recall-safety-mcp,salmon_chaparral/web3-dao-treasury-contracts-mcp,salmon_chaparral/us-uk-gov-lobbying-rules-mcp,salmon_chaparral/food-nutrition-allergen-intel-mcp,salmon_chaparral/eu-uk-company-insolvency-tenders-mcp,salmon_chaparral/aviation-maritime-transport-mcp,salmon_chaparral/global-holidays-timezones-workdays-mcp,salmon_chaparral/open-models-datasets-hf-intel-mcp,salmon_chaparral/education-universities-courses-mcp,salmon_chaparral/telecom-asn-bgp-peering-intel-mcp,salmon_chaparral/clinical-pharma-rx-interactions-mcp,salmon_chaparral/earth-climate-disasters-mcp`
 
 ## Runnable Zero-Auth Starter Templates (6)
 
@@ -772,3 +772,55 @@ APIFY_TOKEN=apify_api_... npx -y github:CraftCamp1/apify-mcp-servers <slug>
 - Task: [Hugging Face Open-Weights Models & OpenRouter Pricing](https://apify.com/salmon_chaparral/open-models-datasets-hf-intel-mcp/examples/huggingface-open-models-openrouter-pricing)
 - Task: [LLM GGUF & Safetensors GPU VRAM Quantization Estimator](https://apify.com/salmon_chaparral/open-models-datasets-hf-intel-mcp/examples/gguf-safetensors-llm-vram-quantization-api)
 - Task: [Hugging Face Datasets, Spaces & Daily ML Papers API](https://apify.com/salmon_chaparral/open-models-datasets-hf-intel-mcp/examples/huggingface-datasets-spaces-daily-papers-api)
+
+### 55. Global Universities, Research & Open Textbooks MCP
+- Docs Page: https://craftcamp1.github.io/apify-mcp-servers/servers/education-universities-courses-mcp.html
+- Apify Store: https://apify.com/salmon_chaparral/education-universities-courses-mcp
+- OAuth MCP Endpoint: `https://mcp.apify.com/?tools=salmon_chaparral/education-universities-courses-mcp`
+- Direct Standby MCP Endpoint: `https://salmon-chaparral--education-universities-courses-mcp.apify.actor/mcp`
+- Glama Connector: https://glama.ai/mcp/connectors/io.github.CraftCamp1/education-universities-courses-mcp
+- Official Registry ID: `io.github.CraftCamp1/education-universities-courses-mcp`
+- Tools: `search_universities`, `search_academic_citations`, `search_open_textbooks_courses`, `build_institution_research_dossier`
+- Pricing: $0.0012-$0.0005 per university, academic citation, or open textbook search, $0.0025-$0.0010 per unified university research dossier (unknown institutions and invalid DOIs never billed).
+- Task: [Global University Directory: ROR v2 & OpenAlex API](https://apify.com/salmon_chaparral/education-universities-courses-mcp/examples/ror-v2-global-universities-directory-api)
+- Task: [OpenAlex & Crossref Scholarly Citation Search JSON API](https://apify.com/salmon_chaparral/education-universities-courses-mcp/examples/openalex-crossref-academic-citations-search)
+- Task: [OpenLibrary Open Textbooks & University Course Books API](https://apify.com/salmon_chaparral/education-universities-courses-mcp/examples/openlibrary-open-textbooks-course-readings)
+
+### 56. Telecom ASN, BGP Peering, RPKI & RDAP Intel MCP
+- Docs Page: https://craftcamp1.github.io/apify-mcp-servers/servers/telecom-asn-bgp-peering-intel-mcp.html
+- Apify Store: https://apify.com/salmon_chaparral/telecom-asn-bgp-peering-intel-mcp
+- OAuth MCP Endpoint: `https://mcp.apify.com/?tools=salmon_chaparral/telecom-asn-bgp-peering-intel-mcp`
+- Direct Standby MCP Endpoint: `https://salmon-chaparral--telecom-asn-bgp-peering-intel-mcp.apify.actor/mcp`
+- Glama Connector: https://glama.ai/mcp/connectors/io.github.CraftCamp1/telecom-asn-bgp-peering-intel-mcp
+- Official Registry ID: `io.github.CraftCamp1/telecom-asn-bgp-peering-intel-mcp`
+- Tools: `inspect_asn_bgp_peering`, `validate_bgp_prefix_rpki`, `search_ixp_colocation_facilities`, `audit_network_routing_posture`
+- Pricing: $0.0012-$0.0005 per ASN peering, BGP prefix RPKI, or IXP/facility lookup, $0.0025-$0.0010 per unified SRE/NetOps routing & DNSSEC posture dossier (private IPs and invalid ASNs never billed).
+- Task: [PeeringDB & RIPEstat ASN BGP Peering Intelligence API](https://apify.com/salmon_chaparral/telecom-asn-bgp-peering-intel-mcp/examples/peeringdb-ripestat-asn-bgp-peering-api)
+- Task: [BGP CIDR Prefix RPKI ROA & 5-RIR RDAP Validator API](https://apify.com/salmon_chaparral/telecom-asn-bgp-peering-intel-mcp/examples/bgp-prefix-rpki-roa-rir-rdap-validator-api)
+- Task: [PeeringDB Global IXP & Colocation Data Center Search API](https://apify.com/salmon_chaparral/telecom-asn-bgp-peering-intel-mcp/examples/peeringdb-global-ixp-colocation-search-api)
+
+### 57. Clinical Pharma, RxNorm, FDA Labels & FAERS MCP
+- Docs Page: https://craftcamp1.github.io/apify-mcp-servers/servers/clinical-pharma-rx-interactions-mcp.html
+- Apify Store: https://apify.com/salmon_chaparral/clinical-pharma-rx-interactions-mcp
+- OAuth MCP Endpoint: `https://mcp.apify.com/?tools=salmon_chaparral/clinical-pharma-rx-interactions-mcp`
+- Direct Standby MCP Endpoint: `https://salmon-chaparral--clinical-pharma-rx-interactions-mcp.apify.actor/mcp`
+- Glama Connector: https://glama.ai/mcp/connectors/io.github.CraftCamp1/clinical-pharma-rx-interactions-mcp
+- Official Registry ID: `io.github.CraftCamp1/clinical-pharma-rx-interactions-mcp`
+- Tools: `normalize_drug_rxnorm`, `search_fda_ndc_labels`, `analyze_faers_adverse_events`, `screen_drug_safety_interactions`
+- Pricing: $0.0012-$0.0005 per RxNorm normalization, FDA NDC/SPL label lookup, or FAERS analysis, $0.0025-$0.0010 per multi-drug clinical safety & interaction dossier (unknown drugs never billed).
+- Task: [NLM RxNorm Drug Normalization, RxCUI & PubChem JSON API](https://apify.com/salmon_chaparral/clinical-pharma-rx-interactions-mcp/examples/nlm-rxnorm-drug-normalization-pubchem-api)
+- Task: [openFDA Drug SPL Labels, NDC & Boxed Warnings JSON API](https://apify.com/salmon_chaparral/clinical-pharma-rx-interactions-mcp/examples/openfda-drug-ndc-spl-boxed-warnings-api)
+- Task: [openFDA FAERS Adverse Event Pharmacovigilance JSON API](https://apify.com/salmon_chaparral/clinical-pharma-rx-interactions-mcp/examples/openfda-faers-adverse-events-pharmacovigilance)
+
+### 58. Earth Climate, Disasters, Seismic & Flood Risk MCP
+- Docs Page: https://craftcamp1.github.io/apify-mcp-servers/servers/earth-climate-disasters-mcp.html
+- Apify Store: https://apify.com/salmon_chaparral/earth-climate-disasters-mcp
+- OAuth MCP Endpoint: `https://mcp.apify.com/?tools=salmon_chaparral/earth-climate-disasters-mcp`
+- Direct Standby MCP Endpoint: `https://salmon-chaparral--earth-climate-disasters-mcp.apify.actor/mcp`
+- Glama Connector: https://glama.ai/mcp/connectors/io.github.CraftCamp1/earth-climate-disasters-mcp
+- Official Registry ID: `io.github.CraftCamp1/earth-climate-disasters-mcp`
+- Tools: `monitor_natural_disasters`, `get_weather_streamflow_alerts`, `analyze_air_flood_marine_risk`, `assess_location_climate_risk`
+- Pricing: $0.0012-$0.0005 per disaster/seismic monitor, NWS/USGS alert check, or air/flood/marine risk query, $0.0025-$0.0010 per multi-hazard location climate risk brief (invalid coords never billed).
+- Task: [NASA EONET Natural Disasters & USGS Earthquakes JSON API](https://apify.com/salmon_chaparral/earth-climate-disasters-mcp/examples/nasa-eonet-usgs-disasters-earthquakes-api)
+- Task: [NOAA NWS Severe Weather Alerts & USGS Streamflow API](https://apify.com/salmon_chaparral/earth-climate-disasters-mcp/examples/noaa-nws-severe-weather-usgs-streamflow-api)
+- Task: [Location AQI, GloFAS Flood & Multi-Hazard Climate Risk](https://apify.com/salmon_chaparral/earth-climate-disasters-mcp/examples/open-meteo-aqi-glofas-flood-climate-risk)

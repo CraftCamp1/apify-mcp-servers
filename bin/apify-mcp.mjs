@@ -493,6 +493,42 @@ export const SERVERS = {
     glamaUrl: 'https://glama.ai/mcp/connectors/io.github.CraftCamp1/open-models-datasets-hf-intel-mcp',
     tools: ['search_open_models', 'estimate_model_vram_quantization', 'search_datasets_spaces_papers', 'build_open_ai_model_brief'],
   },
+  'education-universities-courses-mcp': {
+    title: 'Global Universities, Research & Open Textbooks MCP',
+    description: 'Search global universities and research organizations via ROR v2 & OpenAlex, query scholarly citations across OpenAlex and Crossref, discover OpenLibrary open textbooks & course monographs, and build institution research dossiers over pure HTTP.',
+    oauthUrl: 'https://mcp.apify.com/?tools=salmon_chaparral/education-universities-courses-mcp',
+    standbyUrl: 'https://salmon-chaparral--education-universities-courses-mcp.apify.actor/mcp',
+    storeUrl: 'https://apify.com/salmon_chaparral/education-universities-courses-mcp',
+    glamaUrl: 'https://glama.ai/mcp/connectors/io.github.CraftCamp1/education-universities-courses-mcp',
+    tools: ['search_universities', 'search_academic_citations', 'search_open_textbooks_courses', 'build_institution_research_dossier'],
+  },
+  'telecom-asn-bgp-peering-intel-mcp': {
+    title: 'Telecom ASN, BGP Peering, RPKI & RDAP Intel MCP',
+    description: 'Inspect ISP Autonomous System Numbers, PeeringDB IXP port speeds & colocation data centers, RIPEstat BGP announced prefixes & neighbours, Routinator RPKI ROA validation, 5-RIR RDAP, and DoH DNSSEC routing posture over pure HTTP.',
+    oauthUrl: 'https://mcp.apify.com/?tools=salmon_chaparral/telecom-asn-bgp-peering-intel-mcp',
+    standbyUrl: 'https://salmon-chaparral--telecom-asn-bgp-peering-intel-mcp.apify.actor/mcp',
+    storeUrl: 'https://apify.com/salmon_chaparral/telecom-asn-bgp-peering-intel-mcp',
+    glamaUrl: 'https://glama.ai/mcp/connectors/io.github.CraftCamp1/telecom-asn-bgp-peering-intel-mcp',
+    tools: ['inspect_asn_bgp_peering', 'validate_bgp_prefix_rpki', 'search_ixp_colocation_facilities', 'audit_network_routing_posture'],
+  },
+  'clinical-pharma-rx-interactions-mcp': {
+    title: 'Clinical Pharma, RxNorm, FDA Labels & FAERS MCP',
+    description: 'Normalize generic and brand drugs via NLM RxNorm & RxClass, extract openFDA NDC/SPL boxed warnings and NIH DailyMed labels, analyze openFDA FAERS adverse event reports, and enrich PubChem molecular chemistry over pure HTTP.',
+    oauthUrl: 'https://mcp.apify.com/?tools=salmon_chaparral/clinical-pharma-rx-interactions-mcp',
+    standbyUrl: 'https://salmon-chaparral--clinical-pharma-rx-interactions-mcp.apify.actor/mcp',
+    storeUrl: 'https://apify.com/salmon_chaparral/clinical-pharma-rx-interactions-mcp',
+    glamaUrl: 'https://glama.ai/mcp/connectors/io.github.CraftCamp1/clinical-pharma-rx-interactions-mcp',
+    tools: ['normalize_drug_rxnorm', 'search_fda_ndc_labels', 'analyze_faers_adverse_events', 'screen_drug_safety_interactions'],
+  },
+  'earth-climate-disasters-mcp': {
+    title: 'Earth Climate, Disasters, Seismic & Flood Risk MCP',
+    description: 'Monitor live NASA EONET natural disasters and USGS earthquakes, fetch NOAA NWS severe weather alerts and USGS NWIS real-time river streamflow gauges, and assess Open-Meteo AQI, GloFAS river flood & marine wave risk over pure HTTP.',
+    oauthUrl: 'https://mcp.apify.com/?tools=salmon_chaparral/earth-climate-disasters-mcp',
+    standbyUrl: 'https://salmon-chaparral--earth-climate-disasters-mcp.apify.actor/mcp',
+    storeUrl: 'https://apify.com/salmon_chaparral/earth-climate-disasters-mcp',
+    glamaUrl: 'https://glama.ai/mcp/connectors/io.github.CraftCamp1/earth-climate-disasters-mcp',
+    tools: ['monitor_natural_disasters', 'get_weather_streamflow_alerts', 'analyze_air_flood_marine_risk', 'assess_location_climate_risk'],
+  },
 };
 
 export function resolveEndpoint(slug, { direct = false } = {}) {
@@ -635,7 +671,7 @@ function printHelp() {
     '',
     'Available server slugs:',
     ...Object.entries(SERVERS).map(([slug, info]) => `  ${slug.padEnd(30)} ${info.title}`),
-    '  all                            All 54 servers bundled on mcp.apify.com',
+    '  all                            All 58 servers bundled on mcp.apify.com',
   ];
   process.stdout.write(`${lines.join('\n')}\n`);
 }

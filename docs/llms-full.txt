@@ -1,6 +1,6 @@
-# CraftCamp1 Hosted Apify Remote MCP Servers — Complete Technical Reference (54 Servers, 215 MCP Tools)
+# CraftCamp1 Hosted Apify Remote MCP Servers — Complete Technical Reference (58 Servers, 231 MCP Tools)
 
-> Complete machine-readable catalog for LLM crawlers, AI coding assistants, and MCP clients. Covers all 54 hosted pure-HTTP Streamable HTTP MCP servers operated by `salmon_chaparral` on Apify (`io.github.CraftCamp1/*`), including exact tool names, JSON input schemas, Pay-Per-Event pricing, Direct Standby `/mcp` URLs, OAuth 2.1 URLs, and 1-click JSON configs for Claude Desktop, Cursor, Windsurf, VS Code Copilot, and Cline.
+> Complete machine-readable catalog for LLM crawlers, AI coding assistants, and MCP clients. Covers all 58 hosted pure-HTTP Streamable HTTP MCP servers operated by `salmon_chaparral` on Apify (`io.github.CraftCamp1/*`), including exact tool names, JSON input schemas, Pay-Per-Event pricing, Direct Standby `/mcp` URLs, OAuth 2.1 URLs, and 1-click JSON configs for Claude Desktop, Cursor, Windsurf, VS Code Copilot, and Cline.
 
 - **Hub:** https://craftcamp1.github.io/apify-mcp-servers/
 - **Compact Summary (`llms.txt`):** https://craftcamp1.github.io/apify-mcp-servers/llms.txt
@@ -9,7 +9,7 @@
 - **GitHub & Zero-Dependency Stdio Bridge CLI (MIT):** https://github.com/CraftCamp1/apify-mcp-servers
 - **Apify Store Profile:** https://apify.com/salmon_chaparral
 - **Official MCP Registry:** https://registry.modelcontextprotocol.io/v0/servers?search=CraftCamp1
-- **All-in-One 54-Server OAuth MCP Bundle:** `https://mcp.apify.com/?tools=salmon_chaparral/ats-career-jobs-mcp,salmon_chaparral/domain-contact-tech-enricher,salmon_chaparral/shopify-store-intel,salmon_chaparral/seo-llms-auditor,salmon_chaparral/mobile-app-store-intel,salmon_chaparral/news-rss-article-mcp,salmon_chaparral/prediction-markets-mcp,salmon_chaparral/sec-edgar-filings-mcp,salmon_chaparral/substack-podcast-intel,salmon_chaparral/extension-plugin-intel,salmon_chaparral/events-discovery-mcp,salmon_chaparral/startup-company-registry-mcp,salmon_chaparral/pdf-document-markdown-mcp,salmon_chaparral/crypto-defi-markets-mcp,salmon_chaparral/github-repo-health-mcp,salmon_chaparral/npm-pypi-package-intel-mcp,salmon_chaparral/saas-pricing-changelog-mcp,salmon_chaparral/academic-papers-patents-mcp,salmon_chaparral/government-grants-tenders-mcp,salmon_chaparral/api-status-changelog-mcp,salmon_chaparral/ecommerce-price-stock-watch-mcp,salmon_chaparral/domain-whois-ssl-security-mcp,salmon_chaparral/cloud-pricing-gpu-rates-mcp,salmon_chaparral/cve-exploit-advisory-mcp,salmon_chaparral/sanctions-pep-compliance-mcp,salmon_chaparral/company-tech-hiring-signals-mcp,salmon_chaparral/hn-reddit-producthunt-pulse-mcp,salmon_chaparral/real-estate-macro-rates-mcp,salmon_chaparral/docker-helm-k8s-registry-mcp,salmon_chaparral/flights-weather-geodata-mcp,salmon_chaparral/fda-clinical-trials-drugs-mcp,salmon_chaparral/sports-scores-schedules-stats-mcp,salmon_chaparral/open-data-census-demographics-mcp,salmon_chaparral/legal-court-dockets-legislation-mcp,salmon_chaparral/email-dns-deliverability-mcp,salmon_chaparral/fx-commodities-central-banks-mcp,salmon_chaparral/open-science-arxiv-pubmed-mcp,salmon_chaparral/carbon-esg-energy-grid-mcp,salmon_chaparral/geospatial-osm-routing-mcp,salmon_chaparral/media-podcasts-books-movies-mcp,salmon_chaparral/supply-chain-maritime-trade-mcp,salmon_chaparral/ai-models-benchmarks-pricing-mcp,salmon_chaparral/cybersecurity-threat-ioc-mcp,salmon_chaparral/b2b-entity-lei-registry-mcp,salmon_chaparral/patent-trademark-ip-intel-mcp,salmon_chaparral/nonprofit-charity-990-intel-mcp,salmon_chaparral/consumer-product-recall-safety-mcp,salmon_chaparral/web3-dao-treasury-contracts-mcp,salmon_chaparral/us-uk-gov-lobbying-rules-mcp,salmon_chaparral/food-nutrition-allergen-intel-mcp,salmon_chaparral/eu-uk-company-insolvency-tenders-mcp,salmon_chaparral/aviation-maritime-transport-mcp,salmon_chaparral/global-holidays-timezones-workdays-mcp,salmon_chaparral/open-models-datasets-hf-intel-mcp`
+- **All-in-One 58-Server OAuth MCP Bundle:** `https://mcp.apify.com/?tools=salmon_chaparral/ats-career-jobs-mcp,salmon_chaparral/domain-contact-tech-enricher,salmon_chaparral/shopify-store-intel,salmon_chaparral/seo-llms-auditor,salmon_chaparral/mobile-app-store-intel,salmon_chaparral/news-rss-article-mcp,salmon_chaparral/prediction-markets-mcp,salmon_chaparral/sec-edgar-filings-mcp,salmon_chaparral/substack-podcast-intel,salmon_chaparral/extension-plugin-intel,salmon_chaparral/events-discovery-mcp,salmon_chaparral/startup-company-registry-mcp,salmon_chaparral/pdf-document-markdown-mcp,salmon_chaparral/crypto-defi-markets-mcp,salmon_chaparral/github-repo-health-mcp,salmon_chaparral/npm-pypi-package-intel-mcp,salmon_chaparral/saas-pricing-changelog-mcp,salmon_chaparral/academic-papers-patents-mcp,salmon_chaparral/government-grants-tenders-mcp,salmon_chaparral/api-status-changelog-mcp,salmon_chaparral/ecommerce-price-stock-watch-mcp,salmon_chaparral/domain-whois-ssl-security-mcp,salmon_chaparral/cloud-pricing-gpu-rates-mcp,salmon_chaparral/cve-exploit-advisory-mcp,salmon_chaparral/sanctions-pep-compliance-mcp,salmon_chaparral/company-tech-hiring-signals-mcp,salmon_chaparral/hn-reddit-producthunt-pulse-mcp,salmon_chaparral/real-estate-macro-rates-mcp,salmon_chaparral/docker-helm-k8s-registry-mcp,salmon_chaparral/flights-weather-geodata-mcp,salmon_chaparral/fda-clinical-trials-drugs-mcp,salmon_chaparral/sports-scores-schedules-stats-mcp,salmon_chaparral/open-data-census-demographics-mcp,salmon_chaparral/legal-court-dockets-legislation-mcp,salmon_chaparral/email-dns-deliverability-mcp,salmon_chaparral/fx-commodities-central-banks-mcp,salmon_chaparral/open-science-arxiv-pubmed-mcp,salmon_chaparral/carbon-esg-energy-grid-mcp,salmon_chaparral/geospatial-osm-routing-mcp,salmon_chaparral/media-podcasts-books-movies-mcp,salmon_chaparral/supply-chain-maritime-trade-mcp,salmon_chaparral/ai-models-benchmarks-pricing-mcp,salmon_chaparral/cybersecurity-threat-ioc-mcp,salmon_chaparral/b2b-entity-lei-registry-mcp,salmon_chaparral/patent-trademark-ip-intel-mcp,salmon_chaparral/nonprofit-charity-990-intel-mcp,salmon_chaparral/consumer-product-recall-safety-mcp,salmon_chaparral/web3-dao-treasury-contracts-mcp,salmon_chaparral/us-uk-gov-lobbying-rules-mcp,salmon_chaparral/food-nutrition-allergen-intel-mcp,salmon_chaparral/eu-uk-company-insolvency-tenders-mcp,salmon_chaparral/aviation-maritime-transport-mcp,salmon_chaparral/global-holidays-timezones-workdays-mcp,salmon_chaparral/open-models-datasets-hf-intel-mcp,salmon_chaparral/education-universities-courses-mcp,salmon_chaparral/telecom-asn-bgp-peering-intel-mcp,salmon_chaparral/clinical-pharma-rx-interactions-mcp,salmon_chaparral/earth-climate-disasters-mcp`
 - **Sibling Hub (41 Offline Pure-JVM JetBrains IDE Plugins):** https://craftcamp1.github.io/geminineon-jetbrains-plugins/ (`llms-full.txt`: https://craftcamp1.github.io/geminineon-jetbrains-plugins/llms-full.txt)
 
 ## Authentication & Billing Overview
@@ -13780,3 +13780,1026 @@ APIFY_TOKEN=apify_api_... npx -y github:CraftCamp1/apify-mcp-servers open-models
 - [Hugging Face Open-Weights Models & OpenRouter Pricing](https://apify.com/salmon_chaparral/open-models-datasets-hf-intel-mcp/examples/huggingface-open-models-openrouter-pricing)
 - [LLM GGUF & Safetensors GPU VRAM Quantization Estimator](https://apify.com/salmon_chaparral/open-models-datasets-hf-intel-mcp/examples/gguf-safetensors-llm-vram-quantization-api)
 - [Hugging Face Datasets, Spaces & Daily ML Papers API](https://apify.com/salmon_chaparral/open-models-datasets-hf-intel-mcp/examples/huggingface-datasets-spaces-daily-papers-api)
+
+---
+
+## 55. Global Universities, Research & Open Textbooks MCP (`education-universities-courses-mcp`)
+
+- **Official MCP Registry ID:** `io.github.CraftCamp1/education-universities-courses-mcp`
+- **Category:** `DeveloperApplication`
+- **Direct Standby MCP URL (Streamable HTTP):** `https://salmon-chaparral--education-universities-courses-mcp.apify.actor/mcp`
+- **Apify OAuth 2.1 MCP URL:** `https://mcp.apify.com/?tools=salmon_chaparral/education-universities-courses-mcp`
+- **Apify Store:** https://apify.com/salmon_chaparral/education-universities-courses-mcp
+- **Docs Page:** https://craftcamp1.github.io/apify-mcp-servers/servers/education-universities-courses-mcp.html
+- **Glama Connector:** https://glama.ai/mcp/connectors/io.github.CraftCamp1/education-universities-courses-mcp
+- **Pay-Per-Event Pricing:** $0.0012-$0.0005 per university, academic citation, or open textbook search, $0.0025-$0.0010 per unified university research dossier (unknown institutions and invalid DOIs never billed).
+- **Exposed MCP Tools (4):** `search_universities`, `search_academic_citations`, `search_open_textbooks_courses`, `build_institution_research_dossier`
+
+### Tool Input Schemas
+
+#### `search_universities` — Search Global Universities & Research Institutions (ROR v2 + OpenAlex)
+Search global universities and research organizations by name, ROR ID, ISO-2 country code, or ROR organization type combining ROR v2 canonical metadata (domains, geo, external IDs, established year) with OpenAlex citation counts, h-index, and top research topics. Zero charge on invalid inputs or zero matches.
+
+```json
+{
+  "type": "object",
+  "properties": {
+    "query": {
+      "type": "string",
+      "description": "University or research institute name, or ROR ID (e.g. \"Stanford University\", \"ETH Zurich\")."
+    },
+    "rorId": {
+      "type": "string",
+      "description": "Optional exact ROR identifier (e.g. \"00f54p054\" or \"https://ror.org/00f54p054\")."
+    },
+    "countryCode": {
+      "type": "string",
+      "description": "Optional 2-letter ISO country code (e.g. \"US\", \"GB\", \"CH\", \"SG\")."
+    },
+    "institutionType": {
+      "type": "string",
+      "enum": [
+        "all",
+        "education",
+        "facility",
+        "funder",
+        "government",
+        "healthcare",
+        "nonprofit",
+        "company"
+      ],
+      "default": "education",
+      "description": "ROR organization category filter (default \"education\")."
+    },
+    "limit": {
+      "type": "integer",
+      "minimum": 1,
+      "maximum": 25,
+      "default": 10,
+      "description": "Max institutions returned (1-25, default 10)."
+    }
+  }
+}
+```
+
+#### `search_academic_citations` — Search Academic Citations, Research Topics & DOIs (OpenAlex + Crossref)
+Search scholarly papers, exact DOIs, and academic research topics across OpenAlex and Crossref with citation counts, open-access status, venue/publisher metadata, publication year filter, and domain/field/subfield taxonomy. Zero charge on malformed DOIs or zero matches.
+
+```json
+{
+  "type": "object",
+  "properties": {
+    "query": {
+      "type": "string",
+      "description": "Research topic, paper keyword, or DOI (e.g. \"quantum computing\", \"deep learning\")."
+    },
+    "doi": {
+      "type": "string",
+      "description": "Optional exact DOI (e.g. \"10.1038/nature14539\")."
+    },
+    "yearFrom": {
+      "type": "integer",
+      "minimum": 1900,
+      "maximum": 2030,
+      "description": "Optional minimum publication year (1900-2030)."
+    },
+    "openAccessOnly": {
+      "type": "boolean",
+      "default": false,
+      "description": "Restrict OpenAlex works to open-access papers."
+    },
+    "limit": {
+      "type": "integer",
+      "minimum": 1,
+      "maximum": 25,
+      "default": 8,
+      "description": "Max works/topics per source (1-25, default 8)."
+    }
+  }
+}
+```
+
+#### `search_open_textbooks_courses` — Search Open Textbooks & University Course Materials (OpenLibrary + Crossref)
+Search open textbooks, university course reference books, and scholarly monographs across OpenLibrary (search & subjects) and Crossref Books with full-text/borrowable flags, editions, Internet Archive IDs, authors, and publisher licenses. Zero charge on invalid inputs or zero matches.
+
+```json
+{
+  "type": "object",
+  "properties": {
+    "query": {
+      "type": "string",
+      "description": "Course or textbook topic (e.g. \"linear algebra\", \"organic chemistry\", \"operating systems\")."
+    },
+    "subject": {
+      "type": "string",
+      "description": "Optional OpenLibrary subject slug/name (e.g. \"computer science\", \"calculus\")."
+    },
+    "language": {
+      "type": "string",
+      "description": "Optional 3-letter ISO-639-2 language code (e.g. \"eng\", \"fra\", \"deu\")."
+    },
+    "fulltextOnly": {
+      "type": "boolean",
+      "default": false,
+      "description": "Return only entries with full-text/digital access."
+    },
+    "limit": {
+      "type": "integer",
+      "minimum": 1,
+      "maximum": 25,
+      "default": 10,
+      "description": "Max textbook/book records returned (1-25, default 10)."
+    }
+  }
+}
+```
+
+#### `build_institution_research_dossier` — Build Unified Institution Research & Curriculum Dossier
+Generate a unified university or research institute dossier combining ROR v2 registry metadata, OpenAlex h-index/citations/5-year open-access trajectory, top affiliated works, Crossref publications, OpenLibrary course textbooks aligned to top fields, and Wikidata enrichment with a deterministic 0-100 Research Impact Score.
+
+```json
+{
+  "type": "object",
+  "properties": {
+    "target": {
+      "type": "string",
+      "description": "University name or ROR ID (e.g. \"Stanford University\", \"ETH Zurich\", \"00f54p054\")."
+    },
+    "limit": {
+      "type": "integer",
+      "minimum": 1,
+      "maximum": 15,
+      "default": 5,
+      "description": "Max works/textbooks sampled (1-15, default 5)."
+    }
+  },
+  "required": [
+    "target"
+  ]
+}
+```
+
+### 1-Click MCP Client Configs (Direct Standby `/mcp`)
+
+**Claude Desktop (`claude_desktop_config.json`)**:
+```json
+{
+  "mcpServers": {
+    "education-universities-courses-mcp": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "mcp-remote",
+        "https://salmon-chaparral--education-universities-courses-mcp.apify.actor/mcp",
+        "--header",
+        "Authorization: Bearer YOUR_APIFY_TOKEN"
+      ]
+    }
+  }
+}
+```
+
+**Cursor (`.cursor/mcp.json`)**:
+```json
+{
+  "mcpServers": {
+    "education-universities-courses-mcp": {
+      "url": "https://salmon-chaparral--education-universities-courses-mcp.apify.actor/mcp",
+      "headers": {
+        "Authorization": "Bearer YOUR_APIFY_TOKEN"
+      }
+    }
+  }
+}
+```
+
+**Windsurf (`~/.codeium/windsurf/mcp_config.json`)**:
+```json
+{
+  "mcpServers": {
+    "education-universities-courses-mcp": {
+      "serverUrl": "https://salmon-chaparral--education-universities-courses-mcp.apify.actor/mcp",
+      "headers": {
+        "Authorization": "Bearer YOUR_APIFY_TOKEN"
+      }
+    }
+  }
+}
+```
+
+**VS Code Copilot (`.vscode/mcp.json`)**:
+```json
+{
+  "inputs": [
+    {
+      "id": "apify_token",
+      "type": "promptString",
+      "description": "Apify API Token",
+      "password": true
+    }
+  ],
+  "servers": {
+    "education-universities-courses-mcp": {
+      "type": "http",
+      "url": "https://salmon-chaparral--education-universities-courses-mcp.apify.actor/mcp",
+      "headers": {
+        "Authorization": "Bearer ${input:apify_token}"
+      }
+    }
+  }
+}
+```
+
+**Cline (`cline_mcp_settings.json`)**:
+```json
+{
+  "mcpServers": {
+    "education-universities-courses-mcp": {
+      "type": "streamableHttp",
+      "url": "https://salmon-chaparral--education-universities-courses-mcp.apify.actor/mcp",
+      "headers": {
+        "Authorization": "Bearer YOUR_APIFY_TOKEN"
+      }
+    }
+  }
+}
+```
+
+**Claude Code CLI / Stdio Bridge**:
+```bash
+claude mcp add --transport http education-universities-courses-mcp "https://salmon-chaparral--education-universities-courses-mcp.apify.actor/mcp" --header "Authorization: Bearer YOUR_APIFY_TOKEN"
+APIFY_TOKEN=apify_api_... npx -y github:CraftCamp1/apify-mcp-servers education-universities-courses-mcp --direct
+```
+
+### Pre-Built Apify Store Task Templates
+
+- [Global University Directory: ROR v2 & OpenAlex API](https://apify.com/salmon_chaparral/education-universities-courses-mcp/examples/ror-v2-global-universities-directory-api)
+- [OpenAlex & Crossref Scholarly Citation Search JSON API](https://apify.com/salmon_chaparral/education-universities-courses-mcp/examples/openalex-crossref-academic-citations-search)
+- [OpenLibrary Open Textbooks & University Course Books API](https://apify.com/salmon_chaparral/education-universities-courses-mcp/examples/openlibrary-open-textbooks-course-readings)
+
+---
+
+## 56. Telecom ASN, BGP Peering, RPKI & RDAP Intel MCP (`telecom-asn-bgp-peering-intel-mcp`)
+
+- **Official MCP Registry ID:** `io.github.CraftCamp1/telecom-asn-bgp-peering-intel-mcp`
+- **Category:** `DeveloperApplication`
+- **Direct Standby MCP URL (Streamable HTTP):** `https://salmon-chaparral--telecom-asn-bgp-peering-intel-mcp.apify.actor/mcp`
+- **Apify OAuth 2.1 MCP URL:** `https://mcp.apify.com/?tools=salmon_chaparral/telecom-asn-bgp-peering-intel-mcp`
+- **Apify Store:** https://apify.com/salmon_chaparral/telecom-asn-bgp-peering-intel-mcp
+- **Docs Page:** https://craftcamp1.github.io/apify-mcp-servers/servers/telecom-asn-bgp-peering-intel-mcp.html
+- **Glama Connector:** https://glama.ai/mcp/connectors/io.github.CraftCamp1/telecom-asn-bgp-peering-intel-mcp
+- **Pay-Per-Event Pricing:** $0.0012-$0.0005 per ASN peering, BGP prefix RPKI, or IXP/facility lookup, $0.0025-$0.0010 per unified SRE/NetOps routing & DNSSEC posture dossier (private IPs and invalid ASNs never billed).
+- **Exposed MCP Tools (4):** `inspect_asn_bgp_peering`, `validate_bgp_prefix_rpki`, `search_ixp_colocation_facilities`, `audit_network_routing_posture`
+
+### Tool Input Schemas
+
+#### `inspect_asn_bgp_peering` — Inspect ASN BGP Prefixes, Neighbours & PeeringDB IXPs
+Inspect any public Autonomous System Number (e.g. "AS13335", "3333") or ISP network name via RIPEstat (holder, RIR block, IPv4/IPv6 announced prefixes, upstream/downstream BGP neighbours) and PeeringDB (peering policy, IRR AS-SET, IXP ports & Gbps capacity, colocation facilities). Zero charge on private/invalid ASNs or 404s.
+
+```json
+{
+  "type": "object",
+  "properties": {
+    "asn": {
+      "type": "string",
+      "description": "Public ASN (e.g. \"AS13335\", \"3333\") or ISP network name (e.g. \"Cloudflare\")."
+    },
+    "maxPrefixes": {
+      "type": "integer",
+      "minimum": 1,
+      "maximum": 50,
+      "default": 15,
+      "description": "Max sample IPv4/IPv6 prefixes returned (1-50, default 15)."
+    },
+    "includeNeighbours": {
+      "type": "boolean",
+      "default": true,
+      "description": "Include RIPEstat upstream/downstream BGP neighbour breakdown."
+    },
+    "includePeeringFacilities": {
+      "type": "boolean",
+      "default": true,
+      "description": "Include PeeringDB IXP LANs and colocation facilities."
+    }
+  },
+  "required": [
+    "asn"
+  ]
+}
+```
+
+#### `validate_bgp_prefix_rpki` — Validate BGP Prefix RPKI ROAs & 5-RIR RDAP Registration
+Validate any public IPv4/IPv6 CIDR prefix or public IP address via RIPEstat prefix-overview + Routinator RPKI ROA validation (valid/invalid/unknown, maxLength) and authoritative 5-RIR RDAP (ARIN, RIPE, APNIC, LACNIC, AFRINIC) registration & abuse contacts. Zero charge on private RFC1918/loopback IPs or malformed CIDRs.
+
+```json
+{
+  "type": "object",
+  "properties": {
+    "prefix": {
+      "type": "string",
+      "description": "Public IPv4/IPv6 CIDR prefix or IP address (e.g. \"1.1.1.0/24\", \"1.1.1.1\", \"2606:4700::/32\")."
+    },
+    "asn": {
+      "type": "string",
+      "description": "Optional origin ASN override for RPKI check (auto-discovered from BGP if omitted)."
+    }
+  },
+  "required": [
+    "prefix"
+  ]
+}
+```
+
+#### `search_ixp_colocation_facilities` — Search PeeringDB IXPs & Colocation Facilities
+Search global Internet Exchange Points (IXPs) and colocation data centers in PeeringDB by exchange/facility name, city, or ISO-2 country code returning participant counts, IPv6/multicast flags, carrier density, and CLLI codes. Zero charge on invalid filters or zero matches.
+
+```json
+{
+  "type": "object",
+  "properties": {
+    "query": {
+      "type": "string",
+      "description": "IXP or colocation facility name keyword (e.g. \"DE-CIX\", \"Equinix\")."
+    },
+    "city": {
+      "type": "string",
+      "description": "Optional city name (e.g. \"Frankfurt\", \"Ashburn\", \"Singapore\")."
+    },
+    "countryCode": {
+      "type": "string",
+      "description": "Optional 2-letter ISO country code (e.g. \"DE\", \"US\", \"SG\")."
+    },
+    "kind": {
+      "type": "string",
+      "enum": [
+        "all",
+        "ix",
+        "fac"
+      ],
+      "default": "all",
+      "description": "Directory filter: \"ix\", \"fac\", or \"all\" (default \"all\")."
+    },
+    "limit": {
+      "type": "integer",
+      "minimum": 1,
+      "maximum": 25,
+      "default": 10,
+      "description": "Max records per category (1-25, default 10)."
+    }
+  }
+}
+```
+
+#### `audit_network_routing_posture` — Audit Unified Network Routing, RPKI, Peering & DNSSEC Posture
+Generate a unified SRE/NetOps resilience & security posture dossier for any public ASN, CIDR prefix, public IP, or domain combining BGP prefix visibility, RPKI ROA validation, PeeringDB IXP/facility redundancy, 5-RIR RDAP abuse contacts, and Cloudflare + Google DoH DNSSEC validation with a deterministic 0-100 Resilience Score.
+
+```json
+{
+  "type": "object",
+  "properties": {
+    "target": {
+      "type": "string",
+      "description": "Public ASN (\"AS13335\"), CIDR (\"1.1.1.0/24\"), public IP (\"1.1.1.1\"), or domain (\"cloudflare.com\")."
+    },
+    "domain": {
+      "type": "string",
+      "description": "Optional explicit domain for DNSSEC verification alongside an ASN/prefix target."
+    }
+  },
+  "required": [
+    "target"
+  ]
+}
+```
+
+### 1-Click MCP Client Configs (Direct Standby `/mcp`)
+
+**Claude Desktop (`claude_desktop_config.json`)**:
+```json
+{
+  "mcpServers": {
+    "telecom-asn-bgp-peering-intel-mcp": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "mcp-remote",
+        "https://salmon-chaparral--telecom-asn-bgp-peering-intel-mcp.apify.actor/mcp",
+        "--header",
+        "Authorization: Bearer YOUR_APIFY_TOKEN"
+      ]
+    }
+  }
+}
+```
+
+**Cursor (`.cursor/mcp.json`)**:
+```json
+{
+  "mcpServers": {
+    "telecom-asn-bgp-peering-intel-mcp": {
+      "url": "https://salmon-chaparral--telecom-asn-bgp-peering-intel-mcp.apify.actor/mcp",
+      "headers": {
+        "Authorization": "Bearer YOUR_APIFY_TOKEN"
+      }
+    }
+  }
+}
+```
+
+**Windsurf (`~/.codeium/windsurf/mcp_config.json`)**:
+```json
+{
+  "mcpServers": {
+    "telecom-asn-bgp-peering-intel-mcp": {
+      "serverUrl": "https://salmon-chaparral--telecom-asn-bgp-peering-intel-mcp.apify.actor/mcp",
+      "headers": {
+        "Authorization": "Bearer YOUR_APIFY_TOKEN"
+      }
+    }
+  }
+}
+```
+
+**VS Code Copilot (`.vscode/mcp.json`)**:
+```json
+{
+  "inputs": [
+    {
+      "id": "apify_token",
+      "type": "promptString",
+      "description": "Apify API Token",
+      "password": true
+    }
+  ],
+  "servers": {
+    "telecom-asn-bgp-peering-intel-mcp": {
+      "type": "http",
+      "url": "https://salmon-chaparral--telecom-asn-bgp-peering-intel-mcp.apify.actor/mcp",
+      "headers": {
+        "Authorization": "Bearer ${input:apify_token}"
+      }
+    }
+  }
+}
+```
+
+**Cline (`cline_mcp_settings.json`)**:
+```json
+{
+  "mcpServers": {
+    "telecom-asn-bgp-peering-intel-mcp": {
+      "type": "streamableHttp",
+      "url": "https://salmon-chaparral--telecom-asn-bgp-peering-intel-mcp.apify.actor/mcp",
+      "headers": {
+        "Authorization": "Bearer YOUR_APIFY_TOKEN"
+      }
+    }
+  }
+}
+```
+
+**Claude Code CLI / Stdio Bridge**:
+```bash
+claude mcp add --transport http telecom-asn-bgp-peering-intel-mcp "https://salmon-chaparral--telecom-asn-bgp-peering-intel-mcp.apify.actor/mcp" --header "Authorization: Bearer YOUR_APIFY_TOKEN"
+APIFY_TOKEN=apify_api_... npx -y github:CraftCamp1/apify-mcp-servers telecom-asn-bgp-peering-intel-mcp --direct
+```
+
+### Pre-Built Apify Store Task Templates
+
+- [PeeringDB & RIPEstat ASN BGP Peering Intelligence API](https://apify.com/salmon_chaparral/telecom-asn-bgp-peering-intel-mcp/examples/peeringdb-ripestat-asn-bgp-peering-api)
+- [BGP CIDR Prefix RPKI ROA & 5-RIR RDAP Validator API](https://apify.com/salmon_chaparral/telecom-asn-bgp-peering-intel-mcp/examples/bgp-prefix-rpki-roa-rir-rdap-validator-api)
+- [PeeringDB Global IXP & Colocation Data Center Search API](https://apify.com/salmon_chaparral/telecom-asn-bgp-peering-intel-mcp/examples/peeringdb-global-ixp-colocation-search-api)
+
+---
+
+## 57. Clinical Pharma, RxNorm, FDA Labels & FAERS MCP (`clinical-pharma-rx-interactions-mcp`)
+
+- **Official MCP Registry ID:** `io.github.CraftCamp1/clinical-pharma-rx-interactions-mcp`
+- **Category:** `BusinessApplication`
+- **Direct Standby MCP URL (Streamable HTTP):** `https://salmon-chaparral--clinical-pharma-rx-interactions-mcp.apify.actor/mcp`
+- **Apify OAuth 2.1 MCP URL:** `https://mcp.apify.com/?tools=salmon_chaparral/clinical-pharma-rx-interactions-mcp`
+- **Apify Store:** https://apify.com/salmon_chaparral/clinical-pharma-rx-interactions-mcp
+- **Docs Page:** https://craftcamp1.github.io/apify-mcp-servers/servers/clinical-pharma-rx-interactions-mcp.html
+- **Glama Connector:** https://glama.ai/mcp/connectors/io.github.CraftCamp1/clinical-pharma-rx-interactions-mcp
+- **Pay-Per-Event Pricing:** $0.0012-$0.0005 per RxNorm normalization, FDA NDC/SPL label lookup, or FAERS analysis, $0.0025-$0.0010 per multi-drug clinical safety & interaction dossier (unknown drugs never billed).
+- **Exposed MCP Tools (4):** `normalize_drug_rxnorm`, `search_fda_ndc_labels`, `analyze_faers_adverse_events`, `screen_drug_safety_interactions`
+
+### Tool Input Schemas
+
+#### `normalize_drug_rxnorm` — Normalize Drug via NLM RxNorm, RxClass & PubChem
+Resolve any generic drug name, brand name, or RxCUI via NLM RxNorm into canonical RxCUI, ingredients (IN), brand names (BN), clinical formulations (SCD/SBD), NDC codes, NLM RxClass therapeutic classes (ATC/EPC/MOA), and PubChem physicochemical properties. Zero charge on invalid inputs or unmatched names.
+
+```json
+{
+  "type": "object",
+  "properties": {
+    "drug": {
+      "type": "string",
+      "description": "Drug name, brand name, or RxCUI (e.g. \"warfarin\", \"Coumadin\", \"6809\")."
+    },
+    "includeChemistry": {
+      "type": "boolean",
+      "default": true,
+      "description": "Include PubChem CID, formula, MW, SMILES, InChIKey, XLogP, TPSA (default true)."
+    },
+    "limit": {
+      "type": "integer",
+      "minimum": 1,
+      "maximum": 25,
+      "default": 10,
+      "description": "Max related concepts/NDCs returned per group (1-25, default 10)."
+    }
+  },
+  "required": [
+    "drug"
+  ]
+}
+```
+
+#### `search_fda_ndc_labels` — Search openFDA Drug Labels, NDC Directory & NIH DailyMed SPLs
+Search official openFDA Drug Labeling (SPL), openFDA NDC Directory, and NIH DailyMed SPL v2 by drug name or hyphenated NDC code. Extracts boxed warnings, contraindications, drug interactions text, indications, active ingredients, dosage forms, and DailyMed SPL links. Zero charge on invalid NDCs or 404s.
+
+```json
+{
+  "type": "object",
+  "properties": {
+    "drug": {
+      "type": "string",
+      "description": "Generic or brand drug name (e.g. \"warfarin\", \"metformin\")."
+    },
+    "ndc": {
+      "type": "string",
+      "description": "Optional hyphenated FDA NDC code (e.g. \"0093-1721\" or \"71335-0720-1\")."
+    },
+    "limit": {
+      "type": "integer",
+      "minimum": 1,
+      "maximum": 25,
+      "default": 5,
+      "description": "Max records per FDA/DailyMed source (1-25, default 5)."
+    }
+  }
+}
+```
+
+#### `analyze_faers_adverse_events` — Analyze openFDA FAERS Adverse Event Pharmacovigilance Reports
+Query official openFDA FAERS adverse event reports for any drug, returning total & serious report volumes, serious ratio %, top MedDRA preferred reaction terms, recent case samples with co-reported drugs, and a deterministic 0-100 pharmacovigilance signal score. Zero charge on invalid inputs or 404s.
+
+```json
+{
+  "type": "object",
+  "properties": {
+    "drug": {
+      "type": "string",
+      "description": "Drug medicinal product name (e.g. \"warfarin\", \"metformin\", \"ibuprofen\")."
+    },
+    "seriousOnly": {
+      "type": "boolean",
+      "default": false,
+      "description": "Restrict FAERS query to serious adverse event reports only (default false)."
+    },
+    "limit": {
+      "type": "integer",
+      "minimum": 1,
+      "maximum": 25,
+      "default": 10,
+      "description": "Max top MedDRA reactions returned (1-25, default 10)."
+    }
+  },
+  "required": [
+    "drug"
+  ]
+}
+```
+
+#### `screen_drug_safety_interactions` — Screen Drug Regimen Safety & FDA Label Interaction Signals
+Build a unified clinical pharmacology & safety interaction dossier for 1-5 medications combining NLM RxNorm/RxClass, openFDA boxed warnings & SPL drug_interactions pairwise cross-screening, FAERS serious report metrics, NIH DailyMed SPLs, and PubChem chemistry with a deterministic 0-100 risk score.
+
+```json
+{
+  "type": "object",
+  "properties": {
+    "drugs": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      },
+      "description": "Array of 1-5 drug names/RxCUIs (e.g. [\"warfarin\", \"aspirin\"]) or comma-separated string (\"warfarin, aspirin\")."
+    },
+    "includeChemistry": {
+      "type": "boolean",
+      "default": true,
+      "description": "Include PubChem CID & molecular formula (default true)."
+    }
+  },
+  "required": [
+    "drugs"
+  ]
+}
+```
+
+### 1-Click MCP Client Configs (Direct Standby `/mcp`)
+
+**Claude Desktop (`claude_desktop_config.json`)**:
+```json
+{
+  "mcpServers": {
+    "clinical-pharma-rx-interactions-mcp": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "mcp-remote",
+        "https://salmon-chaparral--clinical-pharma-rx-interactions-mcp.apify.actor/mcp",
+        "--header",
+        "Authorization: Bearer YOUR_APIFY_TOKEN"
+      ]
+    }
+  }
+}
+```
+
+**Cursor (`.cursor/mcp.json`)**:
+```json
+{
+  "mcpServers": {
+    "clinical-pharma-rx-interactions-mcp": {
+      "url": "https://salmon-chaparral--clinical-pharma-rx-interactions-mcp.apify.actor/mcp",
+      "headers": {
+        "Authorization": "Bearer YOUR_APIFY_TOKEN"
+      }
+    }
+  }
+}
+```
+
+**Windsurf (`~/.codeium/windsurf/mcp_config.json`)**:
+```json
+{
+  "mcpServers": {
+    "clinical-pharma-rx-interactions-mcp": {
+      "serverUrl": "https://salmon-chaparral--clinical-pharma-rx-interactions-mcp.apify.actor/mcp",
+      "headers": {
+        "Authorization": "Bearer YOUR_APIFY_TOKEN"
+      }
+    }
+  }
+}
+```
+
+**VS Code Copilot (`.vscode/mcp.json`)**:
+```json
+{
+  "inputs": [
+    {
+      "id": "apify_token",
+      "type": "promptString",
+      "description": "Apify API Token",
+      "password": true
+    }
+  ],
+  "servers": {
+    "clinical-pharma-rx-interactions-mcp": {
+      "type": "http",
+      "url": "https://salmon-chaparral--clinical-pharma-rx-interactions-mcp.apify.actor/mcp",
+      "headers": {
+        "Authorization": "Bearer ${input:apify_token}"
+      }
+    }
+  }
+}
+```
+
+**Cline (`cline_mcp_settings.json`)**:
+```json
+{
+  "mcpServers": {
+    "clinical-pharma-rx-interactions-mcp": {
+      "type": "streamableHttp",
+      "url": "https://salmon-chaparral--clinical-pharma-rx-interactions-mcp.apify.actor/mcp",
+      "headers": {
+        "Authorization": "Bearer YOUR_APIFY_TOKEN"
+      }
+    }
+  }
+}
+```
+
+**Claude Code CLI / Stdio Bridge**:
+```bash
+claude mcp add --transport http clinical-pharma-rx-interactions-mcp "https://salmon-chaparral--clinical-pharma-rx-interactions-mcp.apify.actor/mcp" --header "Authorization: Bearer YOUR_APIFY_TOKEN"
+APIFY_TOKEN=apify_api_... npx -y github:CraftCamp1/apify-mcp-servers clinical-pharma-rx-interactions-mcp --direct
+```
+
+### Pre-Built Apify Store Task Templates
+
+- [NLM RxNorm Drug Normalization, RxCUI & PubChem JSON API](https://apify.com/salmon_chaparral/clinical-pharma-rx-interactions-mcp/examples/nlm-rxnorm-drug-normalization-pubchem-api)
+- [openFDA Drug SPL Labels, NDC & Boxed Warnings JSON API](https://apify.com/salmon_chaparral/clinical-pharma-rx-interactions-mcp/examples/openfda-drug-ndc-spl-boxed-warnings-api)
+- [openFDA FAERS Adverse Event Pharmacovigilance JSON API](https://apify.com/salmon_chaparral/clinical-pharma-rx-interactions-mcp/examples/openfda-faers-adverse-events-pharmacovigilance)
+
+---
+
+## 58. Earth Climate, Disasters, Seismic & Flood Risk MCP (`earth-climate-disasters-mcp`)
+
+- **Official MCP Registry ID:** `io.github.CraftCamp1/earth-climate-disasters-mcp`
+- **Category:** `BusinessApplication`
+- **Direct Standby MCP URL (Streamable HTTP):** `https://salmon-chaparral--earth-climate-disasters-mcp.apify.actor/mcp`
+- **Apify OAuth 2.1 MCP URL:** `https://mcp.apify.com/?tools=salmon_chaparral/earth-climate-disasters-mcp`
+- **Apify Store:** https://apify.com/salmon_chaparral/earth-climate-disasters-mcp
+- **Docs Page:** https://craftcamp1.github.io/apify-mcp-servers/servers/earth-climate-disasters-mcp.html
+- **Glama Connector:** https://glama.ai/mcp/connectors/io.github.CraftCamp1/earth-climate-disasters-mcp
+- **Pay-Per-Event Pricing:** $0.0012-$0.0005 per disaster/seismic monitor, NWS/USGS alert check, or air/flood/marine risk query, $0.0025-$0.0010 per multi-hazard location climate risk brief (invalid coords never billed).
+- **Exposed MCP Tools (4):** `monitor_natural_disasters`, `get_weather_streamflow_alerts`, `analyze_air_flood_marine_risk`, `assess_location_climate_risk`
+
+### Tool Input Schemas
+
+#### `monitor_natural_disasters` — Monitor NASA EONET Natural Disasters & USGS Seismic Catalog
+Query live NASA EONET v3 global natural events (wildfires, severeStorms, volcanoes, floods, seaLakeIce) and USGS Earthquake Catalog seismic events with optional category, status, lookback days, minimum magnitude, or point+radius filters. Zero charge on invalid inputs or upstream errors.
+
+```json
+{
+  "type": "object",
+  "properties": {
+    "category": {
+      "type": "string",
+      "default": "all",
+      "description": "NASA EONET category (\"all\", \"wildfires\", \"severeStorms\", \"volcanoes\", \"floods\", \"earthquakes\", \"seaLakeIce\")."
+    },
+    "status": {
+      "type": "string",
+      "enum": [
+        "open",
+        "closed"
+      ],
+      "default": "open",
+      "description": "EONET event status (default \"open\")."
+    },
+    "days": {
+      "type": "integer",
+      "minimum": 1,
+      "maximum": 60,
+      "default": 14,
+      "description": "Lookback window in days (1-60, default 14)."
+    },
+    "minMagnitude": {
+      "type": "number",
+      "minimum": 0,
+      "maximum": 9.5,
+      "default": 4,
+      "description": "Minimum USGS earthquake magnitude (0-9.5, default 4.0)."
+    },
+    "latitude": {
+      "type": "number",
+      "minimum": -90,
+      "maximum": 90,
+      "description": "Optional center latitude for regional filtering."
+    },
+    "longitude": {
+      "type": "number",
+      "minimum": -180,
+      "maximum": 180,
+      "description": "Optional center longitude for regional filtering."
+    },
+    "radiusKm": {
+      "type": "integer",
+      "minimum": 25,
+      "maximum": 2000,
+      "default": 500,
+      "description": "Radius in km when latitude/longitude provided (25-2000, default 500)."
+    },
+    "limit": {
+      "type": "integer",
+      "minimum": 1,
+      "maximum": 50,
+      "default": 10,
+      "description": "Max events per feed (1-50, default 10)."
+    }
+  }
+}
+```
+
+#### `get_weather_streamflow_alerts` — Get NOAA NWS Severe Weather Alerts & USGS NWIS River Streamflow
+Fetch live NOAA National Weather Service (NWS) active severe weather alerts by 2-letter US state code or US latitude/longitude point, paired with USGS NWIS real-time river streamflow (ft3/s) and gage height (ft) telemetry. Zero charge on invalid state/site IDs or 404s.
+
+```json
+{
+  "type": "object",
+  "properties": {
+    "state": {
+      "type": "string",
+      "description": "2-letter US state/territory code (e.g. \"CA\", \"TX\", \"FL\")."
+    },
+    "latitude": {
+      "type": "number",
+      "minimum": -90,
+      "maximum": 90,
+      "description": "Optional US point latitude for NWS active alerts."
+    },
+    "longitude": {
+      "type": "number",
+      "minimum": -180,
+      "maximum": 180,
+      "description": "Optional US point longitude for NWS active alerts."
+    },
+    "usgsSiteIds": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      },
+      "description": "Optional USGS 8-15 digit stream gauge site IDs (e.g. [\"01646500\"])."
+    },
+    "limit": {
+      "type": "integer",
+      "minimum": 1,
+      "maximum": 50,
+      "default": 10,
+      "description": "Max alerts/gauges returned (1-50, default 10)."
+    }
+  }
+}
+```
+
+#### `analyze_air_flood_marine_risk` — Analyze Open-Meteo Air Quality, GloFAS Flood & Marine Wave Risk
+Retrieve live Open-Meteo Air Quality (US/EU AQI, PM2.5, PM10, O3, NO2, UV), Open-Meteo GloFAS multi-day river flood discharge forecasts, and Open-Meteo Marine wave/swell height for any global latitude/longitude coordinate. Zero charge on invalid coordinates or upstream failures.
+
+```json
+{
+  "type": "object",
+  "properties": {
+    "latitude": {
+      "type": "number",
+      "minimum": -90,
+      "maximum": 90,
+      "description": "Location latitude (-90 to 90, e.g. 34.05)."
+    },
+    "longitude": {
+      "type": "number",
+      "minimum": -180,
+      "maximum": 180,
+      "description": "Location longitude (-180 to 180, e.g. -118.24)."
+    },
+    "locationName": {
+      "type": "string",
+      "description": "Optional human-readable location label (e.g. \"Los Angeles\")."
+    },
+    "forecastDays": {
+      "type": "integer",
+      "minimum": 1,
+      "maximum": 14,
+      "default": 5,
+      "description": "Flood forecast horizon in days (1-14, default 5)."
+    },
+    "includeMarine": {
+      "type": "boolean",
+      "default": true,
+      "description": "Include Open-Meteo Marine wave/swell forecast (default true)."
+    }
+  },
+  "required": [
+    "latitude",
+    "longitude"
+  ]
+}
+```
+
+#### `assess_location_climate_risk` — Generate Unified Multi-Hazard Location Climate & Disaster Risk Brief
+Build a comprehensive underwriting, insurance, or logistics multi-hazard risk brief for any latitude/longitude uniting nearby NASA EONET events, USGS earthquakes, NOAA NWS active weather alerts (US), Open-Meteo Air Quality, GloFAS Flood discharge, and Marine wave conditions with a 0-100 score.
+
+```json
+{
+  "type": "object",
+  "properties": {
+    "latitude": {
+      "type": "number",
+      "minimum": -90,
+      "maximum": 90,
+      "description": "Target latitude (-90 to 90)."
+    },
+    "longitude": {
+      "type": "number",
+      "minimum": -180,
+      "maximum": 180,
+      "description": "Target longitude (-180 to 180)."
+    },
+    "locationName": {
+      "type": "string",
+      "description": "Optional asset or city name."
+    },
+    "radiusKm": {
+      "type": "integer",
+      "minimum": 25,
+      "maximum": 2000,
+      "default": 350,
+      "description": "Search radius in km for EONET & USGS events (25-2000, default 350)."
+    },
+    "days": {
+      "type": "integer",
+      "minimum": 1,
+      "maximum": 60,
+      "default": 14,
+      "description": "Historical lookback days for seismic & disaster events (1-60, default 14)."
+    }
+  },
+  "required": [
+    "latitude",
+    "longitude"
+  ]
+}
+```
+
+### 1-Click MCP Client Configs (Direct Standby `/mcp`)
+
+**Claude Desktop (`claude_desktop_config.json`)**:
+```json
+{
+  "mcpServers": {
+    "earth-climate-disasters-mcp": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "mcp-remote",
+        "https://salmon-chaparral--earth-climate-disasters-mcp.apify.actor/mcp",
+        "--header",
+        "Authorization: Bearer YOUR_APIFY_TOKEN"
+      ]
+    }
+  }
+}
+```
+
+**Cursor (`.cursor/mcp.json`)**:
+```json
+{
+  "mcpServers": {
+    "earth-climate-disasters-mcp": {
+      "url": "https://salmon-chaparral--earth-climate-disasters-mcp.apify.actor/mcp",
+      "headers": {
+        "Authorization": "Bearer YOUR_APIFY_TOKEN"
+      }
+    }
+  }
+}
+```
+
+**Windsurf (`~/.codeium/windsurf/mcp_config.json`)**:
+```json
+{
+  "mcpServers": {
+    "earth-climate-disasters-mcp": {
+      "serverUrl": "https://salmon-chaparral--earth-climate-disasters-mcp.apify.actor/mcp",
+      "headers": {
+        "Authorization": "Bearer YOUR_APIFY_TOKEN"
+      }
+    }
+  }
+}
+```
+
+**VS Code Copilot (`.vscode/mcp.json`)**:
+```json
+{
+  "inputs": [
+    {
+      "id": "apify_token",
+      "type": "promptString",
+      "description": "Apify API Token",
+      "password": true
+    }
+  ],
+  "servers": {
+    "earth-climate-disasters-mcp": {
+      "type": "http",
+      "url": "https://salmon-chaparral--earth-climate-disasters-mcp.apify.actor/mcp",
+      "headers": {
+        "Authorization": "Bearer ${input:apify_token}"
+      }
+    }
+  }
+}
+```
+
+**Cline (`cline_mcp_settings.json`)**:
+```json
+{
+  "mcpServers": {
+    "earth-climate-disasters-mcp": {
+      "type": "streamableHttp",
+      "url": "https://salmon-chaparral--earth-climate-disasters-mcp.apify.actor/mcp",
+      "headers": {
+        "Authorization": "Bearer YOUR_APIFY_TOKEN"
+      }
+    }
+  }
+}
+```
+
+**Claude Code CLI / Stdio Bridge**:
+```bash
+claude mcp add --transport http earth-climate-disasters-mcp "https://salmon-chaparral--earth-climate-disasters-mcp.apify.actor/mcp" --header "Authorization: Bearer YOUR_APIFY_TOKEN"
+APIFY_TOKEN=apify_api_... npx -y github:CraftCamp1/apify-mcp-servers earth-climate-disasters-mcp --direct
+```
+
+### Pre-Built Apify Store Task Templates
+
+- [NASA EONET Natural Disasters & USGS Earthquakes JSON API](https://apify.com/salmon_chaparral/earth-climate-disasters-mcp/examples/nasa-eonet-usgs-disasters-earthquakes-api)
+- [NOAA NWS Severe Weather Alerts & USGS Streamflow API](https://apify.com/salmon_chaparral/earth-climate-disasters-mcp/examples/noaa-nws-severe-weather-usgs-streamflow-api)
+- [Location AQI, GloFAS Flood & Multi-Hazard Climate Risk](https://apify.com/salmon_chaparral/earth-climate-disasters-mcp/examples/open-meteo-aqi-glofas-flood-climate-risk)
