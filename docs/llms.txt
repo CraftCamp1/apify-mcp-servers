@@ -7,7 +7,7 @@
 - GitHub & Stdio Bridge CLI (MIT): https://github.com/CraftCamp1/apify-mcp-servers
 - Apify Store Profile: https://apify.com/salmon_chaparral
 - Official MCP Registry: https://registry.modelcontextprotocol.io/v0/servers?search=CraftCamp1
-- All-in-One 46-Server OAuth MCP Bundle: `https://mcp.apify.com/?tools=salmon_chaparral/ats-career-jobs-mcp,salmon_chaparral/domain-contact-tech-enricher,salmon_chaparral/shopify-store-intel,salmon_chaparral/seo-llms-auditor,salmon_chaparral/mobile-app-store-intel,salmon_chaparral/news-rss-article-mcp,salmon_chaparral/prediction-markets-mcp,salmon_chaparral/sec-edgar-filings-mcp,salmon_chaparral/substack-podcast-intel,salmon_chaparral/extension-plugin-intel,salmon_chaparral/events-discovery-mcp,salmon_chaparral/startup-company-registry-mcp,salmon_chaparral/pdf-document-markdown-mcp,salmon_chaparral/crypto-defi-markets-mcp,salmon_chaparral/github-repo-health-mcp,salmon_chaparral/npm-pypi-package-intel-mcp,salmon_chaparral/saas-pricing-changelog-mcp,salmon_chaparral/academic-papers-patents-mcp,salmon_chaparral/government-grants-tenders-mcp,salmon_chaparral/api-status-changelog-mcp,salmon_chaparral/ecommerce-price-stock-watch-mcp,salmon_chaparral/domain-whois-ssl-security-mcp,salmon_chaparral/cloud-pricing-gpu-rates-mcp,salmon_chaparral/cve-exploit-advisory-mcp,salmon_chaparral/sanctions-pep-compliance-mcp,salmon_chaparral/company-tech-hiring-signals-mcp,salmon_chaparral/hn-reddit-producthunt-pulse-mcp,salmon_chaparral/real-estate-macro-rates-mcp,salmon_chaparral/docker-helm-k8s-registry-mcp,salmon_chaparral/flights-weather-geodata-mcp,salmon_chaparral/fda-clinical-trials-drugs-mcp,salmon_chaparral/sports-scores-schedules-stats-mcp,salmon_chaparral/open-data-census-demographics-mcp,salmon_chaparral/legal-court-dockets-legislation-mcp,salmon_chaparral/email-dns-deliverability-mcp,salmon_chaparral/fx-commodities-central-banks-mcp,salmon_chaparral/open-science-arxiv-pubmed-mcp,salmon_chaparral/carbon-esg-energy-grid-mcp,salmon_chaparral/geospatial-osm-routing-mcp,salmon_chaparral/media-podcasts-books-movies-mcp,salmon_chaparral/supply-chain-maritime-trade-mcp,salmon_chaparral/ai-models-benchmarks-pricing-mcp,salmon_chaparral/cybersecurity-threat-ioc-mcp,salmon_chaparral/b2b-entity-lei-registry-mcp,salmon_chaparral/patent-trademark-ip-intel-mcp,salmon_chaparral/nonprofit-charity-990-intel-mcp`
+- All-in-One 50-Server OAuth MCP Bundle: `https://mcp.apify.com/?tools=salmon_chaparral/ats-career-jobs-mcp,salmon_chaparral/domain-contact-tech-enricher,salmon_chaparral/shopify-store-intel,salmon_chaparral/seo-llms-auditor,salmon_chaparral/mobile-app-store-intel,salmon_chaparral/news-rss-article-mcp,salmon_chaparral/prediction-markets-mcp,salmon_chaparral/sec-edgar-filings-mcp,salmon_chaparral/substack-podcast-intel,salmon_chaparral/extension-plugin-intel,salmon_chaparral/events-discovery-mcp,salmon_chaparral/startup-company-registry-mcp,salmon_chaparral/pdf-document-markdown-mcp,salmon_chaparral/crypto-defi-markets-mcp,salmon_chaparral/github-repo-health-mcp,salmon_chaparral/npm-pypi-package-intel-mcp,salmon_chaparral/saas-pricing-changelog-mcp,salmon_chaparral/academic-papers-patents-mcp,salmon_chaparral/government-grants-tenders-mcp,salmon_chaparral/api-status-changelog-mcp,salmon_chaparral/ecommerce-price-stock-watch-mcp,salmon_chaparral/domain-whois-ssl-security-mcp,salmon_chaparral/cloud-pricing-gpu-rates-mcp,salmon_chaparral/cve-exploit-advisory-mcp,salmon_chaparral/sanctions-pep-compliance-mcp,salmon_chaparral/company-tech-hiring-signals-mcp,salmon_chaparral/hn-reddit-producthunt-pulse-mcp,salmon_chaparral/real-estate-macro-rates-mcp,salmon_chaparral/docker-helm-k8s-registry-mcp,salmon_chaparral/flights-weather-geodata-mcp,salmon_chaparral/fda-clinical-trials-drugs-mcp,salmon_chaparral/sports-scores-schedules-stats-mcp,salmon_chaparral/open-data-census-demographics-mcp,salmon_chaparral/legal-court-dockets-legislation-mcp,salmon_chaparral/email-dns-deliverability-mcp,salmon_chaparral/fx-commodities-central-banks-mcp,salmon_chaparral/open-science-arxiv-pubmed-mcp,salmon_chaparral/carbon-esg-energy-grid-mcp,salmon_chaparral/geospatial-osm-routing-mcp,salmon_chaparral/media-podcasts-books-movies-mcp,salmon_chaparral/supply-chain-maritime-trade-mcp,salmon_chaparral/ai-models-benchmarks-pricing-mcp,salmon_chaparral/cybersecurity-threat-ioc-mcp,salmon_chaparral/b2b-entity-lei-registry-mcp,salmon_chaparral/patent-trademark-ip-intel-mcp,salmon_chaparral/nonprofit-charity-990-intel-mcp,salmon_chaparral/consumer-product-recall-safety-mcp,salmon_chaparral/web3-dao-treasury-contracts-mcp,salmon_chaparral/us-uk-gov-lobbying-rules-mcp,salmon_chaparral/food-nutrition-allergen-intel-mcp`
 
 ## Runnable Zero-Auth Starter Templates (6)
 
@@ -668,3 +668,55 @@ APIFY_TOKEN=apify_api_... npx -y github:CraftCamp1/apify-mcp-servers <slug>
 - Task: [IRS 501(c) Nonprofit & ACNC Charity Search JSON API](https://apify.com/salmon_chaparral/nonprofit-charity-990-intel-mcp/examples/irs-501c-nonprofit-propublica-charity-search)
 - Task: [IRS Form 990 Multi-Year Financials & Ratios JSON API](https://apify.com/salmon_chaparral/nonprofit-charity-990-intel-mcp/examples/irs-form-990-multiyear-financials-ratios-api)
 - Task: [Nonprofit 990, Federal Grants & ESG Dossier JSON API](https://apify.com/salmon_chaparral/nonprofit-charity-990-intel-mcp/examples/usaspending-federal-grants-nonprofit-dossier)
+
+### 47. Consumer Product, Auto VIN & FDA Recall Safety MCP
+- Docs Page: https://craftcamp1.github.io/apify-mcp-servers/servers/consumer-product-recall-safety-mcp.html
+- Apify Store: https://apify.com/salmon_chaparral/consumer-product-recall-safety-mcp
+- OAuth MCP Endpoint: `https://mcp.apify.com/?tools=salmon_chaparral/consumer-product-recall-safety-mcp`
+- Direct Standby MCP Endpoint: `https://salmon-chaparral--consumer-product-recall-safety-mcp.apify.actor/mcp`
+- Glama Connector: https://glama.ai/mcp/connectors/io.github.CraftCamp1/consumer-product-recall-safety-mcp
+- Official Registry ID: `io.github.CraftCamp1/consumer-product-recall-safety-mcp`
+- Tools: `search_cpsc_recalls`, `check_vehicle_safety`, `search_fda_enforcement`, `audit_product_safety_compliance`
+- Pricing: $0.0012-$0.0005 per CPSC recall, NHTSA VIN safety check, or openFDA enforcement lookup, $0.0025-$0.0010 per multi-agency product safety compliance audit (invalid VINs and zero matches never billed).
+- Task: [CPSC Consumer Product Recalls & Hazard JSON API](https://apify.com/salmon_chaparral/consumer-product-recall-safety-mcp/examples/cpsc-consumer-product-recall-search-api)
+- Task: [NHTSA VIN Decoder, Vehicle Recalls & ODI Safety API](https://apify.com/salmon_chaparral/consumer-product-recall-safety-mcp/examples/nhtsa-vin-decoder-vehicle-recalls-complaints)
+- Task: [openFDA Food, Medical Device & Drug Recall JSON API](https://apify.com/salmon_chaparral/consumer-product-recall-safety-mcp/examples/openfda-food-device-drug-enforcement-recalls)
+
+### 48. Web3 DAO Governance, Treasury & Smart Contract MCP
+- Docs Page: https://craftcamp1.github.io/apify-mcp-servers/servers/web3-dao-treasury-contracts-mcp.html
+- Apify Store: https://apify.com/salmon_chaparral/web3-dao-treasury-contracts-mcp
+- OAuth MCP Endpoint: `https://mcp.apify.com/?tools=salmon_chaparral/web3-dao-treasury-contracts-mcp`
+- Direct Standby MCP Endpoint: `https://salmon-chaparral--web3-dao-treasury-contracts-mcp.apify.actor/mcp`
+- Glama Connector: https://glama.ai/mcp/connectors/io.github.CraftCamp1/web3-dao-treasury-contracts-mcp
+- Official Registry ID: `io.github.CraftCamp1/web3-dao-treasury-contracts-mcp`
+- Tools: `inspect_dao_governance`, `analyze_protocol_economics_security`, `inspect_verified_contract`, `analyze_dex_pools_and_treasury`
+- Pricing: $0.0012-$0.0005 per DAO space, protocol economics, or verified contract inspection, $0.0025-$0.0010 per unified DEX pool & on-chain treasury brief (invalid addresses and 404s never billed).
+- Task: [Snapshot DAO Governance Proposals & Voting JSON API](https://apify.com/salmon_chaparral/web3-dao-treasury-contracts-mcp/examples/snapshot-dao-governance-proposals-votes-api)
+- Task: [DeFiLlama Protocol Fees, TVL & Security Hacks API](https://apify.com/salmon_chaparral/web3-dao-treasury-contracts-mcp/examples/defillama-protocol-fees-revenue-hacks-audit)
+- Task: [Sourcify v2 & Blockscout Verified Contract ABI API](https://apify.com/salmon_chaparral/web3-dao-treasury-contracts-mcp/examples/sourcify-blockscout-verified-contract-abi-api)
+
+### 49. US & UK Gov Rules, Lobbying & Parliament Policy MCP
+- Docs Page: https://craftcamp1.github.io/apify-mcp-servers/servers/us-uk-gov-lobbying-rules-mcp.html
+- Apify Store: https://apify.com/salmon_chaparral/us-uk-gov-lobbying-rules-mcp
+- OAuth MCP Endpoint: `https://mcp.apify.com/?tools=salmon_chaparral/us-uk-gov-lobbying-rules-mcp`
+- Direct Standby MCP Endpoint: `https://salmon-chaparral--us-uk-gov-lobbying-rules-mcp.apify.actor/mcp`
+- Glama Connector: https://glama.ai/mcp/connectors/io.github.CraftCamp1/us-uk-gov-lobbying-rules-mcp
+- Official Registry ID: `io.github.CraftCamp1/us-uk-gov-lobbying-rules-mcp`
+- Tools: `search_us_federal_rules`, `search_lobbying_interests`, `search_uk_parliament_bills_votes`, `build_policy_regulatory_brief`
+- Pricing: $0.0012-$0.0005 per US Federal Register, FARA/MP lobbying, or UK Parliament query, $0.0025-$0.0010 per unified transatlantic US/UK policy & compliance brief (empty matches never billed).
+- Task: [US Federal Register Rules, Executive Orders & eCFR API](https://apify.com/salmon_chaparral/us-uk-gov-lobbying-rules-mcp/examples/us-federal-register-ecfr-rules-search-api)
+- Task: [US DOJ FARA Foreign Lobbying & UK MP Interests API](https://apify.com/salmon_chaparral/us-uk-gov-lobbying-rules-mcp/examples/doj-fara-lobbying-uk-mp-interests-search)
+- Task: [UK Parliament Bills, Roll-Call Votes & Policy Brief API](https://apify.com/salmon_chaparral/us-uk-gov-lobbying-rules-mcp/examples/uk-parliament-bills-votes-policy-brief-api)
+
+### 50. Food Nutrition, Barcode, Allergen & Additives Intel MCP
+- Docs Page: https://craftcamp1.github.io/apify-mcp-servers/servers/food-nutrition-allergen-intel-mcp.html
+- Apify Store: https://apify.com/salmon_chaparral/food-nutrition-allergen-intel-mcp
+- OAuth MCP Endpoint: `https://mcp.apify.com/?tools=salmon_chaparral/food-nutrition-allergen-intel-mcp`
+- Direct Standby MCP Endpoint: `https://salmon-chaparral--food-nutrition-allergen-intel-mcp.apify.actor/mcp`
+- Glama Connector: https://glama.ai/mcp/connectors/io.github.CraftCamp1/food-nutrition-allergen-intel-mcp
+- Official Registry ID: `io.github.CraftCamp1/food-nutrition-allergen-intel-mcp`
+- Tools: `lookup_product_barcode`, `search_food_products`, `screen_additives_allergens`, `search_recipes_nutrition_brief`
+- Pricing: $0.0012-$0.0005 per barcode lookup, CPG food search, or additive/allergen screen, $0.0025-$0.0010 per recipe nutrition & allergen intelligence brief (invalid barcodes and zero matches never billed).
+- Task: [OpenFoodFacts Barcode Nutrition & Nutri-Score JSON API](https://apify.com/salmon_chaparral/food-nutrition-allergen-intel-mcp/examples/openfoodfacts-barcode-nutrition-nutriscore-api)
+- Task: [Packaged Food Search, Nutri-Score & Allergen Filter API](https://apify.com/salmon_chaparral/food-nutrition-allergen-intel-mcp/examples/cpg-food-search-allergen-filter-nutriscore)
+- Task: [E-Number Food Additives & FDA Allergen Recall Screener](https://apify.com/salmon_chaparral/food-nutrition-allergen-intel-mcp/examples/efsa-e-number-additives-fda-allergen-screener)

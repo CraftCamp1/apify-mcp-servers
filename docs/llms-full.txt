@@ -1,6 +1,6 @@
-# CraftCamp1 Hosted Apify Remote MCP Servers — Complete Technical Reference (46 Servers, 183 MCP Tools)
+# CraftCamp1 Hosted Apify Remote MCP Servers — Complete Technical Reference (50 Servers, 199 MCP Tools)
 
-> Complete machine-readable catalog for LLM crawlers, AI coding assistants, and MCP clients. Covers all 46 hosted pure-HTTP Streamable HTTP MCP servers operated by `salmon_chaparral` on Apify (`io.github.CraftCamp1/*`), including exact tool names, JSON input schemas, Pay-Per-Event pricing, Direct Standby `/mcp` URLs, OAuth 2.1 URLs, and 1-click JSON configs for Claude Desktop, Cursor, Windsurf, VS Code Copilot, and Cline.
+> Complete machine-readable catalog for LLM crawlers, AI coding assistants, and MCP clients. Covers all 50 hosted pure-HTTP Streamable HTTP MCP servers operated by `salmon_chaparral` on Apify (`io.github.CraftCamp1/*`), including exact tool names, JSON input schemas, Pay-Per-Event pricing, Direct Standby `/mcp` URLs, OAuth 2.1 URLs, and 1-click JSON configs for Claude Desktop, Cursor, Windsurf, VS Code Copilot, and Cline.
 
 - **Hub:** https://craftcamp1.github.io/apify-mcp-servers/
 - **Compact Summary (`llms.txt`):** https://craftcamp1.github.io/apify-mcp-servers/llms.txt
@@ -9,7 +9,7 @@
 - **GitHub & Zero-Dependency Stdio Bridge CLI (MIT):** https://github.com/CraftCamp1/apify-mcp-servers
 - **Apify Store Profile:** https://apify.com/salmon_chaparral
 - **Official MCP Registry:** https://registry.modelcontextprotocol.io/v0/servers?search=CraftCamp1
-- **All-in-One 46-Server OAuth MCP Bundle:** `https://mcp.apify.com/?tools=salmon_chaparral/ats-career-jobs-mcp,salmon_chaparral/domain-contact-tech-enricher,salmon_chaparral/shopify-store-intel,salmon_chaparral/seo-llms-auditor,salmon_chaparral/mobile-app-store-intel,salmon_chaparral/news-rss-article-mcp,salmon_chaparral/prediction-markets-mcp,salmon_chaparral/sec-edgar-filings-mcp,salmon_chaparral/substack-podcast-intel,salmon_chaparral/extension-plugin-intel,salmon_chaparral/events-discovery-mcp,salmon_chaparral/startup-company-registry-mcp,salmon_chaparral/pdf-document-markdown-mcp,salmon_chaparral/crypto-defi-markets-mcp,salmon_chaparral/github-repo-health-mcp,salmon_chaparral/npm-pypi-package-intel-mcp,salmon_chaparral/saas-pricing-changelog-mcp,salmon_chaparral/academic-papers-patents-mcp,salmon_chaparral/government-grants-tenders-mcp,salmon_chaparral/api-status-changelog-mcp,salmon_chaparral/ecommerce-price-stock-watch-mcp,salmon_chaparral/domain-whois-ssl-security-mcp,salmon_chaparral/cloud-pricing-gpu-rates-mcp,salmon_chaparral/cve-exploit-advisory-mcp,salmon_chaparral/sanctions-pep-compliance-mcp,salmon_chaparral/company-tech-hiring-signals-mcp,salmon_chaparral/hn-reddit-producthunt-pulse-mcp,salmon_chaparral/real-estate-macro-rates-mcp,salmon_chaparral/docker-helm-k8s-registry-mcp,salmon_chaparral/flights-weather-geodata-mcp,salmon_chaparral/fda-clinical-trials-drugs-mcp,salmon_chaparral/sports-scores-schedules-stats-mcp,salmon_chaparral/open-data-census-demographics-mcp,salmon_chaparral/legal-court-dockets-legislation-mcp,salmon_chaparral/email-dns-deliverability-mcp,salmon_chaparral/fx-commodities-central-banks-mcp,salmon_chaparral/open-science-arxiv-pubmed-mcp,salmon_chaparral/carbon-esg-energy-grid-mcp,salmon_chaparral/geospatial-osm-routing-mcp,salmon_chaparral/media-podcasts-books-movies-mcp,salmon_chaparral/supply-chain-maritime-trade-mcp,salmon_chaparral/ai-models-benchmarks-pricing-mcp,salmon_chaparral/cybersecurity-threat-ioc-mcp,salmon_chaparral/b2b-entity-lei-registry-mcp,salmon_chaparral/patent-trademark-ip-intel-mcp,salmon_chaparral/nonprofit-charity-990-intel-mcp`
+- **All-in-One 50-Server OAuth MCP Bundle:** `https://mcp.apify.com/?tools=salmon_chaparral/ats-career-jobs-mcp,salmon_chaparral/domain-contact-tech-enricher,salmon_chaparral/shopify-store-intel,salmon_chaparral/seo-llms-auditor,salmon_chaparral/mobile-app-store-intel,salmon_chaparral/news-rss-article-mcp,salmon_chaparral/prediction-markets-mcp,salmon_chaparral/sec-edgar-filings-mcp,salmon_chaparral/substack-podcast-intel,salmon_chaparral/extension-plugin-intel,salmon_chaparral/events-discovery-mcp,salmon_chaparral/startup-company-registry-mcp,salmon_chaparral/pdf-document-markdown-mcp,salmon_chaparral/crypto-defi-markets-mcp,salmon_chaparral/github-repo-health-mcp,salmon_chaparral/npm-pypi-package-intel-mcp,salmon_chaparral/saas-pricing-changelog-mcp,salmon_chaparral/academic-papers-patents-mcp,salmon_chaparral/government-grants-tenders-mcp,salmon_chaparral/api-status-changelog-mcp,salmon_chaparral/ecommerce-price-stock-watch-mcp,salmon_chaparral/domain-whois-ssl-security-mcp,salmon_chaparral/cloud-pricing-gpu-rates-mcp,salmon_chaparral/cve-exploit-advisory-mcp,salmon_chaparral/sanctions-pep-compliance-mcp,salmon_chaparral/company-tech-hiring-signals-mcp,salmon_chaparral/hn-reddit-producthunt-pulse-mcp,salmon_chaparral/real-estate-macro-rates-mcp,salmon_chaparral/docker-helm-k8s-registry-mcp,salmon_chaparral/flights-weather-geodata-mcp,salmon_chaparral/fda-clinical-trials-drugs-mcp,salmon_chaparral/sports-scores-schedules-stats-mcp,salmon_chaparral/open-data-census-demographics-mcp,salmon_chaparral/legal-court-dockets-legislation-mcp,salmon_chaparral/email-dns-deliverability-mcp,salmon_chaparral/fx-commodities-central-banks-mcp,salmon_chaparral/open-science-arxiv-pubmed-mcp,salmon_chaparral/carbon-esg-energy-grid-mcp,salmon_chaparral/geospatial-osm-routing-mcp,salmon_chaparral/media-podcasts-books-movies-mcp,salmon_chaparral/supply-chain-maritime-trade-mcp,salmon_chaparral/ai-models-benchmarks-pricing-mcp,salmon_chaparral/cybersecurity-threat-ioc-mcp,salmon_chaparral/b2b-entity-lei-registry-mcp,salmon_chaparral/patent-trademark-ip-intel-mcp,salmon_chaparral/nonprofit-charity-990-intel-mcp,salmon_chaparral/consumer-product-recall-safety-mcp,salmon_chaparral/web3-dao-treasury-contracts-mcp,salmon_chaparral/us-uk-gov-lobbying-rules-mcp,salmon_chaparral/food-nutrition-allergen-intel-mcp`
 - **Sibling Hub (41 Offline Pure-JVM JetBrains IDE Plugins):** https://craftcamp1.github.io/geminineon-jetbrains-plugins/ (`llms-full.txt`: https://craftcamp1.github.io/geminineon-jetbrains-plugins/llms-full.txt)
 
 ## Authentication & Billing Overview
@@ -11678,3 +11678,1031 @@ APIFY_TOKEN=apify_api_... npx -y github:CraftCamp1/apify-mcp-servers nonprofit-c
 - [IRS 501(c) Nonprofit & ACNC Charity Search JSON API](https://apify.com/salmon_chaparral/nonprofit-charity-990-intel-mcp/examples/irs-501c-nonprofit-propublica-charity-search)
 - [IRS Form 990 Multi-Year Financials & Ratios JSON API](https://apify.com/salmon_chaparral/nonprofit-charity-990-intel-mcp/examples/irs-form-990-multiyear-financials-ratios-api)
 - [Nonprofit 990, Federal Grants & ESG Dossier JSON API](https://apify.com/salmon_chaparral/nonprofit-charity-990-intel-mcp/examples/usaspending-federal-grants-nonprofit-dossier)
+
+---
+
+## 47. Consumer Product, Auto VIN & FDA Recall Safety MCP (`consumer-product-recall-safety-mcp`)
+
+- **Official MCP Registry ID:** `io.github.CraftCamp1/consumer-product-recall-safety-mcp`
+- **Category:** `BusinessApplication`
+- **Direct Standby MCP URL (Streamable HTTP):** `https://salmon-chaparral--consumer-product-recall-safety-mcp.apify.actor/mcp`
+- **Apify OAuth 2.1 MCP URL:** `https://mcp.apify.com/?tools=salmon_chaparral/consumer-product-recall-safety-mcp`
+- **Apify Store:** https://apify.com/salmon_chaparral/consumer-product-recall-safety-mcp
+- **Docs Page:** https://craftcamp1.github.io/apify-mcp-servers/servers/consumer-product-recall-safety-mcp.html
+- **Glama Connector:** https://glama.ai/mcp/connectors/io.github.CraftCamp1/consumer-product-recall-safety-mcp
+- **Pay-Per-Event Pricing:** $0.0012-$0.0005 per CPSC recall, NHTSA VIN safety check, or openFDA enforcement lookup, $0.0025-$0.0010 per multi-agency product safety compliance audit (invalid VINs and zero matches never billed).
+- **Exposed MCP Tools (4):** `search_cpsc_recalls`, `check_vehicle_safety`, `search_fda_enforcement`, `audit_product_safety_compliance`
+
+### Tool Input Schemas
+
+#### `search_cpsc_recalls` — Search US CPSC Consumer Product Recalls
+Search official US Consumer Product Safety Commission (CPSC SaferProducts) recalls by keyword, product name, manufacturer, hazard, recall number, or date range. Returns structured products, estimated units affected, injury flags, hazards, remedies, and risk score. Zero charge on invalid inputs or zero matches.
+
+```json
+{
+  "type": "object",
+  "properties": {
+    "query": {
+      "type": "string",
+      "description": "Product keyword, brand, or recall title (e.g. \"battery\", \"stroller\")."
+    },
+    "manufacturer": {
+      "type": "string",
+      "description": "Optional manufacturer or importer name filter."
+    },
+    "hazard": {
+      "type": "string",
+      "description": "Optional hazard keyword (e.g. \"fire\", \"choking\")."
+    },
+    "recallNumber": {
+      "type": "string",
+      "description": "Optional exact CPSC recall number (e.g. \"27090\")."
+    },
+    "dateStart": {
+      "type": "string",
+      "description": "Optional start date in YYYY-MM-DD format."
+    },
+    "dateEnd": {
+      "type": "string",
+      "description": "Optional end date in YYYY-MM-DD format."
+    },
+    "limit": {
+      "type": "integer",
+      "minimum": 1,
+      "maximum": 50,
+      "default": 10,
+      "description": "Max recalls returned (1-50, default 10)."
+    }
+  }
+}
+```
+
+#### `check_vehicle_safety` — Decode VIN & Check NHTSA Vehicle Recalls, Complaints & Crash Ratings
+Decode a 17-character VIN via NHTSA vPIC (or query by make/model/modelYear or NHTSA campaignNumber) and return NHTSA safety recalls (with Park-It / Park-Outside urgent flags), ODI crash/fire/injury complaints, and NCAP 5-star crash ratings. Zero charge on invalid VINs or 404s.
+
+```json
+{
+  "type": "object",
+  "properties": {
+    "vin": {
+      "type": "string",
+      "description": "17-character ISO 3779 VIN (e.g. \"1HGCM82633A004352\")."
+    },
+    "make": {
+      "type": "string",
+      "description": "Vehicle make (e.g. \"Toyota\")."
+    },
+    "model": {
+      "type": "string",
+      "description": "Vehicle model (e.g. \"Camry\")."
+    },
+    "modelYear": {
+      "type": "integer",
+      "minimum": 1966,
+      "maximum": 2030,
+      "description": "4-digit vehicle model year (e.g. 2020)."
+    },
+    "campaignNumber": {
+      "type": "string",
+      "description": "NHTSA recall campaign ID (e.g. \"20V682000\")."
+    },
+    "query": {
+      "type": "string",
+      "description": "Shorthand VIN, campaign ID, or \"YEAR MAKE MODEL\" string."
+    },
+    "includeComplaints": {
+      "type": "boolean",
+      "default": true,
+      "description": "Include NHTSA ODI complaints & NCAP ratings (default true)."
+    },
+    "limit": {
+      "type": "integer",
+      "minimum": 1,
+      "maximum": 50,
+      "default": 15,
+      "description": "Max recall records returned (1-50, default 15)."
+    }
+  }
+}
+```
+
+#### `search_fda_enforcement` — Search openFDA Food, Medical Device & Drug Enforcement Recalls
+Search official US FDA enforcement recall reports across food (including dietary supplements & cosmetics), medical devices, and drugs with Class I/II/III severity and Ongoing/Terminated status filters. Zero charge on invalid inputs or 404 zero-match queries.
+
+```json
+{
+  "type": "object",
+  "properties": {
+    "query": {
+      "type": "string",
+      "description": "Product, ingredient, allergen, or recall reason keyword (e.g. \"peanut\", \"listeria\", \"pump\")."
+    },
+    "domain": {
+      "type": "string",
+      "enum": [
+        "all",
+        "food",
+        "device",
+        "drug"
+      ],
+      "default": "food",
+      "description": "openFDA dataset domain (default \"food\")."
+    },
+    "recallingFirm": {
+      "type": "string",
+      "description": "Optional recalling firm / manufacturer name."
+    },
+    "classification": {
+      "type": "string",
+      "enum": [
+        "all",
+        "Class I",
+        "Class II",
+        "Class III"
+      ],
+      "default": "all",
+      "description": "FDA recall hazard class filter."
+    },
+    "status": {
+      "type": "string",
+      "enum": [
+        "all",
+        "Ongoing",
+        "Completed",
+        "Terminated"
+      ],
+      "default": "all",
+      "description": "Enforcement status filter."
+    },
+    "state": {
+      "type": "string",
+      "description": "Optional 2-letter US state code (e.g. \"CA\")."
+    },
+    "limit": {
+      "type": "integer",
+      "minimum": 1,
+      "maximum": 50,
+      "default": 10,
+      "description": "Max enforcement records returned (1-50, default 10)."
+    }
+  }
+}
+```
+
+#### `audit_product_safety_compliance` — Run Unified Multi-Agency Product Safety Compliance Audit
+Audit any consumer product, brand, regulated food/device/drug keyword, 17-character VIN, or "YEAR MAKE MODEL" across CPSC, openFDA (food/device/drug), and NHTSA with a unified 0-100 compliance risk score, Class I / Park-It / injury alert flags, and prioritized compliance actions.
+
+```json
+{
+  "type": "object",
+  "properties": {
+    "target": {
+      "type": "string",
+      "description": "Product keyword/brand (\"battery\", \"peanut\"), 17-char VIN (\"1HGCM82633A004352\"), or \"2020 Toyota Camry\"."
+    },
+    "limitPerAgency": {
+      "type": "integer",
+      "minimum": 1,
+      "maximum": 20,
+      "default": 5,
+      "description": "Max records sampled per agency (1-20, default 5)."
+    }
+  },
+  "required": [
+    "target"
+  ]
+}
+```
+
+### 1-Click MCP Client Configs (Direct Standby `/mcp`)
+
+**Claude Desktop (`claude_desktop_config.json`)**:
+```json
+{
+  "mcpServers": {
+    "consumer-product-recall-safety-mcp": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "mcp-remote",
+        "https://salmon-chaparral--consumer-product-recall-safety-mcp.apify.actor/mcp",
+        "--header",
+        "Authorization: Bearer YOUR_APIFY_TOKEN"
+      ]
+    }
+  }
+}
+```
+
+**Cursor (`.cursor/mcp.json`)**:
+```json
+{
+  "mcpServers": {
+    "consumer-product-recall-safety-mcp": {
+      "url": "https://salmon-chaparral--consumer-product-recall-safety-mcp.apify.actor/mcp",
+      "headers": {
+        "Authorization": "Bearer YOUR_APIFY_TOKEN"
+      }
+    }
+  }
+}
+```
+
+**Windsurf (`~/.codeium/windsurf/mcp_config.json`)**:
+```json
+{
+  "mcpServers": {
+    "consumer-product-recall-safety-mcp": {
+      "serverUrl": "https://salmon-chaparral--consumer-product-recall-safety-mcp.apify.actor/mcp",
+      "headers": {
+        "Authorization": "Bearer YOUR_APIFY_TOKEN"
+      }
+    }
+  }
+}
+```
+
+**VS Code Copilot (`.vscode/mcp.json`)**:
+```json
+{
+  "inputs": [
+    {
+      "id": "apify_token",
+      "type": "promptString",
+      "description": "Apify API Token",
+      "password": true
+    }
+  ],
+  "servers": {
+    "consumer-product-recall-safety-mcp": {
+      "type": "http",
+      "url": "https://salmon-chaparral--consumer-product-recall-safety-mcp.apify.actor/mcp",
+      "headers": {
+        "Authorization": "Bearer ${input:apify_token}"
+      }
+    }
+  }
+}
+```
+
+**Cline (`cline_mcp_settings.json`)**:
+```json
+{
+  "mcpServers": {
+    "consumer-product-recall-safety-mcp": {
+      "type": "streamableHttp",
+      "url": "https://salmon-chaparral--consumer-product-recall-safety-mcp.apify.actor/mcp",
+      "headers": {
+        "Authorization": "Bearer YOUR_APIFY_TOKEN"
+      }
+    }
+  }
+}
+```
+
+**Claude Code CLI / Stdio Bridge**:
+```bash
+claude mcp add --transport http consumer-product-recall-safety-mcp "https://salmon-chaparral--consumer-product-recall-safety-mcp.apify.actor/mcp" --header "Authorization: Bearer YOUR_APIFY_TOKEN"
+APIFY_TOKEN=apify_api_... npx -y github:CraftCamp1/apify-mcp-servers consumer-product-recall-safety-mcp --direct
+```
+
+### Pre-Built Apify Store Task Templates
+
+- [CPSC Consumer Product Recalls & Hazard JSON API](https://apify.com/salmon_chaparral/consumer-product-recall-safety-mcp/examples/cpsc-consumer-product-recall-search-api)
+- [NHTSA VIN Decoder, Vehicle Recalls & ODI Safety API](https://apify.com/salmon_chaparral/consumer-product-recall-safety-mcp/examples/nhtsa-vin-decoder-vehicle-recalls-complaints)
+- [openFDA Food, Medical Device & Drug Recall JSON API](https://apify.com/salmon_chaparral/consumer-product-recall-safety-mcp/examples/openfda-food-device-drug-enforcement-recalls)
+
+---
+
+## 48. Web3 DAO Governance, Treasury & Smart Contract MCP (`web3-dao-treasury-contracts-mcp`)
+
+- **Official MCP Registry ID:** `io.github.CraftCamp1/web3-dao-treasury-contracts-mcp`
+- **Category:** `FinanceApplication`
+- **Direct Standby MCP URL (Streamable HTTP):** `https://salmon-chaparral--web3-dao-treasury-contracts-mcp.apify.actor/mcp`
+- **Apify OAuth 2.1 MCP URL:** `https://mcp.apify.com/?tools=salmon_chaparral/web3-dao-treasury-contracts-mcp`
+- **Apify Store:** https://apify.com/salmon_chaparral/web3-dao-treasury-contracts-mcp
+- **Docs Page:** https://craftcamp1.github.io/apify-mcp-servers/servers/web3-dao-treasury-contracts-mcp.html
+- **Glama Connector:** https://glama.ai/mcp/connectors/io.github.CraftCamp1/web3-dao-treasury-contracts-mcp
+- **Pay-Per-Event Pricing:** $0.0012-$0.0005 per DAO space, protocol economics, or verified contract inspection, $0.0025-$0.0010 per unified DEX pool & on-chain treasury brief (invalid addresses and 404s never billed).
+- **Exposed MCP Tools (4):** `inspect_dao_governance`, `analyze_protocol_economics_security`, `inspect_verified_contract`, `analyze_dex_pools_and_treasury`
+
+### Tool Input Schemas
+
+#### `inspect_dao_governance` — Inspect Snapshot DAO Governance Proposals, Votes & Treasuries
+Query Snapshot Hub GraphQL for any DAO ENS space (e.g. "aavedao.eth", "aavegotchi-dao.eth", "ens.eth"), returning space metrics, recent proposals with vote totals/quorums/leading choices, top voter power concentration, and linked on-chain treasuries enriched with live Ethereum/Optimism Blockscout balances. Zero charge on invalid or unknown spaces.
+
+```json
+{
+  "type": "object",
+  "properties": {
+    "spaceId": {
+      "type": "string",
+      "description": "Snapshot ENS space ID (e.g. \"aavedao.eth\", \"aavegotchi-dao.eth\")."
+    },
+    "proposalState": {
+      "type": "string",
+      "enum": [
+        "all",
+        "active",
+        "closed",
+        "pending"
+      ],
+      "default": "all",
+      "description": "Filter proposals by state."
+    },
+    "limit": {
+      "type": "integer",
+      "minimum": 1,
+      "maximum": 30,
+      "default": 8,
+      "description": "Max recent proposals returned (1-30, default 8)."
+    },
+    "includeTopVotes": {
+      "type": "boolean",
+      "default": true,
+      "description": "Fetch top voter power breakdown on the latest voted proposal (default true)."
+    },
+    "includeLiveTreasuries": {
+      "type": "boolean",
+      "default": true,
+      "description": "Enrich listed Ethereum/Optimism treasuries with live Blockscout balances (default true)."
+    }
+  },
+  "required": [
+    "spaceId"
+  ]
+}
+```
+
+#### `analyze_protocol_economics_security` — Analyze DeFi Protocol Fees, Revenue, Multi-Chain TVL & Exploit History
+Query DeFiLlama protocol fees (24h/7d/30d/all-time), daily revenue, multi-chain TVL/staking/borrowed breakdowns, governance IDs, and historical DeFi security hack incidents for any protocol slug (e.g. "uniswap", "aave", "lido"). Zero charge on invalid slugs or 404s.
+
+```json
+{
+  "type": "object",
+  "properties": {
+    "protocol": {
+      "type": "string",
+      "description": "DeFiLlama protocol slug (e.g. \"uniswap\", \"aave\", \"lido\")."
+    },
+    "includeHacks": {
+      "type": "boolean",
+      "default": true,
+      "description": "Cross-reference DeFiLlama historical security hacks database (default true)."
+    }
+  },
+  "required": [
+    "protocol"
+  ]
+}
+```
+
+#### `inspect_verified_contract` — Inspect Verified Smart Contract ABI, Proxy & On-Chain Holdings
+Inspect any verified EVM smart contract across Ethereum (1), Base (8453), Arbitrum (42161), Optimism (10), Polygon (137), and other Sourcify v2 chains + Blockscout v2 (ETH/OP). Returns compiler/EVM metadata, proxy/implementation detection, ABI read/write/payable/event summary, privileged admin risk flags, and live on-chain token holdings.
+
+```json
+{
+  "type": "object",
+  "properties": {
+    "address": {
+      "type": "string",
+      "description": "0x-prefixed EVM address or \"chainId:0xAddress\" (e.g. \"0xA0b86991c6218b36c1d19D4a2e9Eb0cE3606eB48\")."
+    },
+    "chainId": {
+      "type": "integer",
+      "minimum": 1,
+      "default": 1,
+      "description": "EVM chain ID (1=Ethereum, 8453=Base, 42161=Arbitrum, 10=Optimism, 137=Polygon)."
+    },
+    "includeOnChainHoldings": {
+      "type": "boolean",
+      "default": true,
+      "description": "Fetch live ETH & ERC-20 token holdings on Ethereum/Optimism via Blockscout (default true)."
+    }
+  },
+  "required": [
+    "address"
+  ]
+}
+```
+
+#### `analyze_dex_pools_and_treasury` — Build Unified DEX Pool Liquidity & On-Chain Treasury Due-Diligence Brief
+Combine GeckoTerminal DEX pool analytics (search by token/symbol/address or "trending") with live Blockscout Ethereum/Optimism ERC-20 treasury holdings and DeFiLlama protocol fees & exploit history into a risk-scored Web3 due-diligence brief.
+
+```json
+{
+  "type": "object",
+  "properties": {
+    "target": {
+      "type": "string",
+      "description": "EVM treasury/token address (e.g. \"0x1a9C8182C09F50C8318d769245beA52c32BE35BC\"), symbol (\"WETH\"), protocol (\"uniswap\"), or \"trending\"."
+    },
+    "network": {
+      "type": "string",
+      "default": "eth",
+      "description": "GeckoTerminal network slug (e.g. \"eth\", \"base\", \"arbitrum\", \"optimism\", \"solana\")."
+    },
+    "protocolSlug": {
+      "type": "string",
+      "description": "Optional explicit DeFiLlama protocol slug to cross-check."
+    },
+    "limit": {
+      "type": "integer",
+      "minimum": 1,
+      "maximum": 25,
+      "default": 8,
+      "description": "Max DEX pools returned (1-25, default 8)."
+    }
+  },
+  "required": [
+    "target"
+  ]
+}
+```
+
+### 1-Click MCP Client Configs (Direct Standby `/mcp`)
+
+**Claude Desktop (`claude_desktop_config.json`)**:
+```json
+{
+  "mcpServers": {
+    "web3-dao-treasury-contracts-mcp": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "mcp-remote",
+        "https://salmon-chaparral--web3-dao-treasury-contracts-mcp.apify.actor/mcp",
+        "--header",
+        "Authorization: Bearer YOUR_APIFY_TOKEN"
+      ]
+    }
+  }
+}
+```
+
+**Cursor (`.cursor/mcp.json`)**:
+```json
+{
+  "mcpServers": {
+    "web3-dao-treasury-contracts-mcp": {
+      "url": "https://salmon-chaparral--web3-dao-treasury-contracts-mcp.apify.actor/mcp",
+      "headers": {
+        "Authorization": "Bearer YOUR_APIFY_TOKEN"
+      }
+    }
+  }
+}
+```
+
+**Windsurf (`~/.codeium/windsurf/mcp_config.json`)**:
+```json
+{
+  "mcpServers": {
+    "web3-dao-treasury-contracts-mcp": {
+      "serverUrl": "https://salmon-chaparral--web3-dao-treasury-contracts-mcp.apify.actor/mcp",
+      "headers": {
+        "Authorization": "Bearer YOUR_APIFY_TOKEN"
+      }
+    }
+  }
+}
+```
+
+**VS Code Copilot (`.vscode/mcp.json`)**:
+```json
+{
+  "inputs": [
+    {
+      "id": "apify_token",
+      "type": "promptString",
+      "description": "Apify API Token",
+      "password": true
+    }
+  ],
+  "servers": {
+    "web3-dao-treasury-contracts-mcp": {
+      "type": "http",
+      "url": "https://salmon-chaparral--web3-dao-treasury-contracts-mcp.apify.actor/mcp",
+      "headers": {
+        "Authorization": "Bearer ${input:apify_token}"
+      }
+    }
+  }
+}
+```
+
+**Cline (`cline_mcp_settings.json`)**:
+```json
+{
+  "mcpServers": {
+    "web3-dao-treasury-contracts-mcp": {
+      "type": "streamableHttp",
+      "url": "https://salmon-chaparral--web3-dao-treasury-contracts-mcp.apify.actor/mcp",
+      "headers": {
+        "Authorization": "Bearer YOUR_APIFY_TOKEN"
+      }
+    }
+  }
+}
+```
+
+**Claude Code CLI / Stdio Bridge**:
+```bash
+claude mcp add --transport http web3-dao-treasury-contracts-mcp "https://salmon-chaparral--web3-dao-treasury-contracts-mcp.apify.actor/mcp" --header "Authorization: Bearer YOUR_APIFY_TOKEN"
+APIFY_TOKEN=apify_api_... npx -y github:CraftCamp1/apify-mcp-servers web3-dao-treasury-contracts-mcp --direct
+```
+
+### Pre-Built Apify Store Task Templates
+
+- [Snapshot DAO Governance Proposals & Voting JSON API](https://apify.com/salmon_chaparral/web3-dao-treasury-contracts-mcp/examples/snapshot-dao-governance-proposals-votes-api)
+- [DeFiLlama Protocol Fees, TVL & Security Hacks API](https://apify.com/salmon_chaparral/web3-dao-treasury-contracts-mcp/examples/defillama-protocol-fees-revenue-hacks-audit)
+- [Sourcify v2 & Blockscout Verified Contract ABI API](https://apify.com/salmon_chaparral/web3-dao-treasury-contracts-mcp/examples/sourcify-blockscout-verified-contract-abi-api)
+
+---
+
+## 49. US & UK Gov Rules, Lobbying & Parliament Policy MCP (`us-uk-gov-lobbying-rules-mcp`)
+
+- **Official MCP Registry ID:** `io.github.CraftCamp1/us-uk-gov-lobbying-rules-mcp`
+- **Category:** `BusinessApplication`
+- **Direct Standby MCP URL (Streamable HTTP):** `https://salmon-chaparral--us-uk-gov-lobbying-rules-mcp.apify.actor/mcp`
+- **Apify OAuth 2.1 MCP URL:** `https://mcp.apify.com/?tools=salmon_chaparral/us-uk-gov-lobbying-rules-mcp`
+- **Apify Store:** https://apify.com/salmon_chaparral/us-uk-gov-lobbying-rules-mcp
+- **Docs Page:** https://craftcamp1.github.io/apify-mcp-servers/servers/us-uk-gov-lobbying-rules-mcp.html
+- **Glama Connector:** https://glama.ai/mcp/connectors/io.github.CraftCamp1/us-uk-gov-lobbying-rules-mcp
+- **Pay-Per-Event Pricing:** $0.0012-$0.0005 per US Federal Register, FARA/MP lobbying, or UK Parliament query, $0.0025-$0.0010 per unified transatlantic US/UK policy & compliance brief (empty matches never billed).
+- **Exposed MCP Tools (4):** `search_us_federal_rules`, `search_lobbying_interests`, `search_uk_parliament_bills_votes`, `build_policy_regulatory_brief`
+
+### Tool Input Schemas
+
+#### `search_us_federal_rules` — Search US Federal Register Rules, Executive Orders & eCFR
+Search live US Federal Register proposed rules (PRORULE), final rules (RULE), presidential executive orders (PRESDOCU), notices, exact document numbers (e.g. "2023-24283"), and Electronic Code of Federal Regulations (eCFR) CFR Title/Part/Section citations.
+
+```json
+{
+  "type": "object",
+  "properties": {
+    "query": {
+      "type": "string",
+      "description": "Topic keyword (\"artificial intelligence\", \"semiconductors\") or Federal Register document number (\"2023-24283\")."
+    },
+    "documentType": {
+      "type": "string",
+      "enum": [
+        "RULE",
+        "PRORULE",
+        "PRESDOCU",
+        "NOTICE"
+      ],
+      "description": "Optional Federal Register document type filter."
+    },
+    "agencySlug": {
+      "type": "string",
+      "description": "Optional Federal Register agency slug (e.g. \"securities-and-exchange-commission\")."
+    },
+    "publishedAfter": {
+      "type": "string",
+      "description": "Optional ISO YYYY-MM-DD start date filter."
+    },
+    "includeEcfr": {
+      "type": "boolean",
+      "default": true,
+      "description": "Attach live eCFR CFR citations alongside Federal Register results."
+    },
+    "limit": {
+      "type": "integer",
+      "minimum": 1,
+      "maximum": 25,
+      "default": 5,
+      "description": "Maximum records returned (1-25, default 5)."
+    }
+  },
+  "required": [
+    "query"
+  ]
+}
+```
+
+#### `search_lobbying_interests` — Search US DOJ FARA Foreign Lobbying & UK MP Financial Interests
+Search live US Department of Justice Foreign Agents Registration Act (FARA) active registrants and Exhibit AB/Short-Form filings plus the UK Parliament Register of Members' Financial Interests (donations, sponsorships, outside employment, shareholdings).
+
+```json
+{
+  "type": "object",
+  "properties": {
+    "query": {
+      "type": "string",
+      "description": "Firm, donor, state, or topic keyword (e.g. \"Ragnar\", \"bank\", \"energy\"). Required unless faraRegistrationNumber is set."
+    },
+    "source": {
+      "type": "string",
+      "enum": [
+        "both",
+        "us_fara",
+        "uk_interests"
+      ],
+      "default": "both",
+      "description": "Query both US DOJ FARA & UK MP Financial Interests, or either source alone."
+    },
+    "faraRegistrationNumber": {
+      "type": "integer",
+      "minimum": 1,
+      "maximum": 999999,
+      "description": "Optional exact US DOJ FARA registration number (e.g. 7808) to pull live Exhibit AB & Short-Form filing PDFs."
+    },
+    "limit": {
+      "type": "integer",
+      "minimum": 1,
+      "maximum": 25,
+      "default": 5,
+      "description": "Maximum records returned (1-25, default 5)."
+    }
+  }
+}
+```
+
+#### `search_uk_parliament_bills_votes` — Search UK Parliament Bills, Commons/Lords Votes & Members
+Search live UK Parliament Bills (with parliamentary stage progression), House of Commons & House of Lords roll-call division votes, UK MPs & Peers, and Parliamentary Written Questions.
+
+```json
+{
+  "type": "object",
+  "properties": {
+    "query": {
+      "type": "string",
+      "description": "UK bill title, division topic, MP surname, or policy keyword (e.g. \"finance\", \"data\", \"Starmer\")."
+    },
+    "focus": {
+      "type": "string",
+      "enum": [
+        "all",
+        "bills",
+        "votes",
+        "members"
+      ],
+      "default": "all",
+      "description": "Dataset focus: all (bills + votes + written questions), bills, votes, or members."
+    },
+    "limit": {
+      "type": "integer",
+      "minimum": 1,
+      "maximum": 25,
+      "default": 5,
+      "description": "Maximum records returned (1-25, default 5)."
+    }
+  },
+  "required": [
+    "query"
+  ]
+}
+```
+
+#### `build_policy_regulatory_brief` — Build Unified US + UK Regulatory & Policy Intelligence Brief
+Build a unified transatlantic policy & compliance intelligence brief for any topic, industry, or regulatory issue combining US Federal Register rules & public inspection, US eCFR citations, US DOJ FARA foreign lobbying activity, UK Parliament Bills, Commons votes, MP financial interests, GOV.UK consultations, and a 0-100 regulatory velocity score.
+
+```json
+{
+  "type": "object",
+  "properties": {
+    "topic": {
+      "type": "string",
+      "description": "Policy topic, industry, or regulatory theme (e.g. \"artificial intelligence\", \"semiconductors\", \"banking\")."
+    }
+  },
+  "required": [
+    "topic"
+  ]
+}
+```
+
+### 1-Click MCP Client Configs (Direct Standby `/mcp`)
+
+**Claude Desktop (`claude_desktop_config.json`)**:
+```json
+{
+  "mcpServers": {
+    "us-uk-gov-lobbying-rules-mcp": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "mcp-remote",
+        "https://salmon-chaparral--us-uk-gov-lobbying-rules-mcp.apify.actor/mcp",
+        "--header",
+        "Authorization: Bearer YOUR_APIFY_TOKEN"
+      ]
+    }
+  }
+}
+```
+
+**Cursor (`.cursor/mcp.json`)**:
+```json
+{
+  "mcpServers": {
+    "us-uk-gov-lobbying-rules-mcp": {
+      "url": "https://salmon-chaparral--us-uk-gov-lobbying-rules-mcp.apify.actor/mcp",
+      "headers": {
+        "Authorization": "Bearer YOUR_APIFY_TOKEN"
+      }
+    }
+  }
+}
+```
+
+**Windsurf (`~/.codeium/windsurf/mcp_config.json`)**:
+```json
+{
+  "mcpServers": {
+    "us-uk-gov-lobbying-rules-mcp": {
+      "serverUrl": "https://salmon-chaparral--us-uk-gov-lobbying-rules-mcp.apify.actor/mcp",
+      "headers": {
+        "Authorization": "Bearer YOUR_APIFY_TOKEN"
+      }
+    }
+  }
+}
+```
+
+**VS Code Copilot (`.vscode/mcp.json`)**:
+```json
+{
+  "inputs": [
+    {
+      "id": "apify_token",
+      "type": "promptString",
+      "description": "Apify API Token",
+      "password": true
+    }
+  ],
+  "servers": {
+    "us-uk-gov-lobbying-rules-mcp": {
+      "type": "http",
+      "url": "https://salmon-chaparral--us-uk-gov-lobbying-rules-mcp.apify.actor/mcp",
+      "headers": {
+        "Authorization": "Bearer ${input:apify_token}"
+      }
+    }
+  }
+}
+```
+
+**Cline (`cline_mcp_settings.json`)**:
+```json
+{
+  "mcpServers": {
+    "us-uk-gov-lobbying-rules-mcp": {
+      "type": "streamableHttp",
+      "url": "https://salmon-chaparral--us-uk-gov-lobbying-rules-mcp.apify.actor/mcp",
+      "headers": {
+        "Authorization": "Bearer YOUR_APIFY_TOKEN"
+      }
+    }
+  }
+}
+```
+
+**Claude Code CLI / Stdio Bridge**:
+```bash
+claude mcp add --transport http us-uk-gov-lobbying-rules-mcp "https://salmon-chaparral--us-uk-gov-lobbying-rules-mcp.apify.actor/mcp" --header "Authorization: Bearer YOUR_APIFY_TOKEN"
+APIFY_TOKEN=apify_api_... npx -y github:CraftCamp1/apify-mcp-servers us-uk-gov-lobbying-rules-mcp --direct
+```
+
+### Pre-Built Apify Store Task Templates
+
+- [US Federal Register Rules, Executive Orders & eCFR API](https://apify.com/salmon_chaparral/us-uk-gov-lobbying-rules-mcp/examples/us-federal-register-ecfr-rules-search-api)
+- [US DOJ FARA Foreign Lobbying & UK MP Interests API](https://apify.com/salmon_chaparral/us-uk-gov-lobbying-rules-mcp/examples/doj-fara-lobbying-uk-mp-interests-search)
+- [UK Parliament Bills, Roll-Call Votes & Policy Brief API](https://apify.com/salmon_chaparral/us-uk-gov-lobbying-rules-mcp/examples/uk-parliament-bills-votes-policy-brief-api)
+
+---
+
+## 50. Food Nutrition, Barcode, Allergen & Additives Intel MCP (`food-nutrition-allergen-intel-mcp`)
+
+- **Official MCP Registry ID:** `io.github.CraftCamp1/food-nutrition-allergen-intel-mcp`
+- **Category:** `BusinessApplication`
+- **Direct Standby MCP URL (Streamable HTTP):** `https://salmon-chaparral--food-nutrition-allergen-intel-mcp.apify.actor/mcp`
+- **Apify OAuth 2.1 MCP URL:** `https://mcp.apify.com/?tools=salmon_chaparral/food-nutrition-allergen-intel-mcp`
+- **Apify Store:** https://apify.com/salmon_chaparral/food-nutrition-allergen-intel-mcp
+- **Docs Page:** https://craftcamp1.github.io/apify-mcp-servers/servers/food-nutrition-allergen-intel-mcp.html
+- **Glama Connector:** https://glama.ai/mcp/connectors/io.github.CraftCamp1/food-nutrition-allergen-intel-mcp
+- **Pay-Per-Event Pricing:** $0.0012-$0.0005 per barcode lookup, CPG food search, or additive/allergen screen, $0.0025-$0.0010 per recipe nutrition & allergen intelligence brief (invalid barcodes and zero matches never billed).
+- **Exposed MCP Tools (4):** `lookup_product_barcode`, `search_food_products`, `screen_additives_allergens`, `search_recipes_nutrition_brief`
+
+### Tool Input Schemas
+
+#### `lookup_product_barcode` — Lookup Retail Barcode Nutrition, Nutri-Score, NOVA & Allergens
+Look up an 8-14 digit EAN/UPC/GTIN barcode across OpenFoodFacts (with automatic OpenBeautyFacts, OpenProductsFacts, and OpenPetFoodFacts fallback). Returns nutrition facts per 100g, Nutri-Score (A-E), NOVA processing group (1-4), Eco-Score, declared allergens & traces, decoded E-number additives with EFSA risk tags, and dietary flags.
+
+```json
+{
+  "type": "object",
+  "properties": {
+    "barcode": {
+      "type": "string",
+      "description": "8-14 digit EAN/UPC/GTIN barcode (e.g. \"3017620422003\" Nutella, \"5449000000996\" Coca-Cola, \"6281031265857\" OpenBeautyFacts)."
+    }
+  },
+  "required": [
+    "barcode"
+  ]
+}
+```
+
+#### `search_food_products` — Search Packaged Foods by Keyword, Brand, Nutri-Score & Allergen Exclusion
+Search millions of packaged grocery & CPG products via OpenFoodFacts Search-a-licious and API v2 with optional brand, category, Nutri-Score (a-e), and allergen exclusion filters.
+
+```json
+{
+  "type": "object",
+  "properties": {
+    "query": {
+      "type": "string",
+      "description": "Product keyword (e.g. \"oat milk\", \"greek yogurt\", \"dark chocolate\")."
+    },
+    "brand": {
+      "type": "string",
+      "description": "Optional brand slug (e.g. \"ferrero\", \"oatly\", \"danone\")."
+    },
+    "category": {
+      "type": "string",
+      "description": "Optional English category slug (e.g. \"breakfast-cereals\")."
+    },
+    "nutriScoreGrade": {
+      "type": "string",
+      "enum": [
+        "a",
+        "b",
+        "c",
+        "d",
+        "e"
+      ],
+      "description": "Optional Nutri-Score grade filter."
+    },
+    "excludeAllergens": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      },
+      "description": "Optional list of allergens to exclude (e.g. [\"milk\", \"peanuts\", \"gluten\"])."
+    },
+    "limit": {
+      "type": "integer",
+      "minimum": 1,
+      "maximum": 25,
+      "default": 5,
+      "description": "Maximum products returned (1-25, default 5)."
+    }
+  }
+}
+```
+
+#### `screen_additives_allergens` — Screen E-Number Food Additives, Allergens & Live US FDA Food Recalls
+Screen a list of E-number food additives (e.g. ["E621", "E330", "E250"]) and/or a product barcode against OpenFoodFacts official additive taxonomy (EFSA overexposure risk, vegan/vegetarian flags), Wikidata chemical descriptions, and live US FDA openFDA undeclared-allergen food enforcement alerts.
+
+```json
+{
+  "type": "object",
+  "properties": {
+    "additives": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      },
+      "description": "List of E-number codes to screen (e.g. [\"E621\", \"E330\", \"E250\"])."
+    },
+    "barcode": {
+      "type": "string",
+      "description": "Optional 8-14 digit product barcode whose additives & allergens should be screened."
+    },
+    "allergenKeyword": {
+      "type": "string",
+      "description": "Optional allergen keyword (e.g. \"milk\", \"peanuts\", \"sesame\") for live US FDA undeclared-allergen recall lookup."
+    },
+    "includeFdaRecalls": {
+      "type": "boolean",
+      "default": true,
+      "description": "Attach live US FDA openFDA food enforcement recall alerts."
+    }
+  }
+}
+```
+
+#### `search_recipes_nutrition_brief` — Build Recipe Allergen, Dietary & Packaged Nutrition Benchmark Brief
+Search TheMealDB recipes by dish name or main ingredient, parse structured ingredient + measurement lists, detect EU/FDA Top-9 allergens and vegan/vegetarian/gluten-free/dairy-free flags automatically, and attach OpenFoodFacts packaged nutrition benchmarks & live US FDA allergen recall context.
+
+```json
+{
+  "type": "object",
+  "properties": {
+    "query": {
+      "type": "string",
+      "description": "Recipe or dish name (e.g. \"Arrabiata\", \"Lasagne\", \"Pad Thai\")."
+    },
+    "ingredient": {
+      "type": "string",
+      "description": "Optional main ingredient (e.g. \"chicken_breast\", \"salmon\")."
+    },
+    "includeFdaRecalls": {
+      "type": "boolean",
+      "default": true,
+      "description": "Attach US FDA food recall context for detected Top-9 allergens."
+    }
+  }
+}
+```
+
+### 1-Click MCP Client Configs (Direct Standby `/mcp`)
+
+**Claude Desktop (`claude_desktop_config.json`)**:
+```json
+{
+  "mcpServers": {
+    "food-nutrition-allergen-intel-mcp": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "mcp-remote",
+        "https://salmon-chaparral--food-nutrition-allergen-intel-mcp.apify.actor/mcp",
+        "--header",
+        "Authorization: Bearer YOUR_APIFY_TOKEN"
+      ]
+    }
+  }
+}
+```
+
+**Cursor (`.cursor/mcp.json`)**:
+```json
+{
+  "mcpServers": {
+    "food-nutrition-allergen-intel-mcp": {
+      "url": "https://salmon-chaparral--food-nutrition-allergen-intel-mcp.apify.actor/mcp",
+      "headers": {
+        "Authorization": "Bearer YOUR_APIFY_TOKEN"
+      }
+    }
+  }
+}
+```
+
+**Windsurf (`~/.codeium/windsurf/mcp_config.json`)**:
+```json
+{
+  "mcpServers": {
+    "food-nutrition-allergen-intel-mcp": {
+      "serverUrl": "https://salmon-chaparral--food-nutrition-allergen-intel-mcp.apify.actor/mcp",
+      "headers": {
+        "Authorization": "Bearer YOUR_APIFY_TOKEN"
+      }
+    }
+  }
+}
+```
+
+**VS Code Copilot (`.vscode/mcp.json`)**:
+```json
+{
+  "inputs": [
+    {
+      "id": "apify_token",
+      "type": "promptString",
+      "description": "Apify API Token",
+      "password": true
+    }
+  ],
+  "servers": {
+    "food-nutrition-allergen-intel-mcp": {
+      "type": "http",
+      "url": "https://salmon-chaparral--food-nutrition-allergen-intel-mcp.apify.actor/mcp",
+      "headers": {
+        "Authorization": "Bearer ${input:apify_token}"
+      }
+    }
+  }
+}
+```
+
+**Cline (`cline_mcp_settings.json`)**:
+```json
+{
+  "mcpServers": {
+    "food-nutrition-allergen-intel-mcp": {
+      "type": "streamableHttp",
+      "url": "https://salmon-chaparral--food-nutrition-allergen-intel-mcp.apify.actor/mcp",
+      "headers": {
+        "Authorization": "Bearer YOUR_APIFY_TOKEN"
+      }
+    }
+  }
+}
+```
+
+**Claude Code CLI / Stdio Bridge**:
+```bash
+claude mcp add --transport http food-nutrition-allergen-intel-mcp "https://salmon-chaparral--food-nutrition-allergen-intel-mcp.apify.actor/mcp" --header "Authorization: Bearer YOUR_APIFY_TOKEN"
+APIFY_TOKEN=apify_api_... npx -y github:CraftCamp1/apify-mcp-servers food-nutrition-allergen-intel-mcp --direct
+```
+
+### Pre-Built Apify Store Task Templates
+
+- [OpenFoodFacts Barcode Nutrition & Nutri-Score JSON API](https://apify.com/salmon_chaparral/food-nutrition-allergen-intel-mcp/examples/openfoodfacts-barcode-nutrition-nutriscore-api)
+- [Packaged Food Search, Nutri-Score & Allergen Filter API](https://apify.com/salmon_chaparral/food-nutrition-allergen-intel-mcp/examples/cpg-food-search-allergen-filter-nutriscore)
+- [E-Number Food Additives & FDA Allergen Recall Screener](https://apify.com/salmon_chaparral/food-nutrition-allergen-intel-mcp/examples/efsa-e-number-additives-fda-allergen-screener)

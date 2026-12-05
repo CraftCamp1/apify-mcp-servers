@@ -1,0 +1,304 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Snapshot DAO Governance, DeFiLlama Fees &amp; Hacks, Sourcify v2/Blockscout ABIs &amp; DEX Pools MCP Server</title>
+  <meta name="description" content="Pure-HTTP Streamable HTTP MCP server for Snapshot DAO governance proposals, DeFiLlama fees/revenue &amp; hacks, Sourcify v2 &amp; Blockscout verified smart-contract ABIs &amp; treasuries, and GeckoTerminal DEX pools." />
+  <link rel="canonical" href="https://craftcamp1.github.io/apify-mcp-servers/servers/web3-dao-treasury-contracts-mcp.html" />
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="CraftCamp1 Apify Remote MCP Servers" />
+  <meta property="og:locale" content="en_US" />
+  <meta property="og:title" content="Snapshot DAO Governance, DeFiLlama Fees &amp; Hacks, Sourcify v2/Blockscout ABIs &amp; DEX Pools MCP Server" />
+  <meta property="og:description" content="Pure-HTTP Streamable HTTP MCP server for Snapshot DAO governance proposals, DeFiLlama fees/revenue &amp; hacks, Sourcify v2 &amp; Blockscout verified smart-contract ABIs &amp; treasuries, and GeckoTerminal DEX pools." />
+  <meta property="og:url" content="https://craftcamp1.github.io/apify-mcp-servers/servers/web3-dao-treasury-contracts-mcp.html" />
+  <meta property="og:image" content="https://craftcamp1.github.io/apify-mcp-servers/og-card.png" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:image:alt" content="Snapshot DAO Governance, DeFiLlama Fees &amp; Hacks, Sourcify v2/Blockscout ABIs &amp; DEX Pools MCP Server" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Snapshot DAO Governance, DeFiLlama Fees &amp; Hacks, Sourcify v2/Blockscout ABIs &amp; DEX Pools MCP Server" />
+  <meta name="twitter:description" content="Pure-HTTP Streamable HTTP MCP server for Snapshot DAO governance proposals, DeFiLlama fees/revenue &amp; hacks, Sourcify v2 &amp; Blockscout verified smart-contract ABIs &amp; treasuries, and GeckoTerminal DEX pools." />
+  <meta name="twitter:image" content="https://craftcamp1.github.io/apify-mcp-servers/og-card.png" />
+  <link rel="stylesheet" href="../style.css" />
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "SoftwareApplication",
+      "name": "Web3 DAO Governance, Treasury & Smart Contract MCP",
+      "applicationCategory": "FinanceApplication",
+      "operatingSystem": "Web, Cloud (Streamable HTTP MCP)",
+      "url": "https://craftcamp1.github.io/apify-mcp-servers/servers/web3-dao-treasury-contracts-mcp.html",
+      "downloadUrl": "https://apify.com/salmon_chaparral/web3-dao-treasury-contracts-mcp",
+      "installUrl": "https://salmon-chaparral--web3-dao-treasury-contracts-mcp.apify.actor/mcp",
+      "softwareVersion": "1.0.1",
+      "description": "Pure-HTTP Streamable HTTP MCP server for Snapshot DAO governance proposals, DeFiLlama fees/revenue & hacks, Sourcify v2 & Blockscout verified smart-contract ABIs & treasuries, and GeckoTerminal DEX pools.",
+      "author": {
+        "@type": "Organization",
+        "name": "CraftCamp1",
+        "url": "https://github.com/CraftCamp1"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "CraftCamp1",
+        "url": "https://github.com/CraftCamp1"
+      },
+      "featureList": [
+        "inspect_dao_governance: Query Snapshot Hub GraphQL for any DAO ENS space (e.g. \"aavedao.eth\", \"aavegotchi-dao.eth\", \"ens.eth\"), returning space metrics, recent proposals with vote totals/quorums/leading choices, top voter power concentration, and linked on-chain treasuries enriched with live Ethereum/Optimism Blockscout balances. Zero charge on invalid or unknown spaces.",
+        "analyze_protocol_economics_security: Query DeFiLlama protocol fees (24h/7d/30d/all-time), daily revenue, multi-chain TVL/staking/borrowed breakdowns, governance IDs, and historical DeFi security hack incidents for any protocol slug (e.g. \"uniswap\", \"aave\", \"lido\"). Zero charge on invalid slugs or 404s.",
+        "inspect_verified_contract: Inspect any verified EVM smart contract across Ethereum (1), Base (8453), Arbitrum (42161), Optimism (10), Polygon (137), and other Sourcify v2 chains + Blockscout v2 (ETH/OP). Returns compiler/EVM metadata, proxy/implementation detection, ABI read/write/payable/event summary, privileged admin risk flags, and live on-chain token holdings.",
+        "analyze_dex_pools_and_treasury: Combine GeckoTerminal DEX pool analytics (search by token/symbol/address or \"trending\") with live Blockscout Ethereum/Optimism ERC-20 treasury holdings and DeFiLlama protocol fees & exploit history into a risk-scored Web3 due-diligence brief."
+      ],
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "USD",
+        "availability": "https://schema.org/InStock",
+        "description": "$0.0012-$0.0005 per DAO space, protocol economics, or verified contract inspection, $0.0025-$0.0010 per unified DEX pool & on-chain treasury brief (invalid addresses and 404s never billed)."
+      }
+    },
+    {
+      "@type": "ItemList",
+      "name": "Web3 DAO Governance, Treasury & Smart Contract MCP \u2014 MCP Tools (4)",
+      "numberOfItems": 4,
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "inspect_dao_governance",
+          "description": "Query Snapshot Hub GraphQL for any DAO ENS space (e.g. \"aavedao.eth\", \"aavegotchi-dao.eth\", \"ens.eth\"), returning space metrics, recent proposals with vote totals/quorums/leading choices, top voter power concentration, and linked on-chain treasuries enriched with live Ethereum/Optimism Blockscout balances. Zero charge on invalid or unknown spaces.",
+          "url": "https://craftcamp1.github.io/apify-mcp-servers/servers/web3-dao-treasury-contracts-mcp.html#tools"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "analyze_protocol_economics_security",
+          "description": "Query DeFiLlama protocol fees (24h/7d/30d/all-time), daily revenue, multi-chain TVL/staking/borrowed breakdowns, governance IDs, and historical DeFi security hack incidents for any protocol slug (e.g. \"uniswap\", \"aave\", \"lido\"). Zero charge on invalid slugs or 404s.",
+          "url": "https://craftcamp1.github.io/apify-mcp-servers/servers/web3-dao-treasury-contracts-mcp.html#tools"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "inspect_verified_contract",
+          "description": "Inspect any verified EVM smart contract across Ethereum (1), Base (8453), Arbitrum (42161), Optimism (10), Polygon (137), and other Sourcify v2 chains + Blockscout v2 (ETH/OP). Returns compiler/EVM metadata, proxy/implementation detection, ABI read/write/payable/event summary, privileged admin risk flags, and live on-chain token holdings.",
+          "url": "https://craftcamp1.github.io/apify-mcp-servers/servers/web3-dao-treasury-contracts-mcp.html#tools"
+        },
+        {
+          "@type": "ListItem",
+          "position": 4,
+          "name": "analyze_dex_pools_and_treasury",
+          "description": "Combine GeckoTerminal DEX pool analytics (search by token/symbol/address or \"trending\") with live Blockscout Ethereum/Optimism ERC-20 treasury holdings and DeFiLlama protocol fees & exploit history into a risk-scored Web3 due-diligence brief.",
+          "url": "https://craftcamp1.github.io/apify-mcp-servers/servers/web3-dao-treasury-contracts-mcp.html#tools"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Do I need Etherscan, Alchemy, or Snapshot API keys?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. Snapshot Hub GraphQL, DeFiLlama, Sourcify v2, Blockscout v2, and GeckoTerminal public APIs run over zero-key HTTPS at 256MB RAM."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Which EVM chains are supported for verified smart contract inspection?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Ethereum (1), Base (8453), Arbitrum (42161), Optimism (10), Polygon (137), and all other Sourcify v2 supported EVM chains."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How do I connect Web3 DAO Governance & Contract MCP to Claude Desktop or Cursor?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Use https://salmon-chaparral--web3-dao-treasury-contracts-mcp.apify.actor/mcp with Authorization: Bearer YOUR_APIFY_TOKEN."
+          }
+        }
+      ]
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Apify Remote MCP Servers",
+          "item": "https://craftcamp1.github.io/apify-mcp-servers/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Web3 DAO Governance, Treasury & Smart Contract MCP",
+          "item": "https://craftcamp1.github.io/apify-mcp-servers/servers/web3-dao-treasury-contracts-mcp.html"
+        }
+      ]
+    }
+  ]
+}
+  </script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="wrap">
+      <nav class="breadcrumb" aria-label="Breadcrumb">
+        <a href="../">&larr; All Remote MCP Servers</a> &middot;
+        <a href="../llms.txt">llms.txt</a> &middot;
+        <a href="../llms-full.txt">llms-full.txt</a>
+      </nav>
+      <div class="card-top">
+        <div>
+          <div class="eyebrow">Hosted Streamable HTTP MCP &middot; Official Registry <code>io.github.CraftCamp1/web3-dao-treasury-contracts-mcp</code></div>
+          <h1>Web3 DAO Governance, Treasury &amp; Smart Contract MCP</h1>
+        </div>
+        <a href="https://glama.ai/mcp/connectors/io.github.CraftCamp1/web3-dao-treasury-contracts-mcp" target="_blank" rel="noopener">
+          <img src="https://glama.ai/mcp/connectors/io.github.CraftCamp1/web3-dao-treasury-contracts-mcp/badges/score.svg" alt="Web3 DAO Governance, Treasury &amp; Smart Contract MCP Glama connector score" height="24" />
+        </a>
+      </div>
+      <p class="lead">Inspect Snapshot DAO governance proposals and voting metrics, audit DeFiLlama protocol fees, revenue &amp; security hacks, verify EVM smart-contract ABIs &amp; treasuries via Sourcify v2/Blockscout, and analyze GeckoTerminal DEX pools over pure HTTP.</p>
+      <div class="header-actions">
+        <a class="btn btn-primary" href="https://apify.com/salmon_chaparral/web3-dao-treasury-contracts-mcp" target="_blank" rel="noopener">Open on Apify Store</a>
+        <a class="btn btn-secondary" href="https://glama.ai/mcp/connectors/io.github.CraftCamp1/web3-dao-treasury-contracts-mcp" target="_blank" rel="noopener">Glama Connector</a>
+        <a class="btn btn-secondary" href="https://github.com/CraftCamp1/apify-mcp-servers" target="_blank" rel="noopener">GitHub &amp; CLI Bridge</a>
+      </div>
+    </div>
+  </header>
+
+  <main class="wrap page-main">
+    <section class="panel">
+      <h2>Endpoints &amp; Pricing</h2>
+      <p><strong>Direct Standby Endpoint (Bearer Token):</strong></p>
+      <div class="endpoint"><code>https://salmon-chaparral--web3-dao-treasury-contracts-mcp.apify.actor/mcp</code></div>
+      <p style="margin-top:12px;"><strong>OAuth / Apify Proxy Endpoint:</strong></p>
+      <div class="endpoint"><code>https://mcp.apify.com/?tools=salmon_chaparral/web3-dao-treasury-contracts-mcp</code></div>
+      <p class="note" style="margin-top:12px;"><strong>Pay-Per-Event Pricing:</strong> $0.0012-$0.0005 per DAO space, protocol economics, or verified contract inspection, $0.0025-$0.0010 per unified DEX pool &amp; on-chain treasury brief (invalid addresses and 404s never billed).</p>
+    </section>
+
+    <section class="panel" id="tools">
+      <h2>MCP Tools</h2>
+      <div class="table-wrap">
+        <table class="tool-table">
+          <thead>
+            <tr><th>Tool</th><th>Key Parameters</th><th>Description</th></tr>
+          </thead>
+          <tbody>
+          <tr><td><code>inspect_dao_governance</code></td><td><code>spaceId, proposalState, limit, includeTopVotes, includeLiveTreasuries</code></td><td>Query Snapshot Hub GraphQL for any DAO ENS space returning space metrics, recent proposals with vote totals, quorum status, and live treasury signals.</td></tr>
+          <tr><td><code>analyze_protocol_economics_security</code></td><td><code>protocol, includeHacks</code></td><td>Query DeFiLlama 24h/7d/30d/all-time protocol fees, daily revenue, multi-chain TVL/staking/borrowed breakdowns, governance IDs, and historical DeFi security hacks.</td></tr>
+          <tr><td><code>inspect_verified_contract</code></td><td><code>address, chainId, includeOnChainHoldings</code></td><td>Inspect any verified EVM smart contract across Ethereum, Base, Arbitrum, Optimism, and Polygon via Sourcify v2 and Blockscout v2 ABIs and token holdings.</td></tr>
+          <tr><td><code>analyze_dex_pools_and_treasury</code></td><td><code>target, network, protocolSlug, limit</code></td><td>Combine GeckoTerminal DEX pool analytics with live Blockscout ERC-20 treasury holdings and DeFiLlama protocol economics into one Web3 brief.</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+<!-- MCP-CONFIG-GENERATOR -->
+    <section class="panel" id="config-generator" aria-label="Interactive MCP Client Config Generator">
+      <h2>1-Click MCP Client Config Generator</h2>
+      <p class="note" style="margin-bottom:14px;">Select your AI client and click <strong>Copy Config</strong> to connect directly to <code>https://salmon-chaparral--web3-dao-treasury-contracts-mcp.apify.actor/mcp</code>.</p>
+      <div class="cfg-widget" data-mcp-config-generator data-slug="web3-dao-treasury-contracts-mcp" data-title="Web3 DAO Governance, Treasury &amp; Smart Contract MCP"></div>
+    </section>
+
+    <section class="panel">
+      <h2>CLI &amp; Advanced Connect Options</h2>
+      <h3>Claude Code</h3>
+      <pre><code>claude mcp add --transport http web3-dao-treasury-contracts \
+  "https://salmon-chaparral--web3-dao-treasury-contracts-mcp.apify.actor/mcp" --header "Authorization: Bearer YOUR_APIFY_TOKEN"</code></pre>
+      <h3>Stdio-Only Clients (Zero-Dependency CLI Bridge)</h3>
+      <pre><code>APIFY_TOKEN=apify_api_... npx -y github:CraftCamp1/apify-mcp-servers web3-dao-treasury-contracts-mcp --direct</code></pre>
+    </section>
+
+    <section class="panel">
+      <h2>Ready-to-Run Apify Task Templates</h2>
+      <p class="note">Pre-configured Apify Store tasks you can run in one click or invoke via API:</p>
+      <ul class="task-list">
+        <li><a href="https://apify.com/salmon_chaparral/web3-dao-treasury-contracts-mcp/examples/snapshot-dao-governance-proposals-votes-api" target="_blank" rel="noopener">Snapshot DAO Governance Proposals &amp; Voting JSON API</a></li>
+        <li><a href="https://apify.com/salmon_chaparral/web3-dao-treasury-contracts-mcp/examples/defillama-protocol-fees-revenue-hacks-audit" target="_blank" rel="noopener">DeFiLlama Protocol Fees, TVL &amp; Security Hacks API</a></li>
+        <li><a href="https://apify.com/salmon_chaparral/web3-dao-treasury-contracts-mcp/examples/sourcify-blockscout-verified-contract-abi-api" target="_blank" rel="noopener">Sourcify v2 &amp; Blockscout Verified Contract ABI API</a></li>
+      </ul>
+    </section>
+
+    <section class="panel">
+      <h2>FAQ</h2>
+      <details class="faq-item"><summary>Do I need Etherscan, Alchemy, or Snapshot API keys?</summary><p>No. Snapshot Hub GraphQL, DeFiLlama, Sourcify v2, Blockscout v2, and GeckoTerminal public APIs run over zero-key HTTPS at 256MB RAM.</p></details>
+      <details class="faq-item"><summary>Which EVM chains are supported for verified smart contract inspection?</summary><p>Ethereum (1), Base (8453), Arbitrum (42161), Optimism (10), Polygon (137), and all other Sourcify v2 supported EVM chains.</p></details>
+      <details class="faq-item"><summary>How do I connect Web3 DAO Governance &amp; Contract MCP to Claude Desktop or Cursor?</summary><p>Use https://salmon-chaparral--web3-dao-treasury-contracts-mcp.apify.actor/mcp with Authorization: Bearer YOUR_APIFY_TOKEN.</p></details>
+    </section>
+
+    <section class="panel">
+      <h2>More Hosted MCP Servers</h2>
+      <div class="sibling-links">
+        <a href="./ats-career-jobs-mcp.html">Multi-ATS Career Jobs MCP</a>
+        <a href="./domain-contact-tech-enricher.html">Domain Contact &amp; Tech Stack Enricher</a>
+        <a href="./shopify-store-intel.html">Shopify Store Intel</a>
+        <a href="./seo-llms-auditor.html">Technical SEO &amp; llms.txt AI Auditor</a>
+        <a href="./mobile-app-store-intel.html">Mobile App Store Intel (iOS &amp; Android)</a>
+        <a href="./news-rss-article-mcp.html">Google News, RSS/Atom Feeds &amp; Article Extractor (MCP)</a>
+        <a href="./prediction-markets-mcp.html">Polymarket, Kalshi &amp; Prediction Markets Odds MCP</a>
+        <a href="./sec-edgar-filings-mcp.html">SEC EDGAR Filings, XBRL, Form 4 &amp; Form D Intel (MCP)</a>
+        <a href="./substack-podcast-intel.html">Substack Newsletters &amp; Podcast Creator Intel (MCP)</a>
+        <a href="./extension-plugin-intel.html">Chrome, Firefox, VS Code &amp; WordPress Plugin Intel (MCP)</a>
+        <a href="./events-discovery-mcp.html">Luma, Eventbrite &amp; Meetup Events + Organizer Intel (MCP)</a>
+        <a href="./startup-company-registry-mcp.html">YC Startups, UK Companies House, SIRENE &amp; GLEIF MCP</a>
+        <a href="./pdf-document-markdown-mcp.html">PDF, Office &amp; Webpage-to-Markdown Extractor + RAG Chunker (MCP)</a>
+        <a href="./crypto-defi-markets-mcp.html">Crypto, DeFi &amp; Perps Intel: DexScreener, DefiLlama &amp; Perps MCP</a>
+        <a href="./github-repo-health-mcp.html">GitHub Repo Health, Bus-Factor &amp; Dependency Intel MCP</a>
+        <a href="./npm-pypi-package-intel-mcp.html">npm &amp; PyPI Package Health, Downloads &amp; OSV Vulnerability MCP</a>
+        <a href="./saas-pricing-changelog-mcp.html">SaaS Pricing, Changelog, RSS &amp; Status Page Intel MCP</a>
+        <a href="./academic-papers-patents-mcp.html">arXiv, OpenAlex, Crossref, PubMed &amp; Patents Intel MCP</a>
+        <a href="./government-grants-tenders-mcp.html">US Grants.gov, USAspending, TED EU &amp; UK Tenders MCP</a>
+        <a href="./api-status-changelog-mcp.html">API Statuspage, Incidents &amp; Developer Changelog MCP</a>
+        <a href="./ecommerce-price-stock-watch-mcp.html">E-Commerce Price, Discount &amp; Stock Watcher MCP</a>
+        <a href="./domain-whois-ssl-security-mcp.html">Domain WHOIS, SSL, DNS &amp; Security Headers MCP</a>
+        <a href="./cloud-pricing-gpu-rates-mcp.html">Cloud Pricing, GPU Rates &amp; LLM API Cost MCP</a>
+        <a href="./cve-exploit-advisory-mcp.html">CVE, CISA KEV, EPSS &amp; Security Advisory MCP</a>
+        <a href="./sanctions-pep-compliance-mcp.html">Sanctions, PEP, OFAC, UN, UK, EU &amp; GLEIF LEI Compliance MCP</a>
+        <a href="./company-tech-hiring-signals-mcp.html">Company Tech Stack, Hiring Velocity &amp; GTM Signals MCP</a>
+        <a href="./hn-reddit-producthunt-pulse-mcp.html">Hacker News, Product Hunt, Lobste.rs &amp; Dev.to Pulse MCP</a>
+        <a href="./real-estate-macro-rates-mcp.html">Real Estate, Mortgage, Treasury &amp; Macro Rates MCP</a>
+        <a href="./docker-helm-k8s-registry-mcp.html">Docker Hub, OCI, Helm &amp; Runtime EOL Registry Intel MCP</a>
+        <a href="./flights-weather-geodata-mcp.html">Flights METAR/TAF, Weather, Air Quality &amp; Geodata Intel MCP</a>
+        <a href="./fda-clinical-trials-drugs-mcp.html">FDA Drug Labels, Recalls, FAERS &amp; Clinical Trials MCP</a>
+        <a href="./sports-scores-schedules-stats-mcp.html">Sports Scores, Schedules, Standings &amp; F1/NHL/MLB MCP</a>
+        <a href="./open-data-census-demographics-mcp.html">Open Data Census, World Bank &amp; Eurostat Demographics MCP</a>
+        <a href="./legal-court-dockets-legislation-mcp.html">Legal Federal Register, eCFR, Court Dockets &amp; Bills MCP</a>
+        <a href="./email-dns-deliverability-mcp.html">Email Deliverability, DNS Auth &amp; Domain Reputation MCP</a>
+        <a href="./fx-commodities-central-banks-mcp.html">FX Rates, Commodities, Yields &amp; Central Banks MCP</a>
+        <a href="./open-science-arxiv-pubmed-mcp.html">Open Science PubMed, arXiv, bioRxiv &amp; DOI Citations MCP</a>
+        <a href="./carbon-esg-energy-grid-mcp.html">Carbon Intensity, ESG Energy Grid, Air Quality &amp; Solar MCP</a>
+        <a href="./geospatial-osm-routing-mcp.html">Geospatial OSM Routing, Geocoding, POI &amp; Holidays MCP</a>
+        <a href="./media-podcasts-books-movies-mcp.html">Books, Podcasts, TV, Music &amp; Wikipedia Knowledge MCP</a>
+        <a href="./supply-chain-maritime-trade-mcp.html">Supply Chain, Tariffs, Maritime Ports &amp; Trade MCP</a>
+        <a href="./ai-models-benchmarks-pricing-mcp.html">AI Models, LLM Pricing, HuggingFace &amp; Benchmarks MCP</a>
+        <a href="./cybersecurity-threat-ioc-mcp.html">Cybersecurity Threat Intel &amp; SOC IOC Triage MCP</a>
+        <a href="./b2b-entity-lei-registry-mcp.html">B2B Entity Resolution, GLEIF LEI, SEC &amp; KYB MCP</a>
+        <a href="./patent-trademark-ip-intel-mcp.html">Patent, Trademark &amp; IP Intelligence MCP</a>
+        <a href="./nonprofit-charity-990-intel-mcp.html">Nonprofit, Charity &amp; IRS Form 990 Intel MCP</a>
+        <a href="./consumer-product-recall-safety-mcp.html">Consumer Product, Auto VIN &amp; FDA Recall Safety MCP</a>
+        <a href="./us-uk-gov-lobbying-rules-mcp.html">US &amp; UK Gov Rules, Lobbying &amp; Parliament Policy MCP</a>
+        <a href="./food-nutrition-allergen-intel-mcp.html">Food Nutrition, Barcode, Allergen &amp; Additives Intel MCP</a>
+      </div>
+    </section>
+
+    <!-- GEMININEON-CROSS-LINK -->
+    <section class="cross-promo" aria-label="GeminiNeon JetBrains Marketplace Plugins">
+      <div class="cross-promo-copy">
+        <div class="cross-promo-kicker">Sibling Developer Tools &middot; GeminiNeon</div>
+        <h2>Building in IntelliJ IDEA, WebStorm, PyCharm, GoLand, or Rider?</h2>
+        <p>Explore our <strong>41 offline, pure-JVM JetBrains Marketplace plugins</strong> for OpenAPI, Docker/K8s, Terraform, CloudFormation, CI/CD, and security linting &mdash; free core tier + 30-day Pro trial.</p>
+      </div>
+      <a class="btn btn-primary" href="https://craftcamp1.github.io/geminineon-jetbrains-plugins/" target="_blank" rel="noopener">Browse 41 JetBrains Plugins &rarr;</a>
+    </section>
+  </main>
+
+  <footer class="site-footer wrap">
+    <span>Published by <a href="https://github.com/CraftCamp1">CraftCamp1</a> &middot; <a href="../">Hub</a> &middot; <a href="../llms.txt">llms.txt</a> &middot; <a href="../llms-full.txt">llms-full.txt</a> &middot; <a href="../sitemap.xml">sitemap.xml</a> &middot; <a href="https://craftcamp1.github.io/geminineon-jetbrains-plugins/" target="_blank" rel="noopener">GeminiNeon JetBrains Plugins (41)</a></span>
+  </footer>
+  <script src="../mcp-config.js"></script>
+</body>
+</html>

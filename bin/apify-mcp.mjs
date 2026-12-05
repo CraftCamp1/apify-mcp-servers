@@ -421,6 +421,42 @@ export const SERVERS = {
     glamaUrl: 'https://glama.ai/mcp/connectors/io.github.CraftCamp1/nonprofit-charity-990-intel-mcp',
     tools: ['search_nonprofits_990', 'get_nonprofit_990_financials', 'search_federal_grants_awards', 'build_nonprofit_due_diligence_dossier'],
   },
+  'consumer-product-recall-safety-mcp': {
+    title: 'Consumer Product, Auto VIN & FDA Recall Safety MCP',
+    description: 'Search US CPSC SaferProducts consumer recalls, decode 17-character VINs and check NHTSA vehicle safety recalls, ODI complaints & NCAP ratings, and audit openFDA food, device & drug enforcement reports over pure HTTP.',
+    oauthUrl: 'https://mcp.apify.com/?tools=salmon_chaparral/consumer-product-recall-safety-mcp',
+    standbyUrl: 'https://salmon-chaparral--consumer-product-recall-safety-mcp.apify.actor/mcp',
+    storeUrl: 'https://apify.com/salmon_chaparral/consumer-product-recall-safety-mcp',
+    glamaUrl: 'https://glama.ai/mcp/connectors/io.github.CraftCamp1/consumer-product-recall-safety-mcp',
+    tools: ['search_cpsc_recalls', 'check_vehicle_safety', 'search_fda_enforcement', 'audit_product_safety_compliance'],
+  },
+  'web3-dao-treasury-contracts-mcp': {
+    title: 'Web3 DAO Governance, Treasury & Smart Contract MCP',
+    description: 'Inspect Snapshot DAO governance proposals and voting metrics, audit DeFiLlama protocol fees, revenue & security hacks, verify EVM smart-contract ABIs & treasuries via Sourcify v2/Blockscout, and analyze GeckoTerminal DEX pools over pure HTTP.',
+    oauthUrl: 'https://mcp.apify.com/?tools=salmon_chaparral/web3-dao-treasury-contracts-mcp',
+    standbyUrl: 'https://salmon-chaparral--web3-dao-treasury-contracts-mcp.apify.actor/mcp',
+    storeUrl: 'https://apify.com/salmon_chaparral/web3-dao-treasury-contracts-mcp',
+    glamaUrl: 'https://glama.ai/mcp/connectors/io.github.CraftCamp1/web3-dao-treasury-contracts-mcp',
+    tools: ['inspect_dao_governance', 'analyze_protocol_economics_security', 'inspect_verified_contract', 'analyze_dex_pools_and_treasury'],
+  },
+  'us-uk-gov-lobbying-rules-mcp': {
+    title: 'US & UK Gov Rules, Lobbying & Parliament Policy MCP',
+    description: 'Search live US Federal Register rules and executive orders with eCFR citations, query US DOJ FARA foreign lobbying filings and UK MP financial interests, and track UK Parliament bills and Commons/Lords roll-call votes over pure HTTP.',
+    oauthUrl: 'https://mcp.apify.com/?tools=salmon_chaparral/us-uk-gov-lobbying-rules-mcp',
+    standbyUrl: 'https://salmon-chaparral--us-uk-gov-lobbying-rules-mcp.apify.actor/mcp',
+    storeUrl: 'https://apify.com/salmon_chaparral/us-uk-gov-lobbying-rules-mcp',
+    glamaUrl: 'https://glama.ai/mcp/connectors/io.github.CraftCamp1/us-uk-gov-lobbying-rules-mcp',
+    tools: ['search_us_federal_rules', 'search_lobbying_interests', 'search_uk_parliament_bills_votes', 'build_policy_regulatory_brief'],
+  },
+  'food-nutrition-allergen-intel-mcp': {
+    title: 'Food Nutrition, Barcode, Allergen & Additives Intel MCP',
+    description: 'Lookup 8-to-14 digit retail barcodes across OpenFoodFacts and OpenBeautyFacts for Nutri-Score, NOVA & Eco-Score, search CPG foods with allergen exclusions, screen E-number additive risks with FDA allergen recalls, and analyze recipes over pure HTTP.',
+    oauthUrl: 'https://mcp.apify.com/?tools=salmon_chaparral/food-nutrition-allergen-intel-mcp',
+    standbyUrl: 'https://salmon-chaparral--food-nutrition-allergen-intel-mcp.apify.actor/mcp',
+    storeUrl: 'https://apify.com/salmon_chaparral/food-nutrition-allergen-intel-mcp',
+    glamaUrl: 'https://glama.ai/mcp/connectors/io.github.CraftCamp1/food-nutrition-allergen-intel-mcp',
+    tools: ['lookup_product_barcode', 'search_food_products', 'screen_additives_allergens', 'search_recipes_nutrition_brief'],
+  },
 };
 
 export function resolveEndpoint(slug, { direct = false } = {}) {
@@ -563,7 +599,7 @@ function printHelp() {
     '',
     'Available server slugs:',
     ...Object.entries(SERVERS).map(([slug, info]) => `  ${slug.padEnd(30)} ${info.title}`),
-    '  all                            All 46 servers bundled on mcp.apify.com',
+    '  all                            All 50 servers bundled on mcp.apify.com',
   ];
   process.stdout.write(`${lines.join('\n')}\n`);
 }
