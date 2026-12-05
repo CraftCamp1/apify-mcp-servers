@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Shopify Store Intel, App Stack &amp; Catalog Scraper + MCP Starter (Claude Code, Cursor, n8n, LangChain)</title>
+  <meta name="description" content="Zero-auth runnable Node.js starter and copy-paste Claude Code, Cursor, n8n, and LangChain MCP configs for Shopify storefront verification, 120+ app detection, and /products.json catalog analytics." />
+  <link rel="canonical" href="https://craftcamp1.github.io/apify-mcp-servers/templates/shopify-store-intel-starter.html" />
+  <meta property="og:type" content="article" />
+  <meta property="og:site_name" content="CraftCamp1 Apify Remote MCP Servers" />
+  <meta property="og:locale" content="en_US" />
+  <meta property="og:title" content="Shopify Store Intel, App Stack &amp; Catalog Scraper + MCP Starter" />
+  <meta property="og:description" content="Run a zero-auth Node.js Shopify app &amp; catalog extractor right away, then connect Claude Code, Cursor, n8n, or LangChain to Shopify Store Intel MCP across 120+ apps and pixels." />
+  <meta property="og:url" content="https://craftcamp1.github.io/apify-mcp-servers/templates/shopify-store-intel-starter.html" />
+  <meta property="og:image" content="https://craftcamp1.github.io/apify-mcp-servers/og-card.png" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:image:alt" content="Shopify Store Intel, App Stack &amp; Catalog Scraper + MCP Starter" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Shopify Store Intel, App Stack &amp; Catalog Scraper + MCP Starter" />
+  <meta name="twitter:description" content="Zero-auth Node.js demo plus copy-paste Claude Code, Cursor, n8n, and LangChain MCP setups for Shopify app stacks and product catalogs." />
+  <meta name="twitter:image" content="https://craftcamp1.github.io/apify-mcp-servers/og-card.png" />
+  <link rel="stylesheet" href="../style.css" />
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "TechArticle",
+      "headline": "Shopify Store Intel, App Stack & Catalog Scraper + MCP Starter (Claude Code, Cursor, n8n, LangChain)",
+      "description": "Zero-auth runnable Node.js starter and copy-paste Claude Code, Cursor, n8n, and LangChain MCP configs for Shopify storefront verification, 120+ app detection, and /products.json catalog analytics.",
+      "url": "https://craftcamp1.github.io/apify-mcp-servers/templates/shopify-store-intel-starter.html",
+      "datePublished": "2026-12-05",
+      "dateModified": "2026-12-05",
+      "author": {
+        "@type": "Organization",
+        "name": "CraftCamp1",
+        "url": "https://github.com/CraftCamp1"
+      }
+    },
+    {
+      "@type": "SoftwareSourceCode",
+      "name": "Shopify Store Intel, App Stack & Catalog Scraper + MCP Starter",
+      "codeRepository": "https://github.com/CraftCamp1/apify-mcp-servers/tree/main/templates/shopify-store-intel",
+      "programmingLanguage": ["JavaScript", "Python", "JSON"],
+      "runtimePlatform": "Node.js >= 20, Claude Code, Cursor, n8n, LangChain",
+      "license": "https://opensource.org/licenses/MIT"
+    },
+    {
+      "@type": "HowTo",
+      "name": "Run the Shopify Store Intel Starter and Connect MCP",
+      "step": [
+        {
+          "@type": "HowToStep",
+          "position": 1,
+          "name": "Run the zero-auth Node.js Shopify extractor",
+          "text": "Run `node templates/shopify-store-intel/demo.mjs --store allbirds.com --limit 5` to detect common Shopify apps/pixels and inspect live `/products.json` pricing with zero API keys."
+        },
+        {
+          "@type": "HowToStep",
+          "position": 2,
+          "name": "Connect Claude Code or Cursor to the hosted MCP server",
+          "text": "Add `https://mcp.apify.com/?tools=salmon_chaparral/shopify-store-intel` via Apify OAuth or Bearer token to unlock 120+ app signatures and paginated catalog analytics."
+        },
+        {
+          "@type": "HowToStep",
+          "position": 3,
+          "name": "Automate in n8n or LangChain",
+          "text": "Import `n8n-workflow.json` or run `langchain_agent.py` with `langchain-mcp-adapters` to invoke `profile_shopify_store`, `detect_shopify_apps`, and `extract_shopify_products`."
+        }
+      ]
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Apify Remote MCP Servers",
+          "item": "https://craftcamp1.github.io/apify-mcp-servers/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Shopify Store Intel MCP Starter",
+          "item": "https://craftcamp1.github.io/apify-mcp-servers/templates/shopify-store-intel-starter.html"
+        }
+      ]
+    }
+  ]
+}
+  </script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="wrap">
+      <nav class="breadcrumb" aria-label="Breadcrumb">
+        <a href="../">&larr; All Remote MCP Servers</a> &middot;
+        <a href="../servers/shopify-store-intel.html">Server Reference</a> &middot;
+        <a href="../guides/shopify-catalog-pricing-intelligence-mcp-guide.html">Shopify Guide</a> &middot;
+        <a href="../llms.txt">llms.txt</a>
+      </nav>
+      <div class="eyebrow">Runnable Starter Template &middot; Zero-Auth Demo + MCP Setup</div>
+      <h1>Shopify Store Intel, App Stack &amp; Catalog Scraper + MCP Starter</h1>
+      <p class="lead">Run a zero-dependency Node.js extractor against live Shopify storefronts and <code>/products.json</code> catalogs in seconds, then connect Claude Code, Cursor, n8n, or LangChain to Shopify Store Intel MCP for 120+ app/pixel signatures and full catalog analytics.</p>
+      <div class="header-actions">
+        <a class="btn btn-primary" href="https://apify.com/salmon_chaparral/shopify-store-intel" target="_blank" rel="noopener">Open on Apify Store</a>
+        <a class="btn btn-secondary" href="https://github.com/CraftCamp1/apify-mcp-servers/tree/main/templates/shopify-store-intel" target="_blank" rel="noopener">Template Source Files</a>
+        <a class="btn btn-secondary" href="https://glama.ai/mcp/connectors/io.github.CraftCamp1/shopify-store-intel" target="_blank" rel="noopener">Glama Connector</a>
+      </div>
+    </div>
+  </header>
+
+  <main class="wrap page-main">
+    <section class="panel">
+      <h2>1. Zero-Auth Local Demo (Node.js &gt;= 20)</h2>
+      <p class="note">No API key, no browser, no npm install. Verifies a live Shopify storefront, detects installed apps/pixels, and pulls variant pricing &amp; stock from <code>/products.json</code>:</p>
+      <pre><code>git clone https://github.com/CraftCamp1/apify-mcp-servers.git
+cd apify-mcp-servers
+node templates/shopify-store-intel/demo.mjs --store allbirds.com --limit 5</code></pre>
+    </section>
+
+    <section class="panel">
+      <h2>2. Copy-Paste MCP Setups (120+ Apps, Pixels &amp; Paginated Catalog Export)</h2>
+      <h3>Claude Code (Apify OAuth 2.1)</h3>
+      <pre><code>claude mcp add --transport http shopify-store-intel \
+  "https://mcp.apify.com/?tools=salmon_chaparral/shopify-store-intel"</code></pre>
+
+      <h3>Cursor (<code>.cursor/mcp.json</code>)</h3>
+      <pre><code>{
+  "mcpServers": {
+    "shopify-store-intel": {
+      "url": "https://mcp.apify.com/?tools=salmon_chaparral/shopify-store-intel",
+      "headers": {
+        "Authorization": "Bearer YOUR_APIFY_TOKEN"
+      }
+    }
+  }
+}</code></pre>
+
+      <h3>n8n Workflow (Importable JSON)</h3>
+      <p class="note">Download and import <a href="https://github.com/CraftCamp1/apify-mcp-servers/blob/main/templates/shopify-store-intel/n8n-workflow.json" target="_blank" rel="noopener"><code>templates/shopify-store-intel/n8n-workflow.json</code></a> with an n8n Header Auth credential (<code>Authorization: Bearer YOUR_APIFY_TOKEN</code>).</p>
+
+      <h3>LangChain (Python <code>langchain-mcp-adapters</code>)</h3>
+      <pre><code>from langchain_mcp_adapters.client import MultiServerMCPClient
+
+client = MultiServerMCPClient({
+    "shopify-store-intel": {
+        "transport": "streamable_http",
+        "url": "https://mcp.apify.com/?tools=salmon_chaparral/shopify-store-intel",
+        "headers": {"Authorization": f"Bearer {APIFY_TOKEN}"},
+    }
+})
+tools = await client.get_tools()</code></pre>
+    </section>
+
+    <section class="panel">
+      <h2>More Runnable MCP Starter Templates</h2>
+      <div class="sibling-links">
+        <a href="./seo-llms-auditor-starter.html">Technical SEO, XML Sitemap &amp; llms.txt AI Readiness Auditor MCP Starter</a>
+        <a href="./domain-contact-tech-enricher-starter.html">B2B Domain Contact, DNS MX/SPF/DMARC &amp; Tech-Stack Enricher MCP Starter</a>
+        <a href="../servers/shopify-store-intel.html">Shopify Store Intel MCP Full Tool Reference</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer wrap">
+    <span>Published by <a href="https://github.com/CraftCamp1">CraftCamp1</a> &middot; <a href="../">Hub</a> &middot; <a href="../llms.txt">llms.txt</a> &middot; <a href="../llms-full.txt">llms-full.txt</a> &middot; <a href="../sitemap.xml">sitemap.xml</a></span>
+  </footer>
+</body>
+</html>

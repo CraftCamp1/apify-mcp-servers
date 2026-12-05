@@ -1,0 +1,63 @@
+{
+  "name": "Technical SEO & llms.txt AI Readiness MCP Agent",
+  "nodes": [
+    {
+      "parameters": {},
+      "id": "trigger-manual",
+      "name": "When clicking 'Test workflow'",
+      "type": "n8n-nodes-base.manualTrigger",
+      "typeVersion": 1,
+      "position": [220, 300]
+    },
+    {
+      "parameters": {
+        "promptType": "define",
+        "text": "Run audit_page_seo and audit_ai_readiness on https://docs.stripe.com, then summarize the seoScore, aiReadinessScore, AI bot rules, llms.txt status, and top technical SEO fixes."
+      },
+      "id": "ai-agent",
+      "name": "AI Agent",
+      "type": "@n8n/n8n-nodes-langchain.agent",
+      "typeVersion": 1.8,
+      "position": [520, 300]
+    },
+    {
+      "parameters": {
+        "sseEndpoint": "https://mcp.apify.com/?tools=salmon_chaparral/seo-llms-auditor",
+        "authentication": "headerAuth"
+      },
+      "id": "mcp-seo-llms",
+      "name": "Technical SEO & llms.txt AI Auditor MCP",
+      "type": "@n8n/n8n-nodes-langchain.mcpClientTool",
+      "typeVersion": 1,
+      "position": [520, 520]
+    }
+  ],
+  "connections": {
+    "When clicking 'Test workflow'": {
+      "main": [
+        [
+          {
+            "node": "AI Agent",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Technical SEO & llms.txt AI Auditor MCP": {
+      "ai_tool": [
+        [
+          {
+            "node": "AI Agent",
+            "type": "ai_tool",
+            "index": 0
+          }
+        ]
+      ]
+    }
+  },
+  "active": false,
+  "settings": {
+    "executionOrder": "v1"
+  }
+}

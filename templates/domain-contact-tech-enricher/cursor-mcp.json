@@ -1,0 +1,10 @@
+{
+  "mcpServers": {
+    "domain-contact-tech-enricher": {
+      "url": "https://mcp.apify.com/?tools=salmon_chaparral/domain-contact-tech-enricher",
+      "headers": {
+        "Authorization": "Bearer YOUR_APIFY_TOKEN"
+      }
+    }
+  }
+}

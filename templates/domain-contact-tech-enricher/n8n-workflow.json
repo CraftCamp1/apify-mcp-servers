@@ -1,0 +1,63 @@
+{
+  "name": "B2B Domain Contact, DNS Hygiene & Tech-Stack MCP Agent",
+  "nodes": [
+    {
+      "parameters": {},
+      "id": "trigger-manual",
+      "name": "When clicking 'Test workflow'",
+      "type": "n8n-nodes-base.manualTrigger",
+      "typeVersion": 1,
+      "position": [220, 300]
+    },
+    {
+      "parameters": {
+        "promptType": "define",
+        "text": "Enrich stripe.com and linear.app with enrich_domain: return their mail provider, SPF/DMARC policy, detected tech stack, and public contact/social links."
+      },
+      "id": "ai-agent",
+      "name": "AI Agent",
+      "type": "@n8n/n8n-nodes-langchain.agent",
+      "typeVersion": 1.8,
+      "position": [520, 300]
+    },
+    {
+      "parameters": {
+        "sseEndpoint": "https://mcp.apify.com/?tools=salmon_chaparral/domain-contact-tech-enricher",
+        "authentication": "headerAuth"
+      },
+      "id": "mcp-domain-enricher",
+      "name": "Domain Contact & Tech Stack Enricher MCP",
+      "type": "@n8n/n8n-nodes-langchain.mcpClientTool",
+      "typeVersion": 1,
+      "position": [520, 520]
+    }
+  ],
+  "connections": {
+    "When clicking 'Test workflow'": {
+      "main": [
+        [
+          {
+            "node": "AI Agent",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Domain Contact & Tech Stack Enricher MCP": {
+      "ai_tool": [
+        [
+          {
+            "node": "AI Agent",
+            "type": "ai_tool",
+            "index": 0
+          }
+        ]
+      ]
+    }
+  },
+  "active": false,
+  "settings": {
+    "executionOrder": "v1"
+  }
+}

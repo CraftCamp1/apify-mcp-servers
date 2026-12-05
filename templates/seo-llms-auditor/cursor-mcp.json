@@ -1,0 +1,10 @@
+{
+  "mcpServers": {
+    "seo-llms-auditor": {
+      "url": "https://mcp.apify.com/?tools=salmon_chaparral/seo-llms-auditor",
+      "headers": {
+        "Authorization": "Bearer YOUR_APIFY_TOKEN"
+      }
+    }
+  }
+}

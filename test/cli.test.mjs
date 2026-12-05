@@ -76,6 +76,9 @@ test('starter templates contain valid Cursor MCP, n8n workflow JSON, and solutio
     ['greenhouse-lever-ashby-ats-jobs', 'ats-career-jobs-mcp', 'greenhouse-lever-ashby-ats-jobs-starter.html'],
     ['polymarket-kalshi-prediction-markets-mcp', 'prediction-markets-mcp', 'polymarket-kalshi-prediction-markets-mcp-starter.html'],
     ['sec-edgar-10k-8k-filings-mcp', 'sec-edgar-filings-mcp', 'sec-edgar-10k-8k-filings-mcp-starter.html'],
+    ['shopify-store-intel', 'shopify-store-intel', 'shopify-store-intel-starter.html'],
+    ['seo-llms-auditor', 'seo-llms-auditor', 'seo-llms-auditor-starter.html'],
+    ['domain-contact-tech-enricher', 'domain-contact-tech-enricher', 'domain-contact-tech-enricher-starter.html'],
   ];
   for (const [dir, slug, htmlFile] of starters) {
     const cursorCfg = JSON.parse(readFileSync(join('templates', dir, 'cursor-mcp.json'), 'utf8'));
