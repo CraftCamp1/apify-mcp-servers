@@ -385,6 +385,42 @@ export const SERVERS = {
     glamaUrl: 'https://glama.ai/mcp/connectors/io.github.CraftCamp1/ai-models-benchmarks-pricing-mcp',
     tools: ['search_llm_models_pricing', 'compare_model_costs', 'search_huggingface_models', 'build_ai_stack_recommendation'],
   },
+  'cybersecurity-threat-ioc-mcp': {
+    title: 'Cybersecurity Threat Intel & SOC IOC Triage MCP',
+    description: 'Triage public IPs, ASNs, domains, URLs, and CVEs across Shodan InternetDB, RIPEstat BGP/RPKI, 5-RIR RDAP, Feodo C2, Spamhaus DROP/ASN-DROP, OpenPhish, CINSscore, Tor Exits, CISA KEV, and FIRST EPSS over pure HTTP.',
+    oauthUrl: 'https://mcp.apify.com/?tools=salmon_chaparral/cybersecurity-threat-ioc-mcp',
+    standbyUrl: 'https://salmon-chaparral--cybersecurity-threat-ioc-mcp.apify.actor/mcp',
+    storeUrl: 'https://apify.com/salmon_chaparral/cybersecurity-threat-ioc-mcp',
+    glamaUrl: 'https://glama.ai/mcp/connectors/io.github.CraftCamp1/cybersecurity-threat-ioc-mcp',
+    tools: ['triage_ip_ioc', 'inspect_asn_network', 'check_threat_feeds_ioc', 'generate_soc_triage_brief'],
+  },
+  'b2b-entity-lei-registry-mcp': {
+    title: 'B2B Entity Resolution, GLEIF LEI, SEC & KYB MCP',
+    description: 'Resolve global corporate entities via GLEIF LEI Level 2 parent/subsidiary ownership trees, SEC EDGAR filings, OpenFIGI securities mapping, Wikidata profiles, and live EU VIES VAT validation over pure HTTP.',
+    oauthUrl: 'https://mcp.apify.com/?tools=salmon_chaparral/b2b-entity-lei-registry-mcp',
+    standbyUrl: 'https://salmon-chaparral--b2b-entity-lei-registry-mcp.apify.actor/mcp',
+    storeUrl: 'https://apify.com/salmon_chaparral/b2b-entity-lei-registry-mcp',
+    glamaUrl: 'https://glama.ai/mcp/connectors/io.github.CraftCamp1/b2b-entity-lei-registry-mcp',
+    tools: ['search_corporate_entities', 'get_lei_ownership_tree', 'lookup_entity_filings_profile', 'build_kyb_entity_dossier'],
+  },
+  'patent-trademark-ip-intel-mcp': {
+    title: 'Patent, Trademark & IP Intelligence MCP',
+    description: 'Search 40M+ global patents across US, EP, WO, CN, JP, and KR offices, extract prior-art citation graphs and Crossref/OpenAlex paper links, and audit US Copyright, SEC EDGAR IP filings, and USPTO notices over pure HTTP.',
+    oauthUrl: 'https://mcp.apify.com/?tools=salmon_chaparral/patent-trademark-ip-intel-mcp',
+    standbyUrl: 'https://salmon-chaparral--patent-trademark-ip-intel-mcp.apify.actor/mcp',
+    storeUrl: 'https://apify.com/salmon_chaparral/patent-trademark-ip-intel-mcp',
+    glamaUrl: 'https://glama.ai/mcp/connectors/io.github.CraftCamp1/patent-trademark-ip-intel-mcp',
+    tools: ['search_patents', 'inspect_patent_citations', 'search_ip_disclosures', 'build_assignee_ip_dossier'],
+  },
+  'nonprofit-charity-990-intel-mcp': {
+    title: 'Nonprofit, Charity & IRS Form 990 Intel MCP',
+    description: 'Query US IRS 501(c) nonprofits via ProPublica v2, extract multi-year Form 990 financial statements and governance ratios, audit USAspending.gov grants and open Grants.gov RFPs, and check ACNC charities over pure HTTP.',
+    oauthUrl: 'https://mcp.apify.com/?tools=salmon_chaparral/nonprofit-charity-990-intel-mcp',
+    standbyUrl: 'https://salmon-chaparral--nonprofit-charity-990-intel-mcp.apify.actor/mcp',
+    storeUrl: 'https://apify.com/salmon_chaparral/nonprofit-charity-990-intel-mcp',
+    glamaUrl: 'https://glama.ai/mcp/connectors/io.github.CraftCamp1/nonprofit-charity-990-intel-mcp',
+    tools: ['search_nonprofits_990', 'get_nonprofit_990_financials', 'search_federal_grants_awards', 'build_nonprofit_due_diligence_dossier'],
+  },
 };
 
 export function resolveEndpoint(slug, { direct = false } = {}) {
@@ -527,7 +563,7 @@ function printHelp() {
     '',
     'Available server slugs:',
     ...Object.entries(SERVERS).map(([slug, info]) => `  ${slug.padEnd(30)} ${info.title}`),
-    '  all                            All 42 servers bundled on mcp.apify.com',
+    '  all                            All 46 servers bundled on mcp.apify.com',
   ];
   process.stdout.write(`${lines.join('\n')}\n`);
 }

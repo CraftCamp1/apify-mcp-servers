@@ -1,0 +1,300 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>GLEIF LEI Ownership Trees, SEC EDGAR Filings, OpenFIGI &amp; EU VIES VAT KYB MCP Server</title>
+  <meta name="description" content="Pure-HTTP Streamable HTTP MCP server for B2B entity resolution via GLEIF LEI Level 2 ownership trees, SEC EDGAR filings, OpenFIGI securities IDs, Wikidata profiles, and EU VIES VAT validation." />
+  <link rel="canonical" href="https://craftcamp1.github.io/apify-mcp-servers/servers/b2b-entity-lei-registry-mcp.html" />
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="CraftCamp1 Apify Remote MCP Servers" />
+  <meta property="og:locale" content="en_US" />
+  <meta property="og:title" content="GLEIF LEI Ownership Trees, SEC EDGAR Filings, OpenFIGI &amp; EU VIES VAT KYB MCP Server" />
+  <meta property="og:description" content="Pure-HTTP Streamable HTTP MCP server for B2B entity resolution via GLEIF LEI Level 2 ownership trees, SEC EDGAR filings, OpenFIGI securities IDs, Wikidata profiles, and EU VIES VAT validation." />
+  <meta property="og:url" content="https://craftcamp1.github.io/apify-mcp-servers/servers/b2b-entity-lei-registry-mcp.html" />
+  <meta property="og:image" content="https://craftcamp1.github.io/apify-mcp-servers/og-card.png" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:image:alt" content="GLEIF LEI Ownership Trees, SEC EDGAR Filings, OpenFIGI &amp; EU VIES VAT KYB MCP Server" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="GLEIF LEI Ownership Trees, SEC EDGAR Filings, OpenFIGI &amp; EU VIES VAT KYB MCP Server" />
+  <meta name="twitter:description" content="Pure-HTTP Streamable HTTP MCP server for B2B entity resolution via GLEIF LEI Level 2 ownership trees, SEC EDGAR filings, OpenFIGI securities IDs, Wikidata profiles, and EU VIES VAT validation." />
+  <meta name="twitter:image" content="https://craftcamp1.github.io/apify-mcp-servers/og-card.png" />
+  <link rel="stylesheet" href="../style.css" />
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "SoftwareApplication",
+      "name": "B2B Entity Resolution, GLEIF LEI, SEC & KYB MCP",
+      "applicationCategory": "BusinessApplication",
+      "operatingSystem": "Web, Cloud (Streamable HTTP MCP)",
+      "url": "https://craftcamp1.github.io/apify-mcp-servers/servers/b2b-entity-lei-registry-mcp.html",
+      "downloadUrl": "https://apify.com/salmon_chaparral/b2b-entity-lei-registry-mcp",
+      "installUrl": "https://salmon-chaparral--b2b-entity-lei-registry-mcp.apify.actor/mcp",
+      "softwareVersion": "1.0.1",
+      "description": "Pure-HTTP Streamable HTTP MCP server for B2B entity resolution via GLEIF LEI Level 2 ownership trees, SEC EDGAR filings, OpenFIGI securities IDs, Wikidata profiles, and EU VIES VAT validation.",
+      "author": {
+        "@type": "Organization",
+        "name": "CraftCamp1",
+        "url": "https://github.com/CraftCamp1"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "CraftCamp1",
+        "url": "https://github.com/CraftCamp1"
+      },
+      "featureList": [
+        "search_corporate_entities: Search official GLEIF corporate entity records by company legal name, fuzzy name, exact 20-char LEI, or 12-char ISIN with optional ISO-2 country filter. Returns registration status, renewal dates, legal/HQ addresses, BICs, and registration authority IDs.",
+        "get_lei_ownership_tree: Retrieve the official GLEIF Level 2 corporate ownership hierarchy for a 20-char LEI or company name: target entity, direct parent, ultimate parent, direct children, ultimate children totals, and subsidiary jurisdiction distribution.",
+        "lookup_entity_filings_profile: Cross-reference a corporate entity by stock ticker, SEC CIK, or company name across SEC EDGAR submissions (SIC, EIN, exchanges, recent 10-K/10-Q/8-K/20-F filings), OpenFIGI v3 securities IDs, Wikidata corporate metadata, and optional European Commission EU VIES VAT validation.",
+        "build_kyb_entity_dossier: Build a complete enterprise KYB compliance dossier combining GLEIF LEI registration, Level 2 parent/subsidiary ownership tree, SEC EDGAR filings, OpenFIGI securities IDs, Wikidata profile, optional EU VIES VAT validation, optional DNS/SPF/DMARC check, KYB completeness score (0-100), and compliance flags."
+      ],
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "USD",
+        "availability": "https://schema.org/InStock",
+        "description": "$0.0012-$0.0005 per GLEIF LEI, ownership tree, or filings profile lookup, $0.0025-$0.0010 per unified enterprise KYB compliance dossier (unknown LEIs and invalid inputs never billed)."
+      }
+    },
+    {
+      "@type": "ItemList",
+      "name": "B2B Entity Resolution, GLEIF LEI, SEC & KYB MCP \u2014 MCP Tools (4)",
+      "numberOfItems": 4,
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "search_corporate_entities",
+          "description": "Search official GLEIF corporate entity records by company legal name, fuzzy name, exact 20-char LEI, or 12-char ISIN with optional ISO-2 country filter. Returns registration status, renewal dates, legal/HQ addresses, BICs, and registration authority IDs.",
+          "url": "https://craftcamp1.github.io/apify-mcp-servers/servers/b2b-entity-lei-registry-mcp.html#tools"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "get_lei_ownership_tree",
+          "description": "Retrieve the official GLEIF Level 2 corporate ownership hierarchy for a 20-char LEI or company name: target entity, direct parent, ultimate parent, direct children, ultimate children totals, and subsidiary jurisdiction distribution.",
+          "url": "https://craftcamp1.github.io/apify-mcp-servers/servers/b2b-entity-lei-registry-mcp.html#tools"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "lookup_entity_filings_profile",
+          "description": "Cross-reference a corporate entity by stock ticker, SEC CIK, or company name across SEC EDGAR submissions (SIC, EIN, exchanges, recent 10-K/10-Q/8-K/20-F filings), OpenFIGI v3 securities IDs, Wikidata corporate metadata, and optional European Commission EU VIES VAT validation.",
+          "url": "https://craftcamp1.github.io/apify-mcp-servers/servers/b2b-entity-lei-registry-mcp.html#tools"
+        },
+        {
+          "@type": "ListItem",
+          "position": 4,
+          "name": "build_kyb_entity_dossier",
+          "description": "Build a complete enterprise KYB compliance dossier combining GLEIF LEI registration, Level 2 parent/subsidiary ownership tree, SEC EDGAR filings, OpenFIGI securities IDs, Wikidata profile, optional EU VIES VAT validation, optional DNS/SPF/DMARC check, KYB completeness score (0-100), and compliance flags.",
+          "url": "https://craftcamp1.github.io/apify-mcp-servers/servers/b2b-entity-lei-registry-mcp.html#tools"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Do I need GLEIF, OpenFIGI, or EU VIES API keys?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. GLEIF API v1, SEC EDGAR, OpenFIGI, Wikidata, and European Commission EU VIES VAT validation run over zero-key public HTTPS at 256MB RAM."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can I resolve corporate parents from a subsidiary 20-character LEI?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. get_lei_ownership_tree resolves both directParent and ultimateParent legal entities automatically from either a 20-char LEI or company name."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How do I connect B2B Entity Resolution & KYB MCP to Claude Desktop or Cursor?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Use https://salmon-chaparral--b2b-entity-lei-registry-mcp.apify.actor/mcp with Authorization: Bearer YOUR_APIFY_TOKEN."
+          }
+        }
+      ]
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Apify Remote MCP Servers",
+          "item": "https://craftcamp1.github.io/apify-mcp-servers/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "B2B Entity Resolution, GLEIF LEI, SEC & KYB MCP",
+          "item": "https://craftcamp1.github.io/apify-mcp-servers/servers/b2b-entity-lei-registry-mcp.html"
+        }
+      ]
+    }
+  ]
+}
+  </script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="wrap">
+      <nav class="breadcrumb" aria-label="Breadcrumb">
+        <a href="../">&larr; All Remote MCP Servers</a> &middot;
+        <a href="../llms.txt">llms.txt</a> &middot;
+        <a href="../llms-full.txt">llms-full.txt</a>
+      </nav>
+      <div class="card-top">
+        <div>
+          <div class="eyebrow">Hosted Streamable HTTP MCP &middot; Official Registry <code>io.github.CraftCamp1/b2b-entity-lei-registry-mcp</code></div>
+          <h1>B2B Entity Resolution, GLEIF LEI, SEC &amp; KYB MCP</h1>
+        </div>
+        <a href="https://glama.ai/mcp/connectors/io.github.CraftCamp1/b2b-entity-lei-registry-mcp" target="_blank" rel="noopener">
+          <img src="https://glama.ai/mcp/connectors/io.github.CraftCamp1/b2b-entity-lei-registry-mcp/badges/score.svg" alt="B2B Entity Resolution, GLEIF LEI, SEC &amp; KYB MCP Glama connector score" height="24" />
+        </a>
+      </div>
+      <p class="lead">Resolve global corporate entities via GLEIF LEI Level 2 parent/subsidiary ownership trees, SEC EDGAR filings, OpenFIGI securities mapping, Wikidata profiles, and live EU VIES VAT validation over pure HTTP.</p>
+      <div class="header-actions">
+        <a class="btn btn-primary" href="https://apify.com/salmon_chaparral/b2b-entity-lei-registry-mcp" target="_blank" rel="noopener">Open on Apify Store</a>
+        <a class="btn btn-secondary" href="https://glama.ai/mcp/connectors/io.github.CraftCamp1/b2b-entity-lei-registry-mcp" target="_blank" rel="noopener">Glama Connector</a>
+        <a class="btn btn-secondary" href="https://github.com/CraftCamp1/apify-mcp-servers" target="_blank" rel="noopener">GitHub &amp; CLI Bridge</a>
+      </div>
+    </div>
+  </header>
+
+  <main class="wrap page-main">
+    <section class="panel">
+      <h2>Endpoints &amp; Pricing</h2>
+      <p><strong>Direct Standby Endpoint (Bearer Token):</strong></p>
+      <div class="endpoint"><code>https://salmon-chaparral--b2b-entity-lei-registry-mcp.apify.actor/mcp</code></div>
+      <p style="margin-top:12px;"><strong>OAuth / Apify Proxy Endpoint:</strong></p>
+      <div class="endpoint"><code>https://mcp.apify.com/?tools=salmon_chaparral/b2b-entity-lei-registry-mcp</code></div>
+      <p class="note" style="margin-top:12px;"><strong>Pay-Per-Event Pricing:</strong> $0.0012-$0.0005 per GLEIF LEI, ownership tree, or filings profile lookup, $0.0025-$0.0010 per unified enterprise KYB compliance dossier (unknown LEIs and invalid inputs never billed).</p>
+    </section>
+
+    <section class="panel" id="tools">
+      <h2>MCP Tools</h2>
+      <div class="table-wrap">
+        <table class="tool-table">
+          <thead>
+            <tr><th>Tool</th><th>Key Parameters</th><th>Description</th></tr>
+          </thead>
+          <tbody>
+          <tr><td><code>search_corporate_entities</code></td><td><code>query, countryCode, limit</code></td><td>Search official GLEIF corporate entity records by company legal name, fuzzy name, exact 20-char LEI, or 12-char ISIN with optional ISO-2 country filter.</td></tr>
+          <tr><td><code>get_lei_ownership_tree</code></td><td><code>leiOrName, maxChildren</code></td><td>Retrieve the official GLEIF Level 2 corporate ownership hierarchy: direct parent, ultimate parent, direct children, and subsidiary jurisdiction breakdown.</td></tr>
+          <tr><td><code>lookup_entity_filings_profile</code></td><td><code>query, vatCountryCode, vatNumber, maxFilings</code></td><td>Cross-reference a corporate entity across SEC EDGAR submissions, OpenFIGI securities IDs, Wikidata profiles, and live European Commission EU VIES VAT validation.</td></tr>
+          <tr><td><code>build_kyb_entity_dossier</code></td><td><code>query, countryCode, vatCountryCode, vatNumber, domain</code></td><td>Build a complete enterprise KYB compliance dossier combining GLEIF LEI, ownership tree, SEC EDGAR filings, OpenFIGI, Wikidata, EU VIES VAT, and corporate DNS posture.</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+<!-- MCP-CONFIG-GENERATOR -->
+    <section class="panel" id="config-generator" aria-label="Interactive MCP Client Config Generator">
+      <h2>1-Click MCP Client Config Generator</h2>
+      <p class="note" style="margin-bottom:14px;">Select your AI client and click <strong>Copy Config</strong> to connect directly to <code>https://salmon-chaparral--b2b-entity-lei-registry-mcp.apify.actor/mcp</code>.</p>
+      <div class="cfg-widget" data-mcp-config-generator data-slug="b2b-entity-lei-registry-mcp" data-title="B2B Entity Resolution, GLEIF LEI, SEC &amp; KYB MCP"></div>
+    </section>
+
+    <section class="panel">
+      <h2>CLI &amp; Advanced Connect Options</h2>
+      <h3>Claude Code</h3>
+      <pre><code>claude mcp add --transport http b2b-entity-lei-registry \
+  "https://salmon-chaparral--b2b-entity-lei-registry-mcp.apify.actor/mcp" --header "Authorization: Bearer YOUR_APIFY_TOKEN"</code></pre>
+      <h3>Stdio-Only Clients (Zero-Dependency CLI Bridge)</h3>
+      <pre><code>APIFY_TOKEN=apify_api_... npx -y github:CraftCamp1/apify-mcp-servers b2b-entity-lei-registry-mcp --direct</code></pre>
+    </section>
+
+    <section class="panel">
+      <h2>Ready-to-Run Apify Task Templates</h2>
+      <p class="note">Pre-configured Apify Store tasks you can run in one click or invoke via API:</p>
+      <ul class="task-list">
+        <li><a href="https://apify.com/salmon_chaparral/b2b-entity-lei-registry-mcp/examples/gleif-lei-corporate-entity-search-api" target="_blank" rel="noopener">GLEIF LEI Corporate Entity &amp; ISIN Search JSON API</a></li>
+        <li><a href="https://apify.com/salmon_chaparral/b2b-entity-lei-registry-mcp/examples/gleif-lei-parent-subsidiary-ownership-tree" target="_blank" rel="noopener">GLEIF LEI Corporate Parent &amp; Subsidiary Tree API</a></li>
+        <li><a href="https://apify.com/salmon_chaparral/b2b-entity-lei-registry-mcp/examples/sec-edgar-openfigi-eu-vies-kyb-dossier" target="_blank" rel="noopener">Enterprise KYB Dossier: LEI, SEC EDGAR &amp; EU VAT API</a></li>
+      </ul>
+    </section>
+
+    <section class="panel">
+      <h2>FAQ</h2>
+      <details class="faq-item"><summary>Do I need GLEIF, OpenFIGI, or EU VIES API keys?</summary><p>No. GLEIF API v1, SEC EDGAR, OpenFIGI, Wikidata, and European Commission EU VIES VAT validation run over zero-key public HTTPS at 256MB RAM.</p></details>
+      <details class="faq-item"><summary>Can I resolve corporate parents from a subsidiary 20-character LEI?</summary><p>Yes. get_lei_ownership_tree resolves both directParent and ultimateParent legal entities automatically from either a 20-char LEI or company name.</p></details>
+      <details class="faq-item"><summary>How do I connect B2B Entity Resolution &amp; KYB MCP to Claude Desktop or Cursor?</summary><p>Use https://salmon-chaparral--b2b-entity-lei-registry-mcp.apify.actor/mcp with Authorization: Bearer YOUR_APIFY_TOKEN.</p></details>
+    </section>
+
+    <section class="panel">
+      <h2>More Hosted MCP Servers</h2>
+      <div class="sibling-links">
+        <a href="./ats-career-jobs-mcp.html">Multi-ATS Career Jobs MCP</a>
+        <a href="./domain-contact-tech-enricher.html">Domain Contact &amp; Tech Stack Enricher</a>
+        <a href="./shopify-store-intel.html">Shopify Store Intel</a>
+        <a href="./seo-llms-auditor.html">Technical SEO &amp; llms.txt AI Auditor</a>
+        <a href="./mobile-app-store-intel.html">Mobile App Store Intel (iOS &amp; Android)</a>
+        <a href="./news-rss-article-mcp.html">Google News, RSS/Atom Feeds &amp; Article Extractor (MCP)</a>
+        <a href="./prediction-markets-mcp.html">Polymarket, Kalshi &amp; Prediction Markets Odds MCP</a>
+        <a href="./sec-edgar-filings-mcp.html">SEC EDGAR Filings, XBRL, Form 4 &amp; Form D Intel (MCP)</a>
+        <a href="./substack-podcast-intel.html">Substack Newsletters &amp; Podcast Creator Intel (MCP)</a>
+        <a href="./extension-plugin-intel.html">Chrome, Firefox, VS Code &amp; WordPress Plugin Intel (MCP)</a>
+        <a href="./events-discovery-mcp.html">Luma, Eventbrite &amp; Meetup Events + Organizer Intel (MCP)</a>
+        <a href="./startup-company-registry-mcp.html">YC Startups, UK Companies House, SIRENE &amp; GLEIF MCP</a>
+        <a href="./pdf-document-markdown-mcp.html">PDF, Office &amp; Webpage-to-Markdown Extractor + RAG Chunker (MCP)</a>
+        <a href="./crypto-defi-markets-mcp.html">Crypto, DeFi &amp; Perps Intel: DexScreener, DefiLlama &amp; Perps MCP</a>
+        <a href="./github-repo-health-mcp.html">GitHub Repo Health, Bus-Factor &amp; Dependency Intel MCP</a>
+        <a href="./npm-pypi-package-intel-mcp.html">npm &amp; PyPI Package Health, Downloads &amp; OSV Vulnerability MCP</a>
+        <a href="./saas-pricing-changelog-mcp.html">SaaS Pricing, Changelog, RSS &amp; Status Page Intel MCP</a>
+        <a href="./academic-papers-patents-mcp.html">arXiv, OpenAlex, Crossref, PubMed &amp; Patents Intel MCP</a>
+        <a href="./government-grants-tenders-mcp.html">US Grants.gov, USAspending, TED EU &amp; UK Tenders MCP</a>
+        <a href="./api-status-changelog-mcp.html">API Statuspage, Incidents &amp; Developer Changelog MCP</a>
+        <a href="./ecommerce-price-stock-watch-mcp.html">E-Commerce Price, Discount &amp; Stock Watcher MCP</a>
+        <a href="./domain-whois-ssl-security-mcp.html">Domain WHOIS, SSL, DNS &amp; Security Headers MCP</a>
+        <a href="./cloud-pricing-gpu-rates-mcp.html">Cloud Pricing, GPU Rates &amp; LLM API Cost MCP</a>
+        <a href="./cve-exploit-advisory-mcp.html">CVE, CISA KEV, EPSS &amp; Security Advisory MCP</a>
+        <a href="./sanctions-pep-compliance-mcp.html">Sanctions, PEP, OFAC, UN, UK, EU &amp; GLEIF LEI Compliance MCP</a>
+        <a href="./company-tech-hiring-signals-mcp.html">Company Tech Stack, Hiring Velocity &amp; GTM Signals MCP</a>
+        <a href="./hn-reddit-producthunt-pulse-mcp.html">Hacker News, Product Hunt, Lobste.rs &amp; Dev.to Pulse MCP</a>
+        <a href="./real-estate-macro-rates-mcp.html">Real Estate, Mortgage, Treasury &amp; Macro Rates MCP</a>
+        <a href="./docker-helm-k8s-registry-mcp.html">Docker Hub, OCI, Helm &amp; Runtime EOL Registry Intel MCP</a>
+        <a href="./flights-weather-geodata-mcp.html">Flights METAR/TAF, Weather, Air Quality &amp; Geodata Intel MCP</a>
+        <a href="./fda-clinical-trials-drugs-mcp.html">FDA Drug Labels, Recalls, FAERS &amp; Clinical Trials MCP</a>
+        <a href="./sports-scores-schedules-stats-mcp.html">Sports Scores, Schedules, Standings &amp; F1/NHL/MLB MCP</a>
+        <a href="./open-data-census-demographics-mcp.html">Open Data Census, World Bank &amp; Eurostat Demographics MCP</a>
+        <a href="./legal-court-dockets-legislation-mcp.html">Legal Federal Register, eCFR, Court Dockets &amp; Bills MCP</a>
+        <a href="./email-dns-deliverability-mcp.html">Email Deliverability, DNS Auth &amp; Domain Reputation MCP</a>
+        <a href="./fx-commodities-central-banks-mcp.html">FX Rates, Commodities, Yields &amp; Central Banks MCP</a>
+        <a href="./open-science-arxiv-pubmed-mcp.html">Open Science PubMed, arXiv, bioRxiv &amp; DOI Citations MCP</a>
+        <a href="./carbon-esg-energy-grid-mcp.html">Carbon Intensity, ESG Energy Grid, Air Quality &amp; Solar MCP</a>
+        <a href="./geospatial-osm-routing-mcp.html">Geospatial OSM Routing, Geocoding, POI &amp; Holidays MCP</a>
+        <a href="./media-podcasts-books-movies-mcp.html">Books, Podcasts, TV, Music &amp; Wikipedia Knowledge MCP</a>
+        <a href="./supply-chain-maritime-trade-mcp.html">Supply Chain, Tariffs, Maritime Ports &amp; Trade MCP</a>
+        <a href="./ai-models-benchmarks-pricing-mcp.html">AI Models, LLM Pricing, HuggingFace &amp; Benchmarks MCP</a>
+        <a href="./cybersecurity-threat-ioc-mcp.html">Cybersecurity Threat Intel &amp; SOC IOC Triage MCP</a>
+        <a href="./patent-trademark-ip-intel-mcp.html">Patent, Trademark &amp; IP Intelligence MCP</a>
+        <a href="./nonprofit-charity-990-intel-mcp.html">Nonprofit, Charity &amp; IRS Form 990 Intel MCP</a>
+      </div>
+    </section>
+
+    <!-- GEMININEON-CROSS-LINK -->
+    <section class="cross-promo" aria-label="GeminiNeon JetBrains Marketplace Plugins">
+      <div class="cross-promo-copy">
+        <div class="cross-promo-kicker">Sibling Developer Tools &middot; GeminiNeon</div>
+        <h2>Building in IntelliJ IDEA, WebStorm, PyCharm, GoLand, or Rider?</h2>
+        <p>Explore our <strong>41 offline, pure-JVM JetBrains Marketplace plugins</strong> for OpenAPI, Docker/K8s, Terraform, CloudFormation, CI/CD, and security linting &mdash; free core tier + 30-day Pro trial.</p>
+      </div>
+      <a class="btn btn-primary" href="https://craftcamp1.github.io/geminineon-jetbrains-plugins/" target="_blank" rel="noopener">Browse 41 JetBrains Plugins &rarr;</a>
+    </section>
+  </main>
+
+  <footer class="site-footer wrap">
+    <span>Published by <a href="https://github.com/CraftCamp1">CraftCamp1</a> &middot; <a href="../">Hub</a> &middot; <a href="../llms.txt">llms.txt</a> &middot; <a href="../llms-full.txt">llms-full.txt</a> &middot; <a href="../sitemap.xml">sitemap.xml</a> &middot; <a href="https://craftcamp1.github.io/geminineon-jetbrains-plugins/" target="_blank" rel="noopener">GeminiNeon JetBrains Plugins (41)</a></span>
+  </footer>
+  <script src="../mcp-config.js"></script>
+</body>
+</html>

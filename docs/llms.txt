@@ -7,7 +7,7 @@
 - GitHub & Stdio Bridge CLI (MIT): https://github.com/CraftCamp1/apify-mcp-servers
 - Apify Store Profile: https://apify.com/salmon_chaparral
 - Official MCP Registry: https://registry.modelcontextprotocol.io/v0/servers?search=CraftCamp1
-- All-in-One 42-Server OAuth MCP Bundle: `https://mcp.apify.com/?tools=salmon_chaparral/ats-career-jobs-mcp,salmon_chaparral/domain-contact-tech-enricher,salmon_chaparral/shopify-store-intel,salmon_chaparral/seo-llms-auditor,salmon_chaparral/mobile-app-store-intel,salmon_chaparral/news-rss-article-mcp,salmon_chaparral/prediction-markets-mcp,salmon_chaparral/sec-edgar-filings-mcp,salmon_chaparral/substack-podcast-intel,salmon_chaparral/extension-plugin-intel,salmon_chaparral/events-discovery-mcp,salmon_chaparral/startup-company-registry-mcp,salmon_chaparral/pdf-document-markdown-mcp,salmon_chaparral/crypto-defi-markets-mcp,salmon_chaparral/github-repo-health-mcp,salmon_chaparral/npm-pypi-package-intel-mcp,salmon_chaparral/saas-pricing-changelog-mcp,salmon_chaparral/academic-papers-patents-mcp,salmon_chaparral/government-grants-tenders-mcp,salmon_chaparral/api-status-changelog-mcp,salmon_chaparral/ecommerce-price-stock-watch-mcp,salmon_chaparral/domain-whois-ssl-security-mcp,salmon_chaparral/cloud-pricing-gpu-rates-mcp,salmon_chaparral/cve-exploit-advisory-mcp,salmon_chaparral/sanctions-pep-compliance-mcp,salmon_chaparral/company-tech-hiring-signals-mcp,salmon_chaparral/hn-reddit-producthunt-pulse-mcp,salmon_chaparral/real-estate-macro-rates-mcp,salmon_chaparral/docker-helm-k8s-registry-mcp,salmon_chaparral/flights-weather-geodata-mcp,salmon_chaparral/fda-clinical-trials-drugs-mcp,salmon_chaparral/sports-scores-schedules-stats-mcp,salmon_chaparral/open-data-census-demographics-mcp,salmon_chaparral/legal-court-dockets-legislation-mcp,salmon_chaparral/email-dns-deliverability-mcp,salmon_chaparral/fx-commodities-central-banks-mcp,salmon_chaparral/open-science-arxiv-pubmed-mcp,salmon_chaparral/carbon-esg-energy-grid-mcp,salmon_chaparral/geospatial-osm-routing-mcp,salmon_chaparral/media-podcasts-books-movies-mcp,salmon_chaparral/supply-chain-maritime-trade-mcp,salmon_chaparral/ai-models-benchmarks-pricing-mcp`
+- All-in-One 46-Server OAuth MCP Bundle: `https://mcp.apify.com/?tools=salmon_chaparral/ats-career-jobs-mcp,salmon_chaparral/domain-contact-tech-enricher,salmon_chaparral/shopify-store-intel,salmon_chaparral/seo-llms-auditor,salmon_chaparral/mobile-app-store-intel,salmon_chaparral/news-rss-article-mcp,salmon_chaparral/prediction-markets-mcp,salmon_chaparral/sec-edgar-filings-mcp,salmon_chaparral/substack-podcast-intel,salmon_chaparral/extension-plugin-intel,salmon_chaparral/events-discovery-mcp,salmon_chaparral/startup-company-registry-mcp,salmon_chaparral/pdf-document-markdown-mcp,salmon_chaparral/crypto-defi-markets-mcp,salmon_chaparral/github-repo-health-mcp,salmon_chaparral/npm-pypi-package-intel-mcp,salmon_chaparral/saas-pricing-changelog-mcp,salmon_chaparral/academic-papers-patents-mcp,salmon_chaparral/government-grants-tenders-mcp,salmon_chaparral/api-status-changelog-mcp,salmon_chaparral/ecommerce-price-stock-watch-mcp,salmon_chaparral/domain-whois-ssl-security-mcp,salmon_chaparral/cloud-pricing-gpu-rates-mcp,salmon_chaparral/cve-exploit-advisory-mcp,salmon_chaparral/sanctions-pep-compliance-mcp,salmon_chaparral/company-tech-hiring-signals-mcp,salmon_chaparral/hn-reddit-producthunt-pulse-mcp,salmon_chaparral/real-estate-macro-rates-mcp,salmon_chaparral/docker-helm-k8s-registry-mcp,salmon_chaparral/flights-weather-geodata-mcp,salmon_chaparral/fda-clinical-trials-drugs-mcp,salmon_chaparral/sports-scores-schedules-stats-mcp,salmon_chaparral/open-data-census-demographics-mcp,salmon_chaparral/legal-court-dockets-legislation-mcp,salmon_chaparral/email-dns-deliverability-mcp,salmon_chaparral/fx-commodities-central-banks-mcp,salmon_chaparral/open-science-arxiv-pubmed-mcp,salmon_chaparral/carbon-esg-energy-grid-mcp,salmon_chaparral/geospatial-osm-routing-mcp,salmon_chaparral/media-podcasts-books-movies-mcp,salmon_chaparral/supply-chain-maritime-trade-mcp,salmon_chaparral/ai-models-benchmarks-pricing-mcp,salmon_chaparral/cybersecurity-threat-ioc-mcp,salmon_chaparral/b2b-entity-lei-registry-mcp,salmon_chaparral/patent-trademark-ip-intel-mcp,salmon_chaparral/nonprofit-charity-990-intel-mcp`
 
 ## Runnable Zero-Auth Starter Templates (6)
 
@@ -616,3 +616,55 @@ APIFY_TOKEN=apify_api_... npx -y github:CraftCamp1/apify-mcp-servers <slug>
 - Task: [Live OpenRouter & LiteLLM LLM Token Pricing JSON API](https://apify.com/salmon_chaparral/ai-models-benchmarks-pricing-mcp/examples/live-openrouter-litellm-llm-pricing-catalog)
 - Task: [Multi-Model LLM Monthly TCO & Cache Savings API](https://apify.com/salmon_chaparral/ai-models-benchmarks-pricing-mcp/examples/llm-monthly-tco-prompt-cache-cost-comparison)
 - Task: [HuggingFace Trending Models & AI Stack Advisor API](https://apify.com/salmon_chaparral/ai-models-benchmarks-pricing-mcp/examples/huggingface-trending-models-ai-stack-advisor)
+
+### 43. Cybersecurity Threat Intel & SOC IOC Triage MCP
+- Docs Page: https://craftcamp1.github.io/apify-mcp-servers/servers/cybersecurity-threat-ioc-mcp.html
+- Apify Store: https://apify.com/salmon_chaparral/cybersecurity-threat-ioc-mcp
+- OAuth MCP Endpoint: `https://mcp.apify.com/?tools=salmon_chaparral/cybersecurity-threat-ioc-mcp`
+- Direct Standby MCP Endpoint: `https://salmon-chaparral--cybersecurity-threat-ioc-mcp.apify.actor/mcp`
+- Glama Connector: https://glama.ai/mcp/connectors/io.github.CraftCamp1/cybersecurity-threat-ioc-mcp
+- Official Registry ID: `io.github.CraftCamp1/cybersecurity-threat-ioc-mcp`
+- Tools: `triage_ip_ioc`, `inspect_asn_network`, `check_threat_feeds_ioc`, `generate_soc_triage_brief`
+- Pricing: $0.0012-$0.0005 per IP, ASN, or threat feed IOC enrichment record, $0.0025-$0.0010 per unified executive SOC triage brief (private RFC1918 IPs and malformed indicators never billed).
+- Task: [Shodan InternetDB, EPSS & IP IOC Triage JSON API](https://apify.com/salmon_chaparral/cybersecurity-threat-ioc-mcp/examples/shodan-internetdb-ip-ioc-triage-api)
+- Task: [RIPEstat BGP ASN, CIDR Prefix & RIR RDAP Inspector API](https://apify.com/salmon_chaparral/cybersecurity-threat-ioc-mcp/examples/ripestat-bgp-asn-prefix-rdap-inspector)
+- Task: [Executive SOC IOC Triage Brief & CISA KEV API](https://apify.com/salmon_chaparral/cybersecurity-threat-ioc-mcp/examples/cisa-kev-feodo-spamhaus-soc-triage-brief)
+
+### 44. B2B Entity Resolution, GLEIF LEI, SEC & KYB MCP
+- Docs Page: https://craftcamp1.github.io/apify-mcp-servers/servers/b2b-entity-lei-registry-mcp.html
+- Apify Store: https://apify.com/salmon_chaparral/b2b-entity-lei-registry-mcp
+- OAuth MCP Endpoint: `https://mcp.apify.com/?tools=salmon_chaparral/b2b-entity-lei-registry-mcp`
+- Direct Standby MCP Endpoint: `https://salmon-chaparral--b2b-entity-lei-registry-mcp.apify.actor/mcp`
+- Glama Connector: https://glama.ai/mcp/connectors/io.github.CraftCamp1/b2b-entity-lei-registry-mcp
+- Official Registry ID: `io.github.CraftCamp1/b2b-entity-lei-registry-mcp`
+- Tools: `search_corporate_entities`, `get_lei_ownership_tree`, `lookup_entity_filings_profile`, `build_kyb_entity_dossier`
+- Pricing: $0.0012-$0.0005 per GLEIF LEI, ownership tree, or filings profile lookup, $0.0025-$0.0010 per unified enterprise KYB compliance dossier (unknown LEIs and invalid inputs never billed).
+- Task: [GLEIF LEI Corporate Entity & ISIN Search JSON API](https://apify.com/salmon_chaparral/b2b-entity-lei-registry-mcp/examples/gleif-lei-corporate-entity-search-api)
+- Task: [GLEIF LEI Corporate Parent & Subsidiary Tree API](https://apify.com/salmon_chaparral/b2b-entity-lei-registry-mcp/examples/gleif-lei-parent-subsidiary-ownership-tree)
+- Task: [Enterprise KYB Dossier: LEI, SEC EDGAR & EU VAT API](https://apify.com/salmon_chaparral/b2b-entity-lei-registry-mcp/examples/sec-edgar-openfigi-eu-vies-kyb-dossier)
+
+### 45. Patent, Trademark & IP Intelligence MCP
+- Docs Page: https://craftcamp1.github.io/apify-mcp-servers/servers/patent-trademark-ip-intel-mcp.html
+- Apify Store: https://apify.com/salmon_chaparral/patent-trademark-ip-intel-mcp
+- OAuth MCP Endpoint: `https://mcp.apify.com/?tools=salmon_chaparral/patent-trademark-ip-intel-mcp`
+- Direct Standby MCP Endpoint: `https://salmon-chaparral--patent-trademark-ip-intel-mcp.apify.actor/mcp`
+- Glama Connector: https://glama.ai/mcp/connectors/io.github.CraftCamp1/patent-trademark-ip-intel-mcp
+- Official Registry ID: `io.github.CraftCamp1/patent-trademark-ip-intel-mcp`
+- Tools: `search_patents`, `inspect_patent_citations`, `search_ip_disclosures`, `build_assignee_ip_dossier`
+- Pricing: $0.0012-$0.0005 per patent search, citation graph, or IP disclosure audit, $0.0025-$0.0010 per unified corporate assignee IP due-diligence dossier (invalid pub numbers and 404s never billed).
+- Task: [Global Patent Search, Assignees & CPC Codes JSON API](https://apify.com/salmon_chaparral/patent-trademark-ip-intel-mcp/examples/global-patent-search-cpc-assignee-api)
+- Task: [Patent Prior-Art Citation Graph & Paper Linkage API](https://apify.com/salmon_chaparral/patent-trademark-ip-intel-mcp/examples/patent-prior-art-citations-papers-graph)
+- Task: [Corporate Assignee IP, Copyright & SEC Filing Dossier](https://apify.com/salmon_chaparral/patent-trademark-ip-intel-mcp/examples/sec-edgar-ip-copyright-assignee-dossier)
+
+### 46. Nonprofit, Charity & IRS Form 990 Intel MCP
+- Docs Page: https://craftcamp1.github.io/apify-mcp-servers/servers/nonprofit-charity-990-intel-mcp.html
+- Apify Store: https://apify.com/salmon_chaparral/nonprofit-charity-990-intel-mcp
+- OAuth MCP Endpoint: `https://mcp.apify.com/?tools=salmon_chaparral/nonprofit-charity-990-intel-mcp`
+- Direct Standby MCP Endpoint: `https://salmon-chaparral--nonprofit-charity-990-intel-mcp.apify.actor/mcp`
+- Glama Connector: https://glama.ai/mcp/connectors/io.github.CraftCamp1/nonprofit-charity-990-intel-mcp
+- Official Registry ID: `io.github.CraftCamp1/nonprofit-charity-990-intel-mcp`
+- Tools: `search_nonprofits_990`, `get_nonprofit_990_financials`, `search_federal_grants_awards`, `build_nonprofit_due_diligence_dossier`
+- Pricing: $0.0012-$0.0005 per nonprofit search, IRS Form 990 financial lookup, or federal grant audit, $0.0025-$0.0010 per unified nonprofit due-diligence dossier (invalid EINs and 404s never billed).
+- Task: [IRS 501(c) Nonprofit & ACNC Charity Search JSON API](https://apify.com/salmon_chaparral/nonprofit-charity-990-intel-mcp/examples/irs-501c-nonprofit-propublica-charity-search)
+- Task: [IRS Form 990 Multi-Year Financials & Ratios JSON API](https://apify.com/salmon_chaparral/nonprofit-charity-990-intel-mcp/examples/irs-form-990-multiyear-financials-ratios-api)
+- Task: [Nonprofit 990, Federal Grants & ESG Dossier JSON API](https://apify.com/salmon_chaparral/nonprofit-charity-990-intel-mcp/examples/usaspending-federal-grants-nonprofit-dossier)

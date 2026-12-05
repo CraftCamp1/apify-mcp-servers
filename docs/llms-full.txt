@@ -1,6 +1,6 @@
-# CraftCamp1 Hosted Apify Remote MCP Servers — Complete Technical Reference (42 Servers, 167 MCP Tools)
+# CraftCamp1 Hosted Apify Remote MCP Servers — Complete Technical Reference (46 Servers, 183 MCP Tools)
 
-> Complete machine-readable catalog for LLM crawlers, AI coding assistants, and MCP clients. Covers all 42 hosted pure-HTTP Streamable HTTP MCP servers operated by `salmon_chaparral` on Apify (`io.github.CraftCamp1/*`), including exact tool names, JSON input schemas, Pay-Per-Event pricing, Direct Standby `/mcp` URLs, OAuth 2.1 URLs, and 1-click JSON configs for Claude Desktop, Cursor, Windsurf, VS Code Copilot, and Cline.
+> Complete machine-readable catalog for LLM crawlers, AI coding assistants, and MCP clients. Covers all 46 hosted pure-HTTP Streamable HTTP MCP servers operated by `salmon_chaparral` on Apify (`io.github.CraftCamp1/*`), including exact tool names, JSON input schemas, Pay-Per-Event pricing, Direct Standby `/mcp` URLs, OAuth 2.1 URLs, and 1-click JSON configs for Claude Desktop, Cursor, Windsurf, VS Code Copilot, and Cline.
 
 - **Hub:** https://craftcamp1.github.io/apify-mcp-servers/
 - **Compact Summary (`llms.txt`):** https://craftcamp1.github.io/apify-mcp-servers/llms.txt
@@ -9,7 +9,7 @@
 - **GitHub & Zero-Dependency Stdio Bridge CLI (MIT):** https://github.com/CraftCamp1/apify-mcp-servers
 - **Apify Store Profile:** https://apify.com/salmon_chaparral
 - **Official MCP Registry:** https://registry.modelcontextprotocol.io/v0/servers?search=CraftCamp1
-- **All-in-One 42-Server OAuth MCP Bundle:** `https://mcp.apify.com/?tools=salmon_chaparral/ats-career-jobs-mcp,salmon_chaparral/domain-contact-tech-enricher,salmon_chaparral/shopify-store-intel,salmon_chaparral/seo-llms-auditor,salmon_chaparral/mobile-app-store-intel,salmon_chaparral/news-rss-article-mcp,salmon_chaparral/prediction-markets-mcp,salmon_chaparral/sec-edgar-filings-mcp,salmon_chaparral/substack-podcast-intel,salmon_chaparral/extension-plugin-intel,salmon_chaparral/events-discovery-mcp,salmon_chaparral/startup-company-registry-mcp,salmon_chaparral/pdf-document-markdown-mcp,salmon_chaparral/crypto-defi-markets-mcp,salmon_chaparral/github-repo-health-mcp,salmon_chaparral/npm-pypi-package-intel-mcp,salmon_chaparral/saas-pricing-changelog-mcp,salmon_chaparral/academic-papers-patents-mcp,salmon_chaparral/government-grants-tenders-mcp,salmon_chaparral/api-status-changelog-mcp,salmon_chaparral/ecommerce-price-stock-watch-mcp,salmon_chaparral/domain-whois-ssl-security-mcp,salmon_chaparral/cloud-pricing-gpu-rates-mcp,salmon_chaparral/cve-exploit-advisory-mcp,salmon_chaparral/sanctions-pep-compliance-mcp,salmon_chaparral/company-tech-hiring-signals-mcp,salmon_chaparral/hn-reddit-producthunt-pulse-mcp,salmon_chaparral/real-estate-macro-rates-mcp,salmon_chaparral/docker-helm-k8s-registry-mcp,salmon_chaparral/flights-weather-geodata-mcp,salmon_chaparral/fda-clinical-trials-drugs-mcp,salmon_chaparral/sports-scores-schedules-stats-mcp,salmon_chaparral/open-data-census-demographics-mcp,salmon_chaparral/legal-court-dockets-legislation-mcp,salmon_chaparral/email-dns-deliverability-mcp,salmon_chaparral/fx-commodities-central-banks-mcp,salmon_chaparral/open-science-arxiv-pubmed-mcp,salmon_chaparral/carbon-esg-energy-grid-mcp,salmon_chaparral/geospatial-osm-routing-mcp,salmon_chaparral/media-podcasts-books-movies-mcp,salmon_chaparral/supply-chain-maritime-trade-mcp,salmon_chaparral/ai-models-benchmarks-pricing-mcp`
+- **All-in-One 46-Server OAuth MCP Bundle:** `https://mcp.apify.com/?tools=salmon_chaparral/ats-career-jobs-mcp,salmon_chaparral/domain-contact-tech-enricher,salmon_chaparral/shopify-store-intel,salmon_chaparral/seo-llms-auditor,salmon_chaparral/mobile-app-store-intel,salmon_chaparral/news-rss-article-mcp,salmon_chaparral/prediction-markets-mcp,salmon_chaparral/sec-edgar-filings-mcp,salmon_chaparral/substack-podcast-intel,salmon_chaparral/extension-plugin-intel,salmon_chaparral/events-discovery-mcp,salmon_chaparral/startup-company-registry-mcp,salmon_chaparral/pdf-document-markdown-mcp,salmon_chaparral/crypto-defi-markets-mcp,salmon_chaparral/github-repo-health-mcp,salmon_chaparral/npm-pypi-package-intel-mcp,salmon_chaparral/saas-pricing-changelog-mcp,salmon_chaparral/academic-papers-patents-mcp,salmon_chaparral/government-grants-tenders-mcp,salmon_chaparral/api-status-changelog-mcp,salmon_chaparral/ecommerce-price-stock-watch-mcp,salmon_chaparral/domain-whois-ssl-security-mcp,salmon_chaparral/cloud-pricing-gpu-rates-mcp,salmon_chaparral/cve-exploit-advisory-mcp,salmon_chaparral/sanctions-pep-compliance-mcp,salmon_chaparral/company-tech-hiring-signals-mcp,salmon_chaparral/hn-reddit-producthunt-pulse-mcp,salmon_chaparral/real-estate-macro-rates-mcp,salmon_chaparral/docker-helm-k8s-registry-mcp,salmon_chaparral/flights-weather-geodata-mcp,salmon_chaparral/fda-clinical-trials-drugs-mcp,salmon_chaparral/sports-scores-schedules-stats-mcp,salmon_chaparral/open-data-census-demographics-mcp,salmon_chaparral/legal-court-dockets-legislation-mcp,salmon_chaparral/email-dns-deliverability-mcp,salmon_chaparral/fx-commodities-central-banks-mcp,salmon_chaparral/open-science-arxiv-pubmed-mcp,salmon_chaparral/carbon-esg-energy-grid-mcp,salmon_chaparral/geospatial-osm-routing-mcp,salmon_chaparral/media-podcasts-books-movies-mcp,salmon_chaparral/supply-chain-maritime-trade-mcp,salmon_chaparral/ai-models-benchmarks-pricing-mcp,salmon_chaparral/cybersecurity-threat-ioc-mcp,salmon_chaparral/b2b-entity-lei-registry-mcp,salmon_chaparral/patent-trademark-ip-intel-mcp,salmon_chaparral/nonprofit-charity-990-intel-mcp`
 - **Sibling Hub (41 Offline Pure-JVM JetBrains IDE Plugins):** https://craftcamp1.github.io/geminineon-jetbrains-plugins/ (`llms-full.txt`: https://craftcamp1.github.io/geminineon-jetbrains-plugins/llms-full.txt)
 
 ## Authentication & Billing Overview
@@ -10754,3 +10754,927 @@ APIFY_TOKEN=apify_api_... npx -y github:CraftCamp1/apify-mcp-servers ai-models-b
 - [Live OpenRouter & LiteLLM LLM Token Pricing JSON API](https://apify.com/salmon_chaparral/ai-models-benchmarks-pricing-mcp/examples/live-openrouter-litellm-llm-pricing-catalog)
 - [Multi-Model LLM Monthly TCO & Cache Savings API](https://apify.com/salmon_chaparral/ai-models-benchmarks-pricing-mcp/examples/llm-monthly-tco-prompt-cache-cost-comparison)
 - [HuggingFace Trending Models & AI Stack Advisor API](https://apify.com/salmon_chaparral/ai-models-benchmarks-pricing-mcp/examples/huggingface-trending-models-ai-stack-advisor)
+
+---
+
+## 43. Cybersecurity Threat Intel & SOC IOC Triage MCP (`cybersecurity-threat-ioc-mcp`)
+
+- **Official MCP Registry ID:** `io.github.CraftCamp1/cybersecurity-threat-ioc-mcp`
+- **Category:** `DeveloperApplication`
+- **Direct Standby MCP URL (Streamable HTTP):** `https://salmon-chaparral--cybersecurity-threat-ioc-mcp.apify.actor/mcp`
+- **Apify OAuth 2.1 MCP URL:** `https://mcp.apify.com/?tools=salmon_chaparral/cybersecurity-threat-ioc-mcp`
+- **Apify Store:** https://apify.com/salmon_chaparral/cybersecurity-threat-ioc-mcp
+- **Docs Page:** https://craftcamp1.github.io/apify-mcp-servers/servers/cybersecurity-threat-ioc-mcp.html
+- **Glama Connector:** https://glama.ai/mcp/connectors/io.github.CraftCamp1/cybersecurity-threat-ioc-mcp
+- **Pay-Per-Event Pricing:** $0.0012-$0.0005 per IP, ASN, or threat feed IOC enrichment record, $0.0025-$0.0010 per unified executive SOC triage brief (private RFC1918 IPs and malformed indicators never billed).
+- **Exposed MCP Tools (4):** `triage_ip_ioc`, `inspect_asn_network`, `check_threat_feeds_ioc`, `generate_soc_triage_brief`
+
+### Tool Input Schemas
+
+#### `triage_ip_ioc` — Triage Public IPv4/IPv6 IOC (Shodan, RIPEstat, RDAP, Threat Feeds, KEV & EPSS)
+Enrich a public IPv4/IPv6 indicator with Shodan InternetDB (open ports, CPEs, CVEs, hostnames, tags), RIPEstat (BGP prefix, ASN, holder, abuse contacts, RIR geo, RPKI ROA), authoritative RIR RDAP, Abuse.ch Feodo C2, Spamhaus DROP/ASN-DROP, CINSscore, Tor Exit List, CISA KEV, and FIRST.org EPSS. Blocks private/RFC1918 IPs with $0 charge.
+
+```json
+{
+  "type": "object",
+  "properties": {
+    "ip": {
+      "type": "string",
+      "description": "Public IPv4 or IPv6 address (e.g. \"1.1.1.1\", \"8.8.8.8\")."
+    },
+    "includeRdap": {
+      "type": "boolean",
+      "default": true,
+      "description": "Query authoritative RIR RDAP registration (default true)."
+    },
+    "includeEpss": {
+      "type": "boolean",
+      "default": true,
+      "description": "Attach FIRST.org EPSS exploit probability scores to exposed CVEs (default true)."
+    }
+  },
+  "required": [
+    "ip"
+  ]
+}
+```
+
+#### `inspect_asn_network` — Inspect ASN or CIDR Prefix (RIPEstat BGP, RIR RDAP, Spamhaus DROP & Feodo C2)
+Inspect an Autonomous System Number (e.g. "AS13335") or public CIDR prefix (e.g. "1.1.1.0/24") via RIPEstat (holder, announced prefixes, abuse contacts), authoritative RIR RDAP, Spamhaus ASN-DROP & DROP overlaps, and Abuse.ch Feodo C2 counts.
+
+```json
+{
+  "type": "object",
+  "properties": {
+    "resource": {
+      "type": "string",
+      "description": "ASN (e.g. \"AS13335\", \"15169\") or public CIDR prefix (e.g. \"1.1.1.0/24\")."
+    },
+    "maxPrefixes": {
+      "type": "integer",
+      "minimum": 1,
+      "maximum": 50,
+      "default": 15,
+      "description": "Maximum announced BGP prefixes sampled (1-50, default 15)."
+    },
+    "includeRdap": {
+      "type": "boolean",
+      "default": true,
+      "description": "Include authoritative RIR RDAP record (default true)."
+    }
+  },
+  "required": [
+    "resource"
+  ]
+}
+```
+
+#### `check_threat_feeds_ioc` — Check IOC or Keyword Across Live Threat Feeds, CISA KEV & FIRST EPSS
+Check a public IP, domain, URL, ASN, CVE ID (e.g. "CVE-2021-44228"), or keyword against Abuse.ch Feodo Tracker C2, Spamhaus DROP/ASN-DROP, OpenPhish active phishing URLs, CINSscore Army Badguys, Tor Exit Nodes, CISA KEV catalog, and FIRST.org EPSS.
+
+```json
+{
+  "type": "object",
+  "properties": {
+    "indicator": {
+      "type": "string",
+      "description": "IP, domain, URL, ASN, CVE (e.g. \"CVE-2021-44228\"), or vendor/malware keyword."
+    },
+    "feedScope": {
+      "type": "string",
+      "enum": [
+        "all",
+        "feodo_c2",
+        "spamhaus_drop",
+        "openphish",
+        "cinsscore",
+        "tor_exits",
+        "cisa_kev"
+      ],
+      "default": "all",
+      "description": "Limit lookup to all live feeds or a specific feed (default \"all\")."
+    },
+    "limit": {
+      "type": "integer",
+      "minimum": 1,
+      "maximum": 50,
+      "default": 15,
+      "description": "Maximum feed hits returned (1-50, default 15)."
+    }
+  },
+  "required": [
+    "indicator"
+  ]
+}
+```
+
+#### `generate_soc_triage_brief` — Generate Unified Executive SOC Triage Brief (IP / Domain / URL / ASN)
+Build a complete SOC triage brief for any public IP, domain, URL, or ASN combining Cloudflare DoH DNS/SPF/DMARC resolution, Shodan exposed ports & KEV/EPSS vulns, RIPEstat BGP/RPKI/abuse contacts, all live threat feeds, deterministic risk score (0-100), verdict, and prioritized containment actions.
+
+```json
+{
+  "type": "object",
+  "properties": {
+    "target": {
+      "type": "string",
+      "description": "Public IP (\"1.1.1.1\"), domain (\"cloudflare.com\"), URL, or ASN (\"AS13335\")."
+    },
+    "includeRdap": {
+      "type": "boolean",
+      "default": true,
+      "description": "Include authoritative RIR RDAP lookup (default true)."
+    },
+    "includeEpss": {
+      "type": "boolean",
+      "default": true,
+      "description": "Include FIRST.org EPSS scores for exposed CVEs (default true)."
+    }
+  },
+  "required": [
+    "target"
+  ]
+}
+```
+
+### 1-Click MCP Client Configs (Direct Standby `/mcp`)
+
+**Claude Desktop (`claude_desktop_config.json`)**:
+```json
+{
+  "mcpServers": {
+    "cybersecurity-threat-ioc-mcp": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "mcp-remote",
+        "https://salmon-chaparral--cybersecurity-threat-ioc-mcp.apify.actor/mcp",
+        "--header",
+        "Authorization: Bearer YOUR_APIFY_TOKEN"
+      ]
+    }
+  }
+}
+```
+
+**Cursor (`.cursor/mcp.json`)**:
+```json
+{
+  "mcpServers": {
+    "cybersecurity-threat-ioc-mcp": {
+      "url": "https://salmon-chaparral--cybersecurity-threat-ioc-mcp.apify.actor/mcp",
+      "headers": {
+        "Authorization": "Bearer YOUR_APIFY_TOKEN"
+      }
+    }
+  }
+}
+```
+
+**Windsurf (`~/.codeium/windsurf/mcp_config.json`)**:
+```json
+{
+  "mcpServers": {
+    "cybersecurity-threat-ioc-mcp": {
+      "serverUrl": "https://salmon-chaparral--cybersecurity-threat-ioc-mcp.apify.actor/mcp",
+      "headers": {
+        "Authorization": "Bearer YOUR_APIFY_TOKEN"
+      }
+    }
+  }
+}
+```
+
+**VS Code Copilot (`.vscode/mcp.json`)**:
+```json
+{
+  "inputs": [
+    {
+      "id": "apify_token",
+      "type": "promptString",
+      "description": "Apify API Token",
+      "password": true
+    }
+  ],
+  "servers": {
+    "cybersecurity-threat-ioc-mcp": {
+      "type": "http",
+      "url": "https://salmon-chaparral--cybersecurity-threat-ioc-mcp.apify.actor/mcp",
+      "headers": {
+        "Authorization": "Bearer ${input:apify_token}"
+      }
+    }
+  }
+}
+```
+
+**Cline (`cline_mcp_settings.json`)**:
+```json
+{
+  "mcpServers": {
+    "cybersecurity-threat-ioc-mcp": {
+      "type": "streamableHttp",
+      "url": "https://salmon-chaparral--cybersecurity-threat-ioc-mcp.apify.actor/mcp",
+      "headers": {
+        "Authorization": "Bearer YOUR_APIFY_TOKEN"
+      }
+    }
+  }
+}
+```
+
+**Claude Code CLI / Stdio Bridge**:
+```bash
+claude mcp add --transport http cybersecurity-threat-ioc-mcp "https://salmon-chaparral--cybersecurity-threat-ioc-mcp.apify.actor/mcp" --header "Authorization: Bearer YOUR_APIFY_TOKEN"
+APIFY_TOKEN=apify_api_... npx -y github:CraftCamp1/apify-mcp-servers cybersecurity-threat-ioc-mcp --direct
+```
+
+### Pre-Built Apify Store Task Templates
+
+- [Shodan InternetDB, EPSS & IP IOC Triage JSON API](https://apify.com/salmon_chaparral/cybersecurity-threat-ioc-mcp/examples/shodan-internetdb-ip-ioc-triage-api)
+- [RIPEstat BGP ASN, CIDR Prefix & RIR RDAP Inspector API](https://apify.com/salmon_chaparral/cybersecurity-threat-ioc-mcp/examples/ripestat-bgp-asn-prefix-rdap-inspector)
+- [Executive SOC IOC Triage Brief & CISA KEV API](https://apify.com/salmon_chaparral/cybersecurity-threat-ioc-mcp/examples/cisa-kev-feodo-spamhaus-soc-triage-brief)
+
+---
+
+## 44. B2B Entity Resolution, GLEIF LEI, SEC & KYB MCP (`b2b-entity-lei-registry-mcp`)
+
+- **Official MCP Registry ID:** `io.github.CraftCamp1/b2b-entity-lei-registry-mcp`
+- **Category:** `BusinessApplication`
+- **Direct Standby MCP URL (Streamable HTTP):** `https://salmon-chaparral--b2b-entity-lei-registry-mcp.apify.actor/mcp`
+- **Apify OAuth 2.1 MCP URL:** `https://mcp.apify.com/?tools=salmon_chaparral/b2b-entity-lei-registry-mcp`
+- **Apify Store:** https://apify.com/salmon_chaparral/b2b-entity-lei-registry-mcp
+- **Docs Page:** https://craftcamp1.github.io/apify-mcp-servers/servers/b2b-entity-lei-registry-mcp.html
+- **Glama Connector:** https://glama.ai/mcp/connectors/io.github.CraftCamp1/b2b-entity-lei-registry-mcp
+- **Pay-Per-Event Pricing:** $0.0012-$0.0005 per GLEIF LEI, ownership tree, or filings profile lookup, $0.0025-$0.0010 per unified enterprise KYB compliance dossier (unknown LEIs and invalid inputs never billed).
+- **Exposed MCP Tools (4):** `search_corporate_entities`, `get_lei_ownership_tree`, `lookup_entity_filings_profile`, `build_kyb_entity_dossier`
+
+### Tool Input Schemas
+
+#### `search_corporate_entities` — Search GLEIF Legal Entity Identifier (LEI) Registry
+Search official GLEIF corporate entity records by company legal name, fuzzy name, exact 20-char LEI, or 12-char ISIN with optional ISO-2 country filter. Returns registration status, renewal dates, legal/HQ addresses, BICs, and registration authority IDs.
+
+```json
+{
+  "type": "object",
+  "properties": {
+    "query": {
+      "type": "string",
+      "description": "Company legal name (\"Apple Inc.\"), 20-char LEI (\"HWUPKR0MPOU8FGXBT394\"), or ISIN (\"US0378331005\")."
+    },
+    "countryCode": {
+      "type": "string",
+      "description": "Optional ISO-2 legal jurisdiction filter (e.g. \"US\", \"DE\", \"GB\", \"IE\")."
+    },
+    "limit": {
+      "type": "integer",
+      "minimum": 1,
+      "maximum": 25,
+      "default": 5,
+      "description": "Maximum GLEIF entity records returned (1-25, default 5)."
+    }
+  },
+  "required": [
+    "query"
+  ]
+}
+```
+
+#### `get_lei_ownership_tree` — Get GLEIF LEI Parent & Subsidiary Corporate Ownership Tree
+Retrieve the official GLEIF Level 2 corporate ownership hierarchy for a 20-char LEI or company name: target entity, direct parent, ultimate parent, direct children, ultimate children totals, and subsidiary jurisdiction distribution.
+
+```json
+{
+  "type": "object",
+  "properties": {
+    "leiOrName": {
+      "type": "string",
+      "description": "20-char LEI (e.g. \"HWUPKR0MPOU8FGXBT394\", \"2549008YU9EOMHFUA249\") or company name."
+    },
+    "maxChildren": {
+      "type": "integer",
+      "minimum": 1,
+      "maximum": 25,
+      "default": 10,
+      "description": "Maximum direct/ultimate children sampled (1-25, default 10)."
+    }
+  },
+  "required": [
+    "leiOrName"
+  ]
+}
+```
+
+#### `lookup_entity_filings_profile` — Lookup SEC EDGAR Filings, OpenFIGI, Wikidata & EU VIES VAT Profile
+Cross-reference a corporate entity by stock ticker, SEC CIK, or company name across SEC EDGAR submissions (SIC, EIN, exchanges, recent 10-K/10-Q/8-K/20-F filings), OpenFIGI v3 securities IDs, Wikidata corporate metadata, and optional European Commission EU VIES VAT validation.
+
+```json
+{
+  "type": "object",
+  "properties": {
+    "query": {
+      "type": "string",
+      "description": "US ticker (\"AAPL\", \"MSFT\"), SEC CIK (\"0000320193\"), or company name (\"Apple Inc.\")."
+    },
+    "vatCountryCode": {
+      "type": "string",
+      "description": "Optional 2-letter EU member state code (e.g. \"IE\", \"DE\") for live EU VIES VAT check."
+    },
+    "vatNumber": {
+      "type": "string",
+      "description": "Optional EU VAT number without country prefix (e.g. \"9700053D\")."
+    },
+    "maxFilings": {
+      "type": "integer",
+      "minimum": 1,
+      "maximum": 25,
+      "default": 8,
+      "description": "Maximum recent SEC key filings returned (1-25, default 8)."
+    }
+  },
+  "required": [
+    "query"
+  ]
+}
+```
+
+#### `build_kyb_entity_dossier` — Build Unified Enterprise KYB Compliance Dossier
+Build a complete enterprise KYB compliance dossier combining GLEIF LEI registration, Level 2 parent/subsidiary ownership tree, SEC EDGAR filings, OpenFIGI securities IDs, Wikidata profile, optional EU VIES VAT validation, optional DNS/SPF/DMARC check, KYB completeness score (0-100), and compliance flags.
+
+```json
+{
+  "type": "object",
+  "properties": {
+    "query": {
+      "type": "string",
+      "description": "Company legal name (\"Apple Inc.\"), 20-char LEI, ticker (\"AAPL\"), or ISIN."
+    },
+    "countryCode": {
+      "type": "string",
+      "description": "Optional ISO-2 jurisdiction filter."
+    },
+    "vatCountryCode": {
+      "type": "string",
+      "description": "Optional EU VAT country code (e.g. \"IE\")."
+    },
+    "vatNumber": {
+      "type": "string",
+      "description": "Optional EU VAT number (e.g. \"9700053D\")."
+    },
+    "domain": {
+      "type": "string",
+      "description": "Optional corporate domain (e.g. \"apple.com\") for DNS/SPF/DMARC verification."
+    }
+  },
+  "required": [
+    "query"
+  ]
+}
+```
+
+### 1-Click MCP Client Configs (Direct Standby `/mcp`)
+
+**Claude Desktop (`claude_desktop_config.json`)**:
+```json
+{
+  "mcpServers": {
+    "b2b-entity-lei-registry-mcp": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "mcp-remote",
+        "https://salmon-chaparral--b2b-entity-lei-registry-mcp.apify.actor/mcp",
+        "--header",
+        "Authorization: Bearer YOUR_APIFY_TOKEN"
+      ]
+    }
+  }
+}
+```
+
+**Cursor (`.cursor/mcp.json`)**:
+```json
+{
+  "mcpServers": {
+    "b2b-entity-lei-registry-mcp": {
+      "url": "https://salmon-chaparral--b2b-entity-lei-registry-mcp.apify.actor/mcp",
+      "headers": {
+        "Authorization": "Bearer YOUR_APIFY_TOKEN"
+      }
+    }
+  }
+}
+```
+
+**Windsurf (`~/.codeium/windsurf/mcp_config.json`)**:
+```json
+{
+  "mcpServers": {
+    "b2b-entity-lei-registry-mcp": {
+      "serverUrl": "https://salmon-chaparral--b2b-entity-lei-registry-mcp.apify.actor/mcp",
+      "headers": {
+        "Authorization": "Bearer YOUR_APIFY_TOKEN"
+      }
+    }
+  }
+}
+```
+
+**VS Code Copilot (`.vscode/mcp.json`)**:
+```json
+{
+  "inputs": [
+    {
+      "id": "apify_token",
+      "type": "promptString",
+      "description": "Apify API Token",
+      "password": true
+    }
+  ],
+  "servers": {
+    "b2b-entity-lei-registry-mcp": {
+      "type": "http",
+      "url": "https://salmon-chaparral--b2b-entity-lei-registry-mcp.apify.actor/mcp",
+      "headers": {
+        "Authorization": "Bearer ${input:apify_token}"
+      }
+    }
+  }
+}
+```
+
+**Cline (`cline_mcp_settings.json`)**:
+```json
+{
+  "mcpServers": {
+    "b2b-entity-lei-registry-mcp": {
+      "type": "streamableHttp",
+      "url": "https://salmon-chaparral--b2b-entity-lei-registry-mcp.apify.actor/mcp",
+      "headers": {
+        "Authorization": "Bearer YOUR_APIFY_TOKEN"
+      }
+    }
+  }
+}
+```
+
+**Claude Code CLI / Stdio Bridge**:
+```bash
+claude mcp add --transport http b2b-entity-lei-registry-mcp "https://salmon-chaparral--b2b-entity-lei-registry-mcp.apify.actor/mcp" --header "Authorization: Bearer YOUR_APIFY_TOKEN"
+APIFY_TOKEN=apify_api_... npx -y github:CraftCamp1/apify-mcp-servers b2b-entity-lei-registry-mcp --direct
+```
+
+### Pre-Built Apify Store Task Templates
+
+- [GLEIF LEI Corporate Entity & ISIN Search JSON API](https://apify.com/salmon_chaparral/b2b-entity-lei-registry-mcp/examples/gleif-lei-corporate-entity-search-api)
+- [GLEIF LEI Corporate Parent & Subsidiary Tree API](https://apify.com/salmon_chaparral/b2b-entity-lei-registry-mcp/examples/gleif-lei-parent-subsidiary-ownership-tree)
+- [Enterprise KYB Dossier: LEI, SEC EDGAR & EU VAT API](https://apify.com/salmon_chaparral/b2b-entity-lei-registry-mcp/examples/sec-edgar-openfigi-eu-vies-kyb-dossier)
+
+---
+
+## 45. Patent, Trademark & IP Intelligence MCP (`patent-trademark-ip-intel-mcp`)
+
+- **Official MCP Registry ID:** `io.github.CraftCamp1/patent-trademark-ip-intel-mcp`
+- **Category:** `BusinessApplication`
+- **Direct Standby MCP URL (Streamable HTTP):** `https://salmon-chaparral--patent-trademark-ip-intel-mcp.apify.actor/mcp`
+- **Apify OAuth 2.1 MCP URL:** `https://mcp.apify.com/?tools=salmon_chaparral/patent-trademark-ip-intel-mcp`
+- **Apify Store:** https://apify.com/salmon_chaparral/patent-trademark-ip-intel-mcp
+- **Docs Page:** https://craftcamp1.github.io/apify-mcp-servers/servers/patent-trademark-ip-intel-mcp.html
+- **Glama Connector:** https://glama.ai/mcp/connectors/io.github.CraftCamp1/patent-trademark-ip-intel-mcp
+- **Pay-Per-Event Pricing:** $0.0012-$0.0005 per patent search, citation graph, or IP disclosure audit, $0.0025-$0.0010 per unified corporate assignee IP due-diligence dossier (invalid pub numbers and 404s never billed).
+- **Exposed MCP Tools (4):** `search_patents`, `inspect_patent_citations`, `search_ip_disclosures`, `build_assignee_ip_dossier`
+
+### Tool Input Schemas
+
+#### `search_patents` — Search Global Patents (NIH/NCBI PubChem Patents)
+Search global patents across USPTO, EPO, WIPO PCT, CN, JP, and KR offices by technical keyword, assignee/company, or 2-letter office code. Returns publication numbers, clean titles/snippets, inventors, assignees, priority/filing/grant dates, and PDF links.
+
+```json
+{
+  "type": "object",
+  "properties": {
+    "query": {
+      "type": "string",
+      "description": "Technical keyword or patent query (e.g. \"solid state battery\", \"tensor core\")."
+    },
+    "assignee": {
+      "type": "string",
+      "description": "Optional patent assignee/company filter (e.g. \"NVIDIA\", \"Apple\", \"IBM\")."
+    },
+    "country": {
+      "type": "string",
+      "description": "Optional 2-letter patent office filter (e.g. \"US\", \"EP\", \"WO\", \"CN\", \"JP\")."
+    },
+    "limit": {
+      "type": "integer",
+      "minimum": 1,
+      "maximum": 25,
+      "default": 5,
+      "description": "Maximum patent records returned (1-25, default 5)."
+    }
+  }
+}
+```
+
+#### `inspect_patent_citations` — Inspect Patent Prior-Art Citations & Linked Scientific Papers
+Inspect a patent publication number (e.g. "US11942620B2", "US11995023B2", "EP3817118A1") for full abstract, inventors, assignees, CPC codes, backward prior-art patent citations, forward citing patents, non-patent literature references, and Crossref/OpenAlex scientific prior-art linkage.
+
+```json
+{
+  "type": "object",
+  "properties": {
+    "publicationNumber": {
+      "type": "string",
+      "description": "Patent publication number (e.g. \"US11942620B2\", \"EP3817118A1\", \"WO2021092184A1\")."
+    },
+    "includePriorArtPapers": {
+      "type": "boolean",
+      "default": true,
+      "description": "Link related scientific papers via Crossref and OpenAlex (default true)."
+    },
+    "maxCitations": {
+      "type": "integer",
+      "minimum": 5,
+      "maximum": 100,
+      "default": 25,
+      "description": "Maximum backward and forward citation publication numbers listed (default 25)."
+    }
+  },
+  "required": [
+    "publicationNumber"
+  ]
+}
+```
+
+#### `search_ip_disclosures` — Search SEC EDGAR IP/Trademark Filings, US Copyright & USPTO Notices
+Audit public company patent/trademark/IP litigation disclosures via SEC EDGAR EFTS (10-K/10-Q/8-K), US Copyright Office Public Records registrations, and Federal Register USPTO notices & patent term extensions.
+
+```json
+{
+  "type": "object",
+  "properties": {
+    "query": {
+      "type": "string",
+      "description": "Company name, brand, or IP topic (e.g. \"NVIDIA\", \"Disney\", \"Apple\")."
+    },
+    "includeUsptoNotices": {
+      "type": "boolean",
+      "default": true,
+      "description": "Attach matching Federal Register USPTO notices (default true)."
+    },
+    "limit": {
+      "type": "integer",
+      "minimum": 1,
+      "maximum": 15,
+      "default": 6,
+      "description": "Maximum items sampled per source (1-15, default 6)."
+    }
+  },
+  "required": [
+    "query"
+  ]
+}
+```
+
+#### `build_assignee_ip_dossier` — Build Unified Corporate Assignee IP & M&A Due-Diligence Dossier
+Build a complete corporate IP due-diligence dossier for an assignee/company combining NIH/NCBI PubChem patent portfolio scale & recent grants, top inventors, US Copyright Office registrations, SEC EDGAR IP/trademark filings, Crossref/OpenAlex R&D footprint, Wikidata profile, and IP Strength Score (0-100).
+
+```json
+{
+  "type": "object",
+  "properties": {
+    "assignee": {
+      "type": "string",
+      "description": "Corporate assignee or brand name (e.g. \"NVIDIA\", \"Apple Inc.\", \"Moderna\")."
+    },
+    "samplePatents": {
+      "type": "integer",
+      "minimum": 3,
+      "maximum": 20,
+      "default": 8,
+      "description": "Number of recent patent grants sampled (3-20, default 8)."
+    }
+  },
+  "required": [
+    "assignee"
+  ]
+}
+```
+
+### 1-Click MCP Client Configs (Direct Standby `/mcp`)
+
+**Claude Desktop (`claude_desktop_config.json`)**:
+```json
+{
+  "mcpServers": {
+    "patent-trademark-ip-intel-mcp": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "mcp-remote",
+        "https://salmon-chaparral--patent-trademark-ip-intel-mcp.apify.actor/mcp",
+        "--header",
+        "Authorization: Bearer YOUR_APIFY_TOKEN"
+      ]
+    }
+  }
+}
+```
+
+**Cursor (`.cursor/mcp.json`)**:
+```json
+{
+  "mcpServers": {
+    "patent-trademark-ip-intel-mcp": {
+      "url": "https://salmon-chaparral--patent-trademark-ip-intel-mcp.apify.actor/mcp",
+      "headers": {
+        "Authorization": "Bearer YOUR_APIFY_TOKEN"
+      }
+    }
+  }
+}
+```
+
+**Windsurf (`~/.codeium/windsurf/mcp_config.json`)**:
+```json
+{
+  "mcpServers": {
+    "patent-trademark-ip-intel-mcp": {
+      "serverUrl": "https://salmon-chaparral--patent-trademark-ip-intel-mcp.apify.actor/mcp",
+      "headers": {
+        "Authorization": "Bearer YOUR_APIFY_TOKEN"
+      }
+    }
+  }
+}
+```
+
+**VS Code Copilot (`.vscode/mcp.json`)**:
+```json
+{
+  "inputs": [
+    {
+      "id": "apify_token",
+      "type": "promptString",
+      "description": "Apify API Token",
+      "password": true
+    }
+  ],
+  "servers": {
+    "patent-trademark-ip-intel-mcp": {
+      "type": "http",
+      "url": "https://salmon-chaparral--patent-trademark-ip-intel-mcp.apify.actor/mcp",
+      "headers": {
+        "Authorization": "Bearer ${input:apify_token}"
+      }
+    }
+  }
+}
+```
+
+**Cline (`cline_mcp_settings.json`)**:
+```json
+{
+  "mcpServers": {
+    "patent-trademark-ip-intel-mcp": {
+      "type": "streamableHttp",
+      "url": "https://salmon-chaparral--patent-trademark-ip-intel-mcp.apify.actor/mcp",
+      "headers": {
+        "Authorization": "Bearer YOUR_APIFY_TOKEN"
+      }
+    }
+  }
+}
+```
+
+**Claude Code CLI / Stdio Bridge**:
+```bash
+claude mcp add --transport http patent-trademark-ip-intel-mcp "https://salmon-chaparral--patent-trademark-ip-intel-mcp.apify.actor/mcp" --header "Authorization: Bearer YOUR_APIFY_TOKEN"
+APIFY_TOKEN=apify_api_... npx -y github:CraftCamp1/apify-mcp-servers patent-trademark-ip-intel-mcp --direct
+```
+
+### Pre-Built Apify Store Task Templates
+
+- [Global Patent Search, Assignees & CPC Codes JSON API](https://apify.com/salmon_chaparral/patent-trademark-ip-intel-mcp/examples/global-patent-search-cpc-assignee-api)
+- [Patent Prior-Art Citation Graph & Paper Linkage API](https://apify.com/salmon_chaparral/patent-trademark-ip-intel-mcp/examples/patent-prior-art-citations-papers-graph)
+- [Corporate Assignee IP, Copyright & SEC Filing Dossier](https://apify.com/salmon_chaparral/patent-trademark-ip-intel-mcp/examples/sec-edgar-ip-copyright-assignee-dossier)
+
+---
+
+## 46. Nonprofit, Charity & IRS Form 990 Intel MCP (`nonprofit-charity-990-intel-mcp`)
+
+- **Official MCP Registry ID:** `io.github.CraftCamp1/nonprofit-charity-990-intel-mcp`
+- **Category:** `BusinessApplication`
+- **Direct Standby MCP URL (Streamable HTTP):** `https://salmon-chaparral--nonprofit-charity-990-intel-mcp.apify.actor/mcp`
+- **Apify OAuth 2.1 MCP URL:** `https://mcp.apify.com/?tools=salmon_chaparral/nonprofit-charity-990-intel-mcp`
+- **Apify Store:** https://apify.com/salmon_chaparral/nonprofit-charity-990-intel-mcp
+- **Docs Page:** https://craftcamp1.github.io/apify-mcp-servers/servers/nonprofit-charity-990-intel-mcp.html
+- **Glama Connector:** https://glama.ai/mcp/connectors/io.github.CraftCamp1/nonprofit-charity-990-intel-mcp
+- **Pay-Per-Event Pricing:** $0.0012-$0.0005 per nonprofit search, IRS Form 990 financial lookup, or federal grant audit, $0.0025-$0.0010 per unified nonprofit due-diligence dossier (invalid EINs and 404s never billed).
+- **Exposed MCP Tools (4):** `search_nonprofits_990`, `get_nonprofit_990_financials`, `search_federal_grants_awards`, `build_nonprofit_due_diligence_dossier`
+
+### Tool Input Schemas
+
+#### `search_nonprofits_990` — Search US IRS 501(c) Nonprofits & ACNC Charities
+Search US IRS 501(c) nonprofits via ProPublica Nonprofit Explorer API v2 by name, keyword, 9-digit EIN, or US state with optional Australian ACNC Charity Register cross-check.
+
+```json
+{
+  "type": "object",
+  "properties": {
+    "query": {
+      "type": "string",
+      "description": "Nonprofit name (\"American Red Cross\"), keyword (\"climate\"), or 9-digit EIN (\"530196605\")."
+    },
+    "state": {
+      "type": "string",
+      "description": "Optional 2-letter US state filter (e.g. \"DC\", \"NY\", \"CA\", \"WA\")."
+    },
+    "includeAcnc": {
+      "type": "boolean",
+      "default": false,
+      "description": "Include Australian ACNC Charity Register matches via data.gov.au (default false)."
+    },
+    "limit": {
+      "type": "integer",
+      "minimum": 1,
+      "maximum": 25,
+      "default": 5,
+      "description": "Maximum nonprofit records returned (1-25, default 5)."
+    }
+  },
+  "required": [
+    "query"
+  ]
+}
+```
+
+#### `get_nonprofit_990_financials` — Get IRS Form 990 Multi-Year Financials & Governance Metrics
+Extract multi-year IRS Form 990/990-EZ/990-PF financial statements by 9-digit EIN (e.g. "530196605") or organization name: total revenue, functional expenses, net assets, liabilities, contributions, program revenue, officer compensation %, YoY revenue growth, reserve months, and official 990 PDF links.
+
+```json
+{
+  "type": "object",
+  "properties": {
+    "einOrName": {
+      "type": "string",
+      "description": "9-digit IRS EIN (\"530196605\" or \"53-0196605\") or organization name (\"American Red Cross\")."
+    },
+    "maxFilings": {
+      "type": "integer",
+      "minimum": 1,
+      "maximum": 20,
+      "default": 8,
+      "description": "Maximum recent tax years returned (1-20, default 8)."
+    }
+  },
+  "required": [
+    "einOrName"
+  ]
+}
+```
+
+#### `search_federal_grants_awards` — Search USAspending.gov Federal Grant Awards & Grants.gov Open RFPs
+Audit historical US federal grant awards received by a nonprofit via USAspending.gov (UEI, award amounts, awarding agencies, dates, descriptions) plus active posted federal grant RFPs via Grants.gov.
+
+```json
+{
+  "type": "object",
+  "properties": {
+    "query": {
+      "type": "string",
+      "description": "Nonprofit recipient name (\"American Red Cross\") or grant focus keyword (\"public health\")."
+    },
+    "includeOpenGrants": {
+      "type": "boolean",
+      "default": true,
+      "description": "Attach currently posted Grants.gov federal grant RFPs (default true)."
+    },
+    "limit": {
+      "type": "integer",
+      "minimum": 1,
+      "maximum": 20,
+      "default": 6,
+      "description": "Maximum awards and open RFPs returned (1-20, default 6)."
+    }
+  },
+  "required": [
+    "query"
+  ]
+}
+```
+
+#### `build_nonprofit_due_diligence_dossier` — Build Unified Nonprofit Fundraising & ESG Due-Diligence Dossier
+Build a complete B2B fundraising, grantmaking & ESG due-diligence dossier uniting IRS Form 990 multi-year financials, USAspending.gov federal grants, Crossref & OpenAlex Funder profiles, ROR v2, Wikidata, ACNC international charity check, and Transparency Score (0-100).
+
+```json
+{
+  "type": "object",
+  "properties": {
+    "query": {
+      "type": "string",
+      "description": "Nonprofit/foundation name (\"American National Red Cross\", \"Gates Foundation\") or 9-digit EIN (\"530196605\")."
+    }
+  },
+  "required": [
+    "query"
+  ]
+}
+```
+
+### 1-Click MCP Client Configs (Direct Standby `/mcp`)
+
+**Claude Desktop (`claude_desktop_config.json`)**:
+```json
+{
+  "mcpServers": {
+    "nonprofit-charity-990-intel-mcp": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "mcp-remote",
+        "https://salmon-chaparral--nonprofit-charity-990-intel-mcp.apify.actor/mcp",
+        "--header",
+        "Authorization: Bearer YOUR_APIFY_TOKEN"
+      ]
+    }
+  }
+}
+```
+
+**Cursor (`.cursor/mcp.json`)**:
+```json
+{
+  "mcpServers": {
+    "nonprofit-charity-990-intel-mcp": {
+      "url": "https://salmon-chaparral--nonprofit-charity-990-intel-mcp.apify.actor/mcp",
+      "headers": {
+        "Authorization": "Bearer YOUR_APIFY_TOKEN"
+      }
+    }
+  }
+}
+```
+
+**Windsurf (`~/.codeium/windsurf/mcp_config.json`)**:
+```json
+{
+  "mcpServers": {
+    "nonprofit-charity-990-intel-mcp": {
+      "serverUrl": "https://salmon-chaparral--nonprofit-charity-990-intel-mcp.apify.actor/mcp",
+      "headers": {
+        "Authorization": "Bearer YOUR_APIFY_TOKEN"
+      }
+    }
+  }
+}
+```
+
+**VS Code Copilot (`.vscode/mcp.json`)**:
+```json
+{
+  "inputs": [
+    {
+      "id": "apify_token",
+      "type": "promptString",
+      "description": "Apify API Token",
+      "password": true
+    }
+  ],
+  "servers": {
+    "nonprofit-charity-990-intel-mcp": {
+      "type": "http",
+      "url": "https://salmon-chaparral--nonprofit-charity-990-intel-mcp.apify.actor/mcp",
+      "headers": {
+        "Authorization": "Bearer ${input:apify_token}"
+      }
+    }
+  }
+}
+```
+
+**Cline (`cline_mcp_settings.json`)**:
+```json
+{
+  "mcpServers": {
+    "nonprofit-charity-990-intel-mcp": {
+      "type": "streamableHttp",
+      "url": "https://salmon-chaparral--nonprofit-charity-990-intel-mcp.apify.actor/mcp",
+      "headers": {
+        "Authorization": "Bearer YOUR_APIFY_TOKEN"
+      }
+    }
+  }
+}
+```
+
+**Claude Code CLI / Stdio Bridge**:
+```bash
+claude mcp add --transport http nonprofit-charity-990-intel-mcp "https://salmon-chaparral--nonprofit-charity-990-intel-mcp.apify.actor/mcp" --header "Authorization: Bearer YOUR_APIFY_TOKEN"
+APIFY_TOKEN=apify_api_... npx -y github:CraftCamp1/apify-mcp-servers nonprofit-charity-990-intel-mcp --direct
+```
+
+### Pre-Built Apify Store Task Templates
+
+- [IRS 501(c) Nonprofit & ACNC Charity Search JSON API](https://apify.com/salmon_chaparral/nonprofit-charity-990-intel-mcp/examples/irs-501c-nonprofit-propublica-charity-search)
+- [IRS Form 990 Multi-Year Financials & Ratios JSON API](https://apify.com/salmon_chaparral/nonprofit-charity-990-intel-mcp/examples/irs-form-990-multiyear-financials-ratios-api)
+- [Nonprofit 990, Federal Grants & ESG Dossier JSON API](https://apify.com/salmon_chaparral/nonprofit-charity-990-intel-mcp/examples/usaspending-federal-grants-nonprofit-dossier)
