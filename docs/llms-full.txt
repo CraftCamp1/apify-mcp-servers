@@ -1,6 +1,6 @@
-# CraftCamp1 Hosted Apify Remote MCP Servers — Complete Technical Reference (62 Servers, 251 MCP Tools)
+# CraftCamp1 Hosted Apify Remote MCP Servers — Complete Technical Reference (66 Servers, 271 MCP Tools)
 
-> Complete machine-readable catalog for LLM crawlers, AI coding assistants, and MCP clients. Covers all 62 hosted pure-HTTP Streamable HTTP MCP servers operated by `salmon_chaparral` on Apify (`io.github.CraftCamp1/*`), including exact tool names, JSON input schemas, Pay-Per-Event pricing, Direct Standby `/mcp` URLs, OAuth 2.1 URLs, and 1-click JSON configs for Claude Desktop, Cursor, Windsurf, VS Code Copilot, and Cline.
+> Complete machine-readable catalog for LLM crawlers, AI coding assistants, and MCP clients. Covers all 66 hosted pure-HTTP Streamable HTTP MCP servers operated by `salmon_chaparral` on Apify (`io.github.CraftCamp1/*`), including exact tool names, JSON input schemas, Pay-Per-Event pricing, Direct Standby `/mcp` URLs, OAuth 2.1 URLs, and 1-click JSON configs for Claude Desktop, Cursor, Windsurf, VS Code Copilot, and Cline.
 
 - **Hub:** https://craftcamp1.github.io/apify-mcp-servers/
 - **Compact Summary (`llms.txt`):** https://craftcamp1.github.io/apify-mcp-servers/llms.txt
@@ -9,7 +9,7 @@
 - **GitHub & Zero-Dependency Stdio Bridge CLI (MIT):** https://github.com/CraftCamp1/apify-mcp-servers
 - **Apify Store Profile:** https://apify.com/salmon_chaparral
 - **Official MCP Registry:** https://registry.modelcontextprotocol.io/v0/servers?search=CraftCamp1
-- **All-in-One 62-Server OAuth MCP Bundle:** `https://mcp.apify.com/?tools=salmon_chaparral/ats-career-jobs-mcp,salmon_chaparral/domain-contact-tech-enricher,salmon_chaparral/shopify-store-intel,salmon_chaparral/seo-llms-auditor,salmon_chaparral/mobile-app-store-intel,salmon_chaparral/news-rss-article-mcp,salmon_chaparral/prediction-markets-mcp,salmon_chaparral/sec-edgar-filings-mcp,salmon_chaparral/substack-podcast-intel,salmon_chaparral/extension-plugin-intel,salmon_chaparral/events-discovery-mcp,salmon_chaparral/startup-company-registry-mcp,salmon_chaparral/pdf-document-markdown-mcp,salmon_chaparral/crypto-defi-markets-mcp,salmon_chaparral/github-repo-health-mcp,salmon_chaparral/npm-pypi-package-intel-mcp,salmon_chaparral/saas-pricing-changelog-mcp,salmon_chaparral/academic-papers-patents-mcp,salmon_chaparral/government-grants-tenders-mcp,salmon_chaparral/api-status-changelog-mcp,salmon_chaparral/ecommerce-price-stock-watch-mcp,salmon_chaparral/domain-whois-ssl-security-mcp,salmon_chaparral/cloud-pricing-gpu-rates-mcp,salmon_chaparral/cve-exploit-advisory-mcp,salmon_chaparral/sanctions-pep-compliance-mcp,salmon_chaparral/company-tech-hiring-signals-mcp,salmon_chaparral/hn-reddit-producthunt-pulse-mcp,salmon_chaparral/real-estate-macro-rates-mcp,salmon_chaparral/docker-helm-k8s-registry-mcp,salmon_chaparral/flights-weather-geodata-mcp,salmon_chaparral/fda-clinical-trials-drugs-mcp,salmon_chaparral/sports-scores-schedules-stats-mcp,salmon_chaparral/open-data-census-demographics-mcp,salmon_chaparral/legal-court-dockets-legislation-mcp,salmon_chaparral/email-dns-deliverability-mcp,salmon_chaparral/fx-commodities-central-banks-mcp,salmon_chaparral/open-science-arxiv-pubmed-mcp,salmon_chaparral/carbon-esg-energy-grid-mcp,salmon_chaparral/geospatial-osm-routing-mcp,salmon_chaparral/media-podcasts-books-movies-mcp,salmon_chaparral/supply-chain-maritime-trade-mcp,salmon_chaparral/ai-models-benchmarks-pricing-mcp,salmon_chaparral/cybersecurity-threat-ioc-mcp,salmon_chaparral/b2b-entity-lei-registry-mcp,salmon_chaparral/patent-trademark-ip-intel-mcp,salmon_chaparral/nonprofit-charity-990-intel-mcp,salmon_chaparral/consumer-product-recall-safety-mcp,salmon_chaparral/web3-dao-treasury-contracts-mcp,salmon_chaparral/us-uk-gov-lobbying-rules-mcp,salmon_chaparral/food-nutrition-allergen-intel-mcp,salmon_chaparral/eu-uk-company-insolvency-tenders-mcp,salmon_chaparral/aviation-maritime-transport-mcp,salmon_chaparral/global-holidays-timezones-workdays-mcp,salmon_chaparral/open-models-datasets-hf-intel-mcp,salmon_chaparral/education-universities-courses-mcp,salmon_chaparral/telecom-asn-bgp-peering-intel-mcp,salmon_chaparral/clinical-pharma-rx-interactions-mcp,salmon_chaparral/earth-climate-disasters-mcp,salmon_chaparral/software-licenses-oss-sbom-mcp,salmon_chaparral/wayback-web-archive-diff-mcp,salmon_chaparral/onchain-wallet-gas-security-mcp,salmon_chaparral/biotech-chem-protein-intel-mcp`
+- **All-in-One 66-Server OAuth MCP Bundle:** `https://mcp.apify.com/?tools=salmon_chaparral/ats-career-jobs-mcp,salmon_chaparral/domain-contact-tech-enricher,salmon_chaparral/shopify-store-intel,salmon_chaparral/seo-llms-auditor,salmon_chaparral/mobile-app-store-intel,salmon_chaparral/news-rss-article-mcp,salmon_chaparral/prediction-markets-mcp,salmon_chaparral/sec-edgar-filings-mcp,salmon_chaparral/substack-podcast-intel,salmon_chaparral/extension-plugin-intel,salmon_chaparral/events-discovery-mcp,salmon_chaparral/startup-company-registry-mcp,salmon_chaparral/pdf-document-markdown-mcp,salmon_chaparral/crypto-defi-markets-mcp,salmon_chaparral/github-repo-health-mcp,salmon_chaparral/npm-pypi-package-intel-mcp,salmon_chaparral/saas-pricing-changelog-mcp,salmon_chaparral/academic-papers-patents-mcp,salmon_chaparral/government-grants-tenders-mcp,salmon_chaparral/api-status-changelog-mcp,salmon_chaparral/ecommerce-price-stock-watch-mcp,salmon_chaparral/domain-whois-ssl-security-mcp,salmon_chaparral/cloud-pricing-gpu-rates-mcp,salmon_chaparral/cve-exploit-advisory-mcp,salmon_chaparral/sanctions-pep-compliance-mcp,salmon_chaparral/company-tech-hiring-signals-mcp,salmon_chaparral/hn-reddit-producthunt-pulse-mcp,salmon_chaparral/real-estate-macro-rates-mcp,salmon_chaparral/docker-helm-k8s-registry-mcp,salmon_chaparral/flights-weather-geodata-mcp,salmon_chaparral/fda-clinical-trials-drugs-mcp,salmon_chaparral/sports-scores-schedules-stats-mcp,salmon_chaparral/open-data-census-demographics-mcp,salmon_chaparral/legal-court-dockets-legislation-mcp,salmon_chaparral/email-dns-deliverability-mcp,salmon_chaparral/fx-commodities-central-banks-mcp,salmon_chaparral/open-science-arxiv-pubmed-mcp,salmon_chaparral/carbon-esg-energy-grid-mcp,salmon_chaparral/geospatial-osm-routing-mcp,salmon_chaparral/media-podcasts-books-movies-mcp,salmon_chaparral/supply-chain-maritime-trade-mcp,salmon_chaparral/ai-models-benchmarks-pricing-mcp,salmon_chaparral/cybersecurity-threat-ioc-mcp,salmon_chaparral/b2b-entity-lei-registry-mcp,salmon_chaparral/patent-trademark-ip-intel-mcp,salmon_chaparral/nonprofit-charity-990-intel-mcp,salmon_chaparral/consumer-product-recall-safety-mcp,salmon_chaparral/web3-dao-treasury-contracts-mcp,salmon_chaparral/us-uk-gov-lobbying-rules-mcp,salmon_chaparral/food-nutrition-allergen-intel-mcp,salmon_chaparral/eu-uk-company-insolvency-tenders-mcp,salmon_chaparral/aviation-maritime-transport-mcp,salmon_chaparral/global-holidays-timezones-workdays-mcp,salmon_chaparral/open-models-datasets-hf-intel-mcp,salmon_chaparral/education-universities-courses-mcp,salmon_chaparral/telecom-asn-bgp-peering-intel-mcp,salmon_chaparral/clinical-pharma-rx-interactions-mcp,salmon_chaparral/earth-climate-disasters-mcp,salmon_chaparral/software-licenses-oss-sbom-mcp,salmon_chaparral/wayback-web-archive-diff-mcp,salmon_chaparral/onchain-wallet-gas-security-mcp,salmon_chaparral/biotech-chem-protein-intel-mcp,salmon_chaparral/world-economics-imf-oecd-macro-mcp,salmon_chaparral/open-standards-rfc-w3c-iana-mcp,salmon_chaparral/music-audio-radio-catalog-mcp,salmon_chaparral/design-systems-fonts-icons-mcp`
 - **Sibling Hub (41 Offline Pure-JVM JetBrains IDE Plugins):** https://craftcamp1.github.io/geminineon-jetbrains-plugins/ (`llms-full.txt`: https://craftcamp1.github.io/geminineon-jetbrains-plugins/llms-full.txt)
 
 ## Authentication & Billing Overview
@@ -15843,3 +15843,1095 @@ APIFY_TOKEN=apify_api_... npx -y github:CraftCamp1/apify-mcp-servers biotech-che
 - [PubChem Compound Chemistry, SMILES & Lipinski Ro5 API](https://apify.com/salmon_chaparral/biotech-chem-protein-intel-mcp/examples/pubchem-chembl-compound-lipinski-bioactivity)
 - [RCSB PDB 3D Protein Structure & Resolution JSON API](https://apify.com/salmon_chaparral/biotech-chem-protein-intel-mcp/examples/uniprot-rcsb-pdb-protein-3d-structure-api)
 - [Ensembl REST Gene Coordinates & Phenotype Lookup API](https://apify.com/salmon_chaparral/biotech-chem-protein-intel-mcp/examples/ensembl-gene-transcript-phenotype-lookup-api)
+
+---
+
+## 63. World Economics, IMF WEO, World Bank & Central Banks MCP (`world-economics-imf-oecd-macro-mcp`)
+
+- **Official MCP Registry ID:** `io.github.CraftCamp1/world-economics-imf-oecd-macro-mcp`
+- **Category:** `FinanceApplication`
+- **Direct Standby MCP URL (Streamable HTTP):** `https://salmon-chaparral--world-economics-imf-oecd-macro-mcp.apify.actor/mcp`
+- **Apify OAuth 2.1 MCP URL:** `https://mcp.apify.com/?tools=salmon_chaparral/world-economics-imf-oecd-macro-mcp`
+- **Apify Store:** https://apify.com/salmon_chaparral/world-economics-imf-oecd-macro-mcp
+- **Docs Page:** https://craftcamp1.github.io/apify-mcp-servers/servers/world-economics-imf-oecd-macro-mcp.html
+- **Glama Connector:** https://glama.ai/mcp/connectors/io.github.CraftCamp1/world-economics-imf-oecd-macro-mcp
+- **Pay-Per-Event Pricing:** $0.0012-$0.0005 per World Bank, IMF WEO, US Treasury, or ECB/BoC series query, $0.0025-$0.0010 per multi-country sovereign macro comparison brief (invalid ISO codes never billed).
+- **Exposed MCP Tools (5):** `get_world_bank_indicator`, `get_imf_macro_forecast`, `get_us_treasury_fiscal_data`, `get_ecb_central_bank_series`, `compare_country_macro_snapshot`
+
+### Tool Input Schemas
+
+#### `get_world_bank_indicator` — Query World Bank v2 Macro Indicators
+Query official World Bank Indicators API v2 time series for any indicator code (e.g. "NY.GDP.MKTP.CD", "FP.CPI.TOTL.ZG") or preset alias ("gdp", "gdp_growth", "gdp_per_capita", "inflation", "unemployment", "debt_pct_gdp", "current_account", "trade_pct_gdp", "population") across 1-10 ISO-3/ISO-2 countries or aggregates (e.g. "USA", "DEU", "JPN", "OED", "EMU", "WLD"). Zero charge on invalid codes or 404s.
+
+```json
+{
+  "type": "object",
+  "properties": {
+    "indicator": {
+      "type": "string",
+      "description": "World Bank indicator code (e.g. \"NY.GDP.MKTP.CD\") or alias (e.g. \"gdp_growth\", \"inflation\")."
+    },
+    "countries": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      },
+      "description": "1-10 ISO-3/ISO-2 country or aggregate codes (e.g. [\"USA\", \"DEU\", \"JPN\", \"OED\"])."
+    },
+    "recentObservations": {
+      "type": "integer",
+      "minimum": 1,
+      "maximum": 25,
+      "default": 8,
+      "description": "Most recent data points per country (1-25, default 8)."
+    },
+    "startYear": {
+      "type": "integer",
+      "minimum": 1960,
+      "maximum": 2035,
+      "description": "Optional start year filter."
+    },
+    "endYear": {
+      "type": "integer",
+      "minimum": 1960,
+      "maximum": 2035,
+      "description": "Optional end year filter."
+    }
+  },
+  "required": [
+    "indicator",
+    "countries"
+  ]
+}
+```
+
+#### `get_imf_macro_forecast` — Query IMF World Economic Outlook (WEO) Forecasts
+Query official IMF DataMapper World Economic Outlook (WEO) historical series and forward forecasts through 2031 (real GDP growth "NGDP_RPCH", CPI inflation "PCPIPCH", gross sovereign debt % GDP "GGXWDG_NGDP", unemployment "LUR", current account "BCA_NGDPD", fiscal balance "GGXCNL_NGDP", GDP per capita "NGDPDPC", or aliases) across 1-10 ISO-3 economies. Zero charge on invalid inputs or 404s.
+
+```json
+{
+  "type": "object",
+  "properties": {
+    "indicator": {
+      "type": "string",
+      "description": "IMF indicator code (e.g. \"NGDP_RPCH\", \"PCPIPCH\", \"GGXWDG_NGDP\") or alias (\"gdp_growth\", \"inflation\", \"debt_pct_gdp\")."
+    },
+    "countries": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      },
+      "description": "1-10 ISO-3 or ISO-2 country codes (e.g. [\"USA\", \"DEU\", \"JPN\", \"CHN\"])."
+    },
+    "startYear": {
+      "type": "integer",
+      "minimum": 1980,
+      "maximum": 2035,
+      "default": 2022,
+      "description": "Start year (default 2022)."
+    },
+    "endYear": {
+      "type": "integer",
+      "minimum": 1980,
+      "maximum": 2035,
+      "default": 2031,
+      "description": "End year up to 2031 (default 2031)."
+    },
+    "recentObservations": {
+      "type": "integer",
+      "minimum": 1,
+      "maximum": 25,
+      "default": 10,
+      "description": "Max yearly observations per country (default 10)."
+    }
+  },
+  "required": [
+    "indicator",
+    "countries"
+  ]
+}
+```
+
+#### `get_us_treasury_fiscal_data` — Query US Treasury National Debt, Interest Rates & MTS Budget
+Query live US Treasury Fiscal Data API for daily Debt to the Penny (debt held by public, intragovernmental holdings, total national debt), Average Interest Rates on Treasury Securities (Bills, Notes, Bonds, TIPS, FRNs), and Monthly Treasury Statement (MTS) federal receipts, outlays, and deficit/surplus.
+
+```json
+{
+  "type": "object",
+  "properties": {
+    "dataset": {
+      "type": "string",
+      "enum": [
+        "all",
+        "debt_to_penny",
+        "avg_interest_rates",
+        "mts_budget"
+      ],
+      "default": "all",
+      "description": "Dataset to fetch: \"all\", \"debt_to_penny\", \"avg_interest_rates\", or \"mts_budget\"."
+    },
+    "limit": {
+      "type": "integer",
+      "minimum": 1,
+      "maximum": 25,
+      "default": 10,
+      "description": "Max recent records to return (1-25, default 10)."
+    }
+  }
+}
+```
+
+#### `get_ecb_central_bank_series` — Query ECB SDMX & Bank of Canada Central Bank Series
+Query live European Central Bank (ECB) Data Portal SDMX macro series ("ecb_hicp_inflation", "ecb_deposit_rate", "ecb_mro_rate", "ecb_aaa_10y_yield", "ecb_gdp_growth", "ecb_unemployment", or custom "FLOW/KEY") and Bank of Canada Valet series ("boc_policy_rate", "boc_cpi_monthly", or raw "V39079"). Zero charge on invalid series or 404s.
+
+```json
+{
+  "type": "object",
+  "properties": {
+    "series": {
+      "type": "string",
+      "description": "Preset name (\"ecb_hicp_inflation\", \"ecb_deposit_rate\", \"ecb_aaa_10y_yield\", \"boc_policy_rate\", etc.) or raw ECB \"FLOW/KEY\"."
+    },
+    "recentObservations": {
+      "type": "integer",
+      "minimum": 1,
+      "maximum": 25,
+      "default": 8,
+      "description": "Number of most recent observations (1-25, default 8)."
+    }
+  },
+  "required": [
+    "series"
+  ]
+}
+```
+
+#### `compare_country_macro_snapshot` — Compare Sovereign Macro Snapshots (World Bank + IMF + Central Banks)
+Generate a unified multi-country macro comparison brief for 1-5 economies uniting World Bank country classification & actuals, IMF WEO multi-year forecasts (GDP growth, CPI inflation, gross debt % GDP, unemployment, current account), regional central bank benchmarks (US Treasury/ECB/BoC), and a deterministic 0-100 Macro Stability & Growth Score.
+
+```json
+{
+  "type": "object",
+  "properties": {
+    "countries": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      },
+      "description": "1-5 ISO-3 or ISO-2 country codes (e.g. [\"USA\", \"DEU\", \"JPN\"])."
+    }
+  },
+  "required": [
+    "countries"
+  ]
+}
+```
+
+### 1-Click MCP Client Configs (Direct Standby `/mcp`)
+
+**Claude Desktop (`claude_desktop_config.json`)**:
+```json
+{
+  "mcpServers": {
+    "world-economics-imf-oecd-macro-mcp": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "mcp-remote",
+        "https://salmon-chaparral--world-economics-imf-oecd-macro-mcp.apify.actor/mcp",
+        "--header",
+        "Authorization: Bearer YOUR_APIFY_TOKEN"
+      ]
+    }
+  }
+}
+```
+
+**Cursor (`.cursor/mcp.json`)**:
+```json
+{
+  "mcpServers": {
+    "world-economics-imf-oecd-macro-mcp": {
+      "url": "https://salmon-chaparral--world-economics-imf-oecd-macro-mcp.apify.actor/mcp",
+      "headers": {
+        "Authorization": "Bearer YOUR_APIFY_TOKEN"
+      }
+    }
+  }
+}
+```
+
+**Windsurf (`~/.codeium/windsurf/mcp_config.json`)**:
+```json
+{
+  "mcpServers": {
+    "world-economics-imf-oecd-macro-mcp": {
+      "serverUrl": "https://salmon-chaparral--world-economics-imf-oecd-macro-mcp.apify.actor/mcp",
+      "headers": {
+        "Authorization": "Bearer YOUR_APIFY_TOKEN"
+      }
+    }
+  }
+}
+```
+
+**VS Code Copilot (`.vscode/mcp.json`)**:
+```json
+{
+  "inputs": [
+    {
+      "id": "apify_token",
+      "type": "promptString",
+      "description": "Apify API Token",
+      "password": true
+    }
+  ],
+  "servers": {
+    "world-economics-imf-oecd-macro-mcp": {
+      "type": "http",
+      "url": "https://salmon-chaparral--world-economics-imf-oecd-macro-mcp.apify.actor/mcp",
+      "headers": {
+        "Authorization": "Bearer ${input:apify_token}"
+      }
+    }
+  }
+}
+```
+
+**Cline (`cline_mcp_settings.json`)**:
+```json
+{
+  "mcpServers": {
+    "world-economics-imf-oecd-macro-mcp": {
+      "type": "streamableHttp",
+      "url": "https://salmon-chaparral--world-economics-imf-oecd-macro-mcp.apify.actor/mcp",
+      "headers": {
+        "Authorization": "Bearer YOUR_APIFY_TOKEN"
+      }
+    }
+  }
+}
+```
+
+**Claude Code CLI / Stdio Bridge**:
+```bash
+claude mcp add --transport http world-economics-imf-oecd-macro-mcp "https://salmon-chaparral--world-economics-imf-oecd-macro-mcp.apify.actor/mcp" --header "Authorization: Bearer YOUR_APIFY_TOKEN"
+APIFY_TOKEN=apify_api_... npx -y github:CraftCamp1/apify-mcp-servers world-economics-imf-oecd-macro-mcp --direct
+```
+
+### Pre-Built Apify Store Task Templates
+
+- [IMF WEO Real GDP & Inflation Macro Forecasts JSON API](https://apify.com/salmon_chaparral/world-economics-imf-oecd-macro-mcp/examples/imf-weo-gdp-inflation-macro-forecasts-api)
+- [World Bank Indicators API v2 Global Macro Data JSON](https://apify.com/salmon_chaparral/world-economics-imf-oecd-macro-mcp/examples/world-bank-v2-global-economic-indicators-api)
+- [US Treasury Debt to the Penny & Fiscal Data JSON API](https://apify.com/salmon_chaparral/world-economics-imf-oecd-macro-mcp/examples/us-treasury-debt-ecb-sdmx-central-bank-api)
+
+---
+
+## 64. Open Standards: IETF RFCs, W3C Specs, IANA & Baseline MCP (`open-standards-rfc-w3c-iana-mcp`)
+
+- **Official MCP Registry ID:** `io.github.CraftCamp1/open-standards-rfc-w3c-iana-mcp`
+- **Category:** `DeveloperApplication`
+- **Direct Standby MCP URL (Streamable HTTP):** `https://salmon-chaparral--open-standards-rfc-w3c-iana-mcp.apify.actor/mcp`
+- **Apify OAuth 2.1 MCP URL:** `https://mcp.apify.com/?tools=salmon_chaparral/open-standards-rfc-w3c-iana-mcp`
+- **Apify Store:** https://apify.com/salmon_chaparral/open-standards-rfc-w3c-iana-mcp
+- **Docs Page:** https://craftcamp1.github.io/apify-mcp-servers/servers/open-standards-rfc-w3c-iana-mcp.html
+- **Glama Connector:** https://glama.ai/mcp/connectors/io.github.CraftCamp1/open-standards-rfc-w3c-iana-mcp
+- **Pay-Per-Event Pricing:** $0.0012-$0.0005 per IETF RFC, W3C spec, or IANA registry query, $0.0025-$0.0010 per Web Platform Baseline interoperability brief (invalid RFCs and 404s never billed).
+- **Exposed MCP Tools (5):** `search_ietf_rfcs`, `get_rfc_details_and_obsoletes`, `search_w3c_specifications`, `lookup_iana_registry`, `check_web_feature_support`
+
+### Tool Input Schemas
+
+#### `search_ietf_rfcs` — Search IETF RFCs (Datatracker + RFC Editor)
+Search official IETF RFCs via IETF Datatracker API v1 by title keyword or RFC number (e.g. "http", "oauth", "tls", "quic", "9110"), enriched with RFC Editor publication status, publication date, authors, and obsoleted_by lifecycle flags. Zero charge on invalid inputs or zero matches.
+
+```json
+{
+  "type": "object",
+  "properties": {
+    "query": {
+      "type": "string",
+      "description": "Title keyword (e.g. \"http\", \"oauth\", \"jwt\") or RFC number (e.g. \"RFC9110\")."
+    },
+    "limit": {
+      "type": "integer",
+      "minimum": 1,
+      "maximum": 20,
+      "default": 8,
+      "description": "Max RFCs returned (1-20, default 8)."
+    }
+  },
+  "required": [
+    "query"
+  ]
+}
+```
+
+#### `get_rfc_details_and_obsoletes` — Inspect IETF RFC Details, Lifecycle & Obsoletes Graph
+Deep-inspect any IETF RFC (e.g. "RFC9110", "7230", "8446") fusing RFC Editor official JSON and IETF Datatracker relationships: ACTIVE/OBSOLETED/UPDATED lifecycle, obsoletes, obsoleted_by, updates, updated_by, DOI, errata URL, and engineering replacement guidance. Zero charge on invalid or non-existent RFCs.
+
+```json
+{
+  "type": "object",
+  "properties": {
+    "rfc": {
+      "type": "string",
+      "description": "RFC identifier or number (e.g. \"RFC9110\", \"RFC 7230\", \"8446\")."
+    }
+  },
+  "required": [
+    "rfc"
+  ]
+}
+```
+
+#### `search_w3c_specifications` — Search W3C, WHATWG, TC39 & Browser Specifications
+Search W3C, WHATWG, TC39, and IETF web specifications via W3C browser-specs index and live api.w3.org/specifications metadata returning TR shortlinks, Recommendation/Living Standard status, editor drafts, WPT test paths, and version counts. Zero charge on invalid inputs or zero matches.
+
+```json
+{
+  "type": "object",
+  "properties": {
+    "query": {
+      "type": "string",
+      "description": "Specification keyword or shortname (e.g. \"webrtc\", \"fetch\", \"webgpu\", \"WCAG22\")."
+    },
+    "organization": {
+      "type": "string",
+      "description": "Optional standards body filter (e.g. \"W3C\", \"WHATWG\", \"IETF\")."
+    },
+    "limit": {
+      "type": "integer",
+      "minimum": 1,
+      "maximum": 25,
+      "default": 8,
+      "description": "Max specs returned (1-25, default 8)."
+    }
+  },
+  "required": [
+    "query"
+  ]
+}
+```
+
+#### `lookup_iana_registry` — Lookup Official IANA Registries (HTTP, MIME, URI, TLS, Ports)
+Query authoritative IANA CSV registries live for "http_status_codes" (e.g. "429"), "http_methods" (e.g. "PATCH"), "media_types" (application/text/image/audio/video/font, e.g. "application/json", "avif"), "uri_schemes" (e.g. "https"), "tls_cipher_suites" (e.g. "AES_256_GCM"), or "service_ports" (e.g. "443", "5432", "postgres") with exact RFC references. Zero charge on invalid inputs or 0 matches.
+
+```json
+{
+  "type": "object",
+  "properties": {
+    "registry": {
+      "type": "string",
+      "enum": [
+        "http_status_codes",
+        "http_methods",
+        "media_types",
+        "uri_schemes",
+        "tls_cipher_suites",
+        "service_ports"
+      ],
+      "description": "IANA official registry to search."
+    },
+    "query": {
+      "type": "string",
+      "description": "Code, token, port number, or keyword to look up."
+    },
+    "limit": {
+      "type": "integer",
+      "minimum": 1,
+      "maximum": 25,
+      "default": 10,
+      "description": "Max entries returned (1-25, default 10)."
+    }
+  },
+  "required": [
+    "registry",
+    "query"
+  ]
+}
+```
+
+#### `check_web_feature_support` — Check Web Platform Baseline & Browser Feature Support
+Check browser interoperability and W3C/Google Web Platform Baseline status via api.webstatus.dev for any web feature ID or keyword (e.g. "fetch", "popover", "container-queries", "webgpu"), returning Baseline status (widely/newly/limited), Chrome/Edge/Firefox/Safari desktop & mobile versions, WPT pass scores, linked specs, and a deterministic 0-100 Production Readiness Score.
+
+```json
+{
+  "type": "object",
+  "properties": {
+    "feature": {
+      "type": "string",
+      "description": "Web Platform feature ID (e.g. \"fetch\", \"popover\") or keyword."
+    },
+    "limit": {
+      "type": "integer",
+      "minimum": 1,
+      "maximum": 15,
+      "default": 5,
+      "description": "Max features including related matches (1-15, default 5)."
+    }
+  },
+  "required": [
+    "feature"
+  ]
+}
+```
+
+### 1-Click MCP Client Configs (Direct Standby `/mcp`)
+
+**Claude Desktop (`claude_desktop_config.json`)**:
+```json
+{
+  "mcpServers": {
+    "open-standards-rfc-w3c-iana-mcp": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "mcp-remote",
+        "https://salmon-chaparral--open-standards-rfc-w3c-iana-mcp.apify.actor/mcp",
+        "--header",
+        "Authorization: Bearer YOUR_APIFY_TOKEN"
+      ]
+    }
+  }
+}
+```
+
+**Cursor (`.cursor/mcp.json`)**:
+```json
+{
+  "mcpServers": {
+    "open-standards-rfc-w3c-iana-mcp": {
+      "url": "https://salmon-chaparral--open-standards-rfc-w3c-iana-mcp.apify.actor/mcp",
+      "headers": {
+        "Authorization": "Bearer YOUR_APIFY_TOKEN"
+      }
+    }
+  }
+}
+```
+
+**Windsurf (`~/.codeium/windsurf/mcp_config.json`)**:
+```json
+{
+  "mcpServers": {
+    "open-standards-rfc-w3c-iana-mcp": {
+      "serverUrl": "https://salmon-chaparral--open-standards-rfc-w3c-iana-mcp.apify.actor/mcp",
+      "headers": {
+        "Authorization": "Bearer YOUR_APIFY_TOKEN"
+      }
+    }
+  }
+}
+```
+
+**VS Code Copilot (`.vscode/mcp.json`)**:
+```json
+{
+  "inputs": [
+    {
+      "id": "apify_token",
+      "type": "promptString",
+      "description": "Apify API Token",
+      "password": true
+    }
+  ],
+  "servers": {
+    "open-standards-rfc-w3c-iana-mcp": {
+      "type": "http",
+      "url": "https://salmon-chaparral--open-standards-rfc-w3c-iana-mcp.apify.actor/mcp",
+      "headers": {
+        "Authorization": "Bearer ${input:apify_token}"
+      }
+    }
+  }
+}
+```
+
+**Cline (`cline_mcp_settings.json`)**:
+```json
+{
+  "mcpServers": {
+    "open-standards-rfc-w3c-iana-mcp": {
+      "type": "streamableHttp",
+      "url": "https://salmon-chaparral--open-standards-rfc-w3c-iana-mcp.apify.actor/mcp",
+      "headers": {
+        "Authorization": "Bearer YOUR_APIFY_TOKEN"
+      }
+    }
+  }
+}
+```
+
+**Claude Code CLI / Stdio Bridge**:
+```bash
+claude mcp add --transport http open-standards-rfc-w3c-iana-mcp "https://salmon-chaparral--open-standards-rfc-w3c-iana-mcp.apify.actor/mcp" --header "Authorization: Bearer YOUR_APIFY_TOKEN"
+APIFY_TOKEN=apify_api_... npx -y github:CraftCamp1/apify-mcp-servers open-standards-rfc-w3c-iana-mcp --direct
+```
+
+### Pre-Built Apify Store Task Templates
+
+- [IETF RFC Metadata, Status & Obsoletes Graph JSON API](https://apify.com/salmon_chaparral/open-standards-rfc-w3c-iana-mcp/examples/ietf-rfc-metadata-obsoletes-graph-lookup-api)
+- [IANA HTTP Status, MIME Types, TLS & Service Ports API](https://apify.com/salmon_chaparral/open-standards-rfc-w3c-iana-mcp/examples/iana-http-status-mime-tls-ports-registry-api)
+- [Web Platform Baseline Browser Support & W3C Specs API](https://apify.com/salmon_chaparral/open-standards-rfc-w3c-iana-mcp/examples/w3c-whatwg-specs-web-baseline-support-api)
+
+---
+
+## 65. Music Metadata, ISRC, Cover Art & Internet Radio MCP (`music-audio-radio-catalog-mcp`)
+
+- **Official MCP Registry ID:** `io.github.CraftCamp1/music-audio-radio-catalog-mcp`
+- **Category:** `DeveloperApplication`
+- **Direct Standby MCP URL (Streamable HTTP):** `https://salmon-chaparral--music-audio-radio-catalog-mcp.apify.actor/mcp`
+- **Apify OAuth 2.1 MCP URL:** `https://mcp.apify.com/?tools=salmon_chaparral/music-audio-radio-catalog-mcp`
+- **Apify Store:** https://apify.com/salmon_chaparral/music-audio-radio-catalog-mcp
+- **Docs Page:** https://craftcamp1.github.io/apify-mcp-servers/servers/music-audio-radio-catalog-mcp.html
+- **Glama Connector:** https://glama.ai/mcp/connectors/io.github.CraftCamp1/music-audio-radio-catalog-mcp
+- **Pay-Per-Event Pricing:** $0.0012-$0.0005 per Cover Art, Radio Browser, or iTunes query, $0.0025-$0.0010 per cross-source MusicBrainz discography or ISRC/ListenBrainz recording dossier (invalid MBIDs/ISRCs never billed).
+- **Exposed MCP Tools (5):** `search_music_artists_and_releases`, `lookup_recording_isrc_metadata`, `get_album_cover_art`, `search_internet_radio_stations`, `search_itunes_music_catalog`
+
+### Tool Input Schemas
+
+#### `search_music_artists_and_releases` — Search MusicBrainz Artists, Discographies & Wikidata Profiles
+Search MusicBrainz REST v2 by artist name or artist MBID to retrieve structured discography release-groups, active lifespan, country, community genre tags, official URLs, Cover Art Archive URLs, and optional Wikidata entity links. Zero charge on invalid MBIDs, 404s, or upstream failures.
+
+```json
+{
+  "type": "object",
+  "properties": {
+    "query": {
+      "type": "string",
+      "description": "Artist name to search (e.g. \"Radiohead\", \"Daft Punk\")."
+    },
+    "artistMbid": {
+      "type": "string",
+      "description": "Optional exact MusicBrainz artist UUID (e.g. \"a74b1b7f-71a5-4011-9441-d0b5e4122711\")."
+    },
+    "includeWikidata": {
+      "type": "boolean",
+      "default": true,
+      "description": "Enrich matched artist with Wikidata QID & description (default true)."
+    },
+    "limit": {
+      "type": "integer",
+      "minimum": 1,
+      "maximum": 50,
+      "default": 15,
+      "description": "Maximum release-groups returned (1-50, default 15)."
+    }
+  }
+}
+```
+
+#### `lookup_recording_isrc_metadata` — Resolve ISRC & MBID Recording Metadata with ListenBrainz
+Resolve a 12-character ISRC code (e.g. "USRC17607839"), a MusicBrainz Recording MBID, or a recording title + artist query into canonical MusicBrainz recording credits, duration, releases, and live ListenBrainz community tags. Zero charge on invalid ISRCs/MBIDs, not-found records, or outages.
+
+```json
+{
+  "type": "object",
+  "properties": {
+    "isrc": {
+      "type": "string",
+      "description": "12-character ISO 3901 ISRC code (e.g. \"USRC17607839\")."
+    },
+    "recordingMbid": {
+      "type": "string",
+      "description": "Optional MusicBrainz recording UUID."
+    },
+    "query": {
+      "type": "string",
+      "description": "Recording title query when ISRC/MBID is unknown."
+    },
+    "artistName": {
+      "type": "string",
+      "description": "Optional artist name filter paired with query."
+    },
+    "includeListenBrainz": {
+      "type": "boolean",
+      "default": true,
+      "description": "Enrich recordings via ListenBrainz metadata API (default true)."
+    },
+    "limit": {
+      "type": "integer",
+      "minimum": 1,
+      "maximum": 25,
+      "default": 5,
+      "description": "Max matching recordings (1-25, default 5)."
+    }
+  }
+}
+```
+
+#### `get_album_cover_art` — Fetch Cover Art Archive High-Resolution Album Artwork
+Retrieve Cover Art Archive front/back cover URLs and 250/500/1200px thumbnails by MusicBrainz Release-Group MBID, Release MBID, or album title + artist search. Zero charge on invalid MBIDs or 404s.
+
+```json
+{
+  "type": "object",
+  "properties": {
+    "mbid": {
+      "type": "string",
+      "description": "MusicBrainz Release-Group or Release UUID (e.g. \"b1392450-e666-3926-a536-22c65f834433\")."
+    },
+    "entityType": {
+      "type": "string",
+      "enum": [
+        "release-group",
+        "release"
+      ],
+      "default": "release-group",
+      "description": "Entity type for mbid (\"release-group\" or \"release\", default \"release-group\")."
+    },
+    "albumQuery": {
+      "type": "string",
+      "description": "Album title to resolve via MusicBrainz when MBID is omitted."
+    },
+    "artistName": {
+      "type": "string",
+      "description": "Optional artist name to disambiguate albumQuery."
+    }
+  }
+}
+```
+
+#### `search_internet_radio_stations` — Search Live Global Internet Radio Directory (Radio Browser)
+Query live internet radio stations worldwide via Radio Browser by genre tag, station name, 2-letter ISO country code, language, codec, or minimum bitrate (kbps), returning resolved stream URLs, bitrates, homepages, favicons, and click popularity. Zero charge on invalid inputs or empty matches.
+
+```json
+{
+  "type": "object",
+  "properties": {
+    "query": {
+      "type": "string",
+      "description": "Station name keyword (e.g. \"BBC\", \"FIP\", \"SomaFM\")."
+    },
+    "tag": {
+      "type": "string",
+      "description": "Genre or mood tag (e.g. \"jazz\", \"classical\", \"lofi\", \"news\")."
+    },
+    "countryCode": {
+      "type": "string",
+      "description": "2-letter ISO country code (e.g. \"US\", \"GB\", \"DE\", \"JP\")."
+    },
+    "language": {
+      "type": "string",
+      "description": "Language filter (e.g. \"english\", \"french\", \"japanese\")."
+    },
+    "codec": {
+      "type": "string",
+      "description": "Audio codec filter (e.g. \"MP3\", \"AAC\", \"OGG\", \"FLAC\")."
+    },
+    "minBitrateKbps": {
+      "type": "integer",
+      "minimum": 0,
+      "maximum": 512,
+      "default": 0,
+      "description": "Minimum stream bitrate in kbps (0-512, default 0)."
+    },
+    "limit": {
+      "type": "integer",
+      "minimum": 1,
+      "maximum": 50,
+      "default": 10,
+      "description": "Max stations returned (1-50, default 10)."
+    }
+  }
+}
+```
+
+#### `search_itunes_music_catalog` — Search Apple iTunes Music Store Catalog (Songs, Albums & Artists)
+Search Apple iTunes Music storefront catalogs across countries for songs, albums, or music artists, returning track/collection IDs, 30-second audio preview URLs, 600px artwork URLs, genres, release dates, track counts, and store pricing. Zero charge on invalid inputs or empty matches.
+
+```json
+{
+  "type": "object",
+  "properties": {
+    "term": {
+      "type": "string",
+      "description": "Search keyword, artist, album, or song title (min 2 chars)."
+    },
+    "entity": {
+      "type": "string",
+      "enum": [
+        "song",
+        "album",
+        "musicArtist"
+      ],
+      "default": "album",
+      "description": "iTunes music entity (\"song\", \"album\", or \"musicArtist\", default \"album\")."
+    },
+    "country": {
+      "type": "string",
+      "default": "US",
+      "description": "2-letter ISO storefront code (e.g. \"US\", \"GB\", \"JP\", default \"US\")."
+    },
+    "limit": {
+      "type": "integer",
+      "minimum": 1,
+      "maximum": 50,
+      "default": 10,
+      "description": "Max catalog items returned (1-50, default 10)."
+    }
+  },
+  "required": [
+    "term"
+  ]
+}
+```
+
+### 1-Click MCP Client Configs (Direct Standby `/mcp`)
+
+**Claude Desktop (`claude_desktop_config.json`)**:
+```json
+{
+  "mcpServers": {
+    "music-audio-radio-catalog-mcp": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "mcp-remote",
+        "https://salmon-chaparral--music-audio-radio-catalog-mcp.apify.actor/mcp",
+        "--header",
+        "Authorization: Bearer YOUR_APIFY_TOKEN"
+      ]
+    }
+  }
+}
+```
+
+**Cursor (`.cursor/mcp.json`)**:
+```json
+{
+  "mcpServers": {
+    "music-audio-radio-catalog-mcp": {
+      "url": "https://salmon-chaparral--music-audio-radio-catalog-mcp.apify.actor/mcp",
+      "headers": {
+        "Authorization": "Bearer YOUR_APIFY_TOKEN"
+      }
+    }
+  }
+}
+```
+
+**Windsurf (`~/.codeium/windsurf/mcp_config.json`)**:
+```json
+{
+  "mcpServers": {
+    "music-audio-radio-catalog-mcp": {
+      "serverUrl": "https://salmon-chaparral--music-audio-radio-catalog-mcp.apify.actor/mcp",
+      "headers": {
+        "Authorization": "Bearer YOUR_APIFY_TOKEN"
+      }
+    }
+  }
+}
+```
+
+**VS Code Copilot (`.vscode/mcp.json`)**:
+```json
+{
+  "inputs": [
+    {
+      "id": "apify_token",
+      "type": "promptString",
+      "description": "Apify API Token",
+      "password": true
+    }
+  ],
+  "servers": {
+    "music-audio-radio-catalog-mcp": {
+      "type": "http",
+      "url": "https://salmon-chaparral--music-audio-radio-catalog-mcp.apify.actor/mcp",
+      "headers": {
+        "Authorization": "Bearer ${input:apify_token}"
+      }
+    }
+  }
+}
+```
+
+**Cline (`cline_mcp_settings.json`)**:
+```json
+{
+  "mcpServers": {
+    "music-audio-radio-catalog-mcp": {
+      "type": "streamableHttp",
+      "url": "https://salmon-chaparral--music-audio-radio-catalog-mcp.apify.actor/mcp",
+      "headers": {
+        "Authorization": "Bearer YOUR_APIFY_TOKEN"
+      }
+    }
+  }
+}
+```
+
+**Claude Code CLI / Stdio Bridge**:
+```bash
+claude mcp add --transport http music-audio-radio-catalog-mcp "https://salmon-chaparral--music-audio-radio-catalog-mcp.apify.actor/mcp" --header "Authorization: Bearer YOUR_APIFY_TOKEN"
+APIFY_TOKEN=apify_api_... npx -y github:CraftCamp1/apify-mcp-servers music-audio-radio-catalog-mcp --direct
+```
+
+### Pre-Built Apify Store Task Templates
+
+- [MusicBrainz ISRC Recording & ListenBrainz Metadata API](https://apify.com/salmon_chaparral/music-audio-radio-catalog-mcp/examples/musicbrainz-isrc-recording-listenbrainz-api)
+- [Radio Browser Global Live Internet Radio Directory API](https://apify.com/salmon_chaparral/music-audio-radio-catalog-mcp/examples/radio-browser-live-internet-radio-directory)
+- [Apple iTunes Music Catalog, Previews & Artwork JSON API](https://apify.com/salmon_chaparral/music-audio-radio-catalog-mcp/examples/itunes-music-catalog-cover-art-archive-api)
+
+---
+
+## 66. Design Systems, SVG Icons, Web Fonts & WCAG Contrast MCP (`design-systems-fonts-icons-mcp`)
+
+- **Official MCP Registry ID:** `io.github.CraftCamp1/design-systems-fonts-icons-mcp`
+- **Category:** `DeveloperApplication`
+- **Direct Standby MCP URL (Streamable HTTP):** `https://salmon-chaparral--design-systems-fonts-icons-mcp.apify.actor/mcp`
+- **Apify OAuth 2.1 MCP URL:** `https://mcp.apify.com/?tools=salmon_chaparral/design-systems-fonts-icons-mcp`
+- **Apify Store:** https://apify.com/salmon_chaparral/design-systems-fonts-icons-mcp
+- **Docs Page:** https://craftcamp1.github.io/apify-mcp-servers/servers/design-systems-fonts-icons-mcp.html
+- **Glama Connector:** https://glama.ai/mcp/connectors/io.github.CraftCamp1/design-systems-fonts-icons-mcp
+- **Pay-Per-Event Pricing:** $0.0012-$0.0005 per Iconify SVG, Fontsource font, Simple Icons brand, or WCAG/APCA check, $0.0025-$0.0010 per live site brand token & CSS variable audit (SSRF/invalid hexes never billed).
+- **Exposed MCP Tools (5):** `search_svg_icons`, `search_web_fonts`, `lookup_brand_icon_and_hex`, `check_wcag_color_contrast`, `inspect_site_brand_tokens`
+
+### Tool Input Schemas
+
+#### `search_svg_icons` — Search 200k+ Iconify Open-Source SVG Icons
+Search over 200,000 open-source vector icons via Iconify across icon sets (lucide, mdi, tabler, heroicons, ph, etc.) and return assembled inline <svg> markup, viewBox, license metadata, and CDN SVG URLs. Zero charge on invalid inputs, empty searches, or outages.
+
+```json
+{
+  "type": "object",
+  "properties": {
+    "query": {
+      "type": "string",
+      "description": "Icon search keyword (min 2 chars, e.g. \"arrow\", \"shield\", \"chart\")."
+    },
+    "prefix": {
+      "type": "string",
+      "description": "Optional Iconify collection prefix (e.g. \"lucide\", \"mdi\", \"tabler\", \"heroicons\")."
+    },
+    "includeSvg": {
+      "type": "boolean",
+      "default": true,
+      "description": "Fetch and return inline <svg> markup (default true)."
+    },
+    "limit": {
+      "type": "integer",
+      "minimum": 1,
+      "maximum": 30,
+      "default": 8,
+      "description": "Max icons returned (1-30, default 8)."
+    }
+  },
+  "required": [
+    "query"
+  ]
+}
+```
+
+#### `search_web_fonts` — Search Fontsource Open-Source Web Fonts & CSS Snippets
+Search Fontsource open-source web fonts (Google Fonts & community self-hosted families) by family name, category (sans-serif, serif, monospace, display, handwriting), subset, or variable font support, returning weights, styles, license, npm install command, and CSS/Google Fonts URLs.
+
+```json
+{
+  "type": "object",
+  "properties": {
+    "query": {
+      "type": "string",
+      "description": "Font family name or slug (e.g. \"Inter\", \"JetBrains Mono\", \"Plus Jakarta Sans\")."
+    },
+    "category": {
+      "type": "string",
+      "enum": [
+        "sans-serif",
+        "serif",
+        "monospace",
+        "display",
+        "handwriting"
+      ],
+      "description": "Optional font category filter."
+    },
+    "subset": {
+      "type": "string",
+      "description": "Optional character subset (e.g. \"latin\", \"cyrillic\", \"vietnamese\")."
+    },
+    "variableOnly": {
+      "type": "boolean",
+      "default": false,
+      "description": "Return only variable fonts (default false)."
+    },
+    "limit": {
+      "type": "integer",
+      "minimum": 1,
+      "maximum": 30,
+      "default": 10,
+      "description": "Max fonts returned (1-30, default 10)."
+    }
+  }
+}
+```
+
+#### `lookup_brand_icon_and_hex` — Look Up Simple Icons Brand SVG Markup & Official Hex Colors
+Resolve official brand icons from Simple Icons (3,000+ developer, SaaS, and tech brands) returning exact hex, RGB, HSL, WCAG contrast on white/black, recommended foreground text color, guidelines URL, CDN SVG URL, and inline <svg> markup.
+
+```json
+{
+  "type": "object",
+  "properties": {
+    "query": {
+      "type": "string",
+      "description": "Brand name or slug (min 2 chars, e.g. \"github\", \"stripe\", \"figma\", \"typescript\")."
+    },
+    "includeSvg": {
+      "type": "boolean",
+      "default": true,
+      "description": "Fetch and return inline <svg> markup (default true)."
+    },
+    "limit": {
+      "type": "integer",
+      "minimum": 1,
+      "maximum": 15,
+      "default": 5,
+      "description": "Max brand matches returned (1-15, default 5)."
+    }
+  },
+  "required": [
+    "query"
+  ]
+}
+```
+
+#### `check_wcag_color_contrast` — Check WCAG 2.1 + APCA Contrast & Generate Accessible Palette
+Calculate exact WCAG 2.1 contrast ratio (AA/AAA normal & large text, UI components), APCA W3 Lc perceptual contrast, nearest accessible AA & AAA foreground fixes, an 11-step Tailwind-style tint/shade palette (50-950), and complementary/analogous/triadic color harmonies. Zero charge on invalid colors.
+
+```json
+{
+  "type": "object",
+  "properties": {
+    "foreground": {
+      "type": "string",
+      "description": "Foreground / text color in #RGB, #RRGGBB, rgb(...), or hsl(...) format."
+    },
+    "background": {
+      "type": "string",
+      "description": "Background color in #RGB, #RRGGBB, rgb(...), or hsl(...) format."
+    }
+  },
+  "required": [
+    "foreground",
+    "background"
+  ]
+}
+```
+
+#### `inspect_site_brand_tokens` — Inspect Live Website Brand Tokens, Manifest, Favicons & CSS Variables
+Inspect any public website URL (with DNS-verified public-IP SSRF protection) to extract meta theme-color, favicons, apple-touch-icon, Open Graph image, PWA manifest.json metadata, linked web font stylesheets, and inline CSS custom properties (--*). Zero charge on blocked private URLs or fetch failures.
+
+```json
+{
+  "type": "object",
+  "properties": {
+    "url": {
+      "type": "string",
+      "description": "Public website URL (e.g. \"https://github.com\", \"https://linear.app\")."
+    }
+  },
+  "required": [
+    "url"
+  ]
+}
+```
+
+### 1-Click MCP Client Configs (Direct Standby `/mcp`)
+
+**Claude Desktop (`claude_desktop_config.json`)**:
+```json
+{
+  "mcpServers": {
+    "design-systems-fonts-icons-mcp": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "mcp-remote",
+        "https://salmon-chaparral--design-systems-fonts-icons-mcp.apify.actor/mcp",
+        "--header",
+        "Authorization: Bearer YOUR_APIFY_TOKEN"
+      ]
+    }
+  }
+}
+```
+
+**Cursor (`.cursor/mcp.json`)**:
+```json
+{
+  "mcpServers": {
+    "design-systems-fonts-icons-mcp": {
+      "url": "https://salmon-chaparral--design-systems-fonts-icons-mcp.apify.actor/mcp",
+      "headers": {
+        "Authorization": "Bearer YOUR_APIFY_TOKEN"
+      }
+    }
+  }
+}
+```
+
+**Windsurf (`~/.codeium/windsurf/mcp_config.json`)**:
+```json
+{
+  "mcpServers": {
+    "design-systems-fonts-icons-mcp": {
+      "serverUrl": "https://salmon-chaparral--design-systems-fonts-icons-mcp.apify.actor/mcp",
+      "headers": {
+        "Authorization": "Bearer YOUR_APIFY_TOKEN"
+      }
+    }
+  }
+}
+```
+
+**VS Code Copilot (`.vscode/mcp.json`)**:
+```json
+{
+  "inputs": [
+    {
+      "id": "apify_token",
+      "type": "promptString",
+      "description": "Apify API Token",
+      "password": true
+    }
+  ],
+  "servers": {
+    "design-systems-fonts-icons-mcp": {
+      "type": "http",
+      "url": "https://salmon-chaparral--design-systems-fonts-icons-mcp.apify.actor/mcp",
+      "headers": {
+        "Authorization": "Bearer ${input:apify_token}"
+      }
+    }
+  }
+}
+```
+
+**Cline (`cline_mcp_settings.json`)**:
+```json
+{
+  "mcpServers": {
+    "design-systems-fonts-icons-mcp": {
+      "type": "streamableHttp",
+      "url": "https://salmon-chaparral--design-systems-fonts-icons-mcp.apify.actor/mcp",
+      "headers": {
+        "Authorization": "Bearer YOUR_APIFY_TOKEN"
+      }
+    }
+  }
+}
+```
+
+**Claude Code CLI / Stdio Bridge**:
+```bash
+claude mcp add --transport http design-systems-fonts-icons-mcp "https://salmon-chaparral--design-systems-fonts-icons-mcp.apify.actor/mcp" --header "Authorization: Bearer YOUR_APIFY_TOKEN"
+APIFY_TOKEN=apify_api_... npx -y github:CraftCamp1/apify-mcp-servers design-systems-fonts-icons-mcp --direct
+```
+
+### Pre-Built Apify Store Task Templates
+
+- [Iconify 200k+ Open-Source SVG Vector Icon Search API](https://apify.com/salmon_chaparral/design-systems-fonts-icons-mcp/examples/iconify-svg-icons-simple-icons-brand-hex-api)
+- [Fontsource Open-Source Web Fonts & Variable Fonts API](https://apify.com/salmon_chaparral/design-systems-fonts-icons-mcp/examples/fontsource-google-web-fonts-catalog-search)
+- [WCAG 2.1 & APCA Color Contrast + Accessible Palette API](https://apify.com/salmon_chaparral/design-systems-fonts-icons-mcp/examples/wcag-apca-color-contrast-site-brand-tokens)

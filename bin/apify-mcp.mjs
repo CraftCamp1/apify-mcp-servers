@@ -565,6 +565,42 @@ export const SERVERS = {
     glamaUrl: 'https://glama.ai/mcp/connectors/io.github.CraftCamp1/biotech-chem-protein-intel-mcp',
     tools: ['lookup_pubchem_compound', 'search_chembl_bioactivity', 'search_uniprot_proteins', 'get_rcsb_pdb_structure', 'lookup_ensembl_gene'],
   },
+  'world-economics-imf-oecd-macro-mcp': {
+    title: 'World Economics, IMF WEO, World Bank & Central Banks MCP',
+    description: 'Query World Bank Indicators v2, official IMF World Economic Outlook forecasts through 2031, US Treasury Debt to the Penny & rates, ECB SDMX Euro Area series, and Bank of Canada Valet policy rates over pure HTTP.',
+    oauthUrl: 'https://mcp.apify.com/?tools=salmon_chaparral/world-economics-imf-oecd-macro-mcp',
+    standbyUrl: 'https://salmon-chaparral--world-economics-imf-oecd-macro-mcp.apify.actor/mcp',
+    storeUrl: 'https://apify.com/salmon_chaparral/world-economics-imf-oecd-macro-mcp',
+    glamaUrl: 'https://glama.ai/mcp/connectors/io.github.CraftCamp1/world-economics-imf-oecd-macro-mcp',
+    tools: ['get_world_bank_indicator', 'get_imf_macro_forecast', 'get_us_treasury_fiscal_data', 'get_ecb_central_bank_series', 'compare_country_macro_snapshot'],
+  },
+  'open-standards-rfc-w3c-iana-mcp': {
+    title: 'Open Standards: IETF RFCs, W3C Specs, IANA & Baseline MCP',
+    description: 'Search IETF RFCs and obsoletes/updated-by graphs, query W3C/WHATWG/TC39 web specs, parse live IANA HTTP/MIME/URI/TLS/ports CSV registries, and check Web Platform Baseline browser support over pure HTTP.',
+    oauthUrl: 'https://mcp.apify.com/?tools=salmon_chaparral/open-standards-rfc-w3c-iana-mcp',
+    standbyUrl: 'https://salmon-chaparral--open-standards-rfc-w3c-iana-mcp.apify.actor/mcp',
+    storeUrl: 'https://apify.com/salmon_chaparral/open-standards-rfc-w3c-iana-mcp',
+    glamaUrl: 'https://glama.ai/mcp/connectors/io.github.CraftCamp1/open-standards-rfc-w3c-iana-mcp',
+    tools: ['search_ietf_rfcs', 'get_rfc_details_and_obsoletes', 'search_w3c_specifications', 'lookup_iana_registry', 'check_web_feature_support'],
+  },
+  'music-audio-radio-catalog-mcp': {
+    title: 'Music Metadata, ISRC, Cover Art & Internet Radio MCP',
+    description: 'Resolve 12-character ISRC codes and MusicBrainz artist discographies, pull Cover Art Archive album artwork, search global Radio Browser live internet radio streams, and query Apple iTunes Music catalogs over pure HTTP.',
+    oauthUrl: 'https://mcp.apify.com/?tools=salmon_chaparral/music-audio-radio-catalog-mcp',
+    standbyUrl: 'https://salmon-chaparral--music-audio-radio-catalog-mcp.apify.actor/mcp',
+    storeUrl: 'https://apify.com/salmon_chaparral/music-audio-radio-catalog-mcp',
+    glamaUrl: 'https://glama.ai/mcp/connectors/io.github.CraftCamp1/music-audio-radio-catalog-mcp',
+    tools: ['search_music_artists_and_releases', 'lookup_recording_isrc_metadata', 'get_album_cover_art', 'search_internet_radio_stations', 'search_itunes_music_catalog'],
+  },
+  'design-systems-fonts-icons-mcp': {
+    title: 'Design Systems, SVG Icons, Web Fonts & WCAG Contrast MCP',
+    description: 'Search 200,000+ Iconify SVG icons, query Fontsource open-source web fonts, look up Simple Icons brand SVGs & hex codes, compute WCAG 2.1/APCA contrast ramps, and inspect live site brand tokens over pure HTTP.',
+    oauthUrl: 'https://mcp.apify.com/?tools=salmon_chaparral/design-systems-fonts-icons-mcp',
+    standbyUrl: 'https://salmon-chaparral--design-systems-fonts-icons-mcp.apify.actor/mcp',
+    storeUrl: 'https://apify.com/salmon_chaparral/design-systems-fonts-icons-mcp',
+    glamaUrl: 'https://glama.ai/mcp/connectors/io.github.CraftCamp1/design-systems-fonts-icons-mcp',
+    tools: ['search_svg_icons', 'search_web_fonts', 'lookup_brand_icon_and_hex', 'check_wcag_color_contrast', 'inspect_site_brand_tokens'],
+  },
 };
 
 export function resolveEndpoint(slug, { direct = false } = {}) {
@@ -707,7 +743,7 @@ function printHelp() {
     '',
     'Available server slugs:',
     ...Object.entries(SERVERS).map(([slug, info]) => `  ${slug.padEnd(30)} ${info.title}`),
-    '  all                            All 62 servers bundled on mcp.apify.com',
+    '  all                            All 66 servers bundled on mcp.apify.com',
   ];
   process.stdout.write(`${lines.join('\n')}\n`);
 }

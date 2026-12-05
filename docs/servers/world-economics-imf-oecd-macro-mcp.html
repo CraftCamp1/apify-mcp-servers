@@ -1,0 +1,329 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Global Macro Economics, IMF WEO Forecasts, World Bank v2, US Treasury &amp; ECB MCP Server</title>
+  <meta name="description" content="Pure-HTTP Streamable HTTP MCP server for World Bank v2 indicators, IMF WEO macro forecasts through 2031, US Treasury Fiscal Data, ECB SDMX Euro Area macro, and Bank of Canada Valet rates." />
+  <link rel="canonical" href="https://craftcamp1.github.io/apify-mcp-servers/servers/world-economics-imf-oecd-macro-mcp.html" />
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="CraftCamp1 Apify Remote MCP Servers" />
+  <meta property="og:locale" content="en_US" />
+  <meta property="og:title" content="Global Macro Economics, IMF WEO Forecasts, World Bank v2, US Treasury &amp; ECB MCP Server" />
+  <meta property="og:description" content="Pure-HTTP Streamable HTTP MCP server for World Bank v2 indicators, IMF WEO macro forecasts through 2031, US Treasury Fiscal Data, ECB SDMX Euro Area macro, and Bank of Canada Valet rates." />
+  <meta property="og:url" content="https://craftcamp1.github.io/apify-mcp-servers/servers/world-economics-imf-oecd-macro-mcp.html" />
+  <meta property="og:image" content="https://craftcamp1.github.io/apify-mcp-servers/og-card.png" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:image:alt" content="Global Macro Economics, IMF WEO Forecasts, World Bank v2, US Treasury &amp; ECB MCP Server" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Global Macro Economics, IMF WEO Forecasts, World Bank v2, US Treasury &amp; ECB MCP Server" />
+  <meta name="twitter:description" content="Pure-HTTP Streamable HTTP MCP server for World Bank v2 indicators, IMF WEO macro forecasts through 2031, US Treasury Fiscal Data, ECB SDMX Euro Area macro, and Bank of Canada Valet rates." />
+  <meta name="twitter:image" content="https://craftcamp1.github.io/apify-mcp-servers/og-card.png" />
+  <link rel="stylesheet" href="../style.css" />
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "SoftwareApplication",
+      "name": "World Economics, IMF WEO, World Bank & Central Banks MCP",
+      "applicationCategory": "FinanceApplication",
+      "operatingSystem": "Web, Cloud (Streamable HTTP MCP)",
+      "url": "https://craftcamp1.github.io/apify-mcp-servers/servers/world-economics-imf-oecd-macro-mcp.html",
+      "downloadUrl": "https://apify.com/salmon_chaparral/world-economics-imf-oecd-macro-mcp",
+      "installUrl": "https://salmon-chaparral--world-economics-imf-oecd-macro-mcp.apify.actor/mcp",
+      "softwareVersion": "1.0.1",
+      "description": "Pure-HTTP Streamable HTTP MCP server for World Bank v2 indicators, IMF WEO macro forecasts through 2031, US Treasury Fiscal Data, ECB SDMX Euro Area macro, and Bank of Canada Valet rates.",
+      "author": {
+        "@type": "Organization",
+        "name": "CraftCamp1",
+        "url": "https://github.com/CraftCamp1"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "CraftCamp1",
+        "url": "https://github.com/CraftCamp1"
+      },
+      "featureList": [
+        "get_world_bank_indicator: Query official World Bank Indicators API v2 time series for any indicator code (e.g. \"NY.GDP.MKTP.CD\", \"FP.CPI.TOTL.ZG\") or preset alias (\"gdp\", \"gdp_growth\", \"gdp_per_capita\", \"inflation\", \"unemployment\", \"debt_pct_gdp\", \"current_account\", \"trade_pct_gdp\", \"population\") across 1-10 ISO-3/ISO-2 countries or aggregates (e.g. \"USA\", \"DEU\", \"JPN\", \"OED\", \"EMU\", \"WLD\"). Zero charge on invalid codes or 404s.",
+        "get_imf_macro_forecast: Query official IMF DataMapper World Economic Outlook (WEO) historical series and forward forecasts through 2031 (real GDP growth \"NGDP_RPCH\", CPI inflation \"PCPIPCH\", gross sovereign debt % GDP \"GGXWDG_NGDP\", unemployment \"LUR\", current account \"BCA_NGDPD\", fiscal balance \"GGXCNL_NGDP\", GDP per capita \"NGDPDPC\", or aliases) across 1-10 ISO-3 economies. Zero charge on invalid inputs or 404s.",
+        "get_us_treasury_fiscal_data: Query live US Treasury Fiscal Data API for daily Debt to the Penny (debt held by public, intragovernmental holdings, total national debt), Average Interest Rates on Treasury Securities (Bills, Notes, Bonds, TIPS, FRNs), and Monthly Treasury Statement (MTS) federal receipts, outlays, and deficit/surplus.",
+        "get_ecb_central_bank_series: Query live European Central Bank (ECB) Data Portal SDMX macro series (\"ecb_hicp_inflation\", \"ecb_deposit_rate\", \"ecb_mro_rate\", \"ecb_aaa_10y_yield\", \"ecb_gdp_growth\", \"ecb_unemployment\", or custom \"FLOW/KEY\") and Bank of Canada Valet series (\"boc_policy_rate\", \"boc_cpi_monthly\", or raw \"V39079\"). Zero charge on invalid series or 404s.",
+        "compare_country_macro_snapshot: Generate a unified multi-country macro comparison brief for 1-5 economies uniting World Bank country classification & actuals, IMF WEO multi-year forecasts (GDP growth, CPI inflation, gross debt % GDP, unemployment, current account), regional central bank benchmarks (US Treasury/ECB/BoC), and a deterministic 0-100 Macro Stability & Growth Score."
+      ],
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "USD",
+        "availability": "https://schema.org/InStock",
+        "description": "$0.0012-$0.0005 per World Bank, IMF WEO, US Treasury, or ECB/BoC series query, $0.0025-$0.0010 per multi-country sovereign macro comparison brief (invalid ISO codes never billed)."
+      }
+    },
+    {
+      "@type": "ItemList",
+      "name": "World Economics, IMF WEO, World Bank & Central Banks MCP \u2014 MCP Tools (5)",
+      "numberOfItems": 5,
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "get_world_bank_indicator",
+          "description": "Query official World Bank Indicators API v2 time series for any indicator code (e.g. \"NY.GDP.MKTP.CD\", \"FP.CPI.TOTL.ZG\") or preset alias (\"gdp\", \"gdp_growth\", \"gdp_per_capita\", \"inflation\", \"unemployment\", \"debt_pct_gdp\", \"current_account\", \"trade_pct_gdp\", \"population\") across 1-10 ISO-3/ISO-2 countries or aggregates (e.g. \"USA\", \"DEU\", \"JPN\", \"OED\", \"EMU\", \"WLD\"). Zero charge on invalid codes or 404s.",
+          "url": "https://craftcamp1.github.io/apify-mcp-servers/servers/world-economics-imf-oecd-macro-mcp.html#tools"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "get_imf_macro_forecast",
+          "description": "Query official IMF DataMapper World Economic Outlook (WEO) historical series and forward forecasts through 2031 (real GDP growth \"NGDP_RPCH\", CPI inflation \"PCPIPCH\", gross sovereign debt % GDP \"GGXWDG_NGDP\", unemployment \"LUR\", current account \"BCA_NGDPD\", fiscal balance \"GGXCNL_NGDP\", GDP per capita \"NGDPDPC\", or aliases) across 1-10 ISO-3 economies. Zero charge on invalid inputs or 404s.",
+          "url": "https://craftcamp1.github.io/apify-mcp-servers/servers/world-economics-imf-oecd-macro-mcp.html#tools"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "get_us_treasury_fiscal_data",
+          "description": "Query live US Treasury Fiscal Data API for daily Debt to the Penny (debt held by public, intragovernmental holdings, total national debt), Average Interest Rates on Treasury Securities (Bills, Notes, Bonds, TIPS, FRNs), and Monthly Treasury Statement (MTS) federal receipts, outlays, and deficit/surplus.",
+          "url": "https://craftcamp1.github.io/apify-mcp-servers/servers/world-economics-imf-oecd-macro-mcp.html#tools"
+        },
+        {
+          "@type": "ListItem",
+          "position": 4,
+          "name": "get_ecb_central_bank_series",
+          "description": "Query live European Central Bank (ECB) Data Portal SDMX macro series (\"ecb_hicp_inflation\", \"ecb_deposit_rate\", \"ecb_mro_rate\", \"ecb_aaa_10y_yield\", \"ecb_gdp_growth\", \"ecb_unemployment\", or custom \"FLOW/KEY\") and Bank of Canada Valet series (\"boc_policy_rate\", \"boc_cpi_monthly\", or raw \"V39079\"). Zero charge on invalid series or 404s.",
+          "url": "https://craftcamp1.github.io/apify-mcp-servers/servers/world-economics-imf-oecd-macro-mcp.html#tools"
+        },
+        {
+          "@type": "ListItem",
+          "position": 5,
+          "name": "compare_country_macro_snapshot",
+          "description": "Generate a unified multi-country macro comparison brief for 1-5 economies uniting World Bank country classification & actuals, IMF WEO multi-year forecasts (GDP growth, CPI inflation, gross debt % GDP, unemployment, current account), regional central bank benchmarks (US Treasury/ECB/BoC), and a deterministic 0-100 Macro Stability & Growth Score.",
+          "url": "https://craftcamp1.github.io/apify-mcp-servers/servers/world-economics-imf-oecd-macro-mcp.html#tools"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Do I need IMF, World Bank, US Treasury, ECB, or Bank of Canada API keys?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. All five official macroeconomic and central bank APIs operate over zero-key public HTTPS inside 256MB RAM."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How far forward do IMF DataMapper WEO forecasts extend?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Returns historical annual series alongside official IMF World Economic Outlook projections through 2031."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How do I connect World Economics & Central Banks MCP to Claude Desktop or Cursor?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Use https://salmon-chaparral--world-economics-imf-oecd-macro-mcp.apify.actor/mcp with Authorization: Bearer YOUR_APIFY_TOKEN."
+          }
+        }
+      ]
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Apify Remote MCP Servers",
+          "item": "https://craftcamp1.github.io/apify-mcp-servers/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "World Economics, IMF WEO, World Bank & Central Banks MCP",
+          "item": "https://craftcamp1.github.io/apify-mcp-servers/servers/world-economics-imf-oecd-macro-mcp.html"
+        }
+      ]
+    }
+  ]
+}
+  </script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="wrap">
+      <nav class="breadcrumb" aria-label="Breadcrumb">
+        <a href="../">&larr; All Remote MCP Servers</a> &middot;
+        <a href="../llms.txt">llms.txt</a> &middot;
+        <a href="../llms-full.txt">llms-full.txt</a>
+      </nav>
+      <div class="card-top">
+        <div>
+          <div class="eyebrow">Hosted Streamable HTTP MCP &middot; Official Registry <code>io.github.CraftCamp1/world-economics-imf-oecd-macro-mcp</code></div>
+          <h1>World Economics, IMF WEO, World Bank &amp; Central Banks MCP</h1>
+        </div>
+        <a href="https://glama.ai/mcp/connectors/io.github.CraftCamp1/world-economics-imf-oecd-macro-mcp" target="_blank" rel="noopener">
+          <img src="https://glama.ai/mcp/connectors/io.github.CraftCamp1/world-economics-imf-oecd-macro-mcp/badges/score.svg" alt="World Economics, IMF WEO, World Bank &amp; Central Banks MCP Glama connector score" height="24" />
+        </a>
+      </div>
+      <p class="lead">Query World Bank Indicators v2, official IMF World Economic Outlook forecasts through 2031, US Treasury Debt to the Penny &amp; rates, ECB SDMX Euro Area series, and Bank of Canada Valet policy rates over pure HTTP.</p>
+      <div class="header-actions">
+        <a class="btn btn-primary" href="https://apify.com/salmon_chaparral/world-economics-imf-oecd-macro-mcp" target="_blank" rel="noopener">Open on Apify Store</a>
+        <a class="btn btn-secondary" href="https://glama.ai/mcp/connectors/io.github.CraftCamp1/world-economics-imf-oecd-macro-mcp" target="_blank" rel="noopener">Glama Connector</a>
+        <a class="btn btn-secondary" href="https://github.com/CraftCamp1/apify-mcp-servers" target="_blank" rel="noopener">GitHub &amp; CLI Bridge</a>
+      </div>
+    </div>
+  </header>
+
+  <main class="wrap page-main">
+    <section class="panel">
+      <h2>Endpoints &amp; Pricing</h2>
+      <p><strong>Direct Standby Endpoint (Bearer Token):</strong></p>
+      <div class="endpoint"><code>https://salmon-chaparral--world-economics-imf-oecd-macro-mcp.apify.actor/mcp</code></div>
+      <p style="margin-top:12px;"><strong>OAuth / Apify Proxy Endpoint:</strong></p>
+      <div class="endpoint"><code>https://mcp.apify.com/?tools=salmon_chaparral/world-economics-imf-oecd-macro-mcp</code></div>
+      <p class="note" style="margin-top:12px;"><strong>Pay-Per-Event Pricing:</strong> $0.0012-$0.0005 per World Bank, IMF WEO, US Treasury, or ECB/BoC series query, $0.0025-$0.0010 per multi-country sovereign macro comparison brief (invalid ISO codes never billed).</p>
+    </section>
+
+    <section class="panel" id="tools">
+      <h2>MCP Tools</h2>
+      <div class="table-wrap">
+        <table class="tool-table">
+          <thead>
+            <tr><th>Tool</th><th>Key Parameters</th><th>Description</th></tr>
+          </thead>
+          <tbody>
+          <tr><td><code>get_world_bank_indicator</code></td><td><code>indicator, countries, recentObservations, startYear, endYear</code></td><td>Query official World Bank Indicators API v2 time series for GDP, CPI inflation, unemployment, trade, debt % GDP, or custom codes across ISO-3 countries and OECD/World aggregates.</td></tr>
+          <tr><td><code>get_imf_macro_forecast</code></td><td><code>indicator, countries, startYear, endYear, recentObservations</code></td><td>Query official IMF DataMapper World Economic Outlook (WEO) historical series and forward forecasts through 2031 for real GDP growth, inflation, sovereign debt, and unemployment.</td></tr>
+          <tr><td><code>get_us_treasury_fiscal_data</code></td><td><code>dataset, limit</code></td><td>Query live US Treasury Fiscal Data API for daily Debt to the Penny, Average Interest Rates on Treasury Securities, and Monthly Treasury Statement federal receipts/outlays.</td></tr>
+          <tr><td><code>get_ecb_central_bank_series</code></td><td><code>series, recentObservations</code></td><td>Query live European Central Bank (ECB) SDMX macro/yield series and Bank of Canada Valet policy rate, CPI, and bond yield series.</td></tr>
+          <tr><td><code>compare_country_macro_snapshot</code></td><td><code>countries</code></td><td>Generate a unified multi-country macro comparison brief for 1-5 economies uniting World Bank actuals, IMF WEO multi-year forecasts, and central bank benchmarks.</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+<!-- MCP-CONFIG-GENERATOR -->
+    <section class="panel" id="config-generator" aria-label="Interactive MCP Client Config Generator">
+      <h2>1-Click MCP Client Config Generator</h2>
+      <p class="note" style="margin-bottom:14px;">Select your AI client and click <strong>Copy Config</strong> to connect directly to <code>https://salmon-chaparral--world-economics-imf-oecd-macro-mcp.apify.actor/mcp</code>.</p>
+      <div class="cfg-widget" data-mcp-config-generator data-slug="world-economics-imf-oecd-macro-mcp" data-title="World Economics, IMF WEO, World Bank &amp; Central Banks MCP"></div>
+    </section>
+
+    <section class="panel">
+      <h2>CLI &amp; Advanced Connect Options</h2>
+      <h3>Claude Code</h3>
+      <pre><code>claude mcp add --transport http world-economics-imf-oecd-macro \
+  "https://salmon-chaparral--world-economics-imf-oecd-macro-mcp.apify.actor/mcp" --header "Authorization: Bearer YOUR_APIFY_TOKEN"</code></pre>
+      <h3>Stdio-Only Clients (Zero-Dependency CLI Bridge)</h3>
+      <pre><code>APIFY_TOKEN=apify_api_... npx -y github:CraftCamp1/apify-mcp-servers world-economics-imf-oecd-macro-mcp --direct</code></pre>
+    </section>
+
+    <section class="panel">
+      <h2>Ready-to-Run Apify Task Templates</h2>
+      <p class="note">Pre-configured Apify Store tasks you can run in one click or invoke via API:</p>
+      <ul class="task-list">
+        <li><a href="https://apify.com/salmon_chaparral/world-economics-imf-oecd-macro-mcp/examples/imf-weo-gdp-inflation-macro-forecasts-api" target="_blank" rel="noopener">IMF WEO Real GDP &amp; Inflation Macro Forecasts JSON API</a></li>
+        <li><a href="https://apify.com/salmon_chaparral/world-economics-imf-oecd-macro-mcp/examples/world-bank-v2-global-economic-indicators-api" target="_blank" rel="noopener">World Bank Indicators API v2 Global Macro Data JSON</a></li>
+        <li><a href="https://apify.com/salmon_chaparral/world-economics-imf-oecd-macro-mcp/examples/us-treasury-debt-ecb-sdmx-central-bank-api" target="_blank" rel="noopener">US Treasury Debt to the Penny &amp; Fiscal Data JSON API</a></li>
+      </ul>
+    </section>
+
+    <section class="panel">
+      <h2>FAQ</h2>
+      <details class="faq-item"><summary>Do I need IMF, World Bank, US Treasury, ECB, or Bank of Canada API keys?</summary><p>No. All five official macroeconomic and central bank APIs operate over zero-key public HTTPS inside 256MB RAM.</p></details>
+      <details class="faq-item"><summary>How far forward do IMF DataMapper WEO forecasts extend?</summary><p>Returns historical annual series alongside official IMF World Economic Outlook projections through 2031.</p></details>
+      <details class="faq-item"><summary>How do I connect World Economics &amp; Central Banks MCP to Claude Desktop or Cursor?</summary><p>Use https://salmon-chaparral--world-economics-imf-oecd-macro-mcp.apify.actor/mcp with Authorization: Bearer YOUR_APIFY_TOKEN.</p></details>
+    </section>
+
+    <section class="panel">
+      <h2>More Hosted MCP Servers</h2>
+      <div class="sibling-links">
+        <a href="./ats-career-jobs-mcp.html">Multi-ATS Career Jobs MCP</a>
+        <a href="./domain-contact-tech-enricher.html">Domain Contact &amp; Tech Stack Enricher</a>
+        <a href="./shopify-store-intel.html">Shopify Store Intel</a>
+        <a href="./seo-llms-auditor.html">Technical SEO &amp; llms.txt AI Auditor</a>
+        <a href="./mobile-app-store-intel.html">Mobile App Store Intel (iOS &amp; Android)</a>
+        <a href="./news-rss-article-mcp.html">Google News, RSS/Atom Feeds &amp; Article Extractor (MCP)</a>
+        <a href="./prediction-markets-mcp.html">Polymarket, Kalshi &amp; Prediction Markets Odds MCP</a>
+        <a href="./sec-edgar-filings-mcp.html">SEC EDGAR Filings, XBRL, Form 4 &amp; Form D Intel (MCP)</a>
+        <a href="./substack-podcast-intel.html">Substack Newsletters &amp; Podcast Creator Intel (MCP)</a>
+        <a href="./extension-plugin-intel.html">Chrome, Firefox, VS Code &amp; WordPress Plugin Intel (MCP)</a>
+        <a href="./events-discovery-mcp.html">Luma, Eventbrite &amp; Meetup Events + Organizer Intel (MCP)</a>
+        <a href="./startup-company-registry-mcp.html">YC Startups, UK Companies House, SIRENE &amp; GLEIF MCP</a>
+        <a href="./pdf-document-markdown-mcp.html">PDF, Office &amp; Webpage-to-Markdown Extractor + RAG Chunker (MCP)</a>
+        <a href="./crypto-defi-markets-mcp.html">Crypto, DeFi &amp; Perps Intel: DexScreener, DefiLlama &amp; Perps MCP</a>
+        <a href="./github-repo-health-mcp.html">GitHub Repo Health, Bus-Factor &amp; Dependency Intel MCP</a>
+        <a href="./npm-pypi-package-intel-mcp.html">npm &amp; PyPI Package Health, Downloads &amp; OSV Vulnerability MCP</a>
+        <a href="./saas-pricing-changelog-mcp.html">SaaS Pricing, Changelog, RSS &amp; Status Page Intel MCP</a>
+        <a href="./academic-papers-patents-mcp.html">arXiv, OpenAlex, Crossref, PubMed &amp; Patents Intel MCP</a>
+        <a href="./government-grants-tenders-mcp.html">US Grants.gov, USAspending, TED EU &amp; UK Tenders MCP</a>
+        <a href="./api-status-changelog-mcp.html">API Statuspage, Incidents &amp; Developer Changelog MCP</a>
+        <a href="./ecommerce-price-stock-watch-mcp.html">E-Commerce Price, Discount &amp; Stock Watcher MCP</a>
+        <a href="./domain-whois-ssl-security-mcp.html">Domain WHOIS, SSL, DNS &amp; Security Headers MCP</a>
+        <a href="./cloud-pricing-gpu-rates-mcp.html">Cloud Pricing, GPU Rates &amp; LLM API Cost MCP</a>
+        <a href="./cve-exploit-advisory-mcp.html">CVE, CISA KEV, EPSS &amp; Security Advisory MCP</a>
+        <a href="./sanctions-pep-compliance-mcp.html">Sanctions, PEP, OFAC, UN, UK, EU &amp; GLEIF LEI Compliance MCP</a>
+        <a href="./company-tech-hiring-signals-mcp.html">Company Tech Stack, Hiring Velocity &amp; GTM Signals MCP</a>
+        <a href="./hn-reddit-producthunt-pulse-mcp.html">Hacker News, Product Hunt, Lobste.rs &amp; Dev.to Pulse MCP</a>
+        <a href="./real-estate-macro-rates-mcp.html">Real Estate, Mortgage, Treasury &amp; Macro Rates MCP</a>
+        <a href="./docker-helm-k8s-registry-mcp.html">Docker Hub, OCI, Helm &amp; Runtime EOL Registry Intel MCP</a>
+        <a href="./flights-weather-geodata-mcp.html">Flights METAR/TAF, Weather, Air Quality &amp; Geodata Intel MCP</a>
+        <a href="./fda-clinical-trials-drugs-mcp.html">FDA Drug Labels, Recalls, FAERS &amp; Clinical Trials MCP</a>
+        <a href="./sports-scores-schedules-stats-mcp.html">Sports Scores, Schedules, Standings &amp; F1/NHL/MLB MCP</a>
+        <a href="./open-data-census-demographics-mcp.html">Open Data Census, World Bank &amp; Eurostat Demographics MCP</a>
+        <a href="./legal-court-dockets-legislation-mcp.html">Legal Federal Register, eCFR, Court Dockets &amp; Bills MCP</a>
+        <a href="./email-dns-deliverability-mcp.html">Email Deliverability, DNS Auth &amp; Domain Reputation MCP</a>
+        <a href="./fx-commodities-central-banks-mcp.html">FX Rates, Commodities, Yields &amp; Central Banks MCP</a>
+        <a href="./open-science-arxiv-pubmed-mcp.html">Open Science PubMed, arXiv, bioRxiv &amp; DOI Citations MCP</a>
+        <a href="./carbon-esg-energy-grid-mcp.html">Carbon Intensity, ESG Energy Grid, Air Quality &amp; Solar MCP</a>
+        <a href="./geospatial-osm-routing-mcp.html">Geospatial OSM Routing, Geocoding, POI &amp; Holidays MCP</a>
+        <a href="./media-podcasts-books-movies-mcp.html">Books, Podcasts, TV, Music &amp; Wikipedia Knowledge MCP</a>
+        <a href="./supply-chain-maritime-trade-mcp.html">Supply Chain, Tariffs, Maritime Ports &amp; Trade MCP</a>
+        <a href="./ai-models-benchmarks-pricing-mcp.html">AI Models, LLM Pricing, HuggingFace &amp; Benchmarks MCP</a>
+        <a href="./cybersecurity-threat-ioc-mcp.html">Cybersecurity Threat Intel &amp; SOC IOC Triage MCP</a>
+        <a href="./b2b-entity-lei-registry-mcp.html">B2B Entity Resolution, GLEIF LEI, SEC &amp; KYB MCP</a>
+        <a href="./patent-trademark-ip-intel-mcp.html">Patent, Trademark &amp; IP Intelligence MCP</a>
+        <a href="./nonprofit-charity-990-intel-mcp.html">Nonprofit, Charity &amp; IRS Form 990 Intel MCP</a>
+        <a href="./consumer-product-recall-safety-mcp.html">Consumer Product, Auto VIN &amp; FDA Recall Safety MCP</a>
+        <a href="./web3-dao-treasury-contracts-mcp.html">Web3 DAO Governance, Treasury &amp; Smart Contract MCP</a>
+        <a href="./us-uk-gov-lobbying-rules-mcp.html">US &amp; UK Gov Rules, Lobbying &amp; Parliament Policy MCP</a>
+        <a href="./food-nutrition-allergen-intel-mcp.html">Food Nutrition, Barcode, Allergen &amp; Additives Intel MCP</a>
+        <a href="./eu-uk-company-insolvency-tenders-mcp.html">EU &amp; UK Company Registry, Insolvency &amp; Tenders MCP</a>
+        <a href="./aviation-maritime-transport-mcp.html">Aviation Weather, FAA Delays, ADS-B &amp; Maritime MCP</a>
+        <a href="./global-holidays-timezones-workdays-mcp.html">Global Holidays, Timezones, Workdays &amp; Business SLA MCP</a>
+        <a href="./open-models-datasets-hf-intel-mcp.html">Open AI Models, Datasets, Papers &amp; GGUF VRAM Intel MCP</a>
+        <a href="./education-universities-courses-mcp.html">Global Universities, Research &amp; Open Textbooks MCP</a>
+        <a href="./telecom-asn-bgp-peering-intel-mcp.html">Telecom ASN, BGP Peering, RPKI &amp; RDAP Intel MCP</a>
+        <a href="./clinical-pharma-rx-interactions-mcp.html">Clinical Pharma, RxNorm, FDA Labels &amp; FAERS MCP</a>
+        <a href="./earth-climate-disasters-mcp.html">Earth Climate, Disasters, Seismic &amp; Flood Risk MCP</a>
+        <a href="./software-licenses-oss-sbom-mcp.html">OSS License, SBOM, OSV CVE &amp; OpenSSF Scorecard MCP</a>
+        <a href="./wayback-web-archive-diff-mcp.html">Wayback Machine, Web Archive Diff &amp; Common Crawl MCP</a>
+        <a href="./onchain-wallet-gas-security-mcp.html">Onchain Wallet, BTC Mempool, Gas &amp; Token Security MCP</a>
+        <a href="./biotech-chem-protein-intel-mcp.html">Biotech Chemistry, ChEMBL, UniProt, PDB &amp; Ensembl MCP</a>
+        <a href="./open-standards-rfc-w3c-iana-mcp.html">Open Standards: IETF RFCs, W3C Specs, IANA &amp; Baseline MCP</a>
+        <a href="./music-audio-radio-catalog-mcp.html">Music Metadata, ISRC, Cover Art &amp; Internet Radio MCP</a>
+        <a href="./design-systems-fonts-icons-mcp.html">Design Systems, SVG Icons, Web Fonts &amp; WCAG Contrast MCP</a>
+      </div>
+    </section>
+
+    <!-- GEMININEON-CROSS-LINK -->
+    <section class="cross-promo" aria-label="GeminiNeon JetBrains Marketplace Plugins">
+      <div class="cross-promo-copy">
+        <div class="cross-promo-kicker">Sibling Developer Tools &middot; GeminiNeon</div>
+        <h2>Building in IntelliJ IDEA, WebStorm, PyCharm, GoLand, or Rider?</h2>
+        <p>Explore our <strong>41 offline, pure-JVM JetBrains Marketplace plugins</strong> for OpenAPI, Docker/K8s, Terraform, CloudFormation, CI/CD, and security linting &mdash; free core tier + 30-day Pro trial.</p>
+      </div>
+      <a class="btn btn-primary" href="https://craftcamp1.github.io/geminineon-jetbrains-plugins/" target="_blank" rel="noopener">Browse 41 JetBrains Plugins &rarr;</a>
+    </section>
+  </main>
+
+  <footer class="site-footer wrap">
+    <span>Published by <a href="https://github.com/CraftCamp1">CraftCamp1</a> &middot; <a href="../">Hub</a> &middot; <a href="../llms.txt">llms.txt</a> &middot; <a href="../llms-full.txt">llms-full.txt</a> &middot; <a href="../sitemap.xml">sitemap.xml</a> &middot; <a href="https://craftcamp1.github.io/geminineon-jetbrains-plugins/" target="_blank" rel="noopener">GeminiNeon JetBrains Plugins (41)</a></span>
+  </footer>
+  <script src="../mcp-config.js"></script>
+</body>
+</html>

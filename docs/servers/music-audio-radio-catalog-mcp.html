@@ -1,0 +1,329 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>MusicBrainz ISRC &amp; Discography, Cover Art Archive, Radio Browser &amp; iTunes Music MCP Server</title>
+  <meta name="description" content="Pure-HTTP Streamable HTTP MCP server for MusicBrainz artist discographies &amp; ISRC resolution, Cover Art Archive artwork, Radio Browser live internet radio stations, Apple iTunes catalog, and ListenBrainz." />
+  <link rel="canonical" href="https://craftcamp1.github.io/apify-mcp-servers/servers/music-audio-radio-catalog-mcp.html" />
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="CraftCamp1 Apify Remote MCP Servers" />
+  <meta property="og:locale" content="en_US" />
+  <meta property="og:title" content="MusicBrainz ISRC &amp; Discography, Cover Art Archive, Radio Browser &amp; iTunes Music MCP Server" />
+  <meta property="og:description" content="Pure-HTTP Streamable HTTP MCP server for MusicBrainz artist discographies &amp; ISRC resolution, Cover Art Archive artwork, Radio Browser live internet radio stations, Apple iTunes catalog, and ListenBrainz." />
+  <meta property="og:url" content="https://craftcamp1.github.io/apify-mcp-servers/servers/music-audio-radio-catalog-mcp.html" />
+  <meta property="og:image" content="https://craftcamp1.github.io/apify-mcp-servers/og-card.png" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:image:alt" content="MusicBrainz ISRC &amp; Discography, Cover Art Archive, Radio Browser &amp; iTunes Music MCP Server" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="MusicBrainz ISRC &amp; Discography, Cover Art Archive, Radio Browser &amp; iTunes Music MCP Server" />
+  <meta name="twitter:description" content="Pure-HTTP Streamable HTTP MCP server for MusicBrainz artist discographies &amp; ISRC resolution, Cover Art Archive artwork, Radio Browser live internet radio stations, Apple iTunes catalog, and ListenBrainz." />
+  <meta name="twitter:image" content="https://craftcamp1.github.io/apify-mcp-servers/og-card.png" />
+  <link rel="stylesheet" href="../style.css" />
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "SoftwareApplication",
+      "name": "Music Metadata, ISRC, Cover Art & Internet Radio MCP",
+      "applicationCategory": "DeveloperApplication",
+      "operatingSystem": "Web, Cloud (Streamable HTTP MCP)",
+      "url": "https://craftcamp1.github.io/apify-mcp-servers/servers/music-audio-radio-catalog-mcp.html",
+      "downloadUrl": "https://apify.com/salmon_chaparral/music-audio-radio-catalog-mcp",
+      "installUrl": "https://salmon-chaparral--music-audio-radio-catalog-mcp.apify.actor/mcp",
+      "softwareVersion": "1.0.1",
+      "description": "Pure-HTTP Streamable HTTP MCP server for MusicBrainz artist discographies & ISRC resolution, Cover Art Archive artwork, Radio Browser live internet radio stations, Apple iTunes catalog, and ListenBrainz.",
+      "author": {
+        "@type": "Organization",
+        "name": "CraftCamp1",
+        "url": "https://github.com/CraftCamp1"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "CraftCamp1",
+        "url": "https://github.com/CraftCamp1"
+      },
+      "featureList": [
+        "search_music_artists_and_releases: Search MusicBrainz REST v2 by artist name or artist MBID to retrieve structured discography release-groups, active lifespan, country, community genre tags, official URLs, Cover Art Archive URLs, and optional Wikidata entity links. Zero charge on invalid MBIDs, 404s, or upstream failures.",
+        "lookup_recording_isrc_metadata: Resolve a 12-character ISRC code (e.g. \"USRC17607839\"), a MusicBrainz Recording MBID, or a recording title + artist query into canonical MusicBrainz recording credits, duration, releases, and live ListenBrainz community tags. Zero charge on invalid ISRCs/MBIDs, not-found records, or outages.",
+        "get_album_cover_art: Retrieve Cover Art Archive front/back cover URLs and 250/500/1200px thumbnails by MusicBrainz Release-Group MBID, Release MBID, or album title + artist search. Zero charge on invalid MBIDs or 404s.",
+        "search_internet_radio_stations: Query live internet radio stations worldwide via Radio Browser by genre tag, station name, 2-letter ISO country code, language, codec, or minimum bitrate (kbps), returning resolved stream URLs, bitrates, homepages, favicons, and click popularity. Zero charge on invalid inputs or empty matches.",
+        "search_itunes_music_catalog: Search Apple iTunes Music storefront catalogs across countries for songs, albums, or music artists, returning track/collection IDs, 30-second audio preview URLs, 600px artwork URLs, genres, release dates, track counts, and store pricing. Zero charge on invalid inputs or empty matches."
+      ],
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "USD",
+        "availability": "https://schema.org/InStock",
+        "description": "$0.0012-$0.0005 per Cover Art, Radio Browser, or iTunes query, $0.0025-$0.0010 per cross-source MusicBrainz discography or ISRC/ListenBrainz recording dossier (invalid MBIDs/ISRCs never billed)."
+      }
+    },
+    {
+      "@type": "ItemList",
+      "name": "Music Metadata, ISRC, Cover Art & Internet Radio MCP \u2014 MCP Tools (5)",
+      "numberOfItems": 5,
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "search_music_artists_and_releases",
+          "description": "Search MusicBrainz REST v2 by artist name or artist MBID to retrieve structured discography release-groups, active lifespan, country, community genre tags, official URLs, Cover Art Archive URLs, and optional Wikidata entity links. Zero charge on invalid MBIDs, 404s, or upstream failures.",
+          "url": "https://craftcamp1.github.io/apify-mcp-servers/servers/music-audio-radio-catalog-mcp.html#tools"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "lookup_recording_isrc_metadata",
+          "description": "Resolve a 12-character ISRC code (e.g. \"USRC17607839\"), a MusicBrainz Recording MBID, or a recording title + artist query into canonical MusicBrainz recording credits, duration, releases, and live ListenBrainz community tags. Zero charge on invalid ISRCs/MBIDs, not-found records, or outages.",
+          "url": "https://craftcamp1.github.io/apify-mcp-servers/servers/music-audio-radio-catalog-mcp.html#tools"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "get_album_cover_art",
+          "description": "Retrieve Cover Art Archive front/back cover URLs and 250/500/1200px thumbnails by MusicBrainz Release-Group MBID, Release MBID, or album title + artist search. Zero charge on invalid MBIDs or 404s.",
+          "url": "https://craftcamp1.github.io/apify-mcp-servers/servers/music-audio-radio-catalog-mcp.html#tools"
+        },
+        {
+          "@type": "ListItem",
+          "position": 4,
+          "name": "search_internet_radio_stations",
+          "description": "Query live internet radio stations worldwide via Radio Browser by genre tag, station name, 2-letter ISO country code, language, codec, or minimum bitrate (kbps), returning resolved stream URLs, bitrates, homepages, favicons, and click popularity. Zero charge on invalid inputs or empty matches.",
+          "url": "https://craftcamp1.github.io/apify-mcp-servers/servers/music-audio-radio-catalog-mcp.html#tools"
+        },
+        {
+          "@type": "ListItem",
+          "position": 5,
+          "name": "search_itunes_music_catalog",
+          "description": "Search Apple iTunes Music storefront catalogs across countries for songs, albums, or music artists, returning track/collection IDs, 30-second audio preview URLs, 600px artwork URLs, genres, release dates, track counts, and store pricing. Zero charge on invalid inputs or empty matches.",
+          "url": "https://craftcamp1.github.io/apify-mcp-servers/servers/music-audio-radio-catalog-mcp.html#tools"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Do I need MusicBrainz, ListenBrainz, Radio Browser, or iTunes API keys?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. All six music and audio endpoints run over zero-key public HTTPS with built-in MusicBrainz rate pacing."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can lookup_recording_isrc_metadata resolve standard 12-character ISRC codes?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. Accepts 12-character ISRCs (e.g. USRC17607839), MusicBrainz Recording UUIDs, or title + artist queries."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How do I connect Music Metadata & Radio Catalog MCP to Claude Desktop or Cursor?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Use https://salmon-chaparral--music-audio-radio-catalog-mcp.apify.actor/mcp with Authorization: Bearer YOUR_APIFY_TOKEN."
+          }
+        }
+      ]
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Apify Remote MCP Servers",
+          "item": "https://craftcamp1.github.io/apify-mcp-servers/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Music Metadata, ISRC, Cover Art & Internet Radio MCP",
+          "item": "https://craftcamp1.github.io/apify-mcp-servers/servers/music-audio-radio-catalog-mcp.html"
+        }
+      ]
+    }
+  ]
+}
+  </script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="wrap">
+      <nav class="breadcrumb" aria-label="Breadcrumb">
+        <a href="../">&larr; All Remote MCP Servers</a> &middot;
+        <a href="../llms.txt">llms.txt</a> &middot;
+        <a href="../llms-full.txt">llms-full.txt</a>
+      </nav>
+      <div class="card-top">
+        <div>
+          <div class="eyebrow">Hosted Streamable HTTP MCP &middot; Official Registry <code>io.github.CraftCamp1/music-audio-radio-catalog-mcp</code></div>
+          <h1>Music Metadata, ISRC, Cover Art &amp; Internet Radio MCP</h1>
+        </div>
+        <a href="https://glama.ai/mcp/connectors/io.github.CraftCamp1/music-audio-radio-catalog-mcp" target="_blank" rel="noopener">
+          <img src="https://glama.ai/mcp/connectors/io.github.CraftCamp1/music-audio-radio-catalog-mcp/badges/score.svg" alt="Music Metadata, ISRC, Cover Art &amp; Internet Radio MCP Glama connector score" height="24" />
+        </a>
+      </div>
+      <p class="lead">Resolve 12-character ISRC codes and MusicBrainz artist discographies, pull Cover Art Archive album artwork, search global Radio Browser live internet radio streams, and query Apple iTunes Music catalogs over pure HTTP.</p>
+      <div class="header-actions">
+        <a class="btn btn-primary" href="https://apify.com/salmon_chaparral/music-audio-radio-catalog-mcp" target="_blank" rel="noopener">Open on Apify Store</a>
+        <a class="btn btn-secondary" href="https://glama.ai/mcp/connectors/io.github.CraftCamp1/music-audio-radio-catalog-mcp" target="_blank" rel="noopener">Glama Connector</a>
+        <a class="btn btn-secondary" href="https://github.com/CraftCamp1/apify-mcp-servers" target="_blank" rel="noopener">GitHub &amp; CLI Bridge</a>
+      </div>
+    </div>
+  </header>
+
+  <main class="wrap page-main">
+    <section class="panel">
+      <h2>Endpoints &amp; Pricing</h2>
+      <p><strong>Direct Standby Endpoint (Bearer Token):</strong></p>
+      <div class="endpoint"><code>https://salmon-chaparral--music-audio-radio-catalog-mcp.apify.actor/mcp</code></div>
+      <p style="margin-top:12px;"><strong>OAuth / Apify Proxy Endpoint:</strong></p>
+      <div class="endpoint"><code>https://mcp.apify.com/?tools=salmon_chaparral/music-audio-radio-catalog-mcp</code></div>
+      <p class="note" style="margin-top:12px;"><strong>Pay-Per-Event Pricing:</strong> $0.0012-$0.0005 per Cover Art, Radio Browser, or iTunes query, $0.0025-$0.0010 per cross-source MusicBrainz discography or ISRC/ListenBrainz recording dossier (invalid MBIDs/ISRCs never billed).</p>
+    </section>
+
+    <section class="panel" id="tools">
+      <h2>MCP Tools</h2>
+      <div class="table-wrap">
+        <table class="tool-table">
+          <thead>
+            <tr><th>Tool</th><th>Key Parameters</th><th>Description</th></tr>
+          </thead>
+          <tbody>
+          <tr><td><code>search_music_artists_and_releases</code></td><td><code>query, artistMbid, includeWikidata, limit</code></td><td>Search MusicBrainz REST v2 by artist name or MBID for structured release-group discographies, lifespan, country, genre tags, Cover Art URLs, and Wikidata links.</td></tr>
+          <tr><td><code>lookup_recording_isrc_metadata</code></td><td><code>isrc, recordingMbid, query, artistName, includeListenBrainz, limit</code></td><td>Resolve 12-char ISRC codes, Recording MBIDs, or track queries into canonical MusicBrainz credits, duration, releases, and live ListenBrainz community tags.</td></tr>
+          <tr><td><code>get_album_cover_art</code></td><td><code>mbid, entityType, albumQuery, artistName</code></td><td>Retrieve Cover Art Archive front/back cover URLs and 250/500/1200px thumbnails by Release-Group MBID, Release MBID, or album + artist search.</td></tr>
+          <tr><td><code>search_internet_radio_stations</code></td><td><code>query, tag, countryCode, language, codec, minBitrateKbps, limit</code></td><td>Query live global internet radio stations via Radio Browser by genre tag, country, language, codec, or minimum bitrate kbps with mirror failover.</td></tr>
+          <tr><td><code>search_itunes_music_catalog</code></td><td><code>term, entity, country, limit</code></td><td>Search Apple iTunes Music country storefronts for songs, albums, or artists returning 30s audio preview URLs, 600px artwork, genres, release dates, and store pricing.</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+<!-- MCP-CONFIG-GENERATOR -->
+    <section class="panel" id="config-generator" aria-label="Interactive MCP Client Config Generator">
+      <h2>1-Click MCP Client Config Generator</h2>
+      <p class="note" style="margin-bottom:14px;">Select your AI client and click <strong>Copy Config</strong> to connect directly to <code>https://salmon-chaparral--music-audio-radio-catalog-mcp.apify.actor/mcp</code>.</p>
+      <div class="cfg-widget" data-mcp-config-generator data-slug="music-audio-radio-catalog-mcp" data-title="Music Metadata, ISRC, Cover Art &amp; Internet Radio MCP"></div>
+    </section>
+
+    <section class="panel">
+      <h2>CLI &amp; Advanced Connect Options</h2>
+      <h3>Claude Code</h3>
+      <pre><code>claude mcp add --transport http music-audio-radio-catalog \
+  "https://salmon-chaparral--music-audio-radio-catalog-mcp.apify.actor/mcp" --header "Authorization: Bearer YOUR_APIFY_TOKEN"</code></pre>
+      <h3>Stdio-Only Clients (Zero-Dependency CLI Bridge)</h3>
+      <pre><code>APIFY_TOKEN=apify_api_... npx -y github:CraftCamp1/apify-mcp-servers music-audio-radio-catalog-mcp --direct</code></pre>
+    </section>
+
+    <section class="panel">
+      <h2>Ready-to-Run Apify Task Templates</h2>
+      <p class="note">Pre-configured Apify Store tasks you can run in one click or invoke via API:</p>
+      <ul class="task-list">
+        <li><a href="https://apify.com/salmon_chaparral/music-audio-radio-catalog-mcp/examples/musicbrainz-isrc-recording-listenbrainz-api" target="_blank" rel="noopener">MusicBrainz ISRC Recording &amp; ListenBrainz Metadata API</a></li>
+        <li><a href="https://apify.com/salmon_chaparral/music-audio-radio-catalog-mcp/examples/radio-browser-live-internet-radio-directory" target="_blank" rel="noopener">Radio Browser Global Live Internet Radio Directory API</a></li>
+        <li><a href="https://apify.com/salmon_chaparral/music-audio-radio-catalog-mcp/examples/itunes-music-catalog-cover-art-archive-api" target="_blank" rel="noopener">Apple iTunes Music Catalog, Previews &amp; Artwork JSON API</a></li>
+      </ul>
+    </section>
+
+    <section class="panel">
+      <h2>FAQ</h2>
+      <details class="faq-item"><summary>Do I need MusicBrainz, ListenBrainz, Radio Browser, or iTunes API keys?</summary><p>No. All six music and audio endpoints run over zero-key public HTTPS with built-in MusicBrainz rate pacing.</p></details>
+      <details class="faq-item"><summary>Can lookup_recording_isrc_metadata resolve standard 12-character ISRC codes?</summary><p>Yes. Accepts 12-character ISRCs (e.g. USRC17607839), MusicBrainz Recording UUIDs, or title + artist queries.</p></details>
+      <details class="faq-item"><summary>How do I connect Music Metadata &amp; Radio Catalog MCP to Claude Desktop or Cursor?</summary><p>Use https://salmon-chaparral--music-audio-radio-catalog-mcp.apify.actor/mcp with Authorization: Bearer YOUR_APIFY_TOKEN.</p></details>
+    </section>
+
+    <section class="panel">
+      <h2>More Hosted MCP Servers</h2>
+      <div class="sibling-links">
+        <a href="./ats-career-jobs-mcp.html">Multi-ATS Career Jobs MCP</a>
+        <a href="./domain-contact-tech-enricher.html">Domain Contact &amp; Tech Stack Enricher</a>
+        <a href="./shopify-store-intel.html">Shopify Store Intel</a>
+        <a href="./seo-llms-auditor.html">Technical SEO &amp; llms.txt AI Auditor</a>
+        <a href="./mobile-app-store-intel.html">Mobile App Store Intel (iOS &amp; Android)</a>
+        <a href="./news-rss-article-mcp.html">Google News, RSS/Atom Feeds &amp; Article Extractor (MCP)</a>
+        <a href="./prediction-markets-mcp.html">Polymarket, Kalshi &amp; Prediction Markets Odds MCP</a>
+        <a href="./sec-edgar-filings-mcp.html">SEC EDGAR Filings, XBRL, Form 4 &amp; Form D Intel (MCP)</a>
+        <a href="./substack-podcast-intel.html">Substack Newsletters &amp; Podcast Creator Intel (MCP)</a>
+        <a href="./extension-plugin-intel.html">Chrome, Firefox, VS Code &amp; WordPress Plugin Intel (MCP)</a>
+        <a href="./events-discovery-mcp.html">Luma, Eventbrite &amp; Meetup Events + Organizer Intel (MCP)</a>
+        <a href="./startup-company-registry-mcp.html">YC Startups, UK Companies House, SIRENE &amp; GLEIF MCP</a>
+        <a href="./pdf-document-markdown-mcp.html">PDF, Office &amp; Webpage-to-Markdown Extractor + RAG Chunker (MCP)</a>
+        <a href="./crypto-defi-markets-mcp.html">Crypto, DeFi &amp; Perps Intel: DexScreener, DefiLlama &amp; Perps MCP</a>
+        <a href="./github-repo-health-mcp.html">GitHub Repo Health, Bus-Factor &amp; Dependency Intel MCP</a>
+        <a href="./npm-pypi-package-intel-mcp.html">npm &amp; PyPI Package Health, Downloads &amp; OSV Vulnerability MCP</a>
+        <a href="./saas-pricing-changelog-mcp.html">SaaS Pricing, Changelog, RSS &amp; Status Page Intel MCP</a>
+        <a href="./academic-papers-patents-mcp.html">arXiv, OpenAlex, Crossref, PubMed &amp; Patents Intel MCP</a>
+        <a href="./government-grants-tenders-mcp.html">US Grants.gov, USAspending, TED EU &amp; UK Tenders MCP</a>
+        <a href="./api-status-changelog-mcp.html">API Statuspage, Incidents &amp; Developer Changelog MCP</a>
+        <a href="./ecommerce-price-stock-watch-mcp.html">E-Commerce Price, Discount &amp; Stock Watcher MCP</a>
+        <a href="./domain-whois-ssl-security-mcp.html">Domain WHOIS, SSL, DNS &amp; Security Headers MCP</a>
+        <a href="./cloud-pricing-gpu-rates-mcp.html">Cloud Pricing, GPU Rates &amp; LLM API Cost MCP</a>
+        <a href="./cve-exploit-advisory-mcp.html">CVE, CISA KEV, EPSS &amp; Security Advisory MCP</a>
+        <a href="./sanctions-pep-compliance-mcp.html">Sanctions, PEP, OFAC, UN, UK, EU &amp; GLEIF LEI Compliance MCP</a>
+        <a href="./company-tech-hiring-signals-mcp.html">Company Tech Stack, Hiring Velocity &amp; GTM Signals MCP</a>
+        <a href="./hn-reddit-producthunt-pulse-mcp.html">Hacker News, Product Hunt, Lobste.rs &amp; Dev.to Pulse MCP</a>
+        <a href="./real-estate-macro-rates-mcp.html">Real Estate, Mortgage, Treasury &amp; Macro Rates MCP</a>
+        <a href="./docker-helm-k8s-registry-mcp.html">Docker Hub, OCI, Helm &amp; Runtime EOL Registry Intel MCP</a>
+        <a href="./flights-weather-geodata-mcp.html">Flights METAR/TAF, Weather, Air Quality &amp; Geodata Intel MCP</a>
+        <a href="./fda-clinical-trials-drugs-mcp.html">FDA Drug Labels, Recalls, FAERS &amp; Clinical Trials MCP</a>
+        <a href="./sports-scores-schedules-stats-mcp.html">Sports Scores, Schedules, Standings &amp; F1/NHL/MLB MCP</a>
+        <a href="./open-data-census-demographics-mcp.html">Open Data Census, World Bank &amp; Eurostat Demographics MCP</a>
+        <a href="./legal-court-dockets-legislation-mcp.html">Legal Federal Register, eCFR, Court Dockets &amp; Bills MCP</a>
+        <a href="./email-dns-deliverability-mcp.html">Email Deliverability, DNS Auth &amp; Domain Reputation MCP</a>
+        <a href="./fx-commodities-central-banks-mcp.html">FX Rates, Commodities, Yields &amp; Central Banks MCP</a>
+        <a href="./open-science-arxiv-pubmed-mcp.html">Open Science PubMed, arXiv, bioRxiv &amp; DOI Citations MCP</a>
+        <a href="./carbon-esg-energy-grid-mcp.html">Carbon Intensity, ESG Energy Grid, Air Quality &amp; Solar MCP</a>
+        <a href="./geospatial-osm-routing-mcp.html">Geospatial OSM Routing, Geocoding, POI &amp; Holidays MCP</a>
+        <a href="./media-podcasts-books-movies-mcp.html">Books, Podcasts, TV, Music &amp; Wikipedia Knowledge MCP</a>
+        <a href="./supply-chain-maritime-trade-mcp.html">Supply Chain, Tariffs, Maritime Ports &amp; Trade MCP</a>
+        <a href="./ai-models-benchmarks-pricing-mcp.html">AI Models, LLM Pricing, HuggingFace &amp; Benchmarks MCP</a>
+        <a href="./cybersecurity-threat-ioc-mcp.html">Cybersecurity Threat Intel &amp; SOC IOC Triage MCP</a>
+        <a href="./b2b-entity-lei-registry-mcp.html">B2B Entity Resolution, GLEIF LEI, SEC &amp; KYB MCP</a>
+        <a href="./patent-trademark-ip-intel-mcp.html">Patent, Trademark &amp; IP Intelligence MCP</a>
+        <a href="./nonprofit-charity-990-intel-mcp.html">Nonprofit, Charity &amp; IRS Form 990 Intel MCP</a>
+        <a href="./consumer-product-recall-safety-mcp.html">Consumer Product, Auto VIN &amp; FDA Recall Safety MCP</a>
+        <a href="./web3-dao-treasury-contracts-mcp.html">Web3 DAO Governance, Treasury &amp; Smart Contract MCP</a>
+        <a href="./us-uk-gov-lobbying-rules-mcp.html">US &amp; UK Gov Rules, Lobbying &amp; Parliament Policy MCP</a>
+        <a href="./food-nutrition-allergen-intel-mcp.html">Food Nutrition, Barcode, Allergen &amp; Additives Intel MCP</a>
+        <a href="./eu-uk-company-insolvency-tenders-mcp.html">EU &amp; UK Company Registry, Insolvency &amp; Tenders MCP</a>
+        <a href="./aviation-maritime-transport-mcp.html">Aviation Weather, FAA Delays, ADS-B &amp; Maritime MCP</a>
+        <a href="./global-holidays-timezones-workdays-mcp.html">Global Holidays, Timezones, Workdays &amp; Business SLA MCP</a>
+        <a href="./open-models-datasets-hf-intel-mcp.html">Open AI Models, Datasets, Papers &amp; GGUF VRAM Intel MCP</a>
+        <a href="./education-universities-courses-mcp.html">Global Universities, Research &amp; Open Textbooks MCP</a>
+        <a href="./telecom-asn-bgp-peering-intel-mcp.html">Telecom ASN, BGP Peering, RPKI &amp; RDAP Intel MCP</a>
+        <a href="./clinical-pharma-rx-interactions-mcp.html">Clinical Pharma, RxNorm, FDA Labels &amp; FAERS MCP</a>
+        <a href="./earth-climate-disasters-mcp.html">Earth Climate, Disasters, Seismic &amp; Flood Risk MCP</a>
+        <a href="./software-licenses-oss-sbom-mcp.html">OSS License, SBOM, OSV CVE &amp; OpenSSF Scorecard MCP</a>
+        <a href="./wayback-web-archive-diff-mcp.html">Wayback Machine, Web Archive Diff &amp; Common Crawl MCP</a>
+        <a href="./onchain-wallet-gas-security-mcp.html">Onchain Wallet, BTC Mempool, Gas &amp; Token Security MCP</a>
+        <a href="./biotech-chem-protein-intel-mcp.html">Biotech Chemistry, ChEMBL, UniProt, PDB &amp; Ensembl MCP</a>
+        <a href="./world-economics-imf-oecd-macro-mcp.html">World Economics, IMF WEO, World Bank &amp; Central Banks MCP</a>
+        <a href="./open-standards-rfc-w3c-iana-mcp.html">Open Standards: IETF RFCs, W3C Specs, IANA &amp; Baseline MCP</a>
+        <a href="./design-systems-fonts-icons-mcp.html">Design Systems, SVG Icons, Web Fonts &amp; WCAG Contrast MCP</a>
+      </div>
+    </section>
+
+    <!-- GEMININEON-CROSS-LINK -->
+    <section class="cross-promo" aria-label="GeminiNeon JetBrains Marketplace Plugins">
+      <div class="cross-promo-copy">
+        <div class="cross-promo-kicker">Sibling Developer Tools &middot; GeminiNeon</div>
+        <h2>Building in IntelliJ IDEA, WebStorm, PyCharm, GoLand, or Rider?</h2>
+        <p>Explore our <strong>41 offline, pure-JVM JetBrains Marketplace plugins</strong> for OpenAPI, Docker/K8s, Terraform, CloudFormation, CI/CD, and security linting &mdash; free core tier + 30-day Pro trial.</p>
+      </div>
+      <a class="btn btn-primary" href="https://craftcamp1.github.io/geminineon-jetbrains-plugins/" target="_blank" rel="noopener">Browse 41 JetBrains Plugins &rarr;</a>
+    </section>
+  </main>
+
+  <footer class="site-footer wrap">
+    <span>Published by <a href="https://github.com/CraftCamp1">CraftCamp1</a> &middot; <a href="../">Hub</a> &middot; <a href="../llms.txt">llms.txt</a> &middot; <a href="../llms-full.txt">llms-full.txt</a> &middot; <a href="../sitemap.xml">sitemap.xml</a> &middot; <a href="https://craftcamp1.github.io/geminineon-jetbrains-plugins/" target="_blank" rel="noopener">GeminiNeon JetBrains Plugins (41)</a></span>
+  </footer>
+  <script src="../mcp-config.js"></script>
+</body>
+</html>
