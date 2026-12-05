@@ -310,3 +310,187 @@ a:hover {
   font-size: 0.9rem;
 }
 
+/* Interactive 1-Click MCP Client Config Generator */
+.cfg-widget {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.cfg-toolbar {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  align-items: center;
+}
+
+.cfg-select-wrap {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+  font-size: 0.86rem;
+  color: var(--muted);
+  font-weight: 600;
+  width: 100%;
+}
+
+.cfg-select {
+  flex: 1 1 240px;
+  max-width: 100%;
+  background: var(--code-bg);
+  color: var(--text);
+  border: 1px solid var(--border);
+  border-radius: 7px;
+  padding: 8px 10px;
+  font-size: 0.88rem;
+}
+
+.cfg-select:focus-visible,
+.cfg-tab:focus-visible,
+.cfg-copy-btn:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 2px;
+}
+
+.cfg-endpoint {
+  background: var(--code-bg);
+  border: 1px solid var(--border);
+  border-radius: 6px;
+  padding: 8px 10px;
+  font-size: 0.8rem;
+  color: var(--muted);
+  overflow-x: auto;
+  word-break: break-all;
+}
+
+.cfg-tabs {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.cfg-tab {
+  background: var(--code-bg);
+  color: var(--muted);
+  border: 1px solid var(--border);
+  border-radius: 999px;
+  padding: 6px 13px;
+  font-size: 0.84rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: border-color 0.15s, color 0.15s, background 0.15s;
+}
+
+.cfg-tab:hover {
+  border-color: var(--accent);
+  color: var(--text);
+}
+
+.cfg-tab.active {
+  background: var(--accent);
+  border-color: var(--accent);
+  color: #06131c;
+}
+
+.cfg-meta-row {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  font-size: 0.84rem;
+  color: var(--muted);
+}
+
+.cfg-copy-btn {
+  background: var(--accent);
+  color: #06131c;
+  border: none;
+  border-radius: 7px;
+  padding: 7px 14px;
+  font-size: 0.84rem;
+  font-weight: 700;
+  cursor: pointer;
+  transition: background 0.15s;
+}
+
+.cfg-copy-btn:hover {
+  background: var(--accent-hover);
+}
+
+.cfg-copy-btn.is-copied {
+  background: #34d399;
+  color: #052e16;
+}
+
+.cfg-pre {
+  margin: 0 !important;
+  background: var(--code-bg);
+  border: 1px solid var(--border);
+  border-radius: 6px;
+  padding: 12px 14px;
+  overflow-x: auto;
+  font-size: 0.82rem;
+}
+
+/* Cross-Hub Promo Banner */
+.cross-promo {
+  background: linear-gradient(135deg, rgba(56, 189, 248, 0.1), rgba(167, 139, 250, 0.1));
+  border: 1px solid rgba(167, 139, 250, 0.42);
+  border-radius: var(--radius);
+  padding: 20px 22px;
+  margin-bottom: 32px;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+}
+
+.cross-promo-copy {
+  max-width: 660px;
+}
+
+.cross-promo-kicker {
+  font-size: 0.76rem;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  color: #c4b5fd;
+  font-weight: 700;
+  margin-bottom: 4px;
+}
+
+.cross-promo h2 {
+  margin: 0 0 6px;
+  font-size: 1.08rem;
+}
+
+.cross-promo p {
+  margin: 0;
+  font-size: 0.9rem;
+  color: var(--muted);
+}
+
+@media (max-width: 640px) {
+  .site-header {
+    padding: 30px 0 24px;
+  }
+  .server-grid {
+    grid-template-columns: 1fr;
+    padding: 20px 0;
+  }
+  .card,
+  .connect-box,
+  .panel,
+  .cross-promo {
+    padding: 16px;
+  }
+  .btn,
+  .cfg-copy-btn {
+    width: 100%;
+    text-align: center;
+  }
+}
+
+
