@@ -1,6 +1,6 @@
-# Chrome, Firefox, VS Code & WordPress Extension / Plugin Intel + MCP Starter
+# Chrome Extension Scraper — Firefox, VS Code & WP + MCP Starter
 
-Mine high-install, low-rating browser extensions and WordPress plugins directly from public Firefox Add-ons (AMO) and WordPress.org APIs with zero browser overhead, then scale to Chrome Web Store + VS Code Marketplace search, written review mining, and niche opportunity scoring (`search_extensions_plugins`, `get_extension_details`, `get_extension_reviews`, `compare_niche_opportunities`) in **Claude Code**, **Cursor**, **n8n**, or **LangChain**.
+Scrape Firefox Add-ons (AMO) and WordPress.org plugins with zero API keys, then scale to Chrome Web Store extensions, VS Code Marketplace, written user reviews, and niche opportunity scoring (`search_extensions_plugins`, `get_extension_details`, `get_extension_reviews`, `compare_niche_opportunities`) in **Claude Desktop**, **Cursor**, **Windsurf**, **VS Code**, **Cline**, **Claude Code**, **n8n**, or **LangChain**. $0 start, $0.30/1K reviews.
 
 ## 1. Run Immediately (Zero Auth, Zero Dependencies)
 
@@ -15,8 +15,10 @@ node templates/extension-plugin-intel/demo.mjs --query seo --limit 5
 
 - **Apify Store:** https://apify.com/salmon_chaparral/extension-plugin-intel
 - **Remote Streamable HTTP Endpoint:** `https://mcp.apify.com/?tools=salmon_chaparral/extension-plugin-intel`
+- **Direct Standby Endpoint:** `https://salmon-chaparral--extension-plugin-intel.apify.actor/mcp`
 - **Glama Connector:** https://glama.ai/mcp/connectors/io.github.CraftCamp1/extension-plugin-intel
 - **Official MCP Registry:** `io.github.CraftCamp1/extension-plugin-intel`
+- **1-Click Client Config Generator:** https://craftcamp1.github.io/apify-mcp-servers/templates/extension-plugin-intel-starter.html#config-generator
 
 ### Claude Code
 
@@ -24,9 +26,83 @@ node templates/extension-plugin-intel/demo.mjs --query seo --limit 5
 bash templates/extension-plugin-intel/claude-code.sh
 ```
 
-### Cursor
+### Claude Desktop (`claude_desktop_config.json`)
+
+```json
+{
+  "mcpServers": {
+    "extension-plugin-intel": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "mcp-remote",
+        "https://salmon-chaparral--extension-plugin-intel.apify.actor/mcp",
+        "--header",
+        "Authorization: Bearer YOUR_APIFY_TOKEN"
+      ]
+    }
+  }
+}
+```
+
+### Cursor (`.cursor/mcp.json`)
 
 Copy [`cursor-mcp.json`](./cursor-mcp.json) into `.cursor/mcp.json` (or `~/.cursor/mcp.json`) and set your Apify API token.
+
+### Windsurf (`~/.codeium/windsurf/mcp_config.json`)
+
+```json
+{
+  "mcpServers": {
+    "extension-plugin-intel": {
+      "serverUrl": "https://salmon-chaparral--extension-plugin-intel.apify.actor/mcp",
+      "headers": {
+        "Authorization": "Bearer YOUR_APIFY_TOKEN"
+      }
+    }
+  }
+}
+```
+
+### VS Code (`.vscode/mcp.json`)
+
+```json
+{
+  "inputs": [
+    {
+      "id": "apify_token",
+      "type": "promptString",
+      "description": "Apify API Token",
+      "password": true
+    }
+  ],
+  "servers": {
+    "extension-plugin-intel": {
+      "type": "http",
+      "url": "https://salmon-chaparral--extension-plugin-intel.apify.actor/mcp",
+      "headers": {
+        "Authorization": "Bearer ${input:apify_token}"
+      }
+    }
+  }
+}
+```
+
+### Cline (`cline_mcp_settings.json`)
+
+```json
+{
+  "mcpServers": {
+    "extension-plugin-intel": {
+      "type": "streamableHttp",
+      "url": "https://salmon-chaparral--extension-plugin-intel.apify.actor/mcp",
+      "headers": {
+        "Authorization": "Bearer YOUR_APIFY_TOKEN"
+      }
+    }
+  }
+}
+```
 
 ### n8n
 

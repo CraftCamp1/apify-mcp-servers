@@ -1,6 +1,6 @@
-# Google News RSS, Feeds & Hacker News Markdown Extractor + MCP Starter
+# Google News & RSS Feed Scraper: Articles to Markdown + MCP Starter
 
-Monitor live Google News RSS headlines and Hacker News Algolia stories with zero browser overhead, then scale to multi-feed RSS/Atom/JSON Feed parsing and clean article Markdown extraction (`search_google_news`, `read_rss_feeds`, `search_hacker_news`, `extract_article_markdown`) in **Claude Code**, **Cursor**, **n8n**, or **LangChain**.
+Scrape live Google News RSS headlines and Hacker News Algolia stories with zero API keys, then scale to multi-feed RSS/Atom/JSON Feed aggregation and clean Markdown article bodies (`search_google_news`, `read_rss_feeds`, `search_hacker_news`, `extract_article_markdown`) in **Claude Desktop**, **Cursor**, **Windsurf**, **VS Code**, **Cline**, **Claude Code**, **n8n**, or **LangChain**. $0 start, $0.50/1K news items.
 
 ## 1. Run Immediately (Zero Auth, Zero Dependencies)
 
@@ -15,8 +15,10 @@ node templates/news-rss-article-mcp/demo.mjs --query "Model Context Protocol" --
 
 - **Apify Store:** https://apify.com/salmon_chaparral/news-rss-article-mcp
 - **Remote Streamable HTTP Endpoint:** `https://mcp.apify.com/?tools=salmon_chaparral/news-rss-article-mcp`
+- **Direct Standby Endpoint:** `https://salmon-chaparral--news-rss-article-mcp.apify.actor/mcp`
 - **Glama Connector:** https://glama.ai/mcp/connectors/io.github.CraftCamp1/news-rss-article-mcp
 - **Official MCP Registry:** `io.github.CraftCamp1/news-rss-article-mcp`
+- **1-Click Client Config Generator:** https://craftcamp1.github.io/apify-mcp-servers/templates/news-rss-article-mcp-starter.html#config-generator
 
 ### Claude Code
 
@@ -24,9 +26,83 @@ node templates/news-rss-article-mcp/demo.mjs --query "Model Context Protocol" --
 bash templates/news-rss-article-mcp/claude-code.sh
 ```
 
-### Cursor
+### Claude Desktop (`claude_desktop_config.json`)
+
+```json
+{
+  "mcpServers": {
+    "news-rss-article-mcp": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "mcp-remote",
+        "https://salmon-chaparral--news-rss-article-mcp.apify.actor/mcp",
+        "--header",
+        "Authorization: Bearer YOUR_APIFY_TOKEN"
+      ]
+    }
+  }
+}
+```
+
+### Cursor (`.cursor/mcp.json`)
 
 Copy [`cursor-mcp.json`](./cursor-mcp.json) into `.cursor/mcp.json` (or `~/.cursor/mcp.json`) and set your Apify API token.
+
+### Windsurf (`~/.codeium/windsurf/mcp_config.json`)
+
+```json
+{
+  "mcpServers": {
+    "news-rss-article-mcp": {
+      "serverUrl": "https://salmon-chaparral--news-rss-article-mcp.apify.actor/mcp",
+      "headers": {
+        "Authorization": "Bearer YOUR_APIFY_TOKEN"
+      }
+    }
+  }
+}
+```
+
+### VS Code (`.vscode/mcp.json`)
+
+```json
+{
+  "inputs": [
+    {
+      "id": "apify_token",
+      "type": "promptString",
+      "description": "Apify API Token",
+      "password": true
+    }
+  ],
+  "servers": {
+    "news-rss-article-mcp": {
+      "type": "http",
+      "url": "https://salmon-chaparral--news-rss-article-mcp.apify.actor/mcp",
+      "headers": {
+        "Authorization": "Bearer ${input:apify_token}"
+      }
+    }
+  }
+}
+```
+
+### Cline (`cline_mcp_settings.json`)
+
+```json
+{
+  "mcpServers": {
+    "news-rss-article-mcp": {
+      "type": "streamableHttp",
+      "url": "https://salmon-chaparral--news-rss-article-mcp.apify.actor/mcp",
+      "headers": {
+        "Authorization": "Bearer YOUR_APIFY_TOKEN"
+      }
+    }
+  }
+}
+```
 
 ### n8n
 

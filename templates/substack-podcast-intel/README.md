@@ -1,6 +1,6 @@
-# Substack Newsletters & Podcast Host RSS Email Finder + MCP Starter
+# Substack Scraper & Apple Podcasts: Posts, RSS & Emails + MCP Starter
 
-Search Apple Podcasts and parse live podcast RSS feeds to extract host `<itunes:email>` contacts, owner names, and recent episodes with zero browser overhead, then scale to Substack publication search, newsletter post extraction, and Apple Podcasts reviews/charts (`search_substack_publications`, `get_substack_posts`, `search_podcasts_with_contacts`, `get_podcast_reviews_and_charts`) in **Claude Code**, **Cursor**, **n8n**, or **LangChain**.
+Scrape Apple Podcasts and live podcast RSS feeds for verified host `<itunes:email>` contacts with zero API keys, then scale to Substack newsletters, full Markdown posts, and Apple Podcasts top charts & listener reviews (`search_substack_publications`, `get_substack_posts`, `search_podcasts_with_contacts`, `get_podcast_reviews_and_charts`) in **Claude Desktop**, **Cursor**, **Windsurf**, **VS Code**, **Cline**, **Claude Code**, **n8n**, or **LangChain**. $0 start, $0.80/1K posts.
 
 ## 1. Run Immediately (Zero Auth, Zero Dependencies)
 
@@ -15,8 +15,10 @@ node templates/substack-podcast-intel/demo.mjs --query "saas marketing" --limit 
 
 - **Apify Store:** https://apify.com/salmon_chaparral/substack-podcast-intel
 - **Remote Streamable HTTP Endpoint:** `https://mcp.apify.com/?tools=salmon_chaparral/substack-podcast-intel`
+- **Direct Standby Endpoint:** `https://salmon-chaparral--substack-podcast-intel.apify.actor/mcp`
 - **Glama Connector:** https://glama.ai/mcp/connectors/io.github.CraftCamp1/substack-podcast-intel
 - **Official MCP Registry:** `io.github.CraftCamp1/substack-podcast-intel`
+- **1-Click Client Config Generator:** https://craftcamp1.github.io/apify-mcp-servers/templates/substack-podcast-intel-starter.html#config-generator
 
 ### Claude Code
 
@@ -24,9 +26,83 @@ node templates/substack-podcast-intel/demo.mjs --query "saas marketing" --limit 
 bash templates/substack-podcast-intel/claude-code.sh
 ```
 
-### Cursor
+### Claude Desktop (`claude_desktop_config.json`)
+
+```json
+{
+  "mcpServers": {
+    "substack-podcast-intel": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "mcp-remote",
+        "https://salmon-chaparral--substack-podcast-intel.apify.actor/mcp",
+        "--header",
+        "Authorization: Bearer YOUR_APIFY_TOKEN"
+      ]
+    }
+  }
+}
+```
+
+### Cursor (`.cursor/mcp.json`)
 
 Copy [`cursor-mcp.json`](./cursor-mcp.json) into `.cursor/mcp.json` (or `~/.cursor/mcp.json`) and set your Apify API token.
+
+### Windsurf (`~/.codeium/windsurf/mcp_config.json`)
+
+```json
+{
+  "mcpServers": {
+    "substack-podcast-intel": {
+      "serverUrl": "https://salmon-chaparral--substack-podcast-intel.apify.actor/mcp",
+      "headers": {
+        "Authorization": "Bearer YOUR_APIFY_TOKEN"
+      }
+    }
+  }
+}
+```
+
+### VS Code (`.vscode/mcp.json`)
+
+```json
+{
+  "inputs": [
+    {
+      "id": "apify_token",
+      "type": "promptString",
+      "description": "Apify API Token",
+      "password": true
+    }
+  ],
+  "servers": {
+    "substack-podcast-intel": {
+      "type": "http",
+      "url": "https://salmon-chaparral--substack-podcast-intel.apify.actor/mcp",
+      "headers": {
+        "Authorization": "Bearer ${input:apify_token}"
+      }
+    }
+  }
+}
+```
+
+### Cline (`cline_mcp_settings.json`)
+
+```json
+{
+  "mcpServers": {
+    "substack-podcast-intel": {
+      "type": "streamableHttp",
+      "url": "https://salmon-chaparral--substack-podcast-intel.apify.actor/mcp",
+      "headers": {
+        "Authorization": "Bearer YOUR_APIFY_TOKEN"
+      }
+    }
+  }
+}
+```
 
 ### n8n
 

@@ -3,8 +3,8 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Substack Newsletters &amp; Podcast Host RSS Email Finder + MCP Starter (Claude Code, Cursor, n8n, LangChain)</title>
-  <meta name="description" content="Zero-auth runnable Node.js starter and copy-paste Claude Code, Cursor, n8n, and LangChain MCP configs for extracting podcast host RSS emails, Substack newsletters, and Apple Podcasts charts." />
+  <title>Substack Scraper &amp; Apple Podcasts: Posts, RSS &amp; Emails + MCP Starter (6 Clients)</title>
+  <meta name="description" content="Scrape Substack newsletters &amp; full posts plus Apple Podcasts top charts, reviews, RSS episodes &amp; verified host contact emails. Zero-auth starter + 1-click MCP configs." />
   <link rel="canonical" href="https://craftcamp1.github.io/apify-mcp-servers/templates/substack-podcast-intel-starter.html" />
   <meta property="og:type" content="article" />
   <meta property="og:site_name" content="CraftCamp1 Apify Remote MCP Servers" />
@@ -27,8 +27,8 @@
   "@graph": [
     {
       "@type": "TechArticle",
-      "headline": "Substack Newsletters & Podcast Host RSS Email Finder + MCP Starter (Claude Code, Cursor, n8n, LangChain)",
-      "description": "Zero-auth runnable Node.js starter and copy-paste Claude Code, Cursor, n8n, and LangChain MCP configs for extracting podcast host RSS emails, Substack newsletters, and Apple Podcasts charts.",
+      "headline": "Substack Scraper & Apple Podcasts: Posts, RSS & Emails + MCP Starter",
+      "description": "Scrape Substack newsletters & full posts plus Apple Podcasts top charts, reviews, RSS episodes & verified host contact emails. No API key, $0 start, API/MCP.",
       "url": "https://craftcamp1.github.io/apify-mcp-servers/templates/substack-podcast-intel-starter.html",
       "datePublished": "2026-12-05",
       "dateModified": "2026-12-05",
@@ -43,7 +43,7 @@
       "name": "Substack Newsletters & Podcast Host RSS Email Finder + MCP Starter",
       "codeRepository": "https://github.com/CraftCamp1/apify-mcp-servers/tree/main/templates/substack-podcast-intel",
       "programmingLanguage": ["JavaScript", "Python", "JSON"],
-      "runtimePlatform": "Node.js >= 20, Claude Code, Cursor, n8n, LangChain",
+      "runtimePlatform": "Node.js >= 20, Claude Desktop, Cursor, Windsurf, VS Code, Cline, Claude Code, n8n, LangChain",
       "license": "https://opensource.org/licenses/MIT"
     },
     {
@@ -101,8 +101,8 @@
         <a href="../llms.txt">llms.txt</a>
       </nav>
       <div class="eyebrow">Runnable Starter Template &middot; Zero-Auth Demo + MCP Setup</div>
-      <h1>Substack Newsletters &amp; Podcast Host RSS Email Finder + MCP Starter</h1>
-      <p class="lead">Run a zero-dependency Node.js script to search Apple Podcasts and parse live RSS feeds for host <code>&lt;itunes:email&gt;</code> contacts, then connect Claude Code, Cursor, n8n, or LangChain to Substack &amp; Podcast Creator Intel MCP for Substack discovery and podcast reviews.</p>
+      <h1>Substack Scraper &amp; Apple Podcasts: Posts, RSS &amp; Emails + MCP Starter</h1>
+      <p class="lead">Scrape Substack newsletters &amp; full Markdown posts plus Apple Podcasts top charts, listener reviews, RSS episodes &amp; verified host <code>&lt;itunes:email&gt;</code> contacts — no API key. Run locally in Node.js, then copy 1-click MCP configs for Claude Desktop, Cursor, Windsurf, VS Code, Cline, or Claude Code ($0 start, $0.80/1K posts).</p>
       <div class="header-actions">
         <a class="btn btn-primary" href="https://apify.com/salmon_chaparral/substack-podcast-intel" target="_blank" rel="noopener">Open on Apify Store</a>
         <a class="btn btn-secondary" href="https://github.com/CraftCamp1/apify-mcp-servers/tree/main/templates/substack-podcast-intel" target="_blank" rel="noopener">Template Source Files</a>
@@ -120,8 +120,14 @@ cd apify-mcp-servers
 node templates/substack-podcast-intel/demo.mjs --query "developer tools" --limit 5</code></pre>
     </section>
 
+    <section class="panel" id="config-generator" aria-label="Interactive MCP Client Config Generator">
+      <h2>2. 1-Click MCP Client Config Generator</h2>
+      <p class="note" style="margin-bottom:14px;">Pick Claude Desktop, Cursor, Windsurf, VS Code Copilot, Cline, or Claude Code and click <strong>Copy Config</strong>:</p>
+      <div class="cfg-widget" data-mcp-config-generator data-slug="substack-podcast-intel" data-title="Substack Scraper &amp; Apple Podcasts: Posts, RSS &amp; Emails (MCP)"></div>
+    </section>
+
     <section class="panel">
-      <h2>2. Copy-Paste MCP Setups (Podcast Host Outreach + Substack Intelligence)</h2>
+      <h2>3. Copy-Paste Workflow Setups (Podcast Host Outreach + Substack Intelligence)</h2>
       <h3>Claude Code (Apify OAuth 2.1)</h3>
       <pre><code>claude mcp add --transport http substack-podcast-intel \
   "https://mcp.apify.com/?tools=salmon_chaparral/substack-podcast-intel"</code></pre>
@@ -167,5 +173,6 @@ tools = await client.get_tools()</code></pre>
   <footer class="site-footer wrap">
     <span>Published by <a href="https://github.com/CraftCamp1">CraftCamp1</a> &middot; <a href="../">Hub</a> &middot; <a href="../llms.txt">llms.txt</a> &middot; <a href="../llms-full.txt">llms-full.txt</a> &middot; <a href="../sitemap.xml">sitemap.xml</a></span>
   </footer>
+  <script src="../mcp-config.js"></script>
 </body>
 </html>

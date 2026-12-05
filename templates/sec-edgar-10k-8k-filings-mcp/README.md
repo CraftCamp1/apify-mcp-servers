@@ -1,6 +1,6 @@
-# SEC EDGAR 10-K / 8-K Filings, XBRL & Form 4 MCP Starter
+# SEC EDGAR Filings Scraper: 10-K, XBRL, Form 4 & D + MCP Starter
 
-Query official SEC EDGAR `10-K`, `10-Q`, and `8-K` filings directly from `data.sec.gov` with zero API keys, then connect **Claude Code**, **Cursor**, **n8n**, or **LangChain** to `salmon_chaparral/sec-edgar-filings-mcp` for normalized XBRL financial statements, Form 4 insider trades, Form D startup raises, and EFTS full-text search.
+Scrape official SEC EDGAR `10-K`, `10-Q`, and `8-K` filings directly from `data.sec.gov` with no API key, then connect **Claude Desktop**, **Cursor**, **Windsurf**, **VS Code**, **Cline**, **Claude Code**, **n8n**, or **LangChain** to `salmon_chaparral/sec-edgar-filings-mcp` for normalized XBRL financial statements, Form 4 insider trades, Form D startup funding leads, and EFTS full-text search. $0 start, $2/1K filings.
 
 ## 1. Run Immediately (Zero Auth, Zero Dependencies)
 
@@ -13,9 +13,12 @@ node templates/sec-edgar-10k-8k-filings-mcp/demo.mjs --ticker MSFT --forms 10-K,
 
 ## 2. Connect Hosted SEC EDGAR Filings MCP
 
+- **Apify Store:** https://apify.com/salmon_chaparral/sec-edgar-filings-mcp
 - **Remote Streamable HTTP Endpoint:** `https://mcp.apify.com/?tools=salmon_chaparral/sec-edgar-filings-mcp`
+- **Direct Standby Endpoint:** `https://salmon-chaparral--sec-edgar-filings-mcp.apify.actor/mcp`
 - **Glama Connector:** https://glama.ai/mcp/connectors/io.github.CraftCamp1/sec-edgar-filings-mcp
 - **Official MCP Registry:** `io.github.CraftCamp1/sec-edgar-filings-mcp`
+- **1-Click Client Config Generator:** https://craftcamp1.github.io/apify-mcp-servers/templates/sec-edgar-10k-8k-filings-mcp-starter.html#config-generator
 
 ### Claude Code
 
@@ -23,9 +26,83 @@ node templates/sec-edgar-10k-8k-filings-mcp/demo.mjs --ticker MSFT --forms 10-K,
 bash templates/sec-edgar-10k-8k-filings-mcp/claude-code.sh
 ```
 
-### Cursor
+### Claude Desktop (`claude_desktop_config.json`)
+
+```json
+{
+  "mcpServers": {
+    "sec-edgar-filings-mcp": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "mcp-remote",
+        "https://salmon-chaparral--sec-edgar-filings-mcp.apify.actor/mcp",
+        "--header",
+        "Authorization: Bearer YOUR_APIFY_TOKEN"
+      ]
+    }
+  }
+}
+```
+
+### Cursor (`.cursor/mcp.json`)
 
 Copy [`cursor-mcp.json`](./cursor-mcp.json) into `.cursor/mcp.json` (or `~/.cursor/mcp.json`) and set your Apify API token.
+
+### Windsurf (`~/.codeium/windsurf/mcp_config.json`)
+
+```json
+{
+  "mcpServers": {
+    "sec-edgar-filings-mcp": {
+      "serverUrl": "https://salmon-chaparral--sec-edgar-filings-mcp.apify.actor/mcp",
+      "headers": {
+        "Authorization": "Bearer YOUR_APIFY_TOKEN"
+      }
+    }
+  }
+}
+```
+
+### VS Code (`.vscode/mcp.json`)
+
+```json
+{
+  "inputs": [
+    {
+      "id": "apify_token",
+      "type": "promptString",
+      "description": "Apify API Token",
+      "password": true
+    }
+  ],
+  "servers": {
+    "sec-edgar-filings-mcp": {
+      "type": "http",
+      "url": "https://salmon-chaparral--sec-edgar-filings-mcp.apify.actor/mcp",
+      "headers": {
+        "Authorization": "Bearer ${input:apify_token}"
+      }
+    }
+  }
+}
+```
+
+### Cline (`cline_mcp_settings.json`)
+
+```json
+{
+  "mcpServers": {
+    "sec-edgar-filings-mcp": {
+      "type": "streamableHttp",
+      "url": "https://salmon-chaparral--sec-edgar-filings-mcp.apify.actor/mcp",
+      "headers": {
+        "Authorization": "Bearer YOUR_APIFY_TOKEN"
+      }
+    }
+  }
+}
+```
 
 ### n8n
 

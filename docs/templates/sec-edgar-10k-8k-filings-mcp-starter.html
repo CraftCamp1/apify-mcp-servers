@@ -3,8 +3,8 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>SEC EDGAR 10-K / 8-K Filings, XBRL &amp; Form 4 MCP Starter (Claude Code, Cursor, n8n, LangChain)</title>
-  <meta name="description" content="Zero-auth runnable Node.js starter for official SEC EDGAR 10-K, 10-Q, and 8-K filings plus copy-paste Claude Code, Cursor, n8n, and LangChain MCP configs." />
+  <title>SEC EDGAR Filings Scraper: 10-K, XBRL, Form 4 &amp; D + MCP Starter (6 Clients)</title>
+  <meta name="description" content="Scrape official SEC EDGAR 10-K/10-Q/8-K filings, normalized XBRL financials, Form 4 insider trades &amp; Form D funding leads — no API key. Zero-auth starter + 1-click MCP configs." />
   <link rel="canonical" href="https://craftcamp1.github.io/apify-mcp-servers/templates/sec-edgar-10k-8k-filings-mcp-starter.html" />
   <meta property="og:type" content="article" />
   <meta property="og:site_name" content="CraftCamp1 Apify Remote MCP Servers" />
@@ -27,8 +27,8 @@
   "@graph": [
     {
       "@type": "TechArticle",
-      "headline": "SEC EDGAR 10-K / 8-K Filings, XBRL & Form 4 MCP Starter (Claude Code, Cursor, n8n, LangChain)",
-      "description": "Zero-auth runnable Node.js starter for official SEC EDGAR 10-K, 10-Q, and 8-K filings plus copy-paste Claude Code, Cursor, n8n, and LangChain MCP configs.",
+      "headline": "SEC EDGAR Filings Scraper: 10-K, XBRL, Form 4 & D + MCP Starter",
+      "description": "Scrape official SEC EDGAR 10-K/10-Q/8-K filings, normalized XBRL financials, Form 4 insider trades & Form D funding leads — no API key. $0 start, $2/1K.",
       "url": "https://craftcamp1.github.io/apify-mcp-servers/templates/sec-edgar-10k-8k-filings-mcp-starter.html",
       "datePublished": "2026-12-05",
       "dateModified": "2026-12-05",
@@ -43,7 +43,7 @@
       "name": "SEC EDGAR 10-K / 8-K Filings, XBRL & Form 4 MCP Starter",
       "codeRepository": "https://github.com/CraftCamp1/apify-mcp-servers/tree/main/templates/sec-edgar-10k-8k-filings-mcp",
       "programmingLanguage": ["JavaScript", "Python", "JSON"],
-      "runtimePlatform": "Node.js >= 20, Claude Code, Cursor, n8n, LangChain",
+      "runtimePlatform": "Node.js >= 20, Claude Desktop, Cursor, Windsurf, VS Code, Cline, Claude Code, n8n, LangChain",
       "license": "https://opensource.org/licenses/MIT"
     },
     {
@@ -96,17 +96,17 @@
     <div class="wrap">
       <nav class="breadcrumb" aria-label="Breadcrumb">
         <a href="../">&larr; All Remote MCP Servers</a> &middot;
-        <a href="https://glama.ai/mcp/connectors/io.github.CraftCamp1/sec-edgar-filings-mcp" target="_blank" rel="noopener">Glama Connector</a> &middot;
-        <a href="https://registry.modelcontextprotocol.io/v0/servers?search=CraftCamp1" target="_blank" rel="noopener">Official MCP Registry</a> &middot;
+        <a href="../servers/sec-edgar-filings-mcp.html">Server Reference</a> &middot;
+        <a href="../guides/sec-edgar-filings-xbrl-form4-mcp.html">SEC EDGAR Guide</a> &middot;
         <a href="../llms.txt">llms.txt</a>
       </nav>
       <div class="eyebrow">Runnable Starter Template &middot; Zero-Auth Demo + MCP Setup</div>
-      <h1>SEC EDGAR 10-K / 8-K Filings, XBRL &amp; Form 4 MCP Starter</h1>
-      <p class="lead">Pull recent 10-K, 10-Q, and 8-K SEC EDGAR filings straight from <code>data.sec.gov</code> with zero keys, then connect Claude Code, Cursor, n8n, or LangChain to <code>io.github.CraftCamp1/sec-edgar-filings-mcp</code> for normalized XBRL financials, Form 4 insider trades, Form D funding, and EFTS full-text search.</p>
+      <h1>SEC EDGAR Filings Scraper: 10-K, XBRL, Form 4 &amp; D + MCP Starter</h1>
+      <p class="lead">Scrape official SEC EDGAR 10-K, 10-Q &amp; 8-K filings, normalized XBRL financials, Form 4 insider trades &amp; Form D startup funding leads — no API key. Run locally in Node.js, then copy 1-click MCP configs for Claude Desktop, Cursor, Windsurf, VS Code, Cline, or Claude Code ($0 start, $2/1K filings).</p>
       <div class="header-actions">
-        <a class="btn btn-primary" href="https://glama.ai/mcp/connectors/io.github.CraftCamp1/sec-edgar-filings-mcp" target="_blank" rel="noopener">Glama MCP Connector</a>
+        <a class="btn btn-primary" href="https://apify.com/salmon_chaparral/sec-edgar-filings-mcp" target="_blank" rel="noopener">Open on Apify Store</a>
         <a class="btn btn-secondary" href="https://github.com/CraftCamp1/apify-mcp-servers/tree/main/templates/sec-edgar-10k-8k-filings-mcp" target="_blank" rel="noopener">Template Source Files</a>
-        <a class="btn btn-secondary" href="https://registry.modelcontextprotocol.io/v0/servers?search=CraftCamp1" target="_blank" rel="noopener">Official MCP Registry</a>
+        <a class="btn btn-secondary" href="https://glama.ai/mcp/connectors/io.github.CraftCamp1/sec-edgar-filings-mcp" target="_blank" rel="noopener">Glama Connector</a>
       </div>
     </div>
   </header>
@@ -120,8 +120,14 @@ cd apify-mcp-servers
 node templates/sec-edgar-10k-8k-filings-mcp/demo.mjs --ticker MSFT --forms 10-K,8-K --limit 5</code></pre>
     </section>
 
+    <section class="panel" id="config-generator" aria-label="Interactive MCP Client Config Generator">
+      <h2>2. 1-Click MCP Client Config Generator</h2>
+      <p class="note" style="margin-bottom:14px;">Pick Claude Desktop, Cursor, Windsurf, VS Code Copilot, Cline, or Claude Code and click <strong>Copy Config</strong>:</p>
+      <div class="cfg-widget" data-mcp-config-generator data-slug="sec-edgar-filings-mcp" data-title="SEC EDGAR Filings Scraper: 10-K, XBRL, Form 4 &amp; D (MCP)"></div>
+    </section>
+
     <section class="panel">
-      <h2>2. Copy-Paste MCP Setups (XBRL, Form 4, Form D &amp; Full-Text Search)</h2>
+      <h2>3. Copy-Paste Workflow Setups (XBRL, Form 4, Form D &amp; Full-Text Search)</h2>
       <h3>Claude Code (Apify OAuth 2.1)</h3>
       <pre><code>claude mcp add --transport http sec-edgar-filings \
   "https://mcp.apify.com/?tools=salmon_chaparral/sec-edgar-filings-mcp"</code></pre>
@@ -167,5 +173,6 @@ tools = await client.get_tools()</code></pre>
   <footer class="site-footer wrap">
     <span>Published by <a href="https://github.com/CraftCamp1">CraftCamp1</a> &middot; <a href="../">Hub</a> &middot; <a href="../llms.txt">llms.txt</a> &middot; <a href="../llms-full.txt">llms-full.txt</a> &middot; <a href="../sitemap.xml">sitemap.xml</a></span>
   </footer>
+  <script src="../mcp-config.js"></script>
 </body>
 </html>

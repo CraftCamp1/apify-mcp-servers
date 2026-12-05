@@ -101,31 +101,26 @@ test('starter templates contain valid Cursor MCP, n8n workflow JSON, and solutio
     const html = readFileSync(join('docs', 'templates', htmlFile), 'utf8');
     assert.match(html, /"@type": "SoftwareSourceCode"/);
     assert.match(html, /"@type": "BreadcrumbList"/);
-  }
-  const wave1StarterHtml = [
-    ['shopify-store-intel-starter.html', 'shopify-store-intel'],
-    ['mobile-app-store-intel-starter.html', 'mobile-app-store-intel'],
-    ['seo-llms-auditor-starter.html', 'seo-llms-auditor'],
-    ['greenhouse-lever-ashby-ats-jobs-starter.html', 'ats-career-jobs-mcp'],
-    ['ats-career-jobs-mcp-starter.html', 'ats-career-jobs-mcp'],
-    ['domain-contact-tech-enricher-starter.html', 'domain-contact-tech-enricher'],
-  ];
-  for (const [htmlFile, slug] of wave1StarterHtml) {
-    const html = readFileSync(join('docs', 'templates', htmlFile), 'utf8');
     assert.match(html, new RegExp(`data-mcp-config-generator data-slug="${slug}"`));
     assert.match(html, /<script src="\.\.\/mcp-config\.js"><\/script>/);
+    const readme = readFileSync(join('templates', dir, 'README.md'), 'utf8');
+    for (const clientName of ['Claude Code', 'Claude Desktop', 'Cursor', 'Windsurf', 'VS Code', 'Cline']) {
+      assert.match(readme, new RegExp(clientName));
+    }
   }
   const mcpConfigJs = readFileSync(join('docs', 'mcp-config.js'), 'utf8');
   for (const clientId of ['claude-desktop', 'cursor', 'windsurf', 'vscode-copilot', 'cline', 'claude-code']) {
     assert.match(mcpConfigJs, new RegExp(`id:\\s*"${clientId}"`));
   }
   const aliasHtmlFiles = [
-    ['ats-career-jobs-mcp-starter.html', 'greenhouse-lever-ashby-ats-jobs-starter.html'],
-    ['prediction-markets-mcp-starter.html', 'polymarket-kalshi-prediction-markets-mcp-starter.html'],
-    ['sec-edgar-filings-mcp-starter.html', 'sec-edgar-10k-8k-filings-mcp-starter.html'],
+    ['ats-career-jobs-mcp-starter.html', 'greenhouse-lever-ashby-ats-jobs-starter.html', 'ats-career-jobs-mcp'],
+    ['prediction-markets-mcp-starter.html', 'polymarket-kalshi-prediction-markets-mcp-starter.html', 'prediction-markets-mcp'],
+    ['sec-edgar-filings-mcp-starter.html', 'sec-edgar-10k-8k-filings-mcp-starter.html', 'sec-edgar-filings-mcp'],
   ];
-  for (const [aliasFile, canonicalFile] of aliasHtmlFiles) {
+  for (const [aliasFile, canonicalFile, slug] of aliasHtmlFiles) {
     const html = readFileSync(join('docs', 'templates', aliasFile), 'utf8');
     assert.match(html, new RegExp(`rel="canonical" href="https://craftcamp1\\.github\\.io/apify-mcp-servers/templates/${canonicalFile}"`));
+    assert.match(html, new RegExp(`data-mcp-config-generator data-slug="${slug}"`));
+    assert.match(html, /<script src="\.\.\/mcp-config\.js"><\/script>/);
   }
 });

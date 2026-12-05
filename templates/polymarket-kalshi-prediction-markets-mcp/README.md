@@ -1,6 +1,6 @@
-# Polymarket + Kalshi Prediction Markets Odds & Orderbooks MCP Starter
+# Polymarket & Kalshi Prediction Market Scraper: Odds + MCP Starter
 
-Stream live active prediction market odds from Polymarket and Kalshi with zero auth, then connect **Claude Code**, **Cursor**, **n8n**, or **LangChain** to `salmon_chaparral/prediction-markets-mcp` for cross-venue arbitrage spreads (`compare_cross_venue_odds`), L2 orderbooks (`get_market_orderbook`), Manifold, and Metaculus.
+Get live prediction market odds from Polymarket and Kalshi with no login or API key, then connect **Claude Desktop**, **Cursor**, **Windsurf**, **VS Code**, **Cline**, **Claude Code**, **n8n**, or **LangChain** to `salmon_chaparral/prediction-markets-mcp` for cross-venue arbitrage spreads (`compare_cross_venue_odds`), L2 orderbooks (`get_market_orderbook`), Manifold, and Metaculus. $0 start, $1/1K markets.
 
 ## 1. Run Immediately (Zero Auth, Zero Dependencies)
 
@@ -13,9 +13,12 @@ node templates/polymarket-kalshi-prediction-markets-mcp/demo.mjs --query bitcoin
 
 ## 2. Connect Hosted Prediction Markets MCP
 
+- **Apify Store:** https://apify.com/salmon_chaparral/prediction-markets-mcp
 - **Remote Streamable HTTP Endpoint:** `https://mcp.apify.com/?tools=salmon_chaparral/prediction-markets-mcp`
+- **Direct Standby Endpoint:** `https://salmon-chaparral--prediction-markets-mcp.apify.actor/mcp`
 - **Glama Connector:** https://glama.ai/mcp/connectors/io.github.CraftCamp1/prediction-markets-mcp
 - **Official MCP Registry:** `io.github.CraftCamp1/prediction-markets-mcp`
+- **1-Click Client Config Generator:** https://craftcamp1.github.io/apify-mcp-servers/templates/polymarket-kalshi-prediction-markets-mcp-starter.html#config-generator
 
 ### Claude Code
 
@@ -23,9 +26,83 @@ node templates/polymarket-kalshi-prediction-markets-mcp/demo.mjs --query bitcoin
 bash templates/polymarket-kalshi-prediction-markets-mcp/claude-code.sh
 ```
 
-### Cursor
+### Claude Desktop (`claude_desktop_config.json`)
+
+```json
+{
+  "mcpServers": {
+    "prediction-markets-mcp": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "mcp-remote",
+        "https://salmon-chaparral--prediction-markets-mcp.apify.actor/mcp",
+        "--header",
+        "Authorization: Bearer YOUR_APIFY_TOKEN"
+      ]
+    }
+  }
+}
+```
+
+### Cursor (`.cursor/mcp.json`)
 
 Copy [`cursor-mcp.json`](./cursor-mcp.json) into `.cursor/mcp.json` (or `~/.cursor/mcp.json`) and set your Apify API token.
+
+### Windsurf (`~/.codeium/windsurf/mcp_config.json`)
+
+```json
+{
+  "mcpServers": {
+    "prediction-markets-mcp": {
+      "serverUrl": "https://salmon-chaparral--prediction-markets-mcp.apify.actor/mcp",
+      "headers": {
+        "Authorization": "Bearer YOUR_APIFY_TOKEN"
+      }
+    }
+  }
+}
+```
+
+### VS Code (`.vscode/mcp.json`)
+
+```json
+{
+  "inputs": [
+    {
+      "id": "apify_token",
+      "type": "promptString",
+      "description": "Apify API Token",
+      "password": true
+    }
+  ],
+  "servers": {
+    "prediction-markets-mcp": {
+      "type": "http",
+      "url": "https://salmon-chaparral--prediction-markets-mcp.apify.actor/mcp",
+      "headers": {
+        "Authorization": "Bearer ${input:apify_token}"
+      }
+    }
+  }
+}
+```
+
+### Cline (`cline_mcp_settings.json`)
+
+```json
+{
+  "mcpServers": {
+    "prediction-markets-mcp": {
+      "type": "streamableHttp",
+      "url": "https://salmon-chaparral--prediction-markets-mcp.apify.actor/mcp",
+      "headers": {
+        "Authorization": "Bearer YOUR_APIFY_TOKEN"
+      }
+    }
+  }
+}
+```
 
 ### n8n
 
