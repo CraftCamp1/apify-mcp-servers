@@ -277,6 +277,42 @@ export const SERVERS = {
     glamaUrl: 'https://glama.ai/mcp/connectors/io.github.CraftCamp1/flights-weather-geodata-mcp',
     tools: ['get_weather_and_air_quality', 'get_aviation_weather', 'geocode_and_elevation', 'get_country_geodata'],
   },
+  'fda-clinical-trials-drugs-mcp': {
+    title: 'FDA Drug Labels, Recalls, FAERS & Clinical Trials MCP',
+    description: 'Query live ClinicalTrials.gov v2 studies, build unified OpenFDA drug safety dossiers (prescribing labels, FAERS adverse reactions, FDA recalls), and resolve NIH NLM RxNav RxCUI drug codes over pure HTTP.',
+    oauthUrl: 'https://mcp.apify.com/?tools=salmon_chaparral/fda-clinical-trials-drugs-mcp',
+    standbyUrl: 'https://salmon-chaparral--fda-clinical-trials-drugs-mcp.apify.actor/mcp',
+    storeUrl: 'https://apify.com/salmon_chaparral/fda-clinical-trials-drugs-mcp',
+    glamaUrl: 'https://glama.ai/mcp/connectors/io.github.CraftCamp1/fda-clinical-trials-drugs-mcp',
+    tools: ['get_drug_safety_profile', 'search_clinical_trials', 'search_fda_recalls', 'resolve_rxnorm_drug'],
+  },
+  'sports-scores-schedules-stats-mcp': {
+    title: 'Sports Scores, Schedules, Standings & F1/NHL/MLB MCP',
+    description: 'Fetch live, completed, and scheduled scores, official league standings tables, Formula 1 driver/constructor championships, and ESPN news across NBA, NFL, NHL, MLB, EPL, La Liga, UCL, and F1 over pure HTTP.',
+    oauthUrl: 'https://mcp.apify.com/?tools=salmon_chaparral/sports-scores-schedules-stats-mcp',
+    standbyUrl: 'https://salmon-chaparral--sports-scores-schedules-stats-mcp.apify.actor/mcp',
+    storeUrl: 'https://apify.com/salmon_chaparral/sports-scores-schedules-stats-mcp',
+    glamaUrl: 'https://glama.ai/mcp/connectors/io.github.CraftCamp1/sports-scores-schedules-stats-mcp',
+    tools: ['get_live_scoreboard', 'get_league_standings', 'get_f1_championship', 'get_sports_news'],
+  },
+  'open-data-census-demographics-mcp': {
+    title: 'Open Data Census, World Bank & Eurostat Demographics MCP',
+    description: 'Query US Census Bureau ACS 5-Year state demographics, geocode US addresses to Census Tracts and FIPS codes, pull World Bank v2 + WHO life expectancy profiles, and decode Eurostat JSON-stat 2.0 cubes over pure HTTP.',
+    oauthUrl: 'https://mcp.apify.com/?tools=salmon_chaparral/open-data-census-demographics-mcp',
+    standbyUrl: 'https://salmon-chaparral--open-data-census-demographics-mcp.apify.actor/mcp',
+    storeUrl: 'https://apify.com/salmon_chaparral/open-data-census-demographics-mcp',
+    glamaUrl: 'https://glama.ai/mcp/connectors/io.github.CraftCamp1/open-data-census-demographics-mcp',
+    tools: ['get_us_census_demographics', 'get_worldbank_demographics', 'get_eurostat_statistics', 'geocode_us_census_fips'],
+  },
+  'legal-court-dockets-legislation-mcp': {
+    title: 'Legal Federal Register, eCFR, Court Dockets & Bills MCP',
+    description: 'Search US Federal Register rules and Public Inspection filings, full-text query all 50 Titles of the eCFR, pull US Supreme Court Oyez dockets and GovInfo federal court opinions, and track UK/Canada parliamentary bills over pure HTTP.',
+    oauthUrl: 'https://mcp.apify.com/?tools=salmon_chaparral/legal-court-dockets-legislation-mcp',
+    standbyUrl: 'https://salmon-chaparral--legal-court-dockets-legislation-mcp.apify.actor/mcp',
+    storeUrl: 'https://apify.com/salmon_chaparral/legal-court-dockets-legislation-mcp',
+    glamaUrl: 'https://glama.ai/mcp/connectors/io.github.CraftCamp1/legal-court-dockets-legislation-mcp',
+    tools: ['search_federal_register', 'search_ecfr_regulations', 'search_court_dockets', 'search_legislation_bills'],
+  },
 };
 
 export function resolveEndpoint(slug, { direct = false } = {}) {
@@ -419,7 +455,7 @@ function printHelp() {
     '',
     'Available server slugs:',
     ...Object.entries(SERVERS).map(([slug, info]) => `  ${slug.padEnd(30)} ${info.title}`),
-    '  all                            All 30 servers bundled on mcp.apify.com',
+    '  all                            All 34 servers bundled on mcp.apify.com',
   ];
   process.stdout.write(`${lines.join('\n')}\n`);
 }

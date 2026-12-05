@@ -7,7 +7,7 @@
 - GitHub & Stdio Bridge CLI (MIT): https://github.com/CraftCamp1/apify-mcp-servers
 - Apify Store Profile: https://apify.com/salmon_chaparral
 - Official MCP Registry: https://registry.modelcontextprotocol.io/v0/servers?search=CraftCamp1
-- All-in-One 30-Server OAuth MCP Bundle: `https://mcp.apify.com/?tools=salmon_chaparral/ats-career-jobs-mcp,salmon_chaparral/domain-contact-tech-enricher,salmon_chaparral/shopify-store-intel,salmon_chaparral/seo-llms-auditor,salmon_chaparral/mobile-app-store-intel,salmon_chaparral/news-rss-article-mcp,salmon_chaparral/prediction-markets-mcp,salmon_chaparral/sec-edgar-filings-mcp,salmon_chaparral/substack-podcast-intel,salmon_chaparral/extension-plugin-intel,salmon_chaparral/events-discovery-mcp,salmon_chaparral/startup-company-registry-mcp,salmon_chaparral/pdf-document-markdown-mcp,salmon_chaparral/crypto-defi-markets-mcp,salmon_chaparral/github-repo-health-mcp,salmon_chaparral/npm-pypi-package-intel-mcp,salmon_chaparral/saas-pricing-changelog-mcp,salmon_chaparral/academic-papers-patents-mcp,salmon_chaparral/government-grants-tenders-mcp,salmon_chaparral/api-status-changelog-mcp,salmon_chaparral/ecommerce-price-stock-watch-mcp,salmon_chaparral/domain-whois-ssl-security-mcp,salmon_chaparral/cloud-pricing-gpu-rates-mcp,salmon_chaparral/cve-exploit-advisory-mcp,salmon_chaparral/sanctions-pep-compliance-mcp,salmon_chaparral/company-tech-hiring-signals-mcp,salmon_chaparral/hn-reddit-producthunt-pulse-mcp,salmon_chaparral/real-estate-macro-rates-mcp,salmon_chaparral/docker-helm-k8s-registry-mcp,salmon_chaparral/flights-weather-geodata-mcp`
+- All-in-One 34-Server OAuth MCP Bundle: `https://mcp.apify.com/?tools=salmon_chaparral/ats-career-jobs-mcp,salmon_chaparral/domain-contact-tech-enricher,salmon_chaparral/shopify-store-intel,salmon_chaparral/seo-llms-auditor,salmon_chaparral/mobile-app-store-intel,salmon_chaparral/news-rss-article-mcp,salmon_chaparral/prediction-markets-mcp,salmon_chaparral/sec-edgar-filings-mcp,salmon_chaparral/substack-podcast-intel,salmon_chaparral/extension-plugin-intel,salmon_chaparral/events-discovery-mcp,salmon_chaparral/startup-company-registry-mcp,salmon_chaparral/pdf-document-markdown-mcp,salmon_chaparral/crypto-defi-markets-mcp,salmon_chaparral/github-repo-health-mcp,salmon_chaparral/npm-pypi-package-intel-mcp,salmon_chaparral/saas-pricing-changelog-mcp,salmon_chaparral/academic-papers-patents-mcp,salmon_chaparral/government-grants-tenders-mcp,salmon_chaparral/api-status-changelog-mcp,salmon_chaparral/ecommerce-price-stock-watch-mcp,salmon_chaparral/domain-whois-ssl-security-mcp,salmon_chaparral/cloud-pricing-gpu-rates-mcp,salmon_chaparral/cve-exploit-advisory-mcp,salmon_chaparral/sanctions-pep-compliance-mcp,salmon_chaparral/company-tech-hiring-signals-mcp,salmon_chaparral/hn-reddit-producthunt-pulse-mcp,salmon_chaparral/real-estate-macro-rates-mcp,salmon_chaparral/docker-helm-k8s-registry-mcp,salmon_chaparral/flights-weather-geodata-mcp,salmon_chaparral/fda-clinical-trials-drugs-mcp,salmon_chaparral/sports-scores-schedules-stats-mcp,salmon_chaparral/open-data-census-demographics-mcp,salmon_chaparral/legal-court-dockets-legislation-mcp`
 
 ## Runnable Zero-Auth Starter Templates (6)
 
@@ -460,3 +460,55 @@ APIFY_TOKEN=apify_api_... npx -y github:CraftCamp1/apify-mcp-servers <slug>
 - Task: [Live Weather Forecast & US/EU AQI Air Quality API](https://apify.com/salmon_chaparral/flights-weather-geodata-mcp/examples/open-meteo-weather-forecast-aqi-extractor)
 - Task: [Live Aviation METAR, TAF & FAA Flight Category API](https://apify.com/salmon_chaparral/flights-weather-geodata-mcp/examples/aviation-metar-taf-airport-weather-monitor)
 - Task: [Country Geodata, Timezone, Currency & World Bank API](https://apify.com/salmon_chaparral/flights-weather-geodata-mcp/examples/global-country-timezone-geocode-elevation-api)
+
+### 31. FDA Drug Labels, Recalls, FAERS & Clinical Trials MCP
+- Docs Page: https://craftcamp1.github.io/apify-mcp-servers/servers/fda-clinical-trials-drugs-mcp.html
+- Apify Store: https://apify.com/salmon_chaparral/fda-clinical-trials-drugs-mcp
+- OAuth MCP Endpoint: `https://mcp.apify.com/?tools=salmon_chaparral/fda-clinical-trials-drugs-mcp`
+- Direct Standby MCP Endpoint: `https://salmon-chaparral--fda-clinical-trials-drugs-mcp.apify.actor/mcp`
+- Glama Connector: https://glama.ai/mcp/connectors/io.github.CraftCamp1/fda-clinical-trials-drugs-mcp
+- Official Registry ID: `io.github.CraftCamp1/fda-clinical-trials-drugs-mcp`
+- Tools: `get_drug_safety_profile`, `search_clinical_trials`, `search_fda_recalls`, `resolve_rxnorm_drug`
+- Pricing: $0.0015-$0.0006 per clinical trial study, FDA recall, or RxNorm drug record, $0.0025-$0.0010 per composite FDA drug safety, label, FAERS & RxNav dossier (invalid inputs, 404s, and empty searches never billed).
+- Task: [OpenFDA Drug Labels, FAERS Events & Recalls API](https://apify.com/salmon_chaparral/fda-clinical-trials-drugs-mcp/examples/openfda-drug-safety-labels-faers-dossier)
+- Task: [ClinicalTrials.gov v2 Recruiting Studies JSON API](https://apify.com/salmon_chaparral/fda-clinical-trials-drugs-mcp/examples/clinicaltrials-gov-v2-recruiting-studies-search)
+- Task: [OpenFDA Drug Recall & Enforcement Monitor API](https://apify.com/salmon_chaparral/fda-clinical-trials-drugs-mcp/examples/openfda-drug-enforcement-recalls-monitor)
+
+### 32. Sports Scores, Schedules, Standings & F1/NHL/MLB MCP
+- Docs Page: https://craftcamp1.github.io/apify-mcp-servers/servers/sports-scores-schedules-stats-mcp.html
+- Apify Store: https://apify.com/salmon_chaparral/sports-scores-schedules-stats-mcp
+- OAuth MCP Endpoint: `https://mcp.apify.com/?tools=salmon_chaparral/sports-scores-schedules-stats-mcp`
+- Direct Standby MCP Endpoint: `https://salmon-chaparral--sports-scores-schedules-stats-mcp.apify.actor/mcp`
+- Glama Connector: https://glama.ai/mcp/connectors/io.github.CraftCamp1/sports-scores-schedules-stats-mcp
+- Official Registry ID: `io.github.CraftCamp1/sports-scores-schedules-stats-mcp`
+- Tools: `get_live_scoreboard`, `get_league_standings`, `get_f1_championship`, `get_sports_news`
+- Pricing: $0.0012-$0.0005 per game scoreboard entry or sports news article, $0.0020-$0.0008 per full league standings table or Formula 1 championship package (invalid leagues, malformed dates, and empty schedules never billed).
+- Task: [Live NBA, NFL, NHL, MLB & EPL Scoreboard JSON API](https://apify.com/salmon_chaparral/sports-scores-schedules-stats-mcp/examples/live-nba-nfl-nhl-mlb-epl-scoreboard-api)
+- Task: [Formula 1 Standings, Schedule & Race Results API](https://apify.com/salmon_chaparral/sports-scores-schedules-stats-mcp/examples/formula1-championship-standings-race-results)
+- Task: [Official NBA, NHL, MLB & Soccer Standings API](https://apify.com/salmon_chaparral/sports-scores-schedules-stats-mcp/examples/official-league-standings-espn-nhl-mlb-api)
+
+### 33. Open Data Census, World Bank & Eurostat Demographics MCP
+- Docs Page: https://craftcamp1.github.io/apify-mcp-servers/servers/open-data-census-demographics-mcp.html
+- Apify Store: https://apify.com/salmon_chaparral/open-data-census-demographics-mcp
+- OAuth MCP Endpoint: `https://mcp.apify.com/?tools=salmon_chaparral/open-data-census-demographics-mcp`
+- Direct Standby MCP Endpoint: `https://salmon-chaparral--open-data-census-demographics-mcp.apify.actor/mcp`
+- Glama Connector: https://glama.ai/mcp/connectors/io.github.CraftCamp1/open-data-census-demographics-mcp
+- Official Registry ID: `io.github.CraftCamp1/open-data-census-demographics-mcp`
+- Tools: `get_us_census_demographics`, `get_worldbank_demographics`, `get_eurostat_statistics`, `geocode_us_census_fips`
+- Pricing: $0.0012-$0.0005 per US Census ACS, Eurostat, or Census FIPS geocode record, $0.0020-$0.0008 per composite World Bank + WHO country demographic report (invalid inputs and unknown codes never billed).
+- Task: [US Census ACS State Population, Income & Age API](https://apify.com/salmon_chaparral/open-data-census-demographics-mcp/examples/us-census-acs-state-demographics-income-age)
+- Task: [World Bank Indicators v2 & WHO Demographics API](https://apify.com/salmon_chaparral/open-data-census-demographics-mcp/examples/worldbank-who-global-country-demographics-api)
+- Task: [Eurostat JSON-stat EU Population, GDP & Labor API](https://apify.com/salmon_chaparral/open-data-census-demographics-mcp/examples/eurostat-eu-population-gdp-unemployment-api)
+
+### 34. Legal Federal Register, eCFR, Court Dockets & Bills MCP
+- Docs Page: https://craftcamp1.github.io/apify-mcp-servers/servers/legal-court-dockets-legislation-mcp.html
+- Apify Store: https://apify.com/salmon_chaparral/legal-court-dockets-legislation-mcp
+- OAuth MCP Endpoint: `https://mcp.apify.com/?tools=salmon_chaparral/legal-court-dockets-legislation-mcp`
+- Direct Standby MCP Endpoint: `https://salmon-chaparral--legal-court-dockets-legislation-mcp.apify.actor/mcp`
+- Glama Connector: https://glama.ai/mcp/connectors/io.github.CraftCamp1/legal-court-dockets-legislation-mcp
+- Official Registry ID: `io.github.CraftCamp1/legal-court-dockets-legislation-mcp`
+- Tools: `search_federal_register`, `search_ecfr_regulations`, `search_court_dockets`, `search_legislation_bills`
+- Pricing: $0.0015-$0.0006 per Federal Register, eCFR, court opinion, or legislation bill record, $0.0025-$0.0010 per deep SCOTUS Oyez decision or full Federal Register single-document report (invalid parameters and zero matches never billed).
+- Task: [US Federal Register Rules & Executive Orders API](https://apify.com/salmon_chaparral/legal-court-dockets-legislation-mcp/examples/us-federal-register-rules-executive-orders-api)
+- Task: [eCFR Code of Federal Regulations Full-Text API](https://apify.com/salmon_chaparral/legal-court-dockets-legislation-mcp/examples/ecfr-code-of-federal-regulations-search-api)
+- Task: [US Supreme Court Oyez Dockets & Federal Courts API](https://apify.com/salmon_chaparral/legal-court-dockets-legislation-mcp/examples/us-supreme-court-federal-dockets-uk-bills-api)

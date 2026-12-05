@@ -1,6 +1,6 @@
-# CraftCamp1 Hosted Apify Remote MCP Servers — Complete Technical Reference (30 Servers, 119 MCP Tools)
+# CraftCamp1 Hosted Apify Remote MCP Servers — Complete Technical Reference (34 Servers, 135 MCP Tools)
 
-> Complete machine-readable catalog for LLM crawlers, AI coding assistants, and MCP clients. Covers all 30 hosted pure-HTTP Streamable HTTP MCP servers operated by `salmon_chaparral` on Apify (`io.github.CraftCamp1/*`), including exact tool names, JSON input schemas, Pay-Per-Event pricing, Direct Standby `/mcp` URLs, OAuth 2.1 URLs, and 1-click JSON configs for Claude Desktop, Cursor, Windsurf, VS Code Copilot, and Cline.
+> Complete machine-readable catalog for LLM crawlers, AI coding assistants, and MCP clients. Covers all 34 hosted pure-HTTP Streamable HTTP MCP servers operated by `salmon_chaparral` on Apify (`io.github.CraftCamp1/*`), including exact tool names, JSON input schemas, Pay-Per-Event pricing, Direct Standby `/mcp` URLs, OAuth 2.1 URLs, and 1-click JSON configs for Claude Desktop, Cursor, Windsurf, VS Code Copilot, and Cline.
 
 - **Hub:** https://craftcamp1.github.io/apify-mcp-servers/
 - **Compact Summary (`llms.txt`):** https://craftcamp1.github.io/apify-mcp-servers/llms.txt
@@ -9,7 +9,7 @@
 - **GitHub & Zero-Dependency Stdio Bridge CLI (MIT):** https://github.com/CraftCamp1/apify-mcp-servers
 - **Apify Store Profile:** https://apify.com/salmon_chaparral
 - **Official MCP Registry:** https://registry.modelcontextprotocol.io/v0/servers?search=CraftCamp1
-- **All-in-One 30-Server OAuth MCP Bundle:** `https://mcp.apify.com/?tools=salmon_chaparral/ats-career-jobs-mcp,salmon_chaparral/domain-contact-tech-enricher,salmon_chaparral/shopify-store-intel,salmon_chaparral/seo-llms-auditor,salmon_chaparral/mobile-app-store-intel,salmon_chaparral/news-rss-article-mcp,salmon_chaparral/prediction-markets-mcp,salmon_chaparral/sec-edgar-filings-mcp,salmon_chaparral/substack-podcast-intel,salmon_chaparral/extension-plugin-intel,salmon_chaparral/events-discovery-mcp,salmon_chaparral/startup-company-registry-mcp,salmon_chaparral/pdf-document-markdown-mcp,salmon_chaparral/crypto-defi-markets-mcp,salmon_chaparral/github-repo-health-mcp,salmon_chaparral/npm-pypi-package-intel-mcp,salmon_chaparral/saas-pricing-changelog-mcp,salmon_chaparral/academic-papers-patents-mcp,salmon_chaparral/government-grants-tenders-mcp,salmon_chaparral/api-status-changelog-mcp,salmon_chaparral/ecommerce-price-stock-watch-mcp,salmon_chaparral/domain-whois-ssl-security-mcp,salmon_chaparral/cloud-pricing-gpu-rates-mcp,salmon_chaparral/cve-exploit-advisory-mcp,salmon_chaparral/sanctions-pep-compliance-mcp,salmon_chaparral/company-tech-hiring-signals-mcp,salmon_chaparral/hn-reddit-producthunt-pulse-mcp,salmon_chaparral/real-estate-macro-rates-mcp,salmon_chaparral/docker-helm-k8s-registry-mcp,salmon_chaparral/flights-weather-geodata-mcp`
+- **All-in-One 34-Server OAuth MCP Bundle:** `https://mcp.apify.com/?tools=salmon_chaparral/ats-career-jobs-mcp,salmon_chaparral/domain-contact-tech-enricher,salmon_chaparral/shopify-store-intel,salmon_chaparral/seo-llms-auditor,salmon_chaparral/mobile-app-store-intel,salmon_chaparral/news-rss-article-mcp,salmon_chaparral/prediction-markets-mcp,salmon_chaparral/sec-edgar-filings-mcp,salmon_chaparral/substack-podcast-intel,salmon_chaparral/extension-plugin-intel,salmon_chaparral/events-discovery-mcp,salmon_chaparral/startup-company-registry-mcp,salmon_chaparral/pdf-document-markdown-mcp,salmon_chaparral/crypto-defi-markets-mcp,salmon_chaparral/github-repo-health-mcp,salmon_chaparral/npm-pypi-package-intel-mcp,salmon_chaparral/saas-pricing-changelog-mcp,salmon_chaparral/academic-papers-patents-mcp,salmon_chaparral/government-grants-tenders-mcp,salmon_chaparral/api-status-changelog-mcp,salmon_chaparral/ecommerce-price-stock-watch-mcp,salmon_chaparral/domain-whois-ssl-security-mcp,salmon_chaparral/cloud-pricing-gpu-rates-mcp,salmon_chaparral/cve-exploit-advisory-mcp,salmon_chaparral/sanctions-pep-compliance-mcp,salmon_chaparral/company-tech-hiring-signals-mcp,salmon_chaparral/hn-reddit-producthunt-pulse-mcp,salmon_chaparral/real-estate-macro-rates-mcp,salmon_chaparral/docker-helm-k8s-registry-mcp,salmon_chaparral/flights-weather-geodata-mcp,salmon_chaparral/fda-clinical-trials-drugs-mcp,salmon_chaparral/sports-scores-schedules-stats-mcp,salmon_chaparral/open-data-census-demographics-mcp,salmon_chaparral/legal-court-dockets-legislation-mcp`
 - **Sibling Hub (41 Offline Pure-JVM JetBrains IDE Plugins):** https://craftcamp1.github.io/geminineon-jetbrains-plugins/ (`llms-full.txt`: https://craftcamp1.github.io/geminineon-jetbrains-plugins/llms-full.txt)
 
 ## Authentication & Billing Overview
@@ -7603,3 +7603,1006 @@ APIFY_TOKEN=apify_api_... npx -y github:CraftCamp1/apify-mcp-servers flights-wea
 - [Live Weather Forecast & US/EU AQI Air Quality API](https://apify.com/salmon_chaparral/flights-weather-geodata-mcp/examples/open-meteo-weather-forecast-aqi-extractor)
 - [Live Aviation METAR, TAF & FAA Flight Category API](https://apify.com/salmon_chaparral/flights-weather-geodata-mcp/examples/aviation-metar-taf-airport-weather-monitor)
 - [Country Geodata, Timezone, Currency & World Bank API](https://apify.com/salmon_chaparral/flights-weather-geodata-mcp/examples/global-country-timezone-geocode-elevation-api)
+
+---
+
+## 31. FDA Drug Labels, Recalls, FAERS & Clinical Trials MCP (`fda-clinical-trials-drugs-mcp`)
+
+- **Official MCP Registry ID:** `io.github.CraftCamp1/fda-clinical-trials-drugs-mcp`
+- **Category:** `HealthApplication`
+- **Direct Standby MCP URL (Streamable HTTP):** `https://salmon-chaparral--fda-clinical-trials-drugs-mcp.apify.actor/mcp`
+- **Apify OAuth 2.1 MCP URL:** `https://mcp.apify.com/?tools=salmon_chaparral/fda-clinical-trials-drugs-mcp`
+- **Apify Store:** https://apify.com/salmon_chaparral/fda-clinical-trials-drugs-mcp
+- **Docs Page:** https://craftcamp1.github.io/apify-mcp-servers/servers/fda-clinical-trials-drugs-mcp.html
+- **Glama Connector:** https://glama.ai/mcp/connectors/io.github.CraftCamp1/fda-clinical-trials-drugs-mcp
+- **Pay-Per-Event Pricing:** $0.0015-$0.0006 per clinical trial study, FDA recall, or RxNorm drug record, $0.0025-$0.0010 per composite FDA drug safety, label, FAERS & RxNav dossier (invalid inputs, 404s, and empty searches never billed).
+- **Exposed MCP Tools (4):** `get_drug_safety_profile`, `search_clinical_trials`, `search_fda_recalls`, `resolve_rxnorm_drug`
+
+### Tool Input Schemas
+
+#### `get_drug_safety_profile` — Get Composite FDA Drug Safety, Label, FAERS & RxNav Dossier
+Build a live unified drug intelligence dossier from official US public APIs: OpenFDA prescribing label (indications, boxed warning, dosage, contraindications), FAERS adverse event signals (total reports, serious share, top MedDRA reactions), FDA drug enforcement recalls, and NIH NLM RxNav RxCUI + pharmacologic drug classes. Zero API keys required.
+
+```json
+{
+  "type": "object",
+  "properties": {
+    "drugName": {
+      "type": "string",
+      "description": "Brand or generic drug name (e.g. \"ibuprofen\", \"metformin\", \"ozempic\", \"advil\")."
+    },
+    "topReactionsLimit": {
+      "type": "integer",
+      "minimum": 1,
+      "maximum": 25,
+      "default": 10,
+      "description": "Maximum top MedDRA adverse reactions returned (1-25, default 10)."
+    },
+    "recallsLimit": {
+      "type": "integer",
+      "minimum": 1,
+      "maximum": 10,
+      "default": 5,
+      "description": "Maximum recent FDA drug recalls included (1-10, default 5)."
+    }
+  },
+  "required": [
+    "drugName"
+  ]
+}
+```
+
+#### `search_clinical_trials` — Search ClinicalTrials.gov REST API v2 Studies
+Search ClinicalTrials.gov v2 by condition, intervention/drug, free-text query, sponsor, recruitment status, phase, or fetch a single study by exact NCT ID (e.g. NCT02940873).
+
+```json
+{
+  "type": "object",
+  "properties": {
+    "condition": {
+      "type": "string",
+      "description": "Condition or disease (e.g. \"diabetes\", \"breast cancer\")."
+    },
+    "intervention": {
+      "type": "string",
+      "description": "Drug, biologic, or intervention name (e.g. \"semaglutide\")."
+    },
+    "query": {
+      "type": "string",
+      "description": "General free-text search term."
+    },
+    "nctId": {
+      "type": "string",
+      "description": "Exact ClinicalTrials.gov NCT ID (e.g. \"NCT02940873\")."
+    },
+    "status": {
+      "type": "string",
+      "description": "Optional overall status filter (e.g. \"RECRUITING\", \"COMPLETED\", \"ACTIVE_NOT_RECRUITING\")."
+    },
+    "phase": {
+      "type": "string",
+      "description": "Optional trial phase filter (\"EARLY_PHASE1\", \"PHASE1\", \"PHASE2\", \"PHASE3\", \"PHASE4\")."
+    },
+    "sponsor": {
+      "type": "string",
+      "description": "Optional lead sponsor filter (e.g. \"Pfizer\", \"NIH\")."
+    },
+    "limit": {
+      "type": "integer",
+      "minimum": 1,
+      "maximum": 25,
+      "default": 10,
+      "description": "Max trials returned (1-25, default 10)."
+    }
+  }
+}
+```
+
+#### `search_fda_recalls` — Search OpenFDA Drug Enforcement Reports (Recalls)
+Search official OpenFDA drug recall enforcement reports by drug/product/reason/firm, recall classification (Class I/II/III), status (Ongoing/Completed/Terminated), or US state.
+
+```json
+{
+  "type": "object",
+  "properties": {
+    "query": {
+      "type": "string",
+      "description": "Product, drug name, recall reason, or recalling firm."
+    },
+    "classification": {
+      "type": "string",
+      "enum": [
+        "Class I",
+        "Class II",
+        "Class III"
+      ],
+      "description": "Optional recall severity class."
+    },
+    "status": {
+      "type": "string",
+      "enum": [
+        "Ongoing",
+        "Completed",
+        "Terminated",
+        "Pending"
+      ],
+      "description": "Optional recall status."
+    },
+    "state": {
+      "type": "string",
+      "description": "Optional 2-letter US state code (e.g. \"CA\", \"NJ\")."
+    },
+    "limit": {
+      "type": "integer",
+      "minimum": 1,
+      "maximum": 25,
+      "default": 10,
+      "description": "Max recalls returned (1-25, default 10)."
+    }
+  }
+}
+```
+
+#### `resolve_rxnorm_drug` — Resolve Drug Name or RxCUI via NIH NLM RxNav
+Normalize any drug brand or generic name (exact or approximate match) or numeric RxCUI via NIH NLM RxNav to canonical RxCUI, ingredients, brand names, dose forms, clinical drug products, and ATC/VA/EPC pharmacologic classes.
+
+```json
+{
+  "type": "object",
+  "properties": {
+    "drugName": {
+      "type": "string",
+      "description": "Drug brand or generic name (e.g. \"metformin\", \"ozempic\")."
+    },
+    "rxcui": {
+      "type": "string",
+      "description": "Numeric NIH RxNorm Concept Unique Identifier (e.g. \"5640\")."
+    }
+  }
+}
+```
+
+### 1-Click MCP Client Configs (Direct Standby `/mcp`)
+
+**Claude Desktop (`claude_desktop_config.json`)**:
+```json
+{
+  "mcpServers": {
+    "fda-clinical-trials-drugs-mcp": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "mcp-remote",
+        "https://salmon-chaparral--fda-clinical-trials-drugs-mcp.apify.actor/mcp",
+        "--header",
+        "Authorization: Bearer YOUR_APIFY_TOKEN"
+      ]
+    }
+  }
+}
+```
+
+**Cursor (`.cursor/mcp.json`)**:
+```json
+{
+  "mcpServers": {
+    "fda-clinical-trials-drugs-mcp": {
+      "url": "https://salmon-chaparral--fda-clinical-trials-drugs-mcp.apify.actor/mcp",
+      "headers": {
+        "Authorization": "Bearer YOUR_APIFY_TOKEN"
+      }
+    }
+  }
+}
+```
+
+**Windsurf (`~/.codeium/windsurf/mcp_config.json`)**:
+```json
+{
+  "mcpServers": {
+    "fda-clinical-trials-drugs-mcp": {
+      "serverUrl": "https://salmon-chaparral--fda-clinical-trials-drugs-mcp.apify.actor/mcp",
+      "headers": {
+        "Authorization": "Bearer YOUR_APIFY_TOKEN"
+      }
+    }
+  }
+}
+```
+
+**VS Code Copilot (`.vscode/mcp.json`)**:
+```json
+{
+  "inputs": [
+    {
+      "id": "apify_token",
+      "type": "promptString",
+      "description": "Apify API Token",
+      "password": true
+    }
+  ],
+  "servers": {
+    "fda-clinical-trials-drugs-mcp": {
+      "type": "http",
+      "url": "https://salmon-chaparral--fda-clinical-trials-drugs-mcp.apify.actor/mcp",
+      "headers": {
+        "Authorization": "Bearer ${input:apify_token}"
+      }
+    }
+  }
+}
+```
+
+**Cline (`cline_mcp_settings.json`)**:
+```json
+{
+  "mcpServers": {
+    "fda-clinical-trials-drugs-mcp": {
+      "type": "streamableHttp",
+      "url": "https://salmon-chaparral--fda-clinical-trials-drugs-mcp.apify.actor/mcp",
+      "headers": {
+        "Authorization": "Bearer YOUR_APIFY_TOKEN"
+      }
+    }
+  }
+}
+```
+
+**Claude Code CLI / Stdio Bridge**:
+```bash
+claude mcp add --transport http fda-clinical-trials-drugs-mcp "https://salmon-chaparral--fda-clinical-trials-drugs-mcp.apify.actor/mcp" --header "Authorization: Bearer YOUR_APIFY_TOKEN"
+APIFY_TOKEN=apify_api_... npx -y github:CraftCamp1/apify-mcp-servers fda-clinical-trials-drugs-mcp --direct
+```
+
+### Pre-Built Apify Store Task Templates
+
+- [OpenFDA Drug Labels, FAERS Events & Recalls API](https://apify.com/salmon_chaparral/fda-clinical-trials-drugs-mcp/examples/openfda-drug-safety-labels-faers-dossier)
+- [ClinicalTrials.gov v2 Recruiting Studies JSON API](https://apify.com/salmon_chaparral/fda-clinical-trials-drugs-mcp/examples/clinicaltrials-gov-v2-recruiting-studies-search)
+- [OpenFDA Drug Recall & Enforcement Monitor API](https://apify.com/salmon_chaparral/fda-clinical-trials-drugs-mcp/examples/openfda-drug-enforcement-recalls-monitor)
+
+---
+
+## 32. Sports Scores, Schedules, Standings & F1/NHL/MLB MCP (`sports-scores-schedules-stats-mcp`)
+
+- **Official MCP Registry ID:** `io.github.CraftCamp1/sports-scores-schedules-stats-mcp`
+- **Category:** `SportsApplication`
+- **Direct Standby MCP URL (Streamable HTTP):** `https://salmon-chaparral--sports-scores-schedules-stats-mcp.apify.actor/mcp`
+- **Apify OAuth 2.1 MCP URL:** `https://mcp.apify.com/?tools=salmon_chaparral/sports-scores-schedules-stats-mcp`
+- **Apify Store:** https://apify.com/salmon_chaparral/sports-scores-schedules-stats-mcp
+- **Docs Page:** https://craftcamp1.github.io/apify-mcp-servers/servers/sports-scores-schedules-stats-mcp.html
+- **Glama Connector:** https://glama.ai/mcp/connectors/io.github.CraftCamp1/sports-scores-schedules-stats-mcp
+- **Pay-Per-Event Pricing:** $0.0012-$0.0005 per game scoreboard entry or sports news article, $0.0020-$0.0008 per full league standings table or Formula 1 championship package (invalid leagues, malformed dates, and empty schedules never billed).
+- **Exposed MCP Tools (4):** `get_live_scoreboard`, `get_league_standings`, `get_f1_championship`, `get_sports_news`
+
+### Tool Input Schemas
+
+#### `get_live_scoreboard` — Get Live Sports Scoreboard & Schedule
+Fetch live, completed, or scheduled game scores, team records, venues, and broadcasts across NBA, NFL, NHL (official NHL Web API), MLB (official MLB StatsAPI), Premier League (epl), La Liga, Bundesliga, Serie A, Ligue 1, MLS, UEFA Champions League (ucl), and WNBA. Zero API keys required.
+
+```json
+{
+  "type": "object",
+  "properties": {
+    "league": {
+      "type": "string"
+    },
+    "date": {
+      "type": "string",
+      "description": "Optional game date in YYYY-MM-DD format (defaults to today/latest)."
+    },
+    "limit": {
+      "type": "integer",
+      "minimum": 1,
+      "maximum": 36,
+      "default": 20,
+      "description": "Maximum games returned (1-36, default 20)."
+    }
+  },
+  "required": [
+    "league"
+  ]
+}
+```
+
+#### `get_league_standings` — Get Official League Standings Table
+Fetch official conference/division/table standings (wins, losses, points, games back, differential, streaks) via NHL Web API, MLB StatsAPI, Jolpica F1, or ESPN Standings API.
+
+```json
+{
+  "type": "object",
+  "properties": {
+    "league": {
+      "type": "string"
+    },
+    "season": {
+      "type": "string",
+      "default": "current",
+      "description": "Optional season year (e.g. \"current\", \"2026\", \"2025\") for MLB or F1."
+    },
+    "limit": {
+      "type": "integer",
+      "minimum": 1,
+      "maximum": 36,
+      "default": 32,
+      "description": "Maximum teams/entries returned (1-36, default 32)."
+    }
+  },
+  "required": [
+    "league"
+  ]
+}
+```
+
+#### `get_f1_championship` — Get Formula 1 Championship, Calendar & Latest Race Results
+Fetch live Formula 1 World Championship driver standings, constructor standings, full season Grand Prix schedule, and latest race finishing order via Jolpica F1 (Ergast-compatible) API.
+
+```json
+{
+  "type": "object",
+  "properties": {
+    "season": {
+      "type": "string",
+      "default": "current",
+      "description": "Season (\"current\" or 4-digit year e.g. \"2026\", \"2025\")."
+    },
+    "includeLatestResults": {
+      "type": "boolean",
+      "default": true,
+      "description": "Attach full finishing order from the most recent Grand Prix (default true)."
+    }
+  }
+}
+```
+
+#### `get_sports_news` — Get Breaking Sports News Feed (ESPN)
+Fetch latest breaking sports headlines, summaries, publish timestamps, categories, and article links from ESPN public league feeds.
+
+```json
+{
+  "type": "object",
+  "properties": {
+    "league": {
+      "type": "string"
+    },
+    "limit": {
+      "type": "integer",
+      "minimum": 1,
+      "maximum": 25,
+      "default": 10,
+      "description": "Maximum articles returned (1-25, default 10)."
+    }
+  },
+  "required": [
+    "league"
+  ]
+}
+```
+
+### 1-Click MCP Client Configs (Direct Standby `/mcp`)
+
+**Claude Desktop (`claude_desktop_config.json`)**:
+```json
+{
+  "mcpServers": {
+    "sports-scores-schedules-stats-mcp": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "mcp-remote",
+        "https://salmon-chaparral--sports-scores-schedules-stats-mcp.apify.actor/mcp",
+        "--header",
+        "Authorization: Bearer YOUR_APIFY_TOKEN"
+      ]
+    }
+  }
+}
+```
+
+**Cursor (`.cursor/mcp.json`)**:
+```json
+{
+  "mcpServers": {
+    "sports-scores-schedules-stats-mcp": {
+      "url": "https://salmon-chaparral--sports-scores-schedules-stats-mcp.apify.actor/mcp",
+      "headers": {
+        "Authorization": "Bearer YOUR_APIFY_TOKEN"
+      }
+    }
+  }
+}
+```
+
+**Windsurf (`~/.codeium/windsurf/mcp_config.json`)**:
+```json
+{
+  "mcpServers": {
+    "sports-scores-schedules-stats-mcp": {
+      "serverUrl": "https://salmon-chaparral--sports-scores-schedules-stats-mcp.apify.actor/mcp",
+      "headers": {
+        "Authorization": "Bearer YOUR_APIFY_TOKEN"
+      }
+    }
+  }
+}
+```
+
+**VS Code Copilot (`.vscode/mcp.json`)**:
+```json
+{
+  "inputs": [
+    {
+      "id": "apify_token",
+      "type": "promptString",
+      "description": "Apify API Token",
+      "password": true
+    }
+  ],
+  "servers": {
+    "sports-scores-schedules-stats-mcp": {
+      "type": "http",
+      "url": "https://salmon-chaparral--sports-scores-schedules-stats-mcp.apify.actor/mcp",
+      "headers": {
+        "Authorization": "Bearer ${input:apify_token}"
+      }
+    }
+  }
+}
+```
+
+**Cline (`cline_mcp_settings.json`)**:
+```json
+{
+  "mcpServers": {
+    "sports-scores-schedules-stats-mcp": {
+      "type": "streamableHttp",
+      "url": "https://salmon-chaparral--sports-scores-schedules-stats-mcp.apify.actor/mcp",
+      "headers": {
+        "Authorization": "Bearer YOUR_APIFY_TOKEN"
+      }
+    }
+  }
+}
+```
+
+**Claude Code CLI / Stdio Bridge**:
+```bash
+claude mcp add --transport http sports-scores-schedules-stats-mcp "https://salmon-chaparral--sports-scores-schedules-stats-mcp.apify.actor/mcp" --header "Authorization: Bearer YOUR_APIFY_TOKEN"
+APIFY_TOKEN=apify_api_... npx -y github:CraftCamp1/apify-mcp-servers sports-scores-schedules-stats-mcp --direct
+```
+
+### Pre-Built Apify Store Task Templates
+
+- [Live NBA, NFL, NHL, MLB & EPL Scoreboard JSON API](https://apify.com/salmon_chaparral/sports-scores-schedules-stats-mcp/examples/live-nba-nfl-nhl-mlb-epl-scoreboard-api)
+- [Formula 1 Standings, Schedule & Race Results API](https://apify.com/salmon_chaparral/sports-scores-schedules-stats-mcp/examples/formula1-championship-standings-race-results)
+- [Official NBA, NHL, MLB & Soccer Standings API](https://apify.com/salmon_chaparral/sports-scores-schedules-stats-mcp/examples/official-league-standings-espn-nhl-mlb-api)
+
+---
+
+## 33. Open Data Census, World Bank & Eurostat Demographics MCP (`open-data-census-demographics-mcp`)
+
+- **Official MCP Registry ID:** `io.github.CraftCamp1/open-data-census-demographics-mcp`
+- **Category:** `BusinessApplication`
+- **Direct Standby MCP URL (Streamable HTTP):** `https://salmon-chaparral--open-data-census-demographics-mcp.apify.actor/mcp`
+- **Apify OAuth 2.1 MCP URL:** `https://mcp.apify.com/?tools=salmon_chaparral/open-data-census-demographics-mcp`
+- **Apify Store:** https://apify.com/salmon_chaparral/open-data-census-demographics-mcp
+- **Docs Page:** https://craftcamp1.github.io/apify-mcp-servers/servers/open-data-census-demographics-mcp.html
+- **Glama Connector:** https://glama.ai/mcp/connectors/io.github.CraftCamp1/open-data-census-demographics-mcp
+- **Pay-Per-Event Pricing:** $0.0012-$0.0005 per US Census ACS, Eurostat, or Census FIPS geocode record, $0.0020-$0.0008 per composite World Bank + WHO country demographic report (invalid inputs and unknown codes never billed).
+- **Exposed MCP Tools (4):** `get_us_census_demographics`, `get_worldbank_demographics`, `get_eurostat_statistics`, `geocode_us_census_fips`
+
+### Tool Input Schemas
+
+#### `get_us_census_demographics` — Get US Census ACS 5-Year State Demographics
+Fetch live US Census Bureau ACS 5-Year state demographics (Population, Median Household Income, Median Age, 2013-2023 population history & 5-year growth %) via DataUSA Tesseract API with zero API key.
+
+```json
+{
+  "type": "object",
+  "properties": {
+    "states": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      },
+      "default": [
+        "California",
+        "Texas",
+        "New York"
+      ],
+      "description": "US state names (\"California\"), 2-letter codes (\"CA\", \"TX\"), 2-digit FIPS (\"06\"), or [\"ALL\"]."
+    },
+    "year": {
+      "type": "integer",
+      "minimum": 2013,
+      "maximum": 2023,
+      "default": 2023,
+      "description": "ACS 5-Year survey year (2013-2023, default 2023)."
+    },
+    "includeHistory": {
+      "type": "boolean",
+      "default": true,
+      "description": "Attach 2013-2023 population time series and 5-year growth % (default true)."
+    }
+  }
+}
+```
+
+#### `get_worldbank_demographics` — Get World Bank & WHO Country Demographics
+Fetch live World Bank Indicators v2 country metadata and multi-year demographic/macro indicators (population, life expectancy, urbanization %, GDP per capita, fertility, or custom indicator codes) enriched with WHO Global Health Observatory life expectancy by sex.
+
+```json
+{
+  "type": "object",
+  "properties": {
+    "country": {
+      "type": "string",
+      "description": "Country name (\"Japan\", \"Germany\"), ISO-2 (\"US\", \"DE\"), or ISO-3 code (\"USA\", \"DEU\", \"IND\")."
+    },
+    "indicators": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      },
+      "description": "World Bank indicator codes (defaults to population, life expectancy, urbanization, GDP per capita, fertility)."
+    },
+    "includeWhoLifeExpectancy": {
+      "type": "boolean",
+      "default": true,
+      "description": "Attach live WHO GHO WHOSIS_000001 life expectancy by sex (default true)."
+    },
+    "mrv": {
+      "type": "integer",
+      "minimum": 1,
+      "maximum": 15,
+      "default": 5,
+      "description": "Most recent values per indicator (1-15, default 5)."
+    }
+  },
+  "required": [
+    "country"
+  ]
+}
+```
+
+#### `get_eurostat_statistics` — Get Eurostat EU Statistics (JSON-stat 2.0)
+Query and decode official Eurostat Dissemination JSON-stat 2.0 cubes (demo_pjan population, nama_10_pc GDP per capita, une_rt_a unemployment, demo_mlexpec life expectancy, prc_hicp_aind HICP inflation) across EU countries and years.
+
+```json
+{
+  "type": "object",
+  "properties": {
+    "dataset": {
+      "type": "string",
+      "default": "demo_pjan",
+      "description": "Eurostat dataset code (demo_pjan, nama_10_pc, une_rt_a, demo_mlexpec, prc_hicp_aind, or custom)."
+    },
+    "geos": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      },
+      "default": [
+        "DE",
+        "FR",
+        "IT",
+        "ES"
+      ],
+      "description": "Eurostat geo codes (e.g. [\"DE\", \"FR\", \"IT\", \"ES\", \"NL\", \"PL\", \"EU27_2020\"])."
+    },
+    "years": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      },
+      "default": [
+        "2022",
+        "2023"
+      ],
+      "description": "4-digit observation years (e.g. [\"2022\", \"2023\"])."
+    },
+    "extraFilters": {
+      "type": "object",
+      "additionalProperties": {
+        "type": "string"
+      },
+      "description": "Optional additional Eurostat dimension filters (e.g. {\"sex\":\"F\"})."
+    }
+  }
+}
+```
+
+#### `geocode_us_census_fips` — Geocode US Address or Coordinates to Census FIPS & Tract
+Resolve any US street address or (latitude, longitude) coordinate pair via the official US Census Bureau Geocoder API into exact State/County FIPS, Census Tract GEOID, Block Group, Incorporated Place, and Congressional District.
+
+```json
+{
+  "type": "object",
+  "properties": {
+    "address": {
+      "type": "string",
+      "description": "US street address (e.g. \"1600 Pennsylvania Ave NW, Washington, DC 20500\") or \"lat,lon\" string."
+    },
+    "latitude": {
+      "type": "number",
+      "minimum": -90,
+      "maximum": 90,
+      "description": "Explicit latitude in degrees."
+    },
+    "longitude": {
+      "type": "number",
+      "minimum": -180,
+      "maximum": 180,
+      "description": "Explicit longitude in degrees."
+    }
+  }
+}
+```
+
+### 1-Click MCP Client Configs (Direct Standby `/mcp`)
+
+**Claude Desktop (`claude_desktop_config.json`)**:
+```json
+{
+  "mcpServers": {
+    "open-data-census-demographics-mcp": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "mcp-remote",
+        "https://salmon-chaparral--open-data-census-demographics-mcp.apify.actor/mcp",
+        "--header",
+        "Authorization: Bearer YOUR_APIFY_TOKEN"
+      ]
+    }
+  }
+}
+```
+
+**Cursor (`.cursor/mcp.json`)**:
+```json
+{
+  "mcpServers": {
+    "open-data-census-demographics-mcp": {
+      "url": "https://salmon-chaparral--open-data-census-demographics-mcp.apify.actor/mcp",
+      "headers": {
+        "Authorization": "Bearer YOUR_APIFY_TOKEN"
+      }
+    }
+  }
+}
+```
+
+**Windsurf (`~/.codeium/windsurf/mcp_config.json`)**:
+```json
+{
+  "mcpServers": {
+    "open-data-census-demographics-mcp": {
+      "serverUrl": "https://salmon-chaparral--open-data-census-demographics-mcp.apify.actor/mcp",
+      "headers": {
+        "Authorization": "Bearer YOUR_APIFY_TOKEN"
+      }
+    }
+  }
+}
+```
+
+**VS Code Copilot (`.vscode/mcp.json`)**:
+```json
+{
+  "inputs": [
+    {
+      "id": "apify_token",
+      "type": "promptString",
+      "description": "Apify API Token",
+      "password": true
+    }
+  ],
+  "servers": {
+    "open-data-census-demographics-mcp": {
+      "type": "http",
+      "url": "https://salmon-chaparral--open-data-census-demographics-mcp.apify.actor/mcp",
+      "headers": {
+        "Authorization": "Bearer ${input:apify_token}"
+      }
+    }
+  }
+}
+```
+
+**Cline (`cline_mcp_settings.json`)**:
+```json
+{
+  "mcpServers": {
+    "open-data-census-demographics-mcp": {
+      "type": "streamableHttp",
+      "url": "https://salmon-chaparral--open-data-census-demographics-mcp.apify.actor/mcp",
+      "headers": {
+        "Authorization": "Bearer YOUR_APIFY_TOKEN"
+      }
+    }
+  }
+}
+```
+
+**Claude Code CLI / Stdio Bridge**:
+```bash
+claude mcp add --transport http open-data-census-demographics-mcp "https://salmon-chaparral--open-data-census-demographics-mcp.apify.actor/mcp" --header "Authorization: Bearer YOUR_APIFY_TOKEN"
+APIFY_TOKEN=apify_api_... npx -y github:CraftCamp1/apify-mcp-servers open-data-census-demographics-mcp --direct
+```
+
+### Pre-Built Apify Store Task Templates
+
+- [US Census ACS State Population, Income & Age API](https://apify.com/salmon_chaparral/open-data-census-demographics-mcp/examples/us-census-acs-state-demographics-income-age)
+- [World Bank Indicators v2 & WHO Demographics API](https://apify.com/salmon_chaparral/open-data-census-demographics-mcp/examples/worldbank-who-global-country-demographics-api)
+- [Eurostat JSON-stat EU Population, GDP & Labor API](https://apify.com/salmon_chaparral/open-data-census-demographics-mcp/examples/eurostat-eu-population-gdp-unemployment-api)
+
+---
+
+## 34. Legal Federal Register, eCFR, Court Dockets & Bills MCP (`legal-court-dockets-legislation-mcp`)
+
+- **Official MCP Registry ID:** `io.github.CraftCamp1/legal-court-dockets-legislation-mcp`
+- **Category:** `BusinessApplication`
+- **Direct Standby MCP URL (Streamable HTTP):** `https://salmon-chaparral--legal-court-dockets-legislation-mcp.apify.actor/mcp`
+- **Apify OAuth 2.1 MCP URL:** `https://mcp.apify.com/?tools=salmon_chaparral/legal-court-dockets-legislation-mcp`
+- **Apify Store:** https://apify.com/salmon_chaparral/legal-court-dockets-legislation-mcp
+- **Docs Page:** https://craftcamp1.github.io/apify-mcp-servers/servers/legal-court-dockets-legislation-mcp.html
+- **Glama Connector:** https://glama.ai/mcp/connectors/io.github.CraftCamp1/legal-court-dockets-legislation-mcp
+- **Pay-Per-Event Pricing:** $0.0015-$0.0006 per Federal Register, eCFR, court opinion, or legislation bill record, $0.0025-$0.0010 per deep SCOTUS Oyez decision or full Federal Register single-document report (invalid parameters and zero matches never billed).
+- **Exposed MCP Tools (4):** `search_federal_register`, `search_ecfr_regulations`, `search_court_dockets`, `search_legislation_bills`
+
+### Tool Input Schemas
+
+#### `search_federal_register` — Search US Federal Register Rules, Notices & Public Inspection
+Search live US Federal Register rules, proposed rules, notices, and Executive Orders by keyword, agency slug, or document type; fetch pre-publication Public Inspection filings; or inspect a single Federal Register document number with zero API key.
+
+```json
+{
+  "type": "object",
+  "properties": {
+    "query": {
+      "type": "string",
+      "description": "Keyword or phrase (e.g. \"artificial intelligence\", \"cybersecurity\")."
+    },
+    "documentNumber": {
+      "type": "string",
+      "description": "Optional exact Federal Register document number (e.g. \"2025-02095\") for single-document lookup."
+    },
+    "documentType": {
+      "type": "string",
+      "enum": [
+        "RULE",
+        "PRORULE",
+        "NOTICE",
+        "PRESDOCU"
+      ],
+      "description": "Optional filter: RULE, PRORULE, NOTICE, or PRESDOCU."
+    },
+    "agencySlug": {
+      "type": "string",
+      "description": "Optional agency slug (e.g. \"securities-and-exchange-commission\", \"federal-trade-commission\")."
+    },
+    "publicInspectionOnly": {
+      "type": "boolean",
+      "default": false,
+      "description": "Fetch current pre-publication Public Inspection filings instead of published documents."
+    },
+    "limit": {
+      "type": "integer",
+      "minimum": 1,
+      "maximum": 25,
+      "default": 5,
+      "description": "Max records (1-25, default 5)."
+    }
+  }
+}
+```
+
+#### `search_ecfr_regulations` — Search Electronic Code of Federal Regulations (eCFR)
+Full-text search across all 50 Titles of the official US Electronic Code of Federal Regulations (eCFR) with hierarchy citations, per-title hit distribution, and latest amendment dates.
+
+```json
+{
+  "type": "object",
+  "properties": {
+    "query": {
+      "type": "string",
+      "description": "Regulatory search query (e.g. \"privacy\", \"insider trading\", \"hipaa\")."
+    },
+    "cfrTitle": {
+      "type": "integer",
+      "minimum": 1,
+      "maximum": 50,
+      "description": "Optional CFR Title number (1-50, e.g. 17 for SEC/CFTC, 45 for HHS/HIPAA)."
+    },
+    "limit": {
+      "type": "integer",
+      "minimum": 1,
+      "maximum": 25,
+      "default": 5,
+      "description": "Max matches (1-25, default 5)."
+    }
+  },
+  "required": [
+    "query"
+  ]
+}
+```
+
+#### `search_court_dockets` — Search US Supreme Court (Oyez) & Federal Court Dockets (GovInfo)
+Query US Supreme Court dockets, facts, questions, conclusions, and vote splits via the Oyez API (courtSource="scotus"), or live US Federal Appellate & District Court opinions via US GPO GovInfo feeds (courtSource="federal_courts").
+
+```json
+{
+  "type": "object",
+  "properties": {
+    "courtSource": {
+      "type": "string",
+      "enum": [
+        "scotus",
+        "federal_courts"
+      ],
+      "default": "scotus",
+      "description": "Source: \"scotus\" (Oyez US Supreme Court) or \"federal_courts\" (GovInfo Federal Courts RSS)."
+    },
+    "scotusTerm": {
+      "type": "string",
+      "default": "2023",
+      "description": "4-digit SCOTUS term year (e.g. \"2023\", \"2024\") when courtSource=\"scotus\"."
+    },
+    "docketNumber": {
+      "type": "string",
+      "description": "Optional exact SCOTUS docket number (e.g. \"22-451\") for deep decision & vote split report."
+    },
+    "federalCourtCode": {
+      "type": "string",
+      "default": "dcd",
+      "description": "GovInfo federal court code when courtSource=\"federal_courts\" (dcd, ca9, cand, nysd, cadc, ca2, cafc, txnd, ilnd)."
+    },
+    "query": {
+      "type": "string",
+      "description": "Optional case name or keyword filter."
+    },
+    "limit": {
+      "type": "integer",
+      "minimum": 1,
+      "maximum": 25,
+      "default": 5,
+      "description": "Max records (1-25, default 5)."
+    }
+  }
+}
+```
+
+#### `search_legislation_bills` — Search UK & Canada Parliamentary Bills & Acts
+Search live UK Parliament Bills & Acts (bills-api.parliament.uk) or Canadian federal bills (OpenParliament) by keyword, current stage, house, and enacted Act status.
+
+```json
+{
+  "type": "object",
+  "properties": {
+    "jurisdiction": {
+      "type": "string",
+      "enum": [
+        "uk",
+        "ca"
+      ],
+      "default": "uk",
+      "description": "Jurisdiction: \"uk\" (UK Parliament) or \"ca\" (Canada OpenParliament)."
+    },
+    "query": {
+      "type": "string",
+      "description": "Keyword to search bill titles (e.g. \"data\", \"safety\", \"tax\")."
+    },
+    "actsOnly": {
+      "type": "boolean",
+      "default": false,
+      "description": "Return only enacted Acts that received Royal Assent."
+    },
+    "limit": {
+      "type": "integer",
+      "minimum": 1,
+      "maximum": 25,
+      "default": 5,
+      "description": "Max bills (1-25, default 5)."
+    }
+  }
+}
+```
+
+### 1-Click MCP Client Configs (Direct Standby `/mcp`)
+
+**Claude Desktop (`claude_desktop_config.json`)**:
+```json
+{
+  "mcpServers": {
+    "legal-court-dockets-legislation-mcp": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "mcp-remote",
+        "https://salmon-chaparral--legal-court-dockets-legislation-mcp.apify.actor/mcp",
+        "--header",
+        "Authorization: Bearer YOUR_APIFY_TOKEN"
+      ]
+    }
+  }
+}
+```
+
+**Cursor (`.cursor/mcp.json`)**:
+```json
+{
+  "mcpServers": {
+    "legal-court-dockets-legislation-mcp": {
+      "url": "https://salmon-chaparral--legal-court-dockets-legislation-mcp.apify.actor/mcp",
+      "headers": {
+        "Authorization": "Bearer YOUR_APIFY_TOKEN"
+      }
+    }
+  }
+}
+```
+
+**Windsurf (`~/.codeium/windsurf/mcp_config.json`)**:
+```json
+{
+  "mcpServers": {
+    "legal-court-dockets-legislation-mcp": {
+      "serverUrl": "https://salmon-chaparral--legal-court-dockets-legislation-mcp.apify.actor/mcp",
+      "headers": {
+        "Authorization": "Bearer YOUR_APIFY_TOKEN"
+      }
+    }
+  }
+}
+```
+
+**VS Code Copilot (`.vscode/mcp.json`)**:
+```json
+{
+  "inputs": [
+    {
+      "id": "apify_token",
+      "type": "promptString",
+      "description": "Apify API Token",
+      "password": true
+    }
+  ],
+  "servers": {
+    "legal-court-dockets-legislation-mcp": {
+      "type": "http",
+      "url": "https://salmon-chaparral--legal-court-dockets-legislation-mcp.apify.actor/mcp",
+      "headers": {
+        "Authorization": "Bearer ${input:apify_token}"
+      }
+    }
+  }
+}
+```
+
+**Cline (`cline_mcp_settings.json`)**:
+```json
+{
+  "mcpServers": {
+    "legal-court-dockets-legislation-mcp": {
+      "type": "streamableHttp",
+      "url": "https://salmon-chaparral--legal-court-dockets-legislation-mcp.apify.actor/mcp",
+      "headers": {
+        "Authorization": "Bearer YOUR_APIFY_TOKEN"
+      }
+    }
+  }
+}
+```
+
+**Claude Code CLI / Stdio Bridge**:
+```bash
+claude mcp add --transport http legal-court-dockets-legislation-mcp "https://salmon-chaparral--legal-court-dockets-legislation-mcp.apify.actor/mcp" --header "Authorization: Bearer YOUR_APIFY_TOKEN"
+APIFY_TOKEN=apify_api_... npx -y github:CraftCamp1/apify-mcp-servers legal-court-dockets-legislation-mcp --direct
+```
+
+### Pre-Built Apify Store Task Templates
+
+- [US Federal Register Rules & Executive Orders API](https://apify.com/salmon_chaparral/legal-court-dockets-legislation-mcp/examples/us-federal-register-rules-executive-orders-api)
+- [eCFR Code of Federal Regulations Full-Text API](https://apify.com/salmon_chaparral/legal-court-dockets-legislation-mcp/examples/ecfr-code-of-federal-regulations-search-api)
+- [US Supreme Court Oyez Dockets & Federal Courts API](https://apify.com/salmon_chaparral/legal-court-dockets-legislation-mcp/examples/us-supreme-court-federal-dockets-uk-bills-api)
