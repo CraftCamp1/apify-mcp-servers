@@ -7,7 +7,7 @@
 - GitHub & Stdio Bridge CLI (MIT): https://github.com/CraftCamp1/apify-mcp-servers
 - Apify Store Profile: https://apify.com/salmon_chaparral
 - Official MCP Registry: https://registry.modelcontextprotocol.io/v0/servers?search=CraftCamp1
-- All-in-One 34-Server OAuth MCP Bundle: `https://mcp.apify.com/?tools=salmon_chaparral/ats-career-jobs-mcp,salmon_chaparral/domain-contact-tech-enricher,salmon_chaparral/shopify-store-intel,salmon_chaparral/seo-llms-auditor,salmon_chaparral/mobile-app-store-intel,salmon_chaparral/news-rss-article-mcp,salmon_chaparral/prediction-markets-mcp,salmon_chaparral/sec-edgar-filings-mcp,salmon_chaparral/substack-podcast-intel,salmon_chaparral/extension-plugin-intel,salmon_chaparral/events-discovery-mcp,salmon_chaparral/startup-company-registry-mcp,salmon_chaparral/pdf-document-markdown-mcp,salmon_chaparral/crypto-defi-markets-mcp,salmon_chaparral/github-repo-health-mcp,salmon_chaparral/npm-pypi-package-intel-mcp,salmon_chaparral/saas-pricing-changelog-mcp,salmon_chaparral/academic-papers-patents-mcp,salmon_chaparral/government-grants-tenders-mcp,salmon_chaparral/api-status-changelog-mcp,salmon_chaparral/ecommerce-price-stock-watch-mcp,salmon_chaparral/domain-whois-ssl-security-mcp,salmon_chaparral/cloud-pricing-gpu-rates-mcp,salmon_chaparral/cve-exploit-advisory-mcp,salmon_chaparral/sanctions-pep-compliance-mcp,salmon_chaparral/company-tech-hiring-signals-mcp,salmon_chaparral/hn-reddit-producthunt-pulse-mcp,salmon_chaparral/real-estate-macro-rates-mcp,salmon_chaparral/docker-helm-k8s-registry-mcp,salmon_chaparral/flights-weather-geodata-mcp,salmon_chaparral/fda-clinical-trials-drugs-mcp,salmon_chaparral/sports-scores-schedules-stats-mcp,salmon_chaparral/open-data-census-demographics-mcp,salmon_chaparral/legal-court-dockets-legislation-mcp`
+- All-in-One 38-Server OAuth MCP Bundle: `https://mcp.apify.com/?tools=salmon_chaparral/ats-career-jobs-mcp,salmon_chaparral/domain-contact-tech-enricher,salmon_chaparral/shopify-store-intel,salmon_chaparral/seo-llms-auditor,salmon_chaparral/mobile-app-store-intel,salmon_chaparral/news-rss-article-mcp,salmon_chaparral/prediction-markets-mcp,salmon_chaparral/sec-edgar-filings-mcp,salmon_chaparral/substack-podcast-intel,salmon_chaparral/extension-plugin-intel,salmon_chaparral/events-discovery-mcp,salmon_chaparral/startup-company-registry-mcp,salmon_chaparral/pdf-document-markdown-mcp,salmon_chaparral/crypto-defi-markets-mcp,salmon_chaparral/github-repo-health-mcp,salmon_chaparral/npm-pypi-package-intel-mcp,salmon_chaparral/saas-pricing-changelog-mcp,salmon_chaparral/academic-papers-patents-mcp,salmon_chaparral/government-grants-tenders-mcp,salmon_chaparral/api-status-changelog-mcp,salmon_chaparral/ecommerce-price-stock-watch-mcp,salmon_chaparral/domain-whois-ssl-security-mcp,salmon_chaparral/cloud-pricing-gpu-rates-mcp,salmon_chaparral/cve-exploit-advisory-mcp,salmon_chaparral/sanctions-pep-compliance-mcp,salmon_chaparral/company-tech-hiring-signals-mcp,salmon_chaparral/hn-reddit-producthunt-pulse-mcp,salmon_chaparral/real-estate-macro-rates-mcp,salmon_chaparral/docker-helm-k8s-registry-mcp,salmon_chaparral/flights-weather-geodata-mcp,salmon_chaparral/fda-clinical-trials-drugs-mcp,salmon_chaparral/sports-scores-schedules-stats-mcp,salmon_chaparral/open-data-census-demographics-mcp,salmon_chaparral/legal-court-dockets-legislation-mcp,salmon_chaparral/email-dns-deliverability-mcp,salmon_chaparral/fx-commodities-central-banks-mcp,salmon_chaparral/open-science-arxiv-pubmed-mcp,salmon_chaparral/carbon-esg-energy-grid-mcp`
 
 ## Runnable Zero-Auth Starter Templates (6)
 
@@ -512,3 +512,55 @@ APIFY_TOKEN=apify_api_... npx -y github:CraftCamp1/apify-mcp-servers <slug>
 - Task: [US Federal Register Rules & Executive Orders API](https://apify.com/salmon_chaparral/legal-court-dockets-legislation-mcp/examples/us-federal-register-rules-executive-orders-api)
 - Task: [eCFR Code of Federal Regulations Full-Text API](https://apify.com/salmon_chaparral/legal-court-dockets-legislation-mcp/examples/ecfr-code-of-federal-regulations-search-api)
 - Task: [US Supreme Court Oyez Dockets & Federal Courts API](https://apify.com/salmon_chaparral/legal-court-dockets-legislation-mcp/examples/us-supreme-court-federal-dockets-uk-bills-api)
+
+### 35. Email Deliverability, DNS Auth & Domain Reputation MCP
+- Docs Page: https://craftcamp1.github.io/apify-mcp-servers/servers/email-dns-deliverability-mcp.html
+- Apify Store: https://apify.com/salmon_chaparral/email-dns-deliverability-mcp
+- OAuth MCP Endpoint: `https://mcp.apify.com/?tools=salmon_chaparral/email-dns-deliverability-mcp`
+- Direct Standby MCP Endpoint: `https://salmon-chaparral--email-dns-deliverability-mcp.apify.actor/mcp`
+- Glama Connector: https://glama.ai/mcp/connectors/io.github.CraftCamp1/email-dns-deliverability-mcp
+- Official Registry ID: `io.github.CraftCamp1/email-dns-deliverability-mcp`
+- Tools: `audit_email_deliverability`, `inspect_dns_auth_records`, `check_domain_reputation_rdap`, `batch_audit_domains`
+- Pricing: $0.0012-$0.0005 per DNS auth or RDAP domain reputation lookup, $0.0020-$0.0008 per full email deliverability audit (invalid domains, private/reserved hosts, NXDOMAINs, and upstream errors never billed).
+- Task: [Email Deliverability, SPF, DKIM & DMARC Audit API](https://apify.com/salmon_chaparral/email-dns-deliverability-mcp/examples/email-deliverability-spf-dkim-dmarc-audit)
+- Task: [Live DNS-over-HTTPS MX, SPF, DMARC & CAA Inspector API](https://apify.com/salmon_chaparral/email-dns-deliverability-mcp/examples/dns-authentication-mx-bimi-caa-inspector)
+- Task: [RDAP Domain Age & Disposable Email Reputation API](https://apify.com/salmon_chaparral/email-dns-deliverability-mcp/examples/domain-rdap-age-disposable-email-reputation)
+
+### 36. FX Rates, Commodities, Yields & Central Banks MCP
+- Docs Page: https://craftcamp1.github.io/apify-mcp-servers/servers/fx-commodities-central-banks-mcp.html
+- Apify Store: https://apify.com/salmon_chaparral/fx-commodities-central-banks-mcp
+- OAuth MCP Endpoint: `https://mcp.apify.com/?tools=salmon_chaparral/fx-commodities-central-banks-mcp`
+- Direct Standby MCP Endpoint: `https://salmon-chaparral--fx-commodities-central-banks-mcp.apify.actor/mcp`
+- Glama Connector: https://glama.ai/mcp/connectors/io.github.CraftCamp1/fx-commodities-central-banks-mcp
+- Official Registry ID: `io.github.CraftCamp1/fx-commodities-central-banks-mcp`
+- Tools: `get_fx_rates`, `get_us_treasury_fiscal_data`, `get_central_bank_series`, `build_macro_fx_brief`
+- Pricing: $0.0012-$0.0005 per FX rate snapshot, US Treasury dataset, or central bank/BCPI series, $0.0025-$0.0010 per composite macro-FX brief (invalid inputs, unknown symbols/series, and upstream errors never billed).
+- Task: [Live ECB FX Exchange Rates & Historical Timeseries API](https://apify.com/salmon_chaparral/fx-commodities-central-banks-mcp/examples/live-ecb-fx-rates-currency-timeseries-api)
+- Task: [US Treasury Debt to the Penny & Interest Rates JSON API](https://apify.com/salmon_chaparral/fx-commodities-central-banks-mcp/examples/us-treasury-debt-to-penny-interest-rates-api)
+- Task: [ECB & Bank of Canada Policy Rates, Yields & BCPI API](https://apify.com/salmon_chaparral/fx-commodities-central-banks-mcp/examples/ecb-bank-of-canada-yields-bcpi-commodities)
+
+### 37. Open Science PubMed, arXiv, bioRxiv & DOI Citations MCP
+- Docs Page: https://craftcamp1.github.io/apify-mcp-servers/servers/open-science-arxiv-pubmed-mcp.html
+- Apify Store: https://apify.com/salmon_chaparral/open-science-arxiv-pubmed-mcp
+- OAuth MCP Endpoint: `https://mcp.apify.com/?tools=salmon_chaparral/open-science-arxiv-pubmed-mcp`
+- Direct Standby MCP Endpoint: `https://salmon-chaparral--open-science-arxiv-pubmed-mcp.apify.actor/mcp`
+- Glama Connector: https://glama.ai/mcp/connectors/io.github.CraftCamp1/open-science-arxiv-pubmed-mcp
+- Official Registry ID: `io.github.CraftCamp1/open-science-arxiv-pubmed-mcp`
+- Tools: `search_pubmed_literature`, `search_europepmc_preprints`, `lookup_doi_citations`, `build_research_evidence_brief`
+- Pricing: $0.0012-$0.0005 per PubMed, preprint, Crossref DOI, or ORCID record, $0.0025-$0.0010 per deduplicated multi-source research evidence brief (invalid inputs, empty searches, 404s, and upstream errors never billed).
+- Task: [NCBI PubMed Biomedical Literature Search JSON API](https://apify.com/salmon_chaparral/open-science-arxiv-pubmed-mcp/examples/ncbi-pubmed-biomedical-literature-search-api)
+- Task: [Europe PMC, arXiv, bioRxiv & medRxiv Preprints API](https://apify.com/salmon_chaparral/open-science-arxiv-pubmed-mcp/examples/europepmc-arxiv-biorxiv-preprints-monitor)
+- Task: [PubMed, Europe PMC & arXiv Research Evidence Brief API](https://apify.com/salmon_chaparral/open-science-arxiv-pubmed-mcp/examples/crossref-doi-citations-research-evidence-brief)
+
+### 38. Carbon Intensity, ESG Energy Grid, Air Quality & Solar MCP
+- Docs Page: https://craftcamp1.github.io/apify-mcp-servers/servers/carbon-esg-energy-grid-mcp.html
+- Apify Store: https://apify.com/salmon_chaparral/carbon-esg-energy-grid-mcp
+- OAuth MCP Endpoint: `https://mcp.apify.com/?tools=salmon_chaparral/carbon-esg-energy-grid-mcp`
+- Direct Standby MCP Endpoint: `https://salmon-chaparral--carbon-esg-energy-grid-mcp.apify.actor/mcp`
+- Glama Connector: https://glama.ai/mcp/connectors/io.github.CraftCamp1/carbon-esg-energy-grid-mcp
+- Official Registry ID: `io.github.CraftCamp1/carbon-esg-energy-grid-mcp`
+- Tools: `get_uk_grid_carbon_intensity`, `get_solar_wind_air_quality`, `get_country_esg_energy_mix`, `build_esg_carbon_snapshot`
+- Pricing: $0.0012-$0.0005 per UK grid carbon, solar/wind AQI, or EU country ESG energy mix record, $0.0020-$0.0008 per composite ESG & carbon snapshot (invalid inputs, 404s, and upstream errors never billed).
+- Task: [UK National Grid Carbon Intensity & Fuel Mix JSON API](https://apify.com/salmon_chaparral/carbon-esg-energy-grid-mcp/examples/uk-national-grid-carbon-intensity-fuel-mix)
+- Task: [EU Live Power Mix, Renewables & Eurostat GHG ESG API](https://apify.com/salmon_chaparral/carbon-esg-energy-grid-mcp/examples/eu-energy-charts-eurostat-esg-renewable-ghg)
+- Task: [Global Air Quality, NASA POWER Solar & ESG Snapshot API](https://apify.com/salmon_chaparral/carbon-esg-energy-grid-mcp/examples/global-air-quality-solar-nasa-power-esg-snapshot)

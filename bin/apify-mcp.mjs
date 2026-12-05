@@ -313,6 +313,42 @@ export const SERVERS = {
     glamaUrl: 'https://glama.ai/mcp/connectors/io.github.CraftCamp1/legal-court-dockets-legislation-mcp',
     tools: ['search_federal_register', 'search_ecfr_regulations', 'search_court_dockets', 'search_legislation_bills'],
   },
+  'email-dns-deliverability-mcp': {
+    title: 'Email Deliverability, DNS Auth & Domain Reputation MCP',
+    description: 'Audit domain email deliverability and DNS security across MX, SPF (RFC 7208 10-lookup limit), DKIM, DMARC, BIMI, MTA-STS, TLS-RPT, CAA, DNSSEC, RDAP registration age, and disposable blocklists over pure HTTP.',
+    oauthUrl: 'https://mcp.apify.com/?tools=salmon_chaparral/email-dns-deliverability-mcp',
+    standbyUrl: 'https://salmon-chaparral--email-dns-deliverability-mcp.apify.actor/mcp',
+    storeUrl: 'https://apify.com/salmon_chaparral/email-dns-deliverability-mcp',
+    glamaUrl: 'https://glama.ai/mcp/connectors/io.github.CraftCamp1/email-dns-deliverability-mcp',
+    tools: ['audit_email_deliverability', 'inspect_dns_auth_records', 'check_domain_reputation_rdap', 'batch_audit_domains'],
+  },
+  'fx-commodities-central-banks-mcp': {
+    title: 'FX Rates, Commodities, Yields & Central Banks MCP',
+    description: 'Query live spot and historical ECB FX rates across 160+ currencies, official US Treasury Fiscal Data debt and interest rates, ECB & Bank of Canada policy rates/yield curves, BCPI commodity indexes, and World Bank CPI/GDP over pure HTTP.',
+    oauthUrl: 'https://mcp.apify.com/?tools=salmon_chaparral/fx-commodities-central-banks-mcp',
+    standbyUrl: 'https://salmon-chaparral--fx-commodities-central-banks-mcp.apify.actor/mcp',
+    storeUrl: 'https://apify.com/salmon_chaparral/fx-commodities-central-banks-mcp',
+    glamaUrl: 'https://glama.ai/mcp/connectors/io.github.CraftCamp1/fx-commodities-central-banks-mcp',
+    tools: ['get_fx_rates', 'get_us_treasury_fiscal_data', 'get_central_bank_series', 'build_macro_fx_brief'],
+  },
+  'open-science-arxiv-pubmed-mcp': {
+    title: 'Open Science PubMed, arXiv, bioRxiv & DOI Citations MCP',
+    description: 'Search live NCBI PubMed, Europe PMC, arXiv, bioRxiv, and medRxiv preprints, resolve Crossref DOI citation metrics and ORCID researcher profiles, and build deduplicated multi-source scientific evidence briefs over pure HTTP.',
+    oauthUrl: 'https://mcp.apify.com/?tools=salmon_chaparral/open-science-arxiv-pubmed-mcp',
+    standbyUrl: 'https://salmon-chaparral--open-science-arxiv-pubmed-mcp.apify.actor/mcp',
+    storeUrl: 'https://apify.com/salmon_chaparral/open-science-arxiv-pubmed-mcp',
+    glamaUrl: 'https://glama.ai/mcp/connectors/io.github.CraftCamp1/open-science-arxiv-pubmed-mcp',
+    tools: ['search_pubmed_literature', 'search_europepmc_preprints', 'lookup_doi_citations', 'build_research_evidence_brief'],
+  },
+  'carbon-esg-energy-grid-mcp': {
+    title: 'Carbon Intensity, ESG Energy Grid, Air Quality & Solar MCP',
+    description: 'Query live UK National Grid ESO carbon intensity (gCO2/kWh) and 9-fuel mix, Fraunhofer ISE Energy-Charts European power mix, official Eurostat renewables and net GHG, Open-Meteo AQI/solar forecasts, and NASA POWER satellite irradiance over pure HTTP.',
+    oauthUrl: 'https://mcp.apify.com/?tools=salmon_chaparral/carbon-esg-energy-grid-mcp',
+    standbyUrl: 'https://salmon-chaparral--carbon-esg-energy-grid-mcp.apify.actor/mcp',
+    storeUrl: 'https://apify.com/salmon_chaparral/carbon-esg-energy-grid-mcp',
+    glamaUrl: 'https://glama.ai/mcp/connectors/io.github.CraftCamp1/carbon-esg-energy-grid-mcp',
+    tools: ['get_uk_grid_carbon_intensity', 'get_solar_wind_air_quality', 'get_country_esg_energy_mix', 'build_esg_carbon_snapshot'],
+  },
 };
 
 export function resolveEndpoint(slug, { direct = false } = {}) {
@@ -455,7 +491,7 @@ function printHelp() {
     '',
     'Available server slugs:',
     ...Object.entries(SERVERS).map(([slug, info]) => `  ${slug.padEnd(30)} ${info.title}`),
-    '  all                            All 34 servers bundled on mcp.apify.com',
+    '  all                            All 38 servers bundled on mcp.apify.com',
   ];
   process.stdout.write(`${lines.join('\n')}\n`);
 }
