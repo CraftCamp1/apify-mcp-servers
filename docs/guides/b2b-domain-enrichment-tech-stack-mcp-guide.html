@@ -1,0 +1,337 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>B2B Domain Contact, DNS Hygiene &amp; Tech-Stack Enrichment MCP (vs Clearbit &amp; BuiltWith)</title>
+  <meta name="description" content="Enrich B2B domains with contacts, social profiles, live MX/SPF/DMARC deliverability scores, and 70+ tech-stack signatures in Claude Desktop, Cursor, or VS Code via pure-HTTP MCP. Compare vs Clearbit &amp; BuiltWith with real linear.app JSON output." />
+  <link rel="canonical" href="https://craftcamp1.github.io/apify-mcp-servers/guides/b2b-domain-enrichment-tech-stack-mcp-guide.html" />
+  <meta property="og:type" content="article" />
+  <meta property="og:site_name" content="CraftCamp1 Apify Remote MCP Servers" />
+  <meta property="og:locale" content="en_US" />
+  <meta property="og:title" content="B2B Domain Contact, DNS Hygiene &amp; Tech-Stack Enrichment MCP (vs Clearbit &amp; BuiltWith)" />
+  <meta property="og:description" content="Enrich B2B domains with contacts, social profiles, live MX/SPF/DMARC deliverability scores, and 70+ tech-stack signatures in Claude Desktop, Cursor, or VS Code via pure-HTTP MCP. Compare vs Clearbit &amp; BuiltWith with real linear.app JSON output." />
+  <meta property="og:url" content="https://craftcamp1.github.io/apify-mcp-servers/guides/b2b-domain-enrichment-tech-stack-mcp-guide.html" />
+  <meta property="og:image" content="https://craftcamp1.github.io/apify-mcp-servers/og-card.png" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:image:alt" content="B2B Domain Contact, DNS Hygiene &amp; Tech-Stack Enrichment MCP (vs Clearbit &amp; BuiltWith)" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="B2B Domain Contact, DNS Hygiene &amp; Tech-Stack Enrichment MCP (vs Clearbit &amp; BuiltWith)" />
+  <meta name="twitter:description" content="Enrich B2B domains with contacts, social profiles, live MX/SPF/DMARC deliverability scores, and 70+ tech-stack signatures in Claude Desktop, Cursor, or VS Code via pure-HTTP MCP. Compare vs Clearbit &amp; BuiltWith with real linear.app JSON output." />
+  <meta name="twitter:image" content="https://craftcamp1.github.io/apify-mcp-servers/og-card.png" />
+  <link rel="stylesheet" href="../style.css" />
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "TechArticle",
+      "headline": "B2B Domain Contact, DNS Hygiene & Tech-Stack Enrichment MCP (vs Clearbit & BuiltWith)",
+      "description": "Enrich B2B domains with contacts, social profiles, live MX/SPF/DMARC deliverability scores, and 70+ tech-stack signatures in Claude Desktop, Cursor, or VS Code via pure-HTTP MCP. Compare vs Clearbit & BuiltWith with real linear.app JSON output.",
+      "url": "https://craftcamp1.github.io/apify-mcp-servers/guides/b2b-domain-enrichment-tech-stack-mcp-guide.html",
+      "datePublished": "2026-12-05",
+      "dateModified": "2026-12-05",
+      "author": {
+        "@type": "Organization",
+        "name": "CraftCamp1",
+        "url": "https://github.com/CraftCamp1"
+      }
+    },
+    {
+      "@type": "HowTo",
+      "name": "Enrich B2B Domains & Verify Email Deliverability Hygiene via MCP in Claude Desktop, Cursor, or VS Code",
+      "description": "Connect Domain Contact & Tech Stack Enricher MCP to run live homepage/contact crawling, native DNS MX/SPF/DMARC scoring, and 70+ tech-stack detection.",
+      "step": [
+        {
+          "@type": "HowToStep",
+          "position": 1,
+          "name": "Authenticate via Apify OAuth 2.1 or Bearer token",
+          "text": "Connect https://mcp.apify.com/?tools=salmon_chaparral/domain-contact-tech-enricher with Apify OAuth, or use a free-tier API token ($5/month credit) with the direct Standby endpoint."
+        },
+        {
+          "@type": "HowToStep",
+          "position": 2,
+          "name": "Paste the MCP config for Claude Desktop, Cursor, or VS Code",
+          "text": "Copy the claude_desktop_config.json, .cursor/mcp.json, or .vscode/mcp.json snippet below into your AI client."
+        },
+        {
+          "@type": "HowToStep",
+          "position": 3,
+          "name": "Run live multi-signal domain enrichment",
+          "text": "Call enrich_domain on any prospect domain (e.g. linear.app) to fetch social profiles, public contact emails, MX/SPF/DMARC deliverability score (0-100), and 70+ detected technologies."
+        },
+        {
+          "@type": "HowToStep",
+          "position": 4,
+          "name": "Pre-screen outbound email hygiene without port-25 blocks",
+          "text": "Call verify_email_hygiene before outbound sequences to detect disposable domains, role accounts, email providers, and SPF/DMARC enforcement over native DNS."
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "How much does Domain Contact & Tech Stack Enricher MCP cost compared to Clearbit or BuiltWith?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Clearbit/Breeze and BuiltWith require $295-$1,000+/month subscriptions. Domain Contact & Tech Stack Enricher MCP uses Pay-Per-Event billing at $0.0025 per domain on Apify Free down to $0.0012 on paid tiers ($1.20-$2.50 per 1,000 domains), with $5/month free credits and $0 charged on invalid or unreachable domains."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Does email hygiene verification use intrusive port-25 SMTP probing?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. verify_email_hygiene validates syntax, MX records, email provider (Google Workspace, Microsoft 365, Proton, etc.), SPF/DMARC policy strictness, disposable domain lists, and role-account flags over pure DNS without risking IP blocklists."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What evidence backs up each detected technology in techStack?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Every detected technology returns name, category, confidence level, and exact HTTP headers, script URLs, meta tags, or stylesheet links observed live (for example header:cf-ray and header:x-nextjs-cache)."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can I use this inside n8n, Clay, or Python batch pipelines as well as Claude and Cursor?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. Use the Streamable HTTP MCP endpoint for Claude Desktop, Cursor, VS Code, Windsurf, and n8n MCP Client nodes, or call the Apify Actor REST API and pre-built Store tasks for bulk CSV/JSON enrichment."
+          }
+        }
+      ]
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Apify Remote MCP Servers",
+          "item": "https://craftcamp1.github.io/apify-mcp-servers/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "B2B Domain Contact, DNS Hygiene & Tech-Stack Enrichment MCP (vs Clearbit & BuiltWith)",
+          "item": "https://craftcamp1.github.io/apify-mcp-servers/guides/b2b-domain-enrichment-tech-stack-mcp-guide.html"
+        }
+      ]
+    }
+  ]
+}
+  </script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="wrap">
+      <nav class="breadcrumb" aria-label="Breadcrumb">
+        <a href="../">&larr; All Remote MCP Servers</a> &middot;
+        <a href="../servers/domain-contact-tech-enricher.html">Server Reference</a> &middot;
+        <a href="../llms.txt">llms.txt</a> &middot;
+        <a href="../llms-full.txt">llms-full.txt</a>
+      </nav>
+      <div class="card-top">
+        <div>
+          <div class="eyebrow">Commercial Comparison &amp; Setup Guide &middot; Domain Contact &amp; Tech Stack Enricher MCP</div>
+          <h1>B2B Domain Contact, DNS Hygiene &amp; Tech-Stack Enrichment MCP</h1>
+        </div>
+        <a href="https://glama.ai/mcp/connectors/io.github.CraftCamp1/domain-contact-tech-enricher" target="_blank" rel="noopener">
+          <img src="https://glama.ai/mcp/connectors/io.github.CraftCamp1/domain-contact-tech-enricher/badges/score.svg" alt="Domain Contact and Tech Stack Enricher MCP Glama connector" height="24" />
+        </a>
+      </div>
+      <p class="lead">Enrich any B2B domain with live contact emails, social links, native DNS MX/SPF/DMARC deliverability scores (0&ndash;100), and 70+ website tech-stack signatures inside Claude Desktop, Cursor, or VS Code &mdash; no annual seat contracts.</p>
+      <div class="header-actions">
+        <a class="btn btn-primary" href="https://apify.com/salmon_chaparral/domain-contact-tech-enricher" target="_blank" rel="noopener">Try Live on Apify Store</a>
+        <a class="btn btn-secondary" href="../servers/domain-contact-tech-enricher.html">Full Tool Reference</a>
+        <a class="btn btn-secondary" href="https://glama.ai/mcp/connectors/io.github.CraftCamp1/domain-contact-tech-enricher" target="_blank" rel="noopener">Glama Connector</a>
+      </div>
+    </div>
+  </header>
+
+  <main class="wrap page-main">
+    <section class="panel">
+      <h2>Domain Contact &amp; Tech Enricher MCP vs Clearbit, Apollo &amp; BuiltWith</h2>
+      <div class="table-wrap">
+        <table class="tool-table">
+          <thead>
+            <tr><th>Platform</th><th>Cost per 1,000 Domains</th><th>Live DNS MX/SPF/DMARC Hygiene</th><th>Tech-Stack Freshness</th><th>Native MCP (Claude / Cursor / VS Code)</th></tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><strong>Domain Contact &amp; Tech Enricher MCP (Apify)</strong></td>
+              <td>$1.20&ndash;$2.50 PPE ($5/mo free Apify credit; $0 on failed domains)</td>
+              <td>Live MX, SPF, DMARC policy + 0&ndash;100 score included</td>
+              <td>Real-time HTTP + DNS check (~1.2s/domain, 256 MB RAM)</td>
+              <td>Native Streamable HTTP + Apify OAuth 2.1</td>
+            </tr>
+            <tr>
+              <td><strong>BuiltWith API</strong></td>
+              <td>$295&ndash;$995/month plans</td>
+              <td>No outbound email deliverability score</td>
+              <td>Cached crawl snapshot</td>
+              <td>REST-only (custom glue required)</td>
+            </tr>
+            <tr>
+              <td><strong>Clearbit / Enterprise Enrichment</strong></td>
+              <td>$100&ndash;$1,000+/month minimum contracts</td>
+              <td>Separate email verification vendor needed</td>
+              <td>Cached company database</td>
+              <td>REST / CRM sync only</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <section class="panel">
+      <h2>Copy-Paste MCP Client Configurations</h2>
+      <p class="note" style="margin-bottom:12px;"><strong>Apify OAuth 2.1 URL:</strong> <code>https://mcp.apify.com/?tools=salmon_chaparral/domain-contact-tech-enricher</code><br /><strong>Direct Standby URL:</strong> <code>https://salmon-chaparral--domain-contact-tech-enricher.apify.actor/mcp</code></p>
+
+      <h3>1. Claude Desktop (<code>claude_desktop_config.json</code>)</h3>
+      <p class="note" style="margin-bottom:8px;">Native OAuth: add <code>https://mcp.apify.com/?tools=salmon_chaparral/domain-contact-tech-enricher</code> in <strong>Settings &rarr; Connectors &rarr; Add custom connector</strong>. Or paste this Bearer token config:</p>
+      <pre><code>{
+  &quot;mcpServers&quot;: {
+    &quot;domain-contact-tech-enricher&quot;: {
+      &quot;command&quot;: &quot;npx&quot;,
+      &quot;args&quot;: [
+        &quot;-y&quot;,
+        &quot;mcp-remote&quot;,
+        &quot;https://salmon-chaparral--domain-contact-tech-enricher.apify.actor/mcp&quot;,
+        &quot;--header&quot;,
+        &quot;Authorization: Bearer YOUR_APIFY_TOKEN&quot;
+      ]
+    }
+  }
+}</code></pre>
+
+      <h3>2. Cursor (<code>.cursor/mcp.json</code>)</h3>
+      <pre><code>{
+  &quot;mcpServers&quot;: {
+    &quot;domain-contact-tech-enricher&quot;: {
+      &quot;url&quot;: &quot;https://mcp.apify.com/?tools=salmon_chaparral/domain-contact-tech-enricher&quot;,
+      &quot;headers&quot;: {
+        &quot;Authorization&quot;: &quot;Bearer YOUR_APIFY_TOKEN&quot;
+      }
+    }
+  }
+}</code></pre>
+
+      <h3>3. VS Code Copilot (<code>.vscode/mcp.json</code>)</h3>
+      <pre><code>{
+  &quot;inputs&quot;: [
+    {
+      &quot;id&quot;: &quot;apify_token&quot;,
+      &quot;type&quot;: &quot;promptString&quot;,
+      &quot;description&quot;: &quot;Apify API Token&quot;,
+      &quot;password&quot;: true
+    }
+  ],
+  &quot;servers&quot;: {
+    &quot;domain-contact-tech-enricher&quot;: {
+      &quot;type&quot;: &quot;http&quot;,
+      &quot;url&quot;: &quot;https://mcp.apify.com/?tools=salmon_chaparral/domain-contact-tech-enricher&quot;,
+      &quot;headers&quot;: {
+        &quot;Authorization&quot;: &quot;Bearer ${input:apify_token}&quot;
+      }
+    }
+  }
+}</code></pre>
+
+      <h3>4. Claude Code CLI (Apify OAuth)</h3>
+      <pre><code>claude mcp add --transport http domain-enricher \
+  &quot;https://mcp.apify.com/?tools=salmon_chaparral/domain-contact-tech-enricher&quot;</code></pre>
+    </section>
+
+<!-- MCP-CONFIG-GENERATOR -->
+    <section class="panel" id="config-generator" aria-label="Interactive MCP Client Config Generator">
+      <h2>1-Click MCP Client Config Generator</h2>
+      <p class="note" style="margin-bottom:14px;">Generate a copy-paste Standby MCP config for Claude Desktop, Cursor, Windsurf, VS Code, or Cline:</p>
+      <div class="cfg-widget" data-mcp-config-generator data-slug="domain-contact-tech-enricher" data-title="Domain Contact &amp; Tech Stack Enricher"></div>
+    </section>
+
+    <section class="panel">
+      <h2>Real Live JSON Output Sample (<code>linear.app</code>)</h2>
+      <p class="note" style="margin-bottom:10px;">Captured verbatim from live production run <code>32w30hlFmNLfg2uRR</code> on <code>salmon_chaparral/domain-contact-tech-enricher</code> (1,261 ms pure-HTTP + native DNS response):</p>
+      <pre><code>{
+  &quot;domain&quot;: &quot;linear.app&quot;,
+  &quot;status&quot;: &quot;ok&quot;,
+  &quot;finalUrl&quot;: &quot;https://linear.app/&quot;,
+  &quot;httpStatus&quot;: 200,
+  &quot;companyName&quot;: &quot;Linear&quot;,
+  &quot;social&quot;: {
+    &quot;twitter&quot;: [&quot;https://x.com/linear&quot;],
+    &quot;github&quot;: [&quot;https://github.com/linear&quot;],
+    &quot;youtube&quot;: [&quot;https://www.youtube.com/@linear&quot;]
+  },
+  &quot;dns&quot;: {
+    &quot;emailProvider&quot;: &quot;Google Workspace&quot;,
+    &quot;spf&quot;: {
+      &quot;present&quot;: true,
+      &quot;raw&quot;: &quot;v=spf1 include:_spf.google.com include:spf.mtasv.net include:44092442.spf10.hubspotemail.net include:amazonses.com ~all&quot;,
+      &quot;policy&quot;: &quot;softfail&quot;
+    },
+    &quot;dmarc&quot;: {
+      &quot;present&quot;: true,
+      &quot;policy&quot;: &quot;reject&quot;,
+      &quot;pct&quot;: 100
+    },
+    &quot;isDisposableDomain&quot;: false,
+    &quot;acceptsMail&quot;: true,
+    &quot;deliverabilityScore&quot;: 98
+  },
+  &quot;techStack&quot;: [
+    { &quot;name&quot;: &quot;Cloudflare&quot;, &quot;category&quot;: &quot;CDN/Hosting/Infra&quot;, &quot;confidence&quot;: &quot;high&quot;, &quot;evidence&quot;: [&quot;header:cf-ray&quot;, &quot;header:server=cloudflare&quot;] },
+    { &quot;name&quot;: &quot;Next.js&quot;, &quot;category&quot;: &quot;CMS/Ecommerce&quot;, &quot;confidence&quot;: &quot;high&quot;, &quot;evidence&quot;: [&quot;header:x-nextjs-cache&quot;] },
+    { &quot;name&quot;: &quot;React&quot;, &quot;category&quot;: &quot;CMS/Ecommerce&quot;, &quot;confidence&quot;: &quot;high&quot;, &quot;evidence&quot;: [&quot;implied-by:Next.js&quot;] }
+  ],
+  &quot;durationMs&quot;: 1261,
+  &quot;enrichedAt&quot;: &quot;2026-12-05T08:37:05.967Z&quot;
+}</code></pre>
+
+      <h3>High-Intent Agent Prompts</h3>
+      <pre><code>1. Call enrich_domain on "linear.app", "supabase.com", and "posthog.com" and summarize their email provider, DMARC enforcement, HubSpot/SES SPF includes, and frontend stack.
+2. Call verify_email_hygiene on "sales@stripe.com" and "test@mailinator.com" and return deliverabilityScore and disposable flags.</code></pre>
+    </section>
+
+    <section class="panel">
+      <h2>Live One-Click Apify Store Tasks</h2>
+      <ul class="task-list">
+        <li><a href="https://apify.com/salmon_chaparral/domain-contact-tech-enricher/examples/business-email-mx-dmarc-verifier" target="_blank" rel="noopener">Business Email MX, SPF &amp; DMARC Deliverability Checker</a></li>
+        <li><a href="https://apify.com/salmon_chaparral/domain-contact-tech-enricher/examples/website-tech-stack-detector" target="_blank" rel="noopener">Website Tech Stack Detector &amp; Contact Enricher API</a></li>
+        <li><a href="https://apify.com/salmon_chaparral/domain-contact-tech-enricher/examples/domain-dns-spf-dmarc-security-audit" target="_blank" rel="noopener">Domain DNS, MX, SPF &amp; DMARC Email Security Checker</a></li>
+        <li><a href="https://apify.com/salmon_chaparral/domain-contact-tech-enricher/examples/b2b-website-emails-socials-extractor" target="_blank" rel="noopener">B2B Website Email, Phone &amp; Social Profile Extractor</a></li>
+        <li><a href="https://apify.com/salmon_chaparral/domain-contact-tech-enricher/examples/saas-tech-stack-cms-detector" target="_blank" rel="noopener">SaaS Website Tech Stack &amp; CMS Detector API (70+ Tools)</a></li>
+      </ul>
+    </section>
+
+    <section class="panel">
+      <h2>Frequently Asked Questions</h2>
+      <details class="faq-item"><summary>How much does Domain Contact &amp; Tech Stack Enricher MCP cost compared to Clearbit or BuiltWith?</summary><p>Clearbit/Breeze and BuiltWith require $295-$1,000+/month subscriptions. Domain Contact &amp; Tech Stack Enricher MCP uses Pay-Per-Event billing at $0.0025 per domain on Apify Free down to $0.0012 on paid tiers ($1.20-$2.50 per 1,000 domains), with $5/month free credits and $0 charged on invalid or unreachable domains.</p></details>
+      <details class="faq-item"><summary>Does email hygiene verification use intrusive port-25 SMTP probing?</summary><p>No. verify_email_hygiene validates syntax, MX records, email provider (Google Workspace, Microsoft 365, Proton, etc.), SPF/DMARC policy strictness, disposable domain lists, and role-account flags over pure DNS without risking IP blocklists.</p></details>
+      <details class="faq-item"><summary>What evidence backs up each detected technology in techStack?</summary><p>Every detected technology returns name, category, confidence level, and exact HTTP headers, script URLs, meta tags, or stylesheet links observed live (for example header:cf-ray and header:x-nextjs-cache).</p></details>
+      <details class="faq-item"><summary>Can I use this inside n8n, Clay, or Python batch pipelines as well as Claude and Cursor?</summary><p>Yes. Use the Streamable HTTP MCP endpoint for Claude Desktop, Cursor, VS Code, Windsurf, and n8n MCP Client nodes, or call the Apify Actor REST API and pre-built Store tasks for bulk CSV/JSON enrichment.</p></details>
+    </section>
+
+    <section class="panel">
+      <h2>More Commercial MCP Guides</h2>
+      <div class="sibling-links">
+        <a href="./ats-jobs-api-claude-cursor-mcp-comparison.html">Greenhouse, Lever &amp; Ashby Jobs API MCP Comparison</a>
+        <a href="./shopify-catalog-pricing-intelligence-mcp-guide.html">Shopify Catalog, Pricing &amp; App Intelligence MCP Guide</a>
+        <a href="./enrich-b2b-domains-mx-dmarc-tech-stack.html">Quick B2B Domain Enrichment Workflow</a>
+        <a href="../servers/domain-contact-tech-enricher.html">Domain Contact &amp; Tech Stack Enricher Full Reference</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer wrap">
+    <span>Published by <a href="https://github.com/CraftCamp1">CraftCamp1</a> &middot; <a href="../">Hub</a> &middot; <a href="../llms.txt">llms.txt</a> &middot; <a href="../llms-full.txt">llms-full.txt</a> &middot; <a href="../sitemap.xml">sitemap.xml</a> &middot; <a href="https://craftcamp1.github.io/geminineon-jetbrains-plugins/" target="_blank" rel="noopener">GeminiNeon JetBrains Plugins (41)</a></span>
+  </footer>
+  <script src="../mcp-config.js"></script>
+</body>
+</html>

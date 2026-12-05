@@ -37,7 +37,19 @@
     <priority>0.9</priority>
   </url>
   <url>
+    <loc>https://craftcamp1.github.io/apify-mcp-servers/guides/ats-jobs-api-claude-cursor-mcp-comparison.html</loc>
+    <lastmod>2026-12-05</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.85</priority>
+  </url>
+  <url>
     <loc>https://craftcamp1.github.io/apify-mcp-servers/guides/audit-llms-txt-ai-seo-readiness.html</loc>
+    <lastmod>2026-12-05</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.85</priority>
+  </url>
+  <url>
+    <loc>https://craftcamp1.github.io/apify-mcp-servers/guides/b2b-domain-enrichment-tech-stack-mcp-guide.html</loc>
     <lastmod>2026-12-05</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.85</priority>
@@ -56,6 +68,12 @@
   </url>
   <url>
     <loc>https://craftcamp1.github.io/apify-mcp-servers/guides/scrape-greenhouse-ashby-lever-jobs-mcp.html</loc>
+    <lastmod>2026-12-05</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.85</priority>
+  </url>
+  <url>
+    <loc>https://craftcamp1.github.io/apify-mcp-servers/guides/shopify-catalog-pricing-intelligence-mcp-guide.html</loc>
     <lastmod>2026-12-05</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.85</priority>

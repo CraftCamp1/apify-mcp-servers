@@ -19,6 +19,17 @@
 - **OAuth 2.1 Proxy Pattern:** `https://mcp.apify.com/?tools=salmon_chaparral/<slug>` (interactive OAuth or Bearer token).
 - **Free Credits & Zero-Charge-on-Error:** Every Apify account includes **$5/month free credits**. Pay-Per-Event (PPE) charges apply only on successful results; 404s, invalid inputs, empty searches, and SSRF-blocked targets incur `$0`.
 
+## Commercial Integration & Comparison Guides (8)
+
+- [Greenhouse, Lever & Ashby Jobs API for Claude Desktop & Cursor (MCP vs Scraping)](https://craftcamp1.github.io/apify-mcp-servers/guides/ats-jobs-api-claude-cursor-mcp-comparison.html)
+- [Audit Technical SEO, XML Sitemaps, robots.txt AI Crawlers & llms.txt via MCP](https://craftcamp1.github.io/apify-mcp-servers/guides/audit-llms-txt-ai-seo-readiness.html)
+- [B2B Domain Contact, DNS Hygiene & Tech-Stack Enrichment MCP (vs Clearbit & BuiltWith)](https://craftcamp1.github.io/apify-mcp-servers/guides/b2b-domain-enrichment-tech-stack-mcp-guide.html)
+- [Connect Apify Remote MCP Servers to Claude Code, Cursor, VS Code, Windsurf & n8n](https://craftcamp1.github.io/apify-mcp-servers/guides/claude-code-apify-mcp-setup.html)
+- [Enrich B2B Domains with Emails, DNS MX/SPF/DMARC Hygiene & Tech Stacks via MCP](https://craftcamp1.github.io/apify-mcp-servers/guides/enrich-b2b-domains-mx-dmarc-tech-stack.html)
+- [Extract Live Greenhouse, Lever, Ashby & Workable Jobs from AI Agents via MCP](https://craftcamp1.github.io/apify-mcp-servers/guides/scrape-greenhouse-ashby-lever-jobs-mcp.html)
+- [Shopify Store Catalog, Pricing & App Intelligence API via MCP (Claude & Cursor)](https://craftcamp1.github.io/apify-mcp-servers/guides/shopify-catalog-pricing-intelligence-mcp-guide.html)
+- [Audit Competitor Shopify App Stacks, Pixels & Pricing with an MCP Server](https://craftcamp1.github.io/apify-mcp-servers/guides/shopify-competitor-app-stack-audit-mcp.html)
+
 ---
 ## 1. Multi-ATS Career Jobs MCP (`ats-career-jobs-mcp`)
 

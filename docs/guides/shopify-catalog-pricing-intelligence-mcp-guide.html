@@ -1,0 +1,329 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Shopify Store Catalog, Pricing &amp; App Intelligence API via MCP (Claude &amp; Cursor)</title>
+  <meta name="description" content="Audit Shopify store app stacks (120+ apps &amp; pixels), catalog pricing, and SKU stock from Claude Desktop, Cursor, or VS Code via pure-HTTP MCP. Compare vs Store Leads &amp; BuiltWith with real Allbirds JSON output." />
+  <link rel="canonical" href="https://craftcamp1.github.io/apify-mcp-servers/guides/shopify-catalog-pricing-intelligence-mcp-guide.html" />
+  <meta property="og:type" content="article" />
+  <meta property="og:site_name" content="CraftCamp1 Apify Remote MCP Servers" />
+  <meta property="og:locale" content="en_US" />
+  <meta property="og:title" content="Shopify Store Catalog, Pricing &amp; App Intelligence API via MCP (Claude &amp; Cursor)" />
+  <meta property="og:description" content="Audit Shopify store app stacks (120+ apps &amp; pixels), catalog pricing, and SKU stock from Claude Desktop, Cursor, or VS Code via pure-HTTP MCP. Compare vs Store Leads &amp; BuiltWith with real Allbirds JSON output." />
+  <meta property="og:url" content="https://craftcamp1.github.io/apify-mcp-servers/guides/shopify-catalog-pricing-intelligence-mcp-guide.html" />
+  <meta property="og:image" content="https://craftcamp1.github.io/apify-mcp-servers/og-card.png" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:image:alt" content="Shopify Store Catalog, Pricing &amp; App Intelligence API via MCP (Claude &amp; Cursor)" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Shopify Store Catalog, Pricing &amp; App Intelligence API via MCP (Claude &amp; Cursor)" />
+  <meta name="twitter:description" content="Audit Shopify store app stacks (120+ apps &amp; pixels), catalog pricing, and SKU stock from Claude Desktop, Cursor, or VS Code via pure-HTTP MCP. Compare vs Store Leads &amp; BuiltWith with real Allbirds JSON output." />
+  <meta name="twitter:image" content="https://craftcamp1.github.io/apify-mcp-servers/og-card.png" />
+  <link rel="stylesheet" href="../style.css" />
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "TechArticle",
+      "headline": "Shopify Store Catalog, Pricing & App Intelligence API via MCP (Claude & Cursor)",
+      "description": "Audit Shopify store app stacks (120+ apps & pixels), catalog pricing, and SKU stock from Claude Desktop, Cursor, or VS Code via pure-HTTP MCP. Compare vs Store Leads & BuiltWith with real Allbirds JSON output.",
+      "url": "https://craftcamp1.github.io/apify-mcp-servers/guides/shopify-catalog-pricing-intelligence-mcp-guide.html",
+      "datePublished": "2026-12-05",
+      "dateModified": "2026-12-05",
+      "author": {
+        "@type": "Organization",
+        "name": "CraftCamp1",
+        "url": "https://github.com/CraftCamp1"
+      }
+    },
+    {
+      "@type": "HowTo",
+      "name": "Connect Shopify Store Catalog & App Intelligence MCP to Claude Desktop, Cursor, and VS Code",
+      "description": "Connect the hosted Shopify Store Intel MCP server and run live app-stack fingerprinting, pricing analytics, and SKU catalog exports over pure HTTP.",
+      "step": [
+        {
+          "@type": "HowToStep",
+          "position": 1,
+          "name": "Connect via Apify OAuth 2.1 or Bearer token",
+          "text": "Use https://mcp.apify.com/?tools=salmon_chaparral/shopify-store-intel for OAuth 2.1 login in Claude Desktop/Cursor, or use the direct Standby endpoint with an Apify token ($5/month free tier)."
+        },
+        {
+          "@type": "HowToStep",
+          "position": 2,
+          "name": "Add the MCP config to your AI client",
+          "text": "Paste the claude_desktop_config.json, .cursor/mcp.json, or .vscode/mcp.json snippet below and reload your MCP client."
+        },
+        {
+          "@type": "HowToStep",
+          "position": 3,
+          "name": "Fingerprint 120+ installed apps and pixels",
+          "text": "Call detect_shopify_apps or profile_shopify_store on any Shopify storefront (such as allbirds.com) to inspect email/SMS, analytics, consent, support, review, and BNPL apps with script evidence."
+        },
+        {
+          "@type": "HowToStep",
+          "position": 4,
+          "name": "Export paginated SKU pricing and inventory",
+          "text": "Call extract_shopify_products to pull paginated /products.json variants, prices, compare-at discounts, SKUs, and stock availability without headless browsers."
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "How does Shopify Store Intel MCP compare to Store Leads or BuiltWith for live pricing and apps?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Store Leads and BuiltWith charge $75-$295+/month for cached crawl databases that cannot export live variant-level SKU prices or stock status. Shopify Store Intel MCP inspects live storefronts on demand over pure HTTP for $0.003-$0.0015 per store profile and $0.0005-$0.0002 per product row, with $5/month free Apify credits."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Am I charged if a target domain is not on Shopify or returns 404?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. Non-Shopify domains, 404 responses, invalid URLs, and SSRF-blocked targets are returned cleanly with $0 Pay-Per-Event billing."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What proof is included for each detected Shopify app?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Every entry in installedApps includes app name, category (Email & SMS Marketing, Analytics & Attribution, Payments & BNPL, Support, Reviews, Consent), and the exact script, asyncLoad, link, or HTML evidence string observed on the live storefront."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can I combine Shopify Store Intel with B2B Domain Enrichment in one MCP session?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. Use Apify tool bundling: https://mcp.apify.com/?tools=salmon_chaparral/shopify-store-intel,salmon_chaparral/domain-contact-tech-enricher to qualify DTC brands by app stack, pricing, and MX/SPF/DMARC deliverability in one agent workflow."
+          }
+        }
+      ]
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Apify Remote MCP Servers",
+          "item": "https://craftcamp1.github.io/apify-mcp-servers/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Shopify Store Catalog, Pricing & App Intelligence API via MCP (Claude & Cursor)",
+          "item": "https://craftcamp1.github.io/apify-mcp-servers/guides/shopify-catalog-pricing-intelligence-mcp-guide.html"
+        }
+      ]
+    }
+  ]
+}
+  </script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="wrap">
+      <nav class="breadcrumb" aria-label="Breadcrumb">
+        <a href="../">&larr; All Remote MCP Servers</a> &middot;
+        <a href="../servers/shopify-store-intel.html">Server Reference</a> &middot;
+        <a href="../llms.txt">llms.txt</a> &middot;
+        <a href="../llms-full.txt">llms-full.txt</a>
+      </nav>
+      <div class="card-top">
+        <div>
+          <div class="eyebrow">Commercial Comparison &amp; Setup Guide &middot; Shopify Store Intel MCP</div>
+          <h1>Shopify Store Catalog, Pricing &amp; App Intelligence API via MCP</h1>
+        </div>
+        <a href="https://glama.ai/mcp/connectors/io.github.CraftCamp1/shopify-store-intel" target="_blank" rel="noopener">
+          <img src="https://glama.ai/mcp/connectors/io.github.CraftCamp1/shopify-store-intel/badges/score.svg" alt="Shopify Store Intel MCP Glama connector" height="24" />
+        </a>
+      </div>
+      <p class="lead">Verify Shopify storefronts, detect 120+ installed apps &amp; marketing pixels with raw script evidence, and export live catalog pricing/SKU stock directly inside Claude Desktop, Cursor, or VS Code &mdash; pure HTTP at 256 MB RAM.</p>
+      <div class="header-actions">
+        <a class="btn btn-primary" href="https://apify.com/salmon_chaparral/shopify-store-intel" target="_blank" rel="noopener">Try Live on Apify Store</a>
+        <a class="btn btn-secondary" href="../servers/shopify-store-intel.html">Full Tool Reference</a>
+        <a class="btn btn-secondary" href="https://glama.ai/mcp/connectors/io.github.CraftCamp1/shopify-store-intel" target="_blank" rel="noopener">Glama Connector</a>
+      </div>
+    </div>
+  </header>
+
+  <main class="wrap page-main">
+    <section class="panel">
+      <h2>Shopify Store Intel MCP vs Store Leads, BuiltWith &amp; Browser Scrapers</h2>
+      <div class="table-wrap">
+        <table class="tool-table">
+          <thead>
+            <tr><th>Tool / Approach</th><th>Pricing</th><th>Live SKU &amp; Compare-At Prices</th><th>App &amp; Pixel Detection</th><th>AI Agent / MCP Support</th></tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><strong>Shopify Store Intel MCP (Apify)</strong></td>
+              <td>$0.003&ndash;$0.0015 / store, $0.0005&ndash;$0.0002 / product ($5/mo free credit)</td>
+              <td>Real-time `/products.json` variants, SKUs, stock, discounts</td>
+              <td>120+ apps &amp; pixels with exact script/HTML evidence</td>
+              <td>Native Streamable HTTP + Apify OAuth 2.1</td>
+            </tr>
+            <tr>
+              <td><strong>Store Leads / BuiltWith</strong></td>
+              <td>$75&ndash;$295+/month recurring seats</td>
+              <td>No variant-level SKU stock or live compare-at pricing</td>
+              <td>Cached monthly/weekly crawl database</td>
+              <td>REST API / CSV exports only</td>
+            </tr>
+            <tr>
+              <td><strong>Headless Chrome Shopify Scrapers</strong></td>
+              <td>High CU burn (2&ndash;4 GB RAM) + proxy costs</td>
+              <td>Slow DOM rendering, prone to popups &amp; rate limits</td>
+              <td>Must maintain custom regex/DOM rules</td>
+              <td>No native MCP tool schemas</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <section class="panel">
+      <h2>Copy-Paste MCP Client Configurations</h2>
+      <p class="note" style="margin-bottom:12px;"><strong>Apify OAuth 2.1 URL:</strong> <code>https://mcp.apify.com/?tools=salmon_chaparral/shopify-store-intel</code><br /><strong>Direct Standby URL:</strong> <code>https://salmon-chaparral--shopify-store-intel.apify.actor/mcp</code></p>
+
+      <h3>1. Claude Desktop (<code>claude_desktop_config.json</code>)</h3>
+      <p class="note" style="margin-bottom:8px;">Native OAuth: add <code>https://mcp.apify.com/?tools=salmon_chaparral/shopify-store-intel</code> under <strong>Settings &rarr; Connectors &rarr; Add custom connector</strong>. Or use Bearer token auth:</p>
+      <pre><code>{
+  &quot;mcpServers&quot;: {
+    &quot;shopify-store-intel&quot;: {
+      &quot;command&quot;: &quot;npx&quot;,
+      &quot;args&quot;: [
+        &quot;-y&quot;,
+        &quot;mcp-remote&quot;,
+        &quot;https://salmon-chaparral--shopify-store-intel.apify.actor/mcp&quot;,
+        &quot;--header&quot;,
+        &quot;Authorization: Bearer YOUR_APIFY_TOKEN&quot;
+      ]
+    }
+  }
+}</code></pre>
+
+      <h3>2. Cursor (<code>.cursor/mcp.json</code>)</h3>
+      <pre><code>{
+  &quot;mcpServers&quot;: {
+    &quot;shopify-store-intel&quot;: {
+      &quot;url&quot;: &quot;https://mcp.apify.com/?tools=salmon_chaparral/shopify-store-intel&quot;,
+      &quot;headers&quot;: {
+        &quot;Authorization&quot;: &quot;Bearer YOUR_APIFY_TOKEN&quot;
+      }
+    }
+  }
+}</code></pre>
+
+      <h3>3. VS Code Copilot (<code>.vscode/mcp.json</code>)</h3>
+      <pre><code>{
+  &quot;inputs&quot;: [
+    {
+      &quot;id&quot;: &quot;apify_token&quot;,
+      &quot;type&quot;: &quot;promptString&quot;,
+      &quot;description&quot;: &quot;Apify API Token&quot;,
+      &quot;password&quot;: true
+    }
+  ],
+  &quot;servers&quot;: {
+    &quot;shopify-store-intel&quot;: {
+      &quot;type&quot;: &quot;http&quot;,
+      &quot;url&quot;: &quot;https://mcp.apify.com/?tools=salmon_chaparral/shopify-store-intel&quot;,
+      &quot;headers&quot;: {
+        &quot;Authorization&quot;: &quot;Bearer ${input:apify_token}&quot;
+      }
+    }
+  }
+}</code></pre>
+
+      <h3>4. Claude Code CLI (Apify OAuth)</h3>
+      <pre><code>claude mcp add --transport http shopify-intel \
+  &quot;https://mcp.apify.com/?tools=salmon_chaparral/shopify-store-intel&quot;</code></pre>
+    </section>
+
+<!-- MCP-CONFIG-GENERATOR -->
+    <section class="panel" id="config-generator" aria-label="Interactive MCP Client Config Generator">
+      <h2>1-Click MCP Client Config Generator</h2>
+      <p class="note" style="margin-bottom:14px;">Pick Claude Desktop, Cursor, Windsurf, VS Code, or Cline and copy a verified Standby config:</p>
+      <div class="cfg-widget" data-mcp-config-generator data-slug="shopify-store-intel" data-title="Shopify Store Intel"></div>
+    </section>
+
+    <section class="panel">
+      <h2>Real Live JSON Output Sample (<code>allbirds.com</code>)</h2>
+      <p class="note" style="margin-bottom:10px;">Captured verbatim from live production run <code>W9052LHv8zLCWLgut</code> on <code>salmon_chaparral/shopify-store-intel</code> (855 ms pure-HTTP response, 9 live apps detected):</p>
+      <pre><code>{
+  &quot;recordType&quot;: &quot;store_profile&quot;,
+  &quot;status&quot;: &quot;ok&quot;,
+  &quot;domain&quot;: &quot;allbirds.com&quot;,
+  &quot;httpStatus&quot;: 200,
+  &quot;durationMs&quot;: 855,
+  &quot;isShopify&quot;: true,
+  &quot;myshopifyDomain&quot;: &quot;weareallbirds.myshopify.com&quot;,
+  &quot;shopId&quot;: &quot;11044168&quot;,
+  &quot;themeName&quot;: &quot;[DNAM Theme July 2026]&quot;,
+  &quot;currency&quot;: &quot;USD&quot;,
+  &quot;country&quot;: &quot;US&quot;,
+  &quot;appCount&quot;: 9,
+  &quot;appCategories&quot;: {
+    &quot;Accessibility, Privacy &amp; Consent&quot;: [&quot;Consentmo&quot;, &quot;OneTrust&quot;],
+    &quot;Analytics, Attribution &amp; Ads&quot;: [&quot;Elevar&quot;, &quot;Google Tag Manager&quot;, &quot;Microsoft Clarity&quot;, &quot;Triple Whale&quot;],
+    &quot;Email &amp; SMS Marketing&quot;: [&quot;Attentive&quot;],
+    &quot;Payments &amp; BNPL&quot;: [&quot;Shop Pay&quot;],
+    &quot;Upsell &amp; Conversion&quot;: [&quot;GovX ID&quot;]
+  },
+  &quot;installedApps&quot;: [
+    { &quot;name&quot;: &quot;Triple Whale&quot;, &quot;category&quot;: &quot;Analytics, Attribution &amp; Ads&quot;, &quot;evidence&quot;: &quot;link: https://api.config-security.com/&quot; },
+    { &quot;name&quot;: &quot;Attentive&quot;, &quot;category&quot;: &quot;Email &amp; SMS Marketing&quot;, &quot;evidence&quot;: &quot;asyncLoad: https://cdn.attn.tv/allbirds/dtag.js?shop=weareallbirds.myshopify.com&quot; },
+    { &quot;name&quot;: &quot;Shop Pay&quot;, &quot;category&quot;: &quot;Payments &amp; BNPL&quot;, &quot;evidence&quot;: &quot;script: https://shop.app/checkouts/internal/preloads.js?locale=en-US&amp;shop_id=11044168&quot; }
+  ],
+  &quot;profiledAt&quot;: &quot;2026-12-05T08:37:31.989Z&quot;
+}</code></pre>
+
+      <h3>High-Intent Agent Prompts</h3>
+      <pre><code>1. Call profile_shopify_store on "allbirds.com" and "gymshark.com" with includeCatalogAnalytics: true and compare their email/SMS stack, attribution pixels, and median prices.
+2. Call extract_shopify_products on "deathwishcoffee.com" with maxProducts: 50 and flag every SKU with a compare-at discount above 15% or out-of-stock variants.</code></pre>
+    </section>
+
+    <section class="panel">
+      <h2>Live One-Click Apify Store Tasks</h2>
+      <ul class="task-list">
+        <li><a href="https://apify.com/salmon_chaparral/shopify-store-intel/examples/shopify-app-stack-detector" target="_blank" rel="noopener">Shopify App &amp; Pixel Stack Detector (120+ Apps)</a></li>
+        <li><a href="https://apify.com/salmon_chaparral/shopify-store-intel/examples/shopify-product-catalog-exporter" target="_blank" rel="noopener">Shopify Product Catalog, SKU &amp; Pricing Exporter</a></li>
+        <li><a href="https://apify.com/salmon_chaparral/shopify-store-intel/examples/shopify-inventory-pricing-monitor" target="_blank" rel="noopener">Shopify Store Price &amp; Out-of-Stock Inventory Tracker</a></li>
+        <li><a href="https://apify.com/salmon_chaparral/shopify-store-intel/examples/shopify-theme-currency-detector" target="_blank" rel="noopener">Shopify Theme Detector, Currency &amp; Store Checker API</a></li>
+        <li><a href="https://apify.com/salmon_chaparral/shopify-store-intel/examples/shopify-marketing-pixels-tracker" target="_blank" rel="noopener">Shopify Marketing Pixels, Meta, GA4 &amp; Klaviyo Detector</a></li>
+      </ul>
+    </section>
+
+    <section class="panel">
+      <h2>Frequently Asked Questions</h2>
+      <details class="faq-item"><summary>How does Shopify Store Intel MCP compare to Store Leads or BuiltWith for live pricing and apps?</summary><p>Store Leads and BuiltWith charge $75-$295+/month for cached crawl databases that cannot export live variant-level SKU prices or stock status. Shopify Store Intel MCP inspects live storefronts on demand over pure HTTP for $0.003-$0.0015 per store profile and $0.0005-$0.0002 per product row, with $5/month free Apify credits.</p></details>
+      <details class="faq-item"><summary>Am I charged if a target domain is not on Shopify or returns 404?</summary><p>No. Non-Shopify domains, 404 responses, invalid URLs, and SSRF-blocked targets are returned cleanly with $0 Pay-Per-Event billing.</p></details>
+      <details class="faq-item"><summary>What proof is included for each detected Shopify app?</summary><p>Every entry in installedApps includes app name, category (Email &amp; SMS Marketing, Analytics &amp; Attribution, Payments &amp; BNPL, Support, Reviews, Consent), and the exact script, asyncLoad, link, or HTML evidence string observed on the live storefront.</p></details>
+      <details class="faq-item"><summary>Can I combine Shopify Store Intel with B2B Domain Enrichment in one MCP session?</summary><p>Yes. Use Apify tool bundling: https://mcp.apify.com/?tools=salmon_chaparral/shopify-store-intel,salmon_chaparral/domain-contact-tech-enricher to qualify DTC brands by app stack, pricing, and MX/SPF/DMARC deliverability in one agent workflow.</p></details>
+    </section>
+
+    <section class="panel">
+      <h2>More Commercial MCP Guides</h2>
+      <div class="sibling-links">
+        <a href="./ats-jobs-api-claude-cursor-mcp-comparison.html">Greenhouse, Lever &amp; Ashby Jobs API MCP Comparison</a>
+        <a href="./b2b-domain-enrichment-tech-stack-mcp-guide.html">B2B Domain Enrichment &amp; Tech Stack MCP vs Clearbit/BuiltWith</a>
+        <a href="./shopify-competitor-app-stack-audit-mcp.html">Competitor Shopify App Stack Audit Workflow</a>
+        <a href="../servers/shopify-store-intel.html">Shopify Store Intel Full Reference</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer wrap">
+    <span>Published by <a href="https://github.com/CraftCamp1">CraftCamp1</a> &middot; <a href="../">Hub</a> &middot; <a href="../llms.txt">llms.txt</a> &middot; <a href="../llms-full.txt">llms-full.txt</a> &middot; <a href="../sitemap.xml">sitemap.xml</a> &middot; <a href="https://craftcamp1.github.io/geminineon-jetbrains-plugins/" target="_blank" rel="noopener">GeminiNeon JetBrains Plugins (41)</a></span>
+  </footer>
+  <script src="../mcp-config.js"></script>
+</body>
+</html>

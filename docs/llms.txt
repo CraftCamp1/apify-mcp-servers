@@ -11,6 +11,9 @@
 
 ## Developer Guides
 
+- [Greenhouse, Lever & Ashby Jobs API for Claude Desktop & Cursor (MCP vs Scraping)](https://craftcamp1.github.io/apify-mcp-servers/guides/ats-jobs-api-claude-cursor-mcp-comparison.html)
+- [Shopify Store Catalog, Pricing & App Intelligence API via MCP (Claude & Cursor)](https://craftcamp1.github.io/apify-mcp-servers/guides/shopify-catalog-pricing-intelligence-mcp-guide.html)
+- [B2B Domain Contact, DNS Hygiene & Tech-Stack Enrichment MCP (vs Clearbit & BuiltWith)](https://craftcamp1.github.io/apify-mcp-servers/guides/b2b-domain-enrichment-tech-stack-mcp-guide.html)
 - [Connect Apify Remote MCP Servers to Claude Code, Cursor, VS Code, Windsurf & n8n](https://craftcamp1.github.io/apify-mcp-servers/guides/claude-code-apify-mcp-setup.html)
 - [Extract Live Greenhouse, Lever, Ashby & Workable Jobs from AI Agents via MCP](https://craftcamp1.github.io/apify-mcp-servers/guides/scrape-greenhouse-ashby-lever-jobs-mcp.html)
 - [Audit Competitor Shopify App Stacks, Pixels & Pricing with an MCP Server](https://craftcamp1.github.io/apify-mcp-servers/guides/shopify-competitor-app-stack-audit-mcp.html)

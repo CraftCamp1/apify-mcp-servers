@@ -1,0 +1,325 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Greenhouse, Lever &amp; Ashby Jobs API for Claude Desktop &amp; Cursor (MCP vs Scraping)</title>
+  <meta name="description" content="Compare pure-HTTP Multi-ATS MCP against headless browser scraping and enterprise job APIs. Copy-paste claude_desktop_config.json, Cursor, VS Code, and Apify OAuth configs with live Ashby/Greenhouse JSON output." />
+  <link rel="canonical" href="https://craftcamp1.github.io/apify-mcp-servers/guides/ats-jobs-api-claude-cursor-mcp-comparison.html" />
+  <meta property="og:type" content="article" />
+  <meta property="og:site_name" content="CraftCamp1 Apify Remote MCP Servers" />
+  <meta property="og:locale" content="en_US" />
+  <meta property="og:title" content="Greenhouse, Lever &amp; Ashby Jobs API for Claude Desktop &amp; Cursor (MCP vs Scraping)" />
+  <meta property="og:description" content="Compare pure-HTTP Multi-ATS MCP against headless browser scraping and enterprise job APIs. Copy-paste claude_desktop_config.json, Cursor, VS Code, and Apify OAuth configs with live Ashby/Greenhouse JSON output." />
+  <meta property="og:url" content="https://craftcamp1.github.io/apify-mcp-servers/guides/ats-jobs-api-claude-cursor-mcp-comparison.html" />
+  <meta property="og:image" content="https://craftcamp1.github.io/apify-mcp-servers/og-card.png" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:image:alt" content="Greenhouse, Lever &amp; Ashby Jobs API for Claude Desktop &amp; Cursor (MCP vs Scraping)" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Greenhouse, Lever &amp; Ashby Jobs API for Claude Desktop &amp; Cursor (MCP vs Scraping)" />
+  <meta name="twitter:description" content="Compare pure-HTTP Multi-ATS MCP against headless browser scraping and enterprise job APIs. Copy-paste claude_desktop_config.json, Cursor, VS Code, and Apify OAuth configs with live Ashby/Greenhouse JSON output." />
+  <meta name="twitter:image" content="https://craftcamp1.github.io/apify-mcp-servers/og-card.png" />
+  <link rel="stylesheet" href="../style.css" />
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "TechArticle",
+      "headline": "Greenhouse, Lever & Ashby Jobs API for Claude Desktop & Cursor (MCP vs Scraping)",
+      "description": "Compare pure-HTTP Multi-ATS MCP against headless browser scraping and enterprise job APIs. Copy-paste claude_desktop_config.json, Cursor, VS Code, and Apify OAuth configs with live Ashby/Greenhouse JSON output.",
+      "url": "https://craftcamp1.github.io/apify-mcp-servers/guides/ats-jobs-api-claude-cursor-mcp-comparison.html",
+      "datePublished": "2026-12-05",
+      "dateModified": "2026-12-05",
+      "author": {
+        "@type": "Organization",
+        "name": "CraftCamp1",
+        "url": "https://github.com/CraftCamp1"
+      }
+    },
+    {
+      "@type": "HowTo",
+      "name": "Connect Greenhouse, Lever & Ashby Jobs API to Claude Desktop, Cursor, and VS Code via MCP",
+      "description": "Connect the hosted Multi-ATS Career Jobs MCP server to Claude Desktop, Cursor, or VS Code and query normalized live job postings across 7 ATS platforms.",
+      "step": [
+        {
+          "@type": "HowToStep",
+          "position": 1,
+          "name": "Pick Apify OAuth 2.1 or a Bearer API token",
+          "text": "Sign in via Apify OAuth at https://mcp.apify.com/?tools=salmon_chaparral/ats-career-jobs-mcp or copy a free-tier API token ($5/month credit) from console.apify.com/settings/integrations."
+        },
+        {
+          "@type": "HowToStep",
+          "position": 2,
+          "name": "Add the remote MCP server to Claude Desktop, Cursor, or VS Code",
+          "text": "Paste the claude_desktop_config.json, .cursor/mcp.json, or .vscode/mcp.json snippet pointing to https://mcp.apify.com/?tools=salmon_chaparral/ats-career-jobs-mcp or the direct Standby URL."
+        },
+        {
+          "@type": "HowToStep",
+          "position": 3,
+          "name": "Detect company ATS boards automatically",
+          "text": "Ask your AI agent to call detect_company_ats with plain domains like linear.app, figma.com, or stripe.com to resolve each provider and board slug without manual URL hunting."
+        },
+        {
+          "@type": "HowToStep",
+          "position": 4,
+          "name": "Extract filtered live jobs into normalized JSON",
+          "text": "Call extract_company_jobs or search_jobs_across_companies with keywords, locationFilter, departmentFilter, and remoteOnly to pull structured 20-field JSON records."
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Why use an ATS JSON API MCP server instead of Playwright or Puppeteer job scrapers?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Greenhouse, Lever, Ashby, SmartRecruiters, Workable, Recruitee, and Teamtailor expose official public JSON/RSS endpoints. Querying them over pure HTTP at 256 MB RAM avoids headless Chrome memory costs, CSS selector breakage, and CAPTCHAs while returning normalized 20-field job records in under 2 seconds."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How much does Multi-ATS Career Jobs MCP cost per 1,000 job postings?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Pay-Per-Event pricing is $0.0015 per job on Apify Free down to $0.0008 per job on paid tiers ($0.80-$1.50 per 1,000 jobs) and $0.001-$0.0005 per ATS detection. Every Apify account includes $5/month in free credits, and empty searches or unreachable domains incur $0."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Does it work natively in Claude Desktop without writing custom glue code?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. Add https://mcp.apify.com/?tools=salmon_chaparral/ats-career-jobs-mcp in Claude Desktop Settings -> Connectors -> Add custom connector for interactive OAuth 2.1, or paste the claude_desktop_config.json mcp-remote snippet for Bearer token auth."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Which ATS platforms are supported out of the box?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Greenhouse, Lever (US and EU), Ashby, SmartRecruiters, Workable, Recruitee, Teamtailor, plus automatic Schema.org JobPosting JSON-LD fallback for custom career sites."
+          }
+        }
+      ]
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Apify Remote MCP Servers",
+          "item": "https://craftcamp1.github.io/apify-mcp-servers/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Greenhouse, Lever & Ashby Jobs API for Claude Desktop & Cursor (MCP vs Scraping)",
+          "item": "https://craftcamp1.github.io/apify-mcp-servers/guides/ats-jobs-api-claude-cursor-mcp-comparison.html"
+        }
+      ]
+    }
+  ]
+}
+  </script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="wrap">
+      <nav class="breadcrumb" aria-label="Breadcrumb">
+        <a href="../">&larr; All Remote MCP Servers</a> &middot;
+        <a href="../servers/ats-career-jobs-mcp.html">Server Reference</a> &middot;
+        <a href="../llms.txt">llms.txt</a> &middot;
+        <a href="../llms-full.txt">llms-full.txt</a>
+      </nav>
+      <div class="card-top">
+        <div>
+          <div class="eyebrow">Commercial Comparison &amp; Setup Guide &middot; Multi-ATS Career Jobs MCP</div>
+          <h1>Greenhouse, Lever &amp; Ashby Jobs API for Claude Desktop &amp; Cursor</h1>
+        </div>
+        <a href="https://glama.ai/mcp/connectors/io.github.CraftCamp1/ats-career-jobs-mcp" target="_blank" rel="noopener">
+          <img src="https://glama.ai/mcp/connectors/io.github.CraftCamp1/ats-career-jobs-mcp/badges/score.svg" alt="Multi-ATS Career Jobs MCP Glama connector" height="24" />
+        </a>
+      </div>
+      <p class="lead">Pull real-time, normalized job postings directly from 7 public ATS JSON APIs inside Claude Desktop, Cursor, VS Code, or Claude Code &mdash; 256 MB pure HTTP, $0 on empty/failed domains, and $5/month free Apify tier.</p>
+      <div class="header-actions">
+        <a class="btn btn-primary" href="https://apify.com/salmon_chaparral/ats-career-jobs-mcp" target="_blank" rel="noopener">Try Live on Apify Store</a>
+        <a class="btn btn-secondary" href="../servers/ats-career-jobs-mcp.html">Full Tool Reference</a>
+        <a class="btn btn-secondary" href="https://glama.ai/mcp/connectors/io.github.CraftCamp1/ats-career-jobs-mcp" target="_blank" rel="noopener">Glama Connector</a>
+      </div>
+    </div>
+  </header>
+
+  <main class="wrap page-main">
+    <section class="panel">
+      <h2>Multi-ATS MCP vs Headless Scraping vs Paid Job Aggregator APIs</h2>
+      <div class="table-wrap">
+        <table class="tool-table">
+          <thead>
+            <tr><th>Approach</th><th>Pricing Model</th><th>ATS Auto-Detection</th><th>Compute &amp; Latency</th><th>MCP Ready (Claude / Cursor)</th></tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><strong>Multi-ATS Career Jobs MCP (Apify)</strong></td>
+              <td>$0.0015&ndash;$0.0008 / job ($5/mo free tier; $0 on errors)</td>
+              <td>Built-in (7 ATS + JSON-LD from bare domains)</td>
+              <td>256 MB pure HTTP, &lt;2s response, zero proxies</td>
+              <td>Native Streamable HTTP + Apify OAuth 2.1</td>
+            </tr>
+            <tr>
+              <td><strong>DIY Playwright / Puppeteer Scraper</strong></td>
+              <td>2&ndash;4 GB RAM container + residential proxies + maintenance</td>
+              <td>Manual per-company URL &amp; DOM selectors</td>
+              <td>10&ndash;30s cold start, breaks on UI redesigns</td>
+              <td>Requires custom MCP wrapper &amp; hosting</td>
+            </tr>
+            <tr>
+              <td><strong>Enterprise Job Feed APIs (Theirstack, Coresignal, etc.)</strong></td>
+              <td>$199&ndash;$1,500+/mo subscription commitments</td>
+              <td>Pre-indexed (24&ndash;72h stale lag)</td>
+              <td>REST API (no live on-demand board refresh)</td>
+              <td>Usually REST-only without OAuth MCP</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <section class="panel">
+      <h2>Copy-Paste MCP Client Configurations</h2>
+      <p class="note" style="margin-bottom:12px;"><strong>Apify OAuth 2.1 URL (zero token paste):</strong> <code>https://mcp.apify.com/?tools=salmon_chaparral/ats-career-jobs-mcp</code><br /><strong>Direct Standby URL (Bearer auth):</strong> <code>https://salmon-chaparral--ats-career-jobs-mcp.apify.actor/mcp</code></p>
+
+      <h3>1. Claude Desktop (<code>claude_desktop_config.json</code>)</h3>
+      <p class="note" style="margin-bottom:8px;">Native OAuth: open <strong>Settings &rarr; Connectors &rarr; Add custom connector</strong> and paste <code>https://mcp.apify.com/?tools=salmon_chaparral/ats-career-jobs-mcp</code>. For Bearer token config in <code>claude_desktop_config.json</code>:</p>
+      <pre><code>{
+  &quot;mcpServers&quot;: {
+    &quot;ats-career-jobs-mcp&quot;: {
+      &quot;command&quot;: &quot;npx&quot;,
+      &quot;args&quot;: [
+        &quot;-y&quot;,
+        &quot;mcp-remote&quot;,
+        &quot;https://salmon-chaparral--ats-career-jobs-mcp.apify.actor/mcp&quot;,
+        &quot;--header&quot;,
+        &quot;Authorization: Bearer YOUR_APIFY_TOKEN&quot;
+      ]
+    }
+  }
+}</code></pre>
+
+      <h3>2. Cursor (<code>.cursor/mcp.json</code>)</h3>
+      <pre><code>{
+  &quot;mcpServers&quot;: {
+    &quot;ats-career-jobs&quot;: {
+      &quot;url&quot;: &quot;https://mcp.apify.com/?tools=salmon_chaparral/ats-career-jobs-mcp&quot;,
+      &quot;headers&quot;: {
+        &quot;Authorization&quot;: &quot;Bearer YOUR_APIFY_TOKEN&quot;
+      }
+    }
+  }
+}</code></pre>
+
+      <h3>3. VS Code Copilot (<code>.vscode/mcp.json</code>)</h3>
+      <pre><code>{
+  &quot;inputs&quot;: [
+    {
+      &quot;id&quot;: &quot;apify_token&quot;,
+      &quot;type&quot;: &quot;promptString&quot;,
+      &quot;description&quot;: &quot;Apify API Token&quot;,
+      &quot;password&quot;: true
+    }
+  ],
+  &quot;servers&quot;: {
+    &quot;ats-career-jobs&quot;: {
+      &quot;type&quot;: &quot;http&quot;,
+      &quot;url&quot;: &quot;https://mcp.apify.com/?tools=salmon_chaparral/ats-career-jobs-mcp&quot;,
+      &quot;headers&quot;: {
+        &quot;Authorization&quot;: &quot;Bearer ${input:apify_token}&quot;
+      }
+    }
+  }
+}</code></pre>
+
+      <h3>4. Claude Code CLI (Apify OAuth)</h3>
+      <pre><code>claude mcp add --transport http ats-career-jobs \
+  &quot;https://mcp.apify.com/?tools=salmon_chaparral/ats-career-jobs-mcp&quot;</code></pre>
+    </section>
+
+<!-- MCP-CONFIG-GENERATOR -->
+    <section class="panel" id="config-generator" aria-label="Interactive MCP Client Config Generator">
+      <h2>1-Click MCP Client Config Generator</h2>
+      <p class="note" style="margin-bottom:14px;">Switch between Claude Desktop, Cursor, Windsurf, VS Code, and Cline and copy a ready-to-paste config:</p>
+      <div class="cfg-widget" data-mcp-config-generator data-slug="ats-career-jobs-mcp" data-title="Multi-ATS Career Jobs MCP"></div>
+    </section>
+
+    <section class="panel">
+      <h2>Real Live JSON Output Sample</h2>
+      <p class="note" style="margin-bottom:10px;">Captured verbatim from live production run <code>hplqhf3a7KjtaINvl</code> on <code>salmon_chaparral/ats-career-jobs-mcp</code> (Ashby board <code>ashby:linear</code>, 20 normalized fields):</p>
+      <pre><code>{
+  &quot;id&quot;: &quot;ashby:linear:d3bc1ced-3ce4-4086-a050-555055dbb1ff&quot;,
+  &quot;title&quot;: &quot;Senior / Staff Fullstack Engineer&quot;,
+  &quot;company&quot;: &quot;Linear&quot;,
+  &quot;atsProvider&quot;: &quot;ashby&quot;,
+  &quot;boardSlug&quot;: &quot;linear&quot;,
+  &quot;location&quot;: &quot;Europe&quot;,
+  &quot;isRemote&quot;: true,
+  &quot;workplaceType&quot;: &quot;remote&quot;,
+  &quot;department&quot;: &quot;Product / Engineering&quot;,
+  &quot;employmentType&quot;: &quot;Full-time&quot;,
+  &quot;salaryMin&quot;: null,
+  &quot;salaryMax&quot;: null,
+  &quot;salaryCurrency&quot;: null,
+  &quot;salaryRaw&quot;: null,
+  &quot;postedAt&quot;: &quot;2021-04-27T20:13:45.158Z&quot;,
+  &quot;updatedAt&quot;: null,
+  &quot;applyUrl&quot;: &quot;https://jobs.ashbyhq.com/linear/d3bc1ced-3ce4-4086-a050-555055dbb1ff/application&quot;,
+  &quot;jobUrl&quot;: &quot;https://jobs.ashbyhq.com/linear/d3bc1ced-3ce4-4086-a050-555055dbb1ff&quot;,
+  &quot;descriptionText&quot;: null,
+  &quot;extractedAt&quot;: &quot;2026-12-05T08:36:10.993Z&quot;
+}</code></pre>
+
+      <h3>High-Intent Agent Prompts That Work Out of the Box</h3>
+      <pre><code>1. Call detect_company_ats on ["linear.app", "figma.com", "ramp.com", "vercel.com"] and return a table of ATS providers and board slugs.
+2. Call search_jobs_across_companies on ["ashby:linear", "greenhouse:figma", "ashby:ramp"] with query "staff,backend" and remoteOnly: true.</code></pre>
+    </section>
+
+    <section class="panel">
+      <h2>Live One-Click Apify Store Tasks</h2>
+      <p class="note">Need scheduled batch CSV/JSON exports or webhooks instead of interactive MCP? Run any pre-built public task:</p>
+      <ul class="task-list">
+        <li><a href="https://apify.com/salmon_chaparral/ats-career-jobs-mcp/examples/greenhouse-jobs-extractor" target="_blank" rel="noopener">Greenhouse Job Board Scraper &amp; JSON API Extractor</a></li>
+        <li><a href="https://apify.com/salmon_chaparral/ats-career-jobs-mcp/examples/ashby-lever-jobs-extractor" target="_blank" rel="noopener">Ashby &amp; Lever Career Site Jobs Scraper &amp; API</a></li>
+        <li><a href="https://apify.com/salmon_chaparral/ats-career-jobs-mcp/examples/workable-smartrecruiters-jobs-extractor" target="_blank" rel="noopener">Workable &amp; SmartRecruiters Career Jobs Scraper &amp; API</a></li>
+        <li><a href="https://apify.com/salmon_chaparral/ats-career-jobs-mcp/examples/company-career-page-ats-detector" target="_blank" rel="noopener">Company Career Page ATS Detector &amp; Job Feed Finder</a></li>
+        <li><a href="https://apify.com/salmon_chaparral/ats-career-jobs-mcp/examples/remote-tech-jobs-ats-aggregator" target="_blank" rel="noopener">Remote Tech Jobs Multi-ATS Aggregator &amp; JSON API</a></li>
+      </ul>
+    </section>
+
+    <section class="panel">
+      <h2>Frequently Asked Questions</h2>
+      <details class="faq-item"><summary>Why use an ATS JSON API MCP server instead of Playwright or Puppeteer job scrapers?</summary><p>Greenhouse, Lever, Ashby, SmartRecruiters, Workable, Recruitee, and Teamtailor expose official public JSON/RSS endpoints. Querying them over pure HTTP at 256 MB RAM avoids headless Chrome memory costs, CSS selector breakage, and CAPTCHAs while returning normalized 20-field job records in under 2 seconds.</p></details>
+      <details class="faq-item"><summary>How much does Multi-ATS Career Jobs MCP cost per 1,000 job postings?</summary><p>Pay-Per-Event pricing is $0.0015 per job on Apify Free down to $0.0008 per job on paid tiers ($0.80-$1.50 per 1,000 jobs) and $0.001-$0.0005 per ATS detection. Every Apify account includes $5/month in free credits, and empty searches or unreachable domains incur $0.</p></details>
+      <details class="faq-item"><summary>Does it work natively in Claude Desktop without writing custom glue code?</summary><p>Yes. Add https://mcp.apify.com/?tools=salmon_chaparral/ats-career-jobs-mcp in Claude Desktop Settings -&gt; Connectors -&gt; Add custom connector for interactive OAuth 2.1, or paste the claude_desktop_config.json mcp-remote snippet for Bearer token auth.</p></details>
+      <details class="faq-item"><summary>Which ATS platforms are supported out of the box?</summary><p>Greenhouse, Lever (US and EU), Ashby, SmartRecruiters, Workable, Recruitee, Teamtailor, plus automatic Schema.org JobPosting JSON-LD fallback for custom career sites.</p></details>
+    </section>
+
+    <section class="panel">
+      <h2>More Commercial MCP Guides</h2>
+      <div class="sibling-links">
+        <a href="./shopify-catalog-pricing-intelligence-mcp-guide.html">Shopify Catalog, Pricing &amp; App Intelligence MCP Guide</a>
+        <a href="./b2b-domain-enrichment-tech-stack-mcp-guide.html">B2B Domain Enrichment &amp; Tech Stack MCP vs Clearbit/BuiltWith</a>
+        <a href="./claude-code-apify-mcp-setup.html">Connect Apify Remote MCP Servers to Claude Code, Cursor &amp; VS Code</a>
+        <a href="../servers/ats-career-jobs-mcp.html">Multi-ATS Career Jobs MCP Full Reference</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer wrap">
+    <span>Published by <a href="https://github.com/CraftCamp1">CraftCamp1</a> &middot; <a href="../">Hub</a> &middot; <a href="../llms.txt">llms.txt</a> &middot; <a href="../llms-full.txt">llms-full.txt</a> &middot; <a href="../sitemap.xml">sitemap.xml</a> &middot; <a href="https://craftcamp1.github.io/geminineon-jetbrains-plugins/" target="_blank" rel="noopener">GeminiNeon JetBrains Plugins (41)</a></span>
+  </footer>
+  <script src="../mcp-config.js"></script>
+</body>
+</html>

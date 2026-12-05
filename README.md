@@ -2,7 +2,7 @@
 
 Hosted, stateless **Streamable HTTP MCP servers** powered by [Apify](https://apify.com/salmon_chaparral) and listed on the [Official MCP Registry](https://registry.modelcontextprotocol.io/v0/servers?search=CraftCamp1). Connect from **Claude Code**, **Cursor**, **VS Code**, **Windsurf**, or **n8n** via native Apify OAuth or an Apify API token—zero local setup, zero browser overhead.
 
-**Docs & Directory Hub:** [craftcamp1.github.io/apify-mcp-servers](https://craftcamp1.github.io/apify-mcp-servers/)
+**Docs & Directory Hub:** [craftcamp1.github.io/apify-mcp-servers](https://craftcamp1.github.io/apify-mcp-servers/) · **Guides:** [ATS Jobs API MCP vs Scraping](https://craftcamp1.github.io/apify-mcp-servers/guides/ats-jobs-api-claude-cursor-mcp-comparison.html) · [Shopify Catalog & App Intel MCP](https://craftcamp1.github.io/apify-mcp-servers/guides/shopify-catalog-pricing-intelligence-mcp-guide.html) · [B2B Domain Enrichment MCP](https://craftcamp1.github.io/apify-mcp-servers/guides/b2b-domain-enrichment-tech-stack-mcp-guide.html)
 
 ## Live Remote MCP Servers
 
@@ -24,6 +24,27 @@ Hosted, stateless **Streamable HTTP MCP servers** powered by [Apify](https://api
 All endpoints use **Streamable HTTP** (`https://mcp.apify.com/?tools=salmon_chaparral/<slug>`) with native **Apify OAuth** (interactive sign-in in Claude Code / Cursor / VS Code) or a Bearer token (`Authorization: Bearer <APIFY_TOKEN>` from [Apify Integrations](https://console.apify.com/settings/integrations)).
 
 Direct Standby MCP URLs (`https://salmon-chaparral--<slug>.apify.actor/mcp`) are also available for Bearer-token clients.
+
+### Claude Desktop (`claude_desktop_config.json` or Native OAuth Connector)
+
+In Claude Desktop **Settings -> Connectors -> Add custom connector**, paste `https://mcp.apify.com/?tools=salmon_chaparral/<slug>` for native Apify OAuth 2.1, or configure Bearer auth via `mcp-remote`:
+
+```json
+{
+  "mcpServers": {
+    "ats-career-jobs-mcp": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "mcp-remote",
+        "https://salmon-chaparral--ats-career-jobs-mcp.apify.actor/mcp",
+        "--header",
+        "Authorization: Bearer YOUR_APIFY_TOKEN"
+      ]
+    }
+  }
+}
+```
 
 ### Claude Code
 
