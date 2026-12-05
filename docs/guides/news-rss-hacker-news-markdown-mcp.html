@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Monitor Google News, RSS/Atom Feeds &amp; Hacker News + Extract Markdown via MCP</title>
+  <meta name="description" content="How to build AI news monitoring and RAG ingestion pipelines with Google News RSS, Hacker News Algolia, multi-feed RSS auto-discovery, and clean Markdown article extraction via MCP." />
+  <link rel="canonical" href="https://craftcamp1.github.io/apify-mcp-servers/guides/news-rss-hacker-news-markdown-mcp.html" />
+  <meta property="og:type" content="article" />
+  <meta property="og:site_name" content="CraftCamp1 Apify Remote MCP Servers" />
+  <meta property="og:locale" content="en_US" />
+  <meta property="og:title" content="Monitor Google News, RSS/Atom Feeds &amp; Hacker News + Extract Markdown via MCP" />
+  <meta property="og:description" content="How to build AI news monitoring and RAG ingestion pipelines with Google News RSS, Hacker News Algolia, multi-feed RSS auto-discovery, and clean Markdown article extraction via MCP." />
+  <meta property="og:url" content="https://craftcamp1.github.io/apify-mcp-servers/guides/news-rss-hacker-news-markdown-mcp.html" />
+  <meta property="og:image" content="https://craftcamp1.github.io/apify-mcp-servers/og-card.png" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:image:alt" content="Monitor Google News, RSS/Atom Feeds &amp; Hacker News + Extract Markdown via MCP" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Monitor Google News, RSS/Atom Feeds &amp; Hacker News + Extract Markdown via MCP" />
+  <meta name="twitter:description" content="How to build AI news monitoring and RAG ingestion pipelines with Google News RSS, Hacker News Algolia, multi-feed RSS auto-discovery, and clean Markdown article extraction via MCP." />
+  <meta name="twitter:image" content="https://craftcamp1.github.io/apify-mcp-servers/og-card.png" />
+  <link rel="stylesheet" href="../style.css" />
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "TechArticle",
+      "headline": "Monitor Google News, RSS/Atom Feeds & Hacker News + Extract Markdown via MCP",
+      "description": "How to build AI news monitoring and RAG ingestion pipelines with Google News RSS, Hacker News Algolia, multi-feed RSS auto-discovery, and clean Markdown article extraction via MCP.",
+      "url": "https://craftcamp1.github.io/apify-mcp-servers/guides/news-rss-hacker-news-markdown-mcp.html",
+      "datePublished": "2026-12-05",
+      "dateModified": "2026-12-05",
+      "author": {
+        "@type": "Organization",
+        "name": "CraftCamp1",
+        "url": "https://github.com/CraftCamp1"
+      }
+    },
+    {
+      "@type": "HowTo",
+      "name": "Monitor Google News, RSS/Atom Feeds & Hacker News + Extract Markdown via MCP",
+      "description": "How to build AI news monitoring and RAG ingestion pipelines with Google News RSS, Hacker News Algolia, multi-feed RSS auto-discovery, and clean Markdown article extraction via MCP.",
+      "step": [
+        {
+          "@type": "HowToStep",
+          "position": 1,
+          "name": "Connect News, RSS & Article Extractor MCP",
+          "text": "Add `https://mcp.apify.com/?tools=salmon_chaparral/news-rss-article-mcp` to Claude Code, Cursor, VS Code, or n8n."
+        },
+        {
+          "@type": "HowToStep",
+          "position": 2,
+          "name": "Monitor Google News & Hacker News by recency",
+          "text": "Call `search_google_news` with `sinceHours` and `country`, or `search_hacker_news` with `minPoints` to surface high-signal stories."
+        },
+        {
+          "@type": "HowToStep",
+          "position": 3,
+          "name": "Aggregate RSS, Atom & JSON Feeds with auto-discovery",
+          "text": "Pass feed URLs or site homepages to `read_rss_feeds` for deduplicated items with optional keyword filters."
+        },
+        {
+          "@type": "HowToStep",
+          "position": 4,
+          "name": "Extract clean Markdown for LLM context",
+          "text": "Call `extract_article_markdown` to strip boilerplate HTML and return clean Markdown, author, date, reading time, and JSON-LD NewsArticle metadata."
+        }
+      ]
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Apify Remote MCP Servers",
+          "item": "https://craftcamp1.github.io/apify-mcp-servers/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Monitor Google News, RSS/Atom Feeds & Hacker News + Extract Markdown via MCP",
+          "item": "https://craftcamp1.github.io/apify-mcp-servers/guides/news-rss-hacker-news-markdown-mcp.html"
+        }
+      ]
+    }
+  ]
+}
+  </script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="wrap">
+      <nav class="breadcrumb" aria-label="Breadcrumb">
+        <a href="../">&larr; All Remote MCP Servers</a> &middot;
+        <a href="../servers/news-rss-article-mcp.html">Server Reference</a> &middot;
+        <a href="../llms.txt">llms.txt</a> &middot;
+        <a href="../llms-full.txt">llms-full.txt</a>
+      </nav>
+      <div class="eyebrow">MCP Integration Guide &middot; Pure-HTTP Apify Remote MCP</div>
+      <h1>Monitor Google News, RSS/Atom Feeds &amp; Hacker News + Extract Markdown via MCP</h1>
+      <p class="lead">Replace brittle news scrapers with one pure-HTTP MCP server for Google News RSS, Hacker News Algolia search, RSS/Atom/JSON Feed aggregation, and clean Markdown extraction.</p>
+      <div class="header-actions">
+        <a class="btn btn-primary" href="https://apify.com/salmon_chaparral/news-rss-article-mcp" target="_blank" rel="noopener">Try Live on Apify Store</a>
+        <a class="btn btn-secondary" href="../servers/news-rss-article-mcp.html">Full Tool Reference</a>
+        <a class="btn btn-secondary" href="https://github.com/CraftCamp1/apify-mcp-servers" target="_blank" rel="noopener">GitHub Repo</a>
+      </div>
+    </div>
+  </header>
+
+  <main class="wrap page-main">
+    <section class="panel">
+      <h2>Step-by-Step Workflow</h2>
+      <ol class="task-list">
+        <li><strong>Connect News, RSS &amp; Article Extractor MCP:</strong> Add `https://mcp.apify.com/?tools=salmon_chaparral/news-rss-article-mcp` to Claude Code, Cursor, VS Code, or n8n.</li>
+        <li><strong>Monitor Google News &amp; Hacker News by recency:</strong> Call `search_google_news` with `sinceHours` and `country`, or `search_hacker_news` with `minPoints` to surface high-signal stories.</li>
+        <li><strong>Aggregate RSS, Atom &amp; JSON Feeds with auto-discovery:</strong> Pass feed URLs or site homepages to `read_rss_feeds` for deduplicated items with optional keyword filters.</li>
+        <li><strong>Extract clean Markdown for LLM context:</strong> Call `extract_article_markdown` to strip boilerplate HTML and return clean Markdown, author, date, reading time, and JSON-LD NewsArticle metadata.</li>
+      </ol>
+    </section>
+
+    <section class="panel">
+      <h2>Copy-Paste Setup &amp; Examples</h2>
+      <h3>Add to Claude Code</h3>
+      <pre><code>claude mcp add --transport http news-rss-article \
+  &quot;https://mcp.apify.com/?tools=salmon_chaparral/news-rss-article-mcp&quot;</code></pre>
+      <h3>Example Agent Prompt</h3>
+      <pre><code>Find Hacker News stories about MCP servers with at least 50 points in the last 72 hours, then extract clean Markdown from the top 2 linked articles.</code></pre>
+      <h3>Example Tool Arguments (search_hacker_news)</h3>
+      <pre><code>{
+  &quot;query&quot;: &quot;MCP server&quot;,
+  &quot;sortBy&quot;: &quot;date&quot;,
+  &quot;minPoints&quot;: 50,
+  &quot;sinceHours&quot;: 72,
+  &quot;limit&quot;: 10
+}</code></pre>
+    </section>
+
+    <section class="panel">
+      <h2>One-Click Apify Store Tasks</h2>
+      <p class="note">Pre-configured Apify Store tasks you can run directly in the browser or via REST API:</p>
+      <ul class="task-list">
+        <li><a href="https://apify.com/salmon_chaparral/news-rss-article-mcp/examples/google-news-rss-keyword-monitor" target="_blank" rel="noopener">Google News RSS Keyword Monitor &amp; Headline Scraper</a></li>
+        <li><a href="https://apify.com/salmon_chaparral/news-rss-article-mcp/examples/rss-atom-feed-markdown-extractor" target="_blank" rel="noopener">RSS &amp; Atom Feed Aggregator + Markdown Article Scraper</a></li>
+        <li><a href="https://apify.com/salmon_chaparral/news-rss-article-mcp/examples/hacker-news-algolia-story-scraper" target="_blank" rel="noopener">Hacker News Algolia Story &amp; Keyword Scraper API</a></li>
+      </ul>
+    </section>
+
+    <section class="panel">
+      <h2>More MCP Guides</h2>
+      <div class="sibling-links">
+        <a href="./claude-code-apify-mcp-setup.html">Connect Apify Remote MCP Servers to Claude Code, Cursor, VS Code, Windsurf &amp; n8n</a>
+        <a href="./scrape-greenhouse-ashby-lever-jobs-mcp.html">Extract Live Greenhouse, Lever, Ashby &amp; Workable Jobs from AI Agents via MCP</a>
+        <a href="./shopify-competitor-app-stack-audit-mcp.html">Audit Competitor Shopify App Stacks, Pixels &amp; Pricing with an MCP Server</a>
+        <a href="./audit-llms-txt-ai-seo-readiness.html">Audit Technical SEO, XML Sitemaps, robots.txt AI Crawlers &amp; llms.txt via MCP</a>
+        <a href="./enrich-b2b-domains-mx-dmarc-tech-stack.html">Enrich B2B Domains with Emails, DNS MX/SPF/DMARC Hygiene &amp; Tech Stacks via MCP</a>
+        <a href="./sec-edgar-filings-xbrl-form4-mcp.html">Query SEC EDGAR 10-K/10-Q Filings, XBRL Financials, Form 4 &amp; Form D via MCP</a>
+        <a href="./polymarket-kalshi-prediction-markets-mcp.html">Track Polymarket &amp; Kalshi Odds, L2 Orderbooks &amp; Arbitrage Spreads via MCP</a>
+        <a href="./substack-newsletters-podcast-host-emails-mcp.html">Find Podcast Host RSS Emails &amp; Extract Substack Newsletters via MCP</a>
+        <a href="./chrome-vscode-wordpress-extension-intel-mcp.html">Mine High-Install Low-Rating Chrome, Firefox, VS Code &amp; WordPress Plugins via MCP</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer wrap">
+    <span>Published by <a href="https://github.com/CraftCamp1">CraftCamp1</a> &middot; <a href="../">Hub</a> &middot; <a href="../llms.txt">llms.txt</a> &middot; <a href="../llms-full.txt">llms-full.txt</a> &middot; <a href="../sitemap.xml">sitemap.xml</a> &middot; <a href="https://craftcamp1.github.io/geminineon-jetbrains-plugins/" target="_blank" rel="noopener">GeminiNeon JetBrains Plugins (41)</a></span>
+  </footer>
+</body>
+</html>

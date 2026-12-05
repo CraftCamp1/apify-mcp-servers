@@ -19,8 +19,17 @@ test('resolveEndpoint returns OAuth proxy and direct Standby URLs', () => {
     resolveEndpoint('shopify-store-intel', { direct: true }),
     'https://salmon-chaparral--shopify-store-intel.apify.actor/mcp',
   );
+  assert.equal(
+    resolveEndpoint('sec-edgar-filings-mcp'),
+    'https://mcp.apify.com/?tools=salmon_chaparral/sec-edgar-filings-mcp',
+  );
+  assert.equal(
+    resolveEndpoint('prediction-markets-mcp', { direct: true }),
+    'https://salmon-chaparral--prediction-markets-mcp.apify.actor/mcp',
+  );
   assert.match(resolveEndpoint('all'), /^https:\/\/mcp\.apify\.com\/\?tools=salmon_chaparral\//);
-  assert.equal(Object.keys(SERVERS).length, 5);
+  assert.equal(resolveEndpoint('all').split(',').length, 10);
+  assert.equal(Object.keys(SERVERS).length, 10);
   assert.throws(() => resolveEndpoint('does-not-exist'), /Unknown server/);
 });
 

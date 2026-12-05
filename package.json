@@ -1,7 +1,7 @@
 {
   "name": "apify-mcp-servers",
-  "version": "1.0.0",
-  "description": "Zero-dependency stdio-to-Streamable-HTTP MCP launcher and configuration hub for CraftCamp1 / salmon_chaparral hosted Apify MCP servers.",
+  "version": "1.1.0",
+  "description": "Zero-dependency stdio-to-Streamable-HTTP MCP launcher and configuration hub for 10 CraftCamp1 / salmon_chaparral hosted Apify MCP servers.",
   "type": "module",
   "bin": {
     "apify-mcp-servers": "./bin/apify-mcp.mjs"

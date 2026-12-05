@@ -1,0 +1,321 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>SEC EDGAR 10-K/10-Q/8-K Filings, XBRL Financials, Form 4 &amp; Form D MCP Server</title>
+  <meta name="description" content="Official pure-HTTP SEC EDGAR MCP server for 10-K/10-Q/8-K filings, normalized US-GAAP XBRL financials, parsed Form 4 insider trades, Form D startup raises, and EFTS search." />
+  <link rel="canonical" href="https://craftcamp1.github.io/apify-mcp-servers/servers/sec-edgar-filings-mcp.html" />
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="CraftCamp1 Apify Remote MCP Servers" />
+  <meta property="og:locale" content="en_US" />
+  <meta property="og:title" content="SEC EDGAR 10-K/10-Q/8-K Filings, XBRL Financials, Form 4 &amp; Form D MCP Server" />
+  <meta property="og:description" content="Official pure-HTTP SEC EDGAR MCP server for 10-K/10-Q/8-K filings, normalized US-GAAP XBRL financials, parsed Form 4 insider trades, Form D startup raises, and EFTS search." />
+  <meta property="og:url" content="https://craftcamp1.github.io/apify-mcp-servers/servers/sec-edgar-filings-mcp.html" />
+  <meta property="og:image" content="https://craftcamp1.github.io/apify-mcp-servers/og-card.png" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:image:alt" content="SEC EDGAR 10-K/10-Q/8-K Filings, XBRL Financials, Form 4 &amp; Form D MCP Server" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="SEC EDGAR 10-K/10-Q/8-K Filings, XBRL Financials, Form 4 &amp; Form D MCP Server" />
+  <meta name="twitter:description" content="Official pure-HTTP SEC EDGAR MCP server for 10-K/10-Q/8-K filings, normalized US-GAAP XBRL financials, parsed Form 4 insider trades, Form D startup raises, and EFTS search." />
+  <meta name="twitter:image" content="https://craftcamp1.github.io/apify-mcp-servers/og-card.png" />
+  <link rel="stylesheet" href="../style.css" />
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "SoftwareApplication",
+      "name": "SEC EDGAR Filings, XBRL, Form 4 & Form D Intel (MCP)",
+      "applicationCategory": "FinanceApplication",
+      "operatingSystem": "Web, Cloud (Streamable HTTP MCP)",
+      "url": "https://craftcamp1.github.io/apify-mcp-servers/servers/sec-edgar-filings-mcp.html",
+      "downloadUrl": "https://apify.com/salmon_chaparral/sec-edgar-filings-mcp",
+      "installUrl": "https://salmon-chaparral--sec-edgar-filings-mcp.apify.actor/mcp",
+      "softwareVersion": "1.0.1",
+      "description": "Official pure-HTTP SEC EDGAR MCP server for 10-K/10-Q/8-K filings, normalized US-GAAP XBRL financials, parsed Form 4 insider trades, Form D startup raises, and EFTS search.",
+      "author": {
+        "@type": "Organization",
+        "name": "CraftCamp1",
+        "url": "https://github.com/CraftCamp1"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "CraftCamp1",
+        "url": "https://github.com/CraftCamp1"
+      },
+      "featureList": [
+        "get_company_filings: Resolve ticker or CIK and return company profile (SIC, fiscal year end, exchanges) plus recent 10-K, 10-Q, 8-K, S-1, 13F-HR, and DEF 14A filings with direct EDGAR document URLs.",
+        "get_xbrl_financials: Extract normalized annual and quarterly XBRL fundamentals (Revenue, Operating Income, Net Income, Diluted EPS, Total Assets, Total Liabilities, Cash & Equivalents, Operating Cash Flow, Stockholders Equity) directly from data.sec.gov companyfacts.",
+        "get_insider_form4_trades: Fetch and parse recent SEC Form 4 insider buys and sells (by ticker/CIK or market-wide) with insider name, role/title, transaction code (P/S/M/etc.), shares, price per share, total USD value, and post-transaction holdings.",
+        "search_formd_funding: Discover newly filed SEC Form D private startup and fund capital raises with parsed total offering amount, amount sold, minimum investment, industry group, headquarters state, and related executives.",
+        "search_sec_filings_fulltext: Full-text search across SEC EDGAR filings via EFTS (e.g., risk factors, AI capex, M&A disclosures, specific form types and date ranges)."
+      ],
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "USD",
+        "availability": "https://schema.org/InStock",
+        "description": "$0.002-$0.0008 per SEC filing / Form 4 / Form D record; $0.005-$0.002 per XBRL company financial statement bundle."
+      }
+    },
+    {
+      "@type": "ItemList",
+      "name": "SEC EDGAR Filings, XBRL, Form 4 & Form D Intel (MCP) \u2014 MCP Tools (5)",
+      "numberOfItems": 5,
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "get_company_filings",
+          "description": "Resolve ticker or CIK and return company profile (SIC, fiscal year end, exchanges) plus recent 10-K, 10-Q, 8-K, S-1, 13F-HR, and DEF 14A filings with direct EDGAR document URLs.",
+          "url": "https://craftcamp1.github.io/apify-mcp-servers/servers/sec-edgar-filings-mcp.html#tools"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "get_xbrl_financials",
+          "description": "Extract normalized annual and quarterly XBRL fundamentals (Revenue, Operating Income, Net Income, Diluted EPS, Total Assets, Total Liabilities, Cash & Equivalents, Operating Cash Flow, Stockholders Equity) directly from data.sec.gov companyfacts.",
+          "url": "https://craftcamp1.github.io/apify-mcp-servers/servers/sec-edgar-filings-mcp.html#tools"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "get_insider_form4_trades",
+          "description": "Fetch and parse recent SEC Form 4 insider buys and sells (by ticker/CIK or market-wide) with insider name, role/title, transaction code (P/S/M/etc.), shares, price per share, total USD value, and post-transaction holdings.",
+          "url": "https://craftcamp1.github.io/apify-mcp-servers/servers/sec-edgar-filings-mcp.html#tools"
+        },
+        {
+          "@type": "ListItem",
+          "position": 4,
+          "name": "search_formd_funding",
+          "description": "Discover newly filed SEC Form D private startup and fund capital raises with parsed total offering amount, amount sold, minimum investment, industry group, headquarters state, and related executives.",
+          "url": "https://craftcamp1.github.io/apify-mcp-servers/servers/sec-edgar-filings-mcp.html#tools"
+        },
+        {
+          "@type": "ListItem",
+          "position": 5,
+          "name": "search_sec_filings_fulltext",
+          "description": "Full-text search across SEC EDGAR filings via EFTS (e.g., risk factors, AI capex, M&A disclosures, specific form types and date ranges).",
+          "url": "https://craftcamp1.github.io/apify-mcp-servers/servers/sec-edgar-filings-mcp.html#tools"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Can I query by stock ticker instead of CIK?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. Tickers such as AAPL, NVDA, and MSFT are automatically resolved to 10-digit SEC CIKs via official SEC company_tickers.json."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Does it obey SEC EDGAR fair-access limits?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. Every request sends a compliant User-Agent header and enforces serialized request spacing below 8 requests per second."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How do I add SEC EDGAR MCP to Claude Code or Cursor?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Use https://mcp.apify.com/?tools=salmon_chaparral/sec-edgar-filings-mcp with Apify OAuth 2.1 or Authorization: Bearer <APIFY_TOKEN>."
+          }
+        }
+      ]
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Apify Remote MCP Servers",
+          "item": "https://craftcamp1.github.io/apify-mcp-servers/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "SEC EDGAR Filings, XBRL, Form 4 & Form D Intel (MCP)",
+          "item": "https://craftcamp1.github.io/apify-mcp-servers/servers/sec-edgar-filings-mcp.html"
+        }
+      ]
+    }
+  ]
+}
+  </script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="wrap">
+      <nav class="breadcrumb" aria-label="Breadcrumb">
+        <a href="../">&larr; All Remote MCP Servers</a> &middot;
+        <a href="../llms.txt">llms.txt</a> &middot;
+        <a href="../llms-full.txt">llms-full.txt</a>
+      </nav>
+      <div class="card-top">
+        <div>
+          <div class="eyebrow">Hosted Streamable HTTP MCP &middot; Official Registry <code>io.github.CraftCamp1/sec-edgar-filings-mcp</code></div>
+          <h1>SEC EDGAR Filings, XBRL, Form 4 &amp; Form D Intel (MCP)</h1>
+        </div>
+        <a href="https://glama.ai/mcp/connectors/io.github.CraftCamp1/sec-edgar-filings-mcp" target="_blank" rel="noopener">
+          <img src="https://glama.ai/mcp/connectors/io.github.CraftCamp1/sec-edgar-filings-mcp/badges/score.svg" alt="SEC EDGAR Filings, XBRL, Form 4 &amp; Form D Intel (MCP) Glama connector score" height="24" />
+        </a>
+      </div>
+      <p class="lead">Query official SEC EDGAR filings, normalized XBRL financial statements, parsed Form 4 executive insider trades, Form D startup funding rounds, and EFTS full-text search under compliant SEC rate pacing.</p>
+      <div class="header-actions">
+        <a class="btn btn-primary" href="https://apify.com/salmon_chaparral/sec-edgar-filings-mcp" target="_blank" rel="noopener">Open on Apify Store</a>
+        <a class="btn btn-secondary" href="https://glama.ai/mcp/connectors/io.github.CraftCamp1/sec-edgar-filings-mcp" target="_blank" rel="noopener">Glama Connector</a>
+        <a class="btn btn-secondary" href="https://github.com/CraftCamp1/apify-mcp-servers" target="_blank" rel="noopener">GitHub &amp; CLI Bridge</a>
+      </div>
+    </div>
+  </header>
+
+  <main class="wrap page-main">
+    <section class="panel">
+      <h2>Endpoints &amp; Pricing</h2>
+      <p><strong>OAuth / Bearer Endpoint (Recommended):</strong></p>
+      <div class="endpoint"><code>https://mcp.apify.com/?tools=salmon_chaparral/sec-edgar-filings-mcp</code></div>
+      <p style="margin-top:12px;"><strong>Direct Standby Endpoint (Bearer Token):</strong></p>
+      <div class="endpoint"><code>https://salmon-chaparral--sec-edgar-filings-mcp.apify.actor/mcp</code></div>
+      <p class="note" style="margin-top:12px;"><strong>Pay-Per-Event Pricing:</strong> $0.002-$0.0008 per SEC filing / Form 4 / Form D record, $0.005-$0.002 per XBRL company financial statement bundle.</p>
+    </section>
+
+    <section class="panel" id="tools">
+      <h2>MCP Tools</h2>
+      <div class="table-wrap">
+        <table class="tool-table">
+          <thead>
+            <tr><th>Tool</th><th>Key Parameters</th><th>Description</th></tr>
+          </thead>
+          <tbody>
+          <tr><td><code>get_company_filings</code></td><td><code>tickerOrCik, forms, limit</code></td><td>Resolve ticker or CIK and list 10-K, 10-Q, 8-K, S-1, 13F-HR, and DEF 14A filings with direct EDGAR document URLs.</td></tr>
+          <tr><td><code>get_xbrl_financials</code></td><td><code>tickerOrCik, period, years</code></td><td>Extract normalized annual and quarterly US-GAAP fundamentals (revenue, operating income, net income, EPS, balance sheet, cash flows).</td></tr>
+          <tr><td><code>get_insider_form4_trades</code></td><td><code>tickerOrCik, days, limit</code></td><td>Parse live SEC Form 4 XML insider buys and sells with officer title, transaction code, shares, price, and dollar value.</td></tr>
+          <tr><td><code>search_formd_funding</code></td><td><code>query, days, minAmountUsd, limit</code></td><td>Discover newly filed SEC Form D private startup and fund capital raises with offering size, amount sold, and industry.</td></tr>
+          <tr><td><code>search_sec_filings_fulltext</code></td><td><code>query, forms, dateFrom, dateTo, limit</code></td><td>Full-text search across SEC EDGAR filings via official EFTS search.</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+<!-- MCP-CONFIG-GENERATOR -->
+    <section class="panel" id="config-generator" aria-label="Interactive MCP Client Config Generator">
+      <h2>1-Click MCP Client Config Generator</h2>
+      <p class="note" style="margin-bottom:14px;">Select your AI client and click <strong>Copy Config</strong> to connect directly to <code>https://salmon-chaparral--sec-edgar-filings-mcp.apify.actor/mcp</code>.</p>
+      <div class="cfg-widget" data-mcp-config-generator data-slug="sec-edgar-filings-mcp" data-title="SEC EDGAR Filings, XBRL, Form 4 &amp; Form D Intel (MCP)"></div>
+    </section>
+
+    <section class="panel">
+      <h2>CLI &amp; Advanced Connect Options</h2>
+      <h3>Claude Code</h3>
+      <pre><code>claude mcp add --transport http sec-edgar-filings \
+  "https://mcp.apify.com/?tools=salmon_chaparral/sec-edgar-filings-mcp"</code></pre>
+
+      <h3>Cursor (<code>.cursor/mcp.json</code>)</h3>
+      <pre><code>{
+  &quot;mcpServers&quot;: {
+    &quot;sec-edgar-filings&quot;: {
+      &quot;url&quot;: &quot;https://mcp.apify.com/?tools=salmon_chaparral/sec-edgar-filings-mcp&quot;,
+      &quot;headers&quot;: {
+        &quot;Authorization&quot;: &quot;Bearer YOUR_APIFY_TOKEN&quot;
+      }
+    }
+  }
+}</code></pre>
+
+      <h3>VS Code (<code>.vscode/mcp.json</code>)</h3>
+      <pre><code>{
+  &quot;inputs&quot;: [
+    {
+      &quot;id&quot;: &quot;apify_token&quot;,
+      &quot;type&quot;: &quot;promptString&quot;,
+      &quot;description&quot;: &quot;Apify API Token&quot;,
+      &quot;password&quot;: true
+    }
+  ],
+  &quot;servers&quot;: {
+    &quot;sec-edgar-filings&quot;: {
+      &quot;type&quot;: &quot;http&quot;,
+      &quot;url&quot;: &quot;https://mcp.apify.com/?tools=salmon_chaparral/sec-edgar-filings-mcp&quot;,
+      &quot;headers&quot;: {
+        &quot;Authorization&quot;: &quot;Bearer ${input:apify_token}&quot;
+      }
+    }
+  }
+}</code></pre>
+
+      <h3>Windsurf (<code>mcp_config.json</code>)</h3>
+      <pre><code>{
+  &quot;mcpServers&quot;: {
+    &quot;sec-edgar-filings&quot;: {
+      &quot;serverUrl&quot;: &quot;https://mcp.apify.com/?tools=salmon_chaparral/sec-edgar-filings-mcp&quot;,
+      &quot;headers&quot;: {
+        &quot;Authorization&quot;: &quot;Bearer YOUR_APIFY_TOKEN&quot;
+      }
+    }
+  }
+}</code></pre>
+
+      <h3>n8n (MCP Client Tool Node)</h3>
+      <p class="note">Set Transport to <code>HTTP Streamable</code>, Endpoint to <code>https://mcp.apify.com/?tools=salmon_chaparral/sec-edgar-filings-mcp</code>, and Header Auth to <code>Authorization: Bearer YOUR_APIFY_TOKEN</code>.</p>
+
+      <h3>Stdio-Only Clients (Zero-Dependency CLI Bridge)</h3>
+      <pre><code>APIFY_TOKEN=apify_api_... npx -y github:CraftCamp1/apify-mcp-servers sec-edgar-filings-mcp</code></pre>
+    </section>
+
+    <section class="panel">
+      <h2>Ready-to-Run Apify Task Templates</h2>
+      <p class="note">Pre-configured Apify Store tasks you can run in one click or invoke via API:</p>
+      <ul class="task-list">
+        <li><a href="https://apify.com/salmon_chaparral/sec-edgar-filings-mcp/examples/sec-10k-10q-8k-filings-extractor" target="_blank" rel="noopener">SEC EDGAR 10-K, 10-Q &amp; 8-K Filings Scraper &amp; API</a></li>
+        <li><a href="https://apify.com/salmon_chaparral/sec-edgar-filings-mcp/examples/sec-form4-insider-trades-formd-funding" target="_blank" rel="noopener">SEC Form 4 Insider Trades &amp; Form D Funding Scraper</a></li>
+        <li><a href="https://apify.com/salmon_chaparral/sec-edgar-filings-mcp/examples/sec-xbrl-company-financials-extractor" target="_blank" rel="noopener">SEC EDGAR XBRL Company Financials &amp; US-GAAP API</a></li>
+      </ul>
+    </section>
+
+    <section class="panel">
+      <h2>FAQ</h2>
+      <details class="faq-item"><summary>Can I query by stock ticker instead of CIK?</summary><p>Yes. Tickers such as AAPL, NVDA, and MSFT are automatically resolved to 10-digit SEC CIKs via official SEC company_tickers.json.</p></details>
+      <details class="faq-item"><summary>Does it obey SEC EDGAR fair-access limits?</summary><p>Yes. Every request sends a compliant User-Agent header and enforces serialized request spacing below 8 requests per second.</p></details>
+      <details class="faq-item"><summary>How do I add SEC EDGAR MCP to Claude Code or Cursor?</summary><p>Use https://mcp.apify.com/?tools=salmon_chaparral/sec-edgar-filings-mcp with Apify OAuth 2.1 or Authorization: Bearer &lt;APIFY_TOKEN&gt;.</p></details>
+    </section>
+
+    <section class="panel">
+      <h2>More Hosted MCP Servers</h2>
+      <div class="sibling-links">
+        <a href="./ats-career-jobs-mcp.html">Multi-ATS Career Jobs MCP</a>
+        <a href="./domain-contact-tech-enricher.html">Domain Contact &amp; Tech Stack Enricher</a>
+        <a href="./shopify-store-intel.html">Shopify Store Intel</a>
+        <a href="./seo-llms-auditor.html">Technical SEO &amp; llms.txt AI Auditor</a>
+        <a href="./mobile-app-store-intel.html">Mobile App Store Intel (iOS &amp; Android)</a>
+        <a href="./news-rss-article-mcp.html">Google News, RSS/Atom Feeds &amp; Article Extractor (MCP)</a>
+        <a href="./prediction-markets-mcp.html">Polymarket, Kalshi &amp; Prediction Markets Odds MCP</a>
+        <a href="./substack-podcast-intel.html">Substack Newsletters &amp; Podcast Creator Intel (MCP)</a>
+        <a href="./extension-plugin-intel.html">Chrome, Firefox, VS Code &amp; WordPress Plugin Intel (MCP)</a>
+      </div>
+    </section>
+    <!-- GEMININEON-CROSS-LINK -->
+    <section class="cross-promo" aria-label="GeminiNeon JetBrains Marketplace Plugins">
+      <div class="cross-promo-copy">
+        <div class="cross-promo-kicker">Sibling Developer Tools &middot; GeminiNeon</div>
+        <h2>Building in IntelliJ IDEA, WebStorm, PyCharm, GoLand, or Rider?</h2>
+        <p>Explore our <strong>41 offline, pure-JVM JetBrains Marketplace plugins</strong> for OpenAPI, Docker/K8s, Terraform, CloudFormation, CI/CD, and security linting &mdash; free core tier + 30-day Pro trial.</p>
+      </div>
+      <a class="btn btn-primary" href="https://craftcamp1.github.io/geminineon-jetbrains-plugins/" target="_blank" rel="noopener">Browse 41 JetBrains Plugins &rarr;</a>
+    </section>
+  </main>
+
+  <footer class="site-footer wrap">
+    <span>Published by <a href="https://github.com/CraftCamp1">CraftCamp1</a> &middot; <a href="../">Hub</a> &middot; <a href="../llms.txt">llms.txt</a> &middot; <a href="../llms-full.txt">llms-full.txt</a> &middot; <a href="../sitemap.xml">sitemap.xml</a> &middot; <a href="https://craftcamp1.github.io/geminineon-jetbrains-plugins/" target="_blank" rel="noopener">GeminiNeon JetBrains Plugins (41)</a></span>
+  </footer>
+  <script src="../mcp-config.js"></script>
+</body>
+</html>

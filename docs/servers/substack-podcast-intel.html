@@ -1,0 +1,312 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Substack Newsletter &amp; Apple Podcasts RSS Host Email Intel MCP Server</title>
+  <meta name="description" content="Pure-HTTP Streamable HTTP MCP server for Substack newsletter discovery and full Markdown posts, plus Apple Podcasts charts, reviews, RSS episodes, and host itunes:email contacts." />
+  <link rel="canonical" href="https://craftcamp1.github.io/apify-mcp-servers/servers/substack-podcast-intel.html" />
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="CraftCamp1 Apify Remote MCP Servers" />
+  <meta property="og:locale" content="en_US" />
+  <meta property="og:title" content="Substack Newsletter &amp; Apple Podcasts RSS Host Email Intel MCP Server" />
+  <meta property="og:description" content="Pure-HTTP Streamable HTTP MCP server for Substack newsletter discovery and full Markdown posts, plus Apple Podcasts charts, reviews, RSS episodes, and host itunes:email contacts." />
+  <meta property="og:url" content="https://craftcamp1.github.io/apify-mcp-servers/servers/substack-podcast-intel.html" />
+  <meta property="og:image" content="https://craftcamp1.github.io/apify-mcp-servers/og-card.png" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:image:alt" content="Substack Newsletter &amp; Apple Podcasts RSS Host Email Intel MCP Server" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Substack Newsletter &amp; Apple Podcasts RSS Host Email Intel MCP Server" />
+  <meta name="twitter:description" content="Pure-HTTP Streamable HTTP MCP server for Substack newsletter discovery and full Markdown posts, plus Apple Podcasts charts, reviews, RSS episodes, and host itunes:email contacts." />
+  <meta name="twitter:image" content="https://craftcamp1.github.io/apify-mcp-servers/og-card.png" />
+  <link rel="stylesheet" href="../style.css" />
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "SoftwareApplication",
+      "name": "Substack Newsletters & Podcast Creator Intel (MCP)",
+      "applicationCategory": "BusinessApplication",
+      "operatingSystem": "Web, Cloud (Streamable HTTP MCP)",
+      "url": "https://craftcamp1.github.io/apify-mcp-servers/servers/substack-podcast-intel.html",
+      "downloadUrl": "https://apify.com/salmon_chaparral/substack-podcast-intel",
+      "installUrl": "https://salmon-chaparral--substack-podcast-intel.apify.actor/mcp",
+      "softwareVersion": "1.0.1",
+      "description": "Pure-HTTP Streamable HTTP MCP server for Substack newsletter discovery and full Markdown posts, plus Apple Podcasts charts, reviews, RSS episodes, and host itunes:email contacts.",
+      "author": {
+        "@type": "Organization",
+        "name": "CraftCamp1",
+        "url": "https://github.com/CraftCamp1"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "CraftCamp1",
+        "url": "https://github.com/CraftCamp1"
+      },
+      "featureList": [
+        "search_substack_publications: Discover Substack newsletters by topic/keyword with author name, subdomain/custom domain, subscriber tier badge, and description.",
+        "get_substack_posts: Fetch recent posts from any Substack publication (custom domain or *.substack.com) with title, subtitle, paywall audience flag, reaction/comment counts, and optional full Markdown body.",
+        "search_podcasts_with_contacts: Search Apple Podcasts by topic and automatically parse each show's live RSS feed to extract host <itunes:email>, owner name, episode count, cadence, latest episodes, audio URLs, and transcript links.",
+        "get_podcast_reviews_and_charts: Fetch Apple Podcasts Top Charts by country or extract recent listener reviews for a specific Apple Podcast ID."
+      ],
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "USD",
+        "availability": "https://schema.org/InStock",
+        "description": "$0.0025-$0.001 per creator publication or podcast enriched; $0.0008-$0.0003 per post, episode, or review extracted."
+      }
+    },
+    {
+      "@type": "ItemList",
+      "name": "Substack Newsletters & Podcast Creator Intel (MCP) \u2014 MCP Tools (4)",
+      "numberOfItems": 4,
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "search_substack_publications",
+          "description": "Discover Substack newsletters by topic/keyword with author name, subdomain/custom domain, subscriber tier badge, and description.",
+          "url": "https://craftcamp1.github.io/apify-mcp-servers/servers/substack-podcast-intel.html#tools"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "get_substack_posts",
+          "description": "Fetch recent posts from any Substack publication (custom domain or *.substack.com) with title, subtitle, paywall audience flag, reaction/comment counts, and optional full Markdown body.",
+          "url": "https://craftcamp1.github.io/apify-mcp-servers/servers/substack-podcast-intel.html#tools"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "search_podcasts_with_contacts",
+          "description": "Search Apple Podcasts by topic and automatically parse each show's live RSS feed to extract host <itunes:email>, owner name, episode count, cadence, latest episodes, audio URLs, and transcript links.",
+          "url": "https://craftcamp1.github.io/apify-mcp-servers/servers/substack-podcast-intel.html#tools"
+        },
+        {
+          "@type": "ListItem",
+          "position": 4,
+          "name": "get_podcast_reviews_and_charts",
+          "description": "Fetch Apple Podcasts Top Charts by country or extract recent listener reviews for a specific Apple Podcast ID.",
+          "url": "https://craftcamp1.github.io/apify-mcp-servers/servers/substack-podcast-intel.html#tools"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Does it support custom-domain Substack publications?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. Pass bare slugs, *.substack.com URLs, or custom domains like lennysnewsletter.com and oneusefulthing.org."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Where do podcast host email contacts come from?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "search_podcasts_with_contacts parses each show's public RSS 2.0 XML for <itunes:email> and <managingEditor> contact tags."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How do I connect from Claude Code, Cursor, or n8n?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Add https://mcp.apify.com/?tools=salmon_chaparral/substack-podcast-intel over Streamable HTTP with Apify OAuth or Bearer token."
+          }
+        }
+      ]
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Apify Remote MCP Servers",
+          "item": "https://craftcamp1.github.io/apify-mcp-servers/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Substack Newsletters & Podcast Creator Intel (MCP)",
+          "item": "https://craftcamp1.github.io/apify-mcp-servers/servers/substack-podcast-intel.html"
+        }
+      ]
+    }
+  ]
+}
+  </script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="wrap">
+      <nav class="breadcrumb" aria-label="Breadcrumb">
+        <a href="../">&larr; All Remote MCP Servers</a> &middot;
+        <a href="../llms.txt">llms.txt</a> &middot;
+        <a href="../llms-full.txt">llms-full.txt</a>
+      </nav>
+      <div class="card-top">
+        <div>
+          <div class="eyebrow">Hosted Streamable HTTP MCP &middot; Official Registry <code>io.github.CraftCamp1/substack-podcast-intel</code></div>
+          <h1>Substack Newsletters &amp; Podcast Creator Intel (MCP)</h1>
+        </div>
+        <a href="https://glama.ai/mcp/connectors/io.github.CraftCamp1/substack-podcast-intel" target="_blank" rel="noopener">
+          <img src="https://glama.ai/mcp/connectors/io.github.CraftCamp1/substack-podcast-intel/badges/score.svg" alt="Substack Newsletters &amp; Podcast Creator Intel (MCP) Glama connector score" height="24" />
+        </a>
+      </div>
+      <p class="lead">Discover Substack publications and pull full Markdown posts, plus search Apple Podcasts, extract top charts and listener reviews, and parse live RSS feeds for host contact emails.</p>
+      <div class="header-actions">
+        <a class="btn btn-primary" href="https://apify.com/salmon_chaparral/substack-podcast-intel" target="_blank" rel="noopener">Open on Apify Store</a>
+        <a class="btn btn-secondary" href="https://glama.ai/mcp/connectors/io.github.CraftCamp1/substack-podcast-intel" target="_blank" rel="noopener">Glama Connector</a>
+        <a class="btn btn-secondary" href="https://github.com/CraftCamp1/apify-mcp-servers" target="_blank" rel="noopener">GitHub &amp; CLI Bridge</a>
+      </div>
+    </div>
+  </header>
+
+  <main class="wrap page-main">
+    <section class="panel">
+      <h2>Endpoints &amp; Pricing</h2>
+      <p><strong>OAuth / Bearer Endpoint (Recommended):</strong></p>
+      <div class="endpoint"><code>https://mcp.apify.com/?tools=salmon_chaparral/substack-podcast-intel</code></div>
+      <p style="margin-top:12px;"><strong>Direct Standby Endpoint (Bearer Token):</strong></p>
+      <div class="endpoint"><code>https://salmon-chaparral--substack-podcast-intel.apify.actor/mcp</code></div>
+      <p class="note" style="margin-top:12px;"><strong>Pay-Per-Event Pricing:</strong> $0.0025-$0.001 per creator publication or podcast enriched, $0.0008-$0.0003 per post, episode, or review extracted.</p>
+    </section>
+
+    <section class="panel" id="tools">
+      <h2>MCP Tools</h2>
+      <div class="table-wrap">
+        <table class="tool-table">
+          <thead>
+            <tr><th>Tool</th><th>Key Parameters</th><th>Description</th></tr>
+          </thead>
+          <tbody>
+          <tr><td><code>search_substack_publications</code></td><td><code>query, limit</code></td><td>Discover Substack newsletters by keyword with author name, custom domain, subscriber tier badge, and description.</td></tr>
+          <tr><td><code>get_substack_posts</code></td><td><code>publicationUrl, limit, includeBodyMarkdown</code></td><td>Fetch recent posts from *.substack.com or custom-domain Substack sites with reaction counts and optional full Markdown body.</td></tr>
+          <tr><td><code>search_podcasts_with_contacts</code></td><td><code>query, country, limit, episodesPerShow</code></td><td>Search Apple Podcasts and parse each show&#x27;s live RSS feed to extract host &lt;itunes:email&gt;, owner name, cadence, and episodes.</td></tr>
+          <tr><td><code>get_podcast_reviews_and_charts</code></td><td><code>action, podcastId, country, limit</code></td><td>Fetch Apple Podcasts Top Charts by country or extract recent listener reviews for a specific Apple Podcast ID.</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+<!-- MCP-CONFIG-GENERATOR -->
+    <section class="panel" id="config-generator" aria-label="Interactive MCP Client Config Generator">
+      <h2>1-Click MCP Client Config Generator</h2>
+      <p class="note" style="margin-bottom:14px;">Select your AI client and click <strong>Copy Config</strong> to connect directly to <code>https://salmon-chaparral--substack-podcast-intel.apify.actor/mcp</code>.</p>
+      <div class="cfg-widget" data-mcp-config-generator data-slug="substack-podcast-intel" data-title="Substack Newsletters &amp; Podcast Creator Intel (MCP)"></div>
+    </section>
+
+    <section class="panel">
+      <h2>CLI &amp; Advanced Connect Options</h2>
+      <h3>Claude Code</h3>
+      <pre><code>claude mcp add --transport http substack-podcast-intel \
+  "https://mcp.apify.com/?tools=salmon_chaparral/substack-podcast-intel"</code></pre>
+
+      <h3>Cursor (<code>.cursor/mcp.json</code>)</h3>
+      <pre><code>{
+  &quot;mcpServers&quot;: {
+    &quot;substack-podcast-intel&quot;: {
+      &quot;url&quot;: &quot;https://mcp.apify.com/?tools=salmon_chaparral/substack-podcast-intel&quot;,
+      &quot;headers&quot;: {
+        &quot;Authorization&quot;: &quot;Bearer YOUR_APIFY_TOKEN&quot;
+      }
+    }
+  }
+}</code></pre>
+
+      <h3>VS Code (<code>.vscode/mcp.json</code>)</h3>
+      <pre><code>{
+  &quot;inputs&quot;: [
+    {
+      &quot;id&quot;: &quot;apify_token&quot;,
+      &quot;type&quot;: &quot;promptString&quot;,
+      &quot;description&quot;: &quot;Apify API Token&quot;,
+      &quot;password&quot;: true
+    }
+  ],
+  &quot;servers&quot;: {
+    &quot;substack-podcast-intel&quot;: {
+      &quot;type&quot;: &quot;http&quot;,
+      &quot;url&quot;: &quot;https://mcp.apify.com/?tools=salmon_chaparral/substack-podcast-intel&quot;,
+      &quot;headers&quot;: {
+        &quot;Authorization&quot;: &quot;Bearer ${input:apify_token}&quot;
+      }
+    }
+  }
+}</code></pre>
+
+      <h3>Windsurf (<code>mcp_config.json</code>)</h3>
+      <pre><code>{
+  &quot;mcpServers&quot;: {
+    &quot;substack-podcast-intel&quot;: {
+      &quot;serverUrl&quot;: &quot;https://mcp.apify.com/?tools=salmon_chaparral/substack-podcast-intel&quot;,
+      &quot;headers&quot;: {
+        &quot;Authorization&quot;: &quot;Bearer YOUR_APIFY_TOKEN&quot;
+      }
+    }
+  }
+}</code></pre>
+
+      <h3>n8n (MCP Client Tool Node)</h3>
+      <p class="note">Set Transport to <code>HTTP Streamable</code>, Endpoint to <code>https://mcp.apify.com/?tools=salmon_chaparral/substack-podcast-intel</code>, and Header Auth to <code>Authorization: Bearer YOUR_APIFY_TOKEN</code>.</p>
+
+      <h3>Stdio-Only Clients (Zero-Dependency CLI Bridge)</h3>
+      <pre><code>APIFY_TOKEN=apify_api_... npx -y github:CraftCamp1/apify-mcp-servers substack-podcast-intel</code></pre>
+    </section>
+
+    <section class="panel">
+      <h2>Ready-to-Run Apify Task Templates</h2>
+      <p class="note">Pre-configured Apify Store tasks you can run in one click or invoke via API:</p>
+      <ul class="task-list">
+        <li><a href="https://apify.com/salmon_chaparral/substack-podcast-intel/examples/substack-newsletter-posts-extractor" target="_blank" rel="noopener">Substack Newsletter Archive &amp; Post Scraper API</a></li>
+        <li><a href="https://apify.com/salmon_chaparral/substack-podcast-intel/examples/podcast-rss-host-email-contacts-finder" target="_blank" rel="noopener">Podcast RSS Host Email Finder &amp; Episode Scraper API</a></li>
+        <li><a href="https://apify.com/salmon_chaparral/substack-podcast-intel/examples/apple-podcasts-top-charts-scraper" target="_blank" rel="noopener">Apple Podcasts Top Charts &amp; Show Rankings Scraper</a></li>
+      </ul>
+    </section>
+
+    <section class="panel">
+      <h2>FAQ</h2>
+      <details class="faq-item"><summary>Does it support custom-domain Substack publications?</summary><p>Yes. Pass bare slugs, *.substack.com URLs, or custom domains like lennysnewsletter.com and oneusefulthing.org.</p></details>
+      <details class="faq-item"><summary>Where do podcast host email contacts come from?</summary><p>search_podcasts_with_contacts parses each show&#x27;s public RSS 2.0 XML for &lt;itunes:email&gt; and &lt;managingEditor&gt; contact tags.</p></details>
+      <details class="faq-item"><summary>How do I connect from Claude Code, Cursor, or n8n?</summary><p>Add https://mcp.apify.com/?tools=salmon_chaparral/substack-podcast-intel over Streamable HTTP with Apify OAuth or Bearer token.</p></details>
+    </section>
+
+    <section class="panel">
+      <h2>More Hosted MCP Servers</h2>
+      <div class="sibling-links">
+        <a href="./ats-career-jobs-mcp.html">Multi-ATS Career Jobs MCP</a>
+        <a href="./domain-contact-tech-enricher.html">Domain Contact &amp; Tech Stack Enricher</a>
+        <a href="./shopify-store-intel.html">Shopify Store Intel</a>
+        <a href="./seo-llms-auditor.html">Technical SEO &amp; llms.txt AI Auditor</a>
+        <a href="./mobile-app-store-intel.html">Mobile App Store Intel (iOS &amp; Android)</a>
+        <a href="./news-rss-article-mcp.html">Google News, RSS/Atom Feeds &amp; Article Extractor (MCP)</a>
+        <a href="./prediction-markets-mcp.html">Polymarket, Kalshi &amp; Prediction Markets Odds MCP</a>
+        <a href="./sec-edgar-filings-mcp.html">SEC EDGAR Filings, XBRL, Form 4 &amp; Form D Intel (MCP)</a>
+        <a href="./extension-plugin-intel.html">Chrome, Firefox, VS Code &amp; WordPress Plugin Intel (MCP)</a>
+      </div>
+    </section>
+    <!-- GEMININEON-CROSS-LINK -->
+    <section class="cross-promo" aria-label="GeminiNeon JetBrains Marketplace Plugins">
+      <div class="cross-promo-copy">
+        <div class="cross-promo-kicker">Sibling Developer Tools &middot; GeminiNeon</div>
+        <h2>Building in IntelliJ IDEA, WebStorm, PyCharm, GoLand, or Rider?</h2>
+        <p>Explore our <strong>41 offline, pure-JVM JetBrains Marketplace plugins</strong> for OpenAPI, Docker/K8s, Terraform, CloudFormation, CI/CD, and security linting &mdash; free core tier + 30-day Pro trial.</p>
+      </div>
+      <a class="btn btn-primary" href="https://craftcamp1.github.io/geminineon-jetbrains-plugins/" target="_blank" rel="noopener">Browse 41 JetBrains Plugins &rarr;</a>
+    </section>
+  </main>
+
+  <footer class="site-footer wrap">
+    <span>Published by <a href="https://github.com/CraftCamp1">CraftCamp1</a> &middot; <a href="../">Hub</a> &middot; <a href="../llms.txt">llms.txt</a> &middot; <a href="../llms-full.txt">llms-full.txt</a> &middot; <a href="../sitemap.xml">sitemap.xml</a> &middot; <a href="https://craftcamp1.github.io/geminineon-jetbrains-plugins/" target="_blank" rel="noopener">GeminiNeon JetBrains Plugins (41)</a></span>
+  </footer>
+  <script src="../mcp-config.js"></script>
+</body>
+</html>

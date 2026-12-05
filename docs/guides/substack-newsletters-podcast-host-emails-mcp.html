@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Find Podcast Host RSS Emails &amp; Extract Substack Newsletters via MCP</title>
+  <meta name="description" content="How to search Apple Podcasts and parse live RSS feeds for host itunes:email contacts, pull Apple Podcasts charts/reviews, and scrape Substack newsletter archives in Markdown via MCP." />
+  <link rel="canonical" href="https://craftcamp1.github.io/apify-mcp-servers/guides/substack-newsletters-podcast-host-emails-mcp.html" />
+  <meta property="og:type" content="article" />
+  <meta property="og:site_name" content="CraftCamp1 Apify Remote MCP Servers" />
+  <meta property="og:locale" content="en_US" />
+  <meta property="og:title" content="Find Podcast Host RSS Emails &amp; Extract Substack Newsletters via MCP" />
+  <meta property="og:description" content="How to search Apple Podcasts and parse live RSS feeds for host itunes:email contacts, pull Apple Podcasts charts/reviews, and scrape Substack newsletter archives in Markdown via MCP." />
+  <meta property="og:url" content="https://craftcamp1.github.io/apify-mcp-servers/guides/substack-newsletters-podcast-host-emails-mcp.html" />
+  <meta property="og:image" content="https://craftcamp1.github.io/apify-mcp-servers/og-card.png" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:image:alt" content="Find Podcast Host RSS Emails &amp; Extract Substack Newsletters via MCP" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Find Podcast Host RSS Emails &amp; Extract Substack Newsletters via MCP" />
+  <meta name="twitter:description" content="How to search Apple Podcasts and parse live RSS feeds for host itunes:email contacts, pull Apple Podcasts charts/reviews, and scrape Substack newsletter archives in Markdown via MCP." />
+  <meta name="twitter:image" content="https://craftcamp1.github.io/apify-mcp-servers/og-card.png" />
+  <link rel="stylesheet" href="../style.css" />
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "TechArticle",
+      "headline": "Find Podcast Host RSS Emails & Extract Substack Newsletters via MCP",
+      "description": "How to search Apple Podcasts and parse live RSS feeds for host itunes:email contacts, pull Apple Podcasts charts/reviews, and scrape Substack newsletter archives in Markdown via MCP.",
+      "url": "https://craftcamp1.github.io/apify-mcp-servers/guides/substack-newsletters-podcast-host-emails-mcp.html",
+      "datePublished": "2026-12-05",
+      "dateModified": "2026-12-05",
+      "author": {
+        "@type": "Organization",
+        "name": "CraftCamp1",
+        "url": "https://github.com/CraftCamp1"
+      }
+    },
+    {
+      "@type": "HowTo",
+      "name": "Find Podcast Host RSS Emails & Extract Substack Newsletters via MCP",
+      "description": "How to search Apple Podcasts and parse live RSS feeds for host itunes:email contacts, pull Apple Podcasts charts/reviews, and scrape Substack newsletter archives in Markdown via MCP.",
+      "step": [
+        {
+          "@type": "HowToStep",
+          "position": 1,
+          "name": "Connect Substack & Podcast Creator Intel MCP",
+          "text": "Add `https://mcp.apify.com/?tools=salmon_chaparral/substack-podcast-intel` over Streamable HTTP via Apify OAuth or Bearer token."
+        },
+        {
+          "@type": "HowToStep",
+          "position": 2,
+          "name": "Find podcasts with verified host RSS emails",
+          "text": "Call `search_podcasts_with_contacts` with your niche topic (e.g. `\"B2B SaaS\"`) to parse each show's live RSS XML for `<itunes:email>`, cadence, and episode audio URLs."
+        },
+        {
+          "@type": "HowToStep",
+          "position": 3,
+          "name": "Discover Substack publications and extract Markdown posts",
+          "text": "Call `search_substack_publications` and `get_substack_posts` (works on both `*.substack.com` and custom domains)."
+        },
+        {
+          "@type": "HowToStep",
+          "position": 4,
+          "name": "Track Apple Podcasts Top Charts & listener reviews",
+          "text": "Call `get_podcast_reviews_and_charts` by country storefront or Apple Podcast ID."
+        }
+      ]
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Apify Remote MCP Servers",
+          "item": "https://craftcamp1.github.io/apify-mcp-servers/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Find Podcast Host RSS Emails & Extract Substack Newsletters via MCP",
+          "item": "https://craftcamp1.github.io/apify-mcp-servers/guides/substack-newsletters-podcast-host-emails-mcp.html"
+        }
+      ]
+    }
+  ]
+}
+  </script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="wrap">
+      <nav class="breadcrumb" aria-label="Breadcrumb">
+        <a href="../">&larr; All Remote MCP Servers</a> &middot;
+        <a href="../servers/substack-podcast-intel.html">Server Reference</a> &middot;
+        <a href="../llms.txt">llms.txt</a> &middot;
+        <a href="../llms-full.txt">llms-full.txt</a>
+      </nav>
+      <div class="eyebrow">MCP Integration Guide &middot; Pure-HTTP Apify Remote MCP</div>
+      <h1>Find Podcast Host RSS Emails &amp; Extract Substack Newsletters via MCP</h1>
+      <p class="lead">Build sponsorship outreach lists and creator research briefs in seconds: discover Substack newsletters, pull full Markdown posts, and extract podcast host &lt;itunes:email&gt; contacts directly from live RSS feeds.</p>
+      <div class="header-actions">
+        <a class="btn btn-primary" href="https://apify.com/salmon_chaparral/substack-podcast-intel" target="_blank" rel="noopener">Try Live on Apify Store</a>
+        <a class="btn btn-secondary" href="../servers/substack-podcast-intel.html">Full Tool Reference</a>
+        <a class="btn btn-secondary" href="https://github.com/CraftCamp1/apify-mcp-servers" target="_blank" rel="noopener">GitHub Repo</a>
+      </div>
+    </div>
+  </header>
+
+  <main class="wrap page-main">
+    <section class="panel">
+      <h2>Step-by-Step Workflow</h2>
+      <ol class="task-list">
+        <li><strong>Connect Substack &amp; Podcast Creator Intel MCP:</strong> Add `https://mcp.apify.com/?tools=salmon_chaparral/substack-podcast-intel` over Streamable HTTP via Apify OAuth or Bearer token.</li>
+        <li><strong>Find podcasts with verified host RSS emails:</strong> Call `search_podcasts_with_contacts` with your niche topic (e.g. `&quot;B2B SaaS&quot;`) to parse each show&#x27;s live RSS XML for `&lt;itunes:email&gt;`, cadence, and episode audio URLs.</li>
+        <li><strong>Discover Substack publications and extract Markdown posts:</strong> Call `search_substack_publications` and `get_substack_posts` (works on both `*.substack.com` and custom domains).</li>
+        <li><strong>Track Apple Podcasts Top Charts &amp; listener reviews:</strong> Call `get_podcast_reviews_and_charts` by country storefront or Apple Podcast ID.</li>
+      </ol>
+    </section>
+
+    <section class="panel">
+      <h2>Copy-Paste Setup &amp; Examples</h2>
+      <h3>Add to Claude Code</h3>
+      <pre><code>claude mcp add --transport http substack-podcast-intel \
+  &quot;https://mcp.apify.com/?tools=salmon_chaparral/substack-podcast-intel&quot;</code></pre>
+      <h3>Example Agent Prompt</h3>
+      <pre><code>Search for 15 B2B SaaS podcasts in the US with verified RSS host contact emails, publishing cadence, and latest 3 episode titles.</code></pre>
+      <h3>Example Tool Arguments (search_podcasts_with_contacts)</h3>
+      <pre><code>{
+  &quot;query&quot;: &quot;B2B SaaS&quot;,
+  &quot;country&quot;: &quot;us&quot;,
+  &quot;limit&quot;: 15,
+  &quot;episodesPerShow&quot;: 3
+}</code></pre>
+    </section>
+
+    <section class="panel">
+      <h2>One-Click Apify Store Tasks</h2>
+      <p class="note">Pre-configured Apify Store tasks you can run directly in the browser or via REST API:</p>
+      <ul class="task-list">
+        <li><a href="https://apify.com/salmon_chaparral/substack-podcast-intel/examples/substack-newsletter-posts-extractor" target="_blank" rel="noopener">Substack Newsletter Archive &amp; Post Scraper API</a></li>
+        <li><a href="https://apify.com/salmon_chaparral/substack-podcast-intel/examples/podcast-rss-host-email-contacts-finder" target="_blank" rel="noopener">Podcast RSS Host Email Finder &amp; Episode Scraper API</a></li>
+        <li><a href="https://apify.com/salmon_chaparral/substack-podcast-intel/examples/apple-podcasts-top-charts-scraper" target="_blank" rel="noopener">Apple Podcasts Top Charts &amp; Show Rankings Scraper</a></li>
+      </ul>
+    </section>
+
+    <section class="panel">
+      <h2>More MCP Guides</h2>
+      <div class="sibling-links">
+        <a href="./claude-code-apify-mcp-setup.html">Connect Apify Remote MCP Servers to Claude Code, Cursor, VS Code, Windsurf &amp; n8n</a>
+        <a href="./scrape-greenhouse-ashby-lever-jobs-mcp.html">Extract Live Greenhouse, Lever, Ashby &amp; Workable Jobs from AI Agents via MCP</a>
+        <a href="./shopify-competitor-app-stack-audit-mcp.html">Audit Competitor Shopify App Stacks, Pixels &amp; Pricing with an MCP Server</a>
+        <a href="./audit-llms-txt-ai-seo-readiness.html">Audit Technical SEO, XML Sitemaps, robots.txt AI Crawlers &amp; llms.txt via MCP</a>
+        <a href="./enrich-b2b-domains-mx-dmarc-tech-stack.html">Enrich B2B Domains with Emails, DNS MX/SPF/DMARC Hygiene &amp; Tech Stacks via MCP</a>
+        <a href="./sec-edgar-filings-xbrl-form4-mcp.html">Query SEC EDGAR 10-K/10-Q Filings, XBRL Financials, Form 4 &amp; Form D via MCP</a>
+        <a href="./polymarket-kalshi-prediction-markets-mcp.html">Track Polymarket &amp; Kalshi Odds, L2 Orderbooks &amp; Arbitrage Spreads via MCP</a>
+        <a href="./news-rss-hacker-news-markdown-mcp.html">Monitor Google News, RSS/Atom Feeds &amp; Hacker News + Extract Markdown via MCP</a>
+        <a href="./chrome-vscode-wordpress-extension-intel-mcp.html">Mine High-Install Low-Rating Chrome, Firefox, VS Code &amp; WordPress Plugins via MCP</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer wrap">
+    <span>Published by <a href="https://github.com/CraftCamp1">CraftCamp1</a> &middot; <a href="../">Hub</a> &middot; <a href="../llms.txt">llms.txt</a> &middot; <a href="../llms-full.txt">llms-full.txt</a> &middot; <a href="../sitemap.xml">sitemap.xml</a> &middot; <a href="https://craftcamp1.github.io/geminineon-jetbrains-plugins/" target="_blank" rel="noopener">GeminiNeon JetBrains Plugins (41)</a></span>
+  </footer>
+</body>
+</html>

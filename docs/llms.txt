@@ -1,13 +1,13 @@
 # CraftCamp1 Remote MCP Servers for Web Intelligence (Apify)
 
-> Hosted, pure-HTTP Streamable HTTP MCP servers operated on Apify (`salmon_chaparral`) and registered on the Official MCP Registry (`io.github.CraftCamp1/*@1.0.1`). Connect from Claude Code, Cursor, VS Code, Windsurf, or n8n via native Apify OAuth 2.1 or `Authorization: Bearer <APIFY_TOKEN>`. Free Apify accounts include $5/month in platform credits; Pay-Per-Event billing charges only on successful results.
+> Ten hosted, pure-HTTP Streamable HTTP MCP servers operated on Apify (`salmon_chaparral`) and registered on the Official MCP Registry (`io.github.CraftCamp1/*`). Connect from Claude Code, Cursor, VS Code, Windsurf, or n8n via native Apify OAuth 2.1 or `Authorization: Bearer <APIFY_TOKEN>`. Free Apify accounts include $5/month in platform credits; Pay-Per-Event billing charges only on successful results.
 
 - Hub: https://craftcamp1.github.io/apify-mcp-servers/
 - Full Schema & Config Reference (llms-full.txt): https://craftcamp1.github.io/apify-mcp-servers/llms-full.txt
 - GitHub & Stdio Bridge CLI (MIT): https://github.com/CraftCamp1/apify-mcp-servers
 - Apify Store Profile: https://apify.com/salmon_chaparral
 - Official MCP Registry: https://registry.modelcontextprotocol.io/v0/servers?search=CraftCamp1
-- All-in-One 5-Server OAuth MCP Bundle: `https://mcp.apify.com/?tools=salmon_chaparral/ats-career-jobs-mcp,salmon_chaparral/domain-contact-tech-enricher,salmon_chaparral/shopify-store-intel,salmon_chaparral/seo-llms-auditor,salmon_chaparral/mobile-app-store-intel`
+- All-in-One 10-Server OAuth MCP Bundle: `https://mcp.apify.com/?tools=salmon_chaparral/ats-career-jobs-mcp,salmon_chaparral/domain-contact-tech-enricher,salmon_chaparral/shopify-store-intel,salmon_chaparral/seo-llms-auditor,salmon_chaparral/mobile-app-store-intel,salmon_chaparral/news-rss-article-mcp,salmon_chaparral/prediction-markets-mcp,salmon_chaparral/sec-edgar-filings-mcp,salmon_chaparral/substack-podcast-intel,salmon_chaparral/extension-plugin-intel`
 
 ## Runnable Zero-Auth Starter Templates (6)
 
@@ -18,7 +18,7 @@
 - [Technical SEO, XML Sitemap & llms.txt AI Readiness Auditor + MCP Starter](https://craftcamp1.github.io/apify-mcp-servers/templates/seo-llms-auditor-starter.html) (`templates/seo-llms-auditor/`: zero-auth Node.js demo + Claude Code, Cursor, n8n, LangChain setups)
 - [B2B Domain Contact, DNS MX/SPF/DMARC & Tech-Stack Enricher + MCP Starter](https://craftcamp1.github.io/apify-mcp-servers/templates/domain-contact-tech-enricher-starter.html) (`templates/domain-contact-tech-enricher/`: zero-auth Node.js demo + Claude Code, Cursor, n8n, LangChain setups)
 
-## Developer Guides (10)
+## Developer Guides (15)
 
 - [Apple App Store & Google Play ASO, Reviews & Charts API via MCP (vs Sensor Tower & Appfigures)](https://craftcamp1.github.io/apify-mcp-servers/guides/app-store-google-play-aso-intel-mcp-guide.html)
 - [Technical SEO, XML Sitemap & llms.txt AI-Readiness Audit MCP (vs Screaming Frog & Ahrefs)](https://craftcamp1.github.io/apify-mcp-servers/guides/llms-txt-ai-seo-readiness-audit-mcp-guide.html)
@@ -30,8 +30,13 @@
 - [Audit Competitor Shopify App Stacks, Pixels & Pricing with an MCP Server](https://craftcamp1.github.io/apify-mcp-servers/guides/shopify-competitor-app-stack-audit-mcp.html)
 - [Audit Technical SEO, XML Sitemaps, robots.txt AI Crawlers & llms.txt via MCP](https://craftcamp1.github.io/apify-mcp-servers/guides/audit-llms-txt-ai-seo-readiness.html)
 - [Enrich B2B Domains with Emails, DNS MX/SPF/DMARC Hygiene & Tech Stacks via MCP](https://craftcamp1.github.io/apify-mcp-servers/guides/enrich-b2b-domains-mx-dmarc-tech-stack.html)
+- [Query SEC EDGAR 10-K/10-Q Filings, XBRL Financials, Form 4 & Form D via MCP](https://craftcamp1.github.io/apify-mcp-servers/guides/sec-edgar-filings-xbrl-form4-mcp.html)
+- [Track Polymarket & Kalshi Odds, L2 Orderbooks & Arbitrage Spreads via MCP](https://craftcamp1.github.io/apify-mcp-servers/guides/polymarket-kalshi-prediction-markets-mcp.html)
+- [Monitor Google News, RSS/Atom Feeds & Hacker News + Extract Markdown via MCP](https://craftcamp1.github.io/apify-mcp-servers/guides/news-rss-hacker-news-markdown-mcp.html)
+- [Find Podcast Host RSS Emails & Extract Substack Newsletters via MCP](https://craftcamp1.github.io/apify-mcp-servers/guides/substack-newsletters-podcast-host-emails-mcp.html)
+- [Mine High-Install Low-Rating Chrome, Firefox, VS Code & WordPress Plugins via MCP](https://craftcamp1.github.io/apify-mcp-servers/guides/chrome-vscode-wordpress-extension-intel-mcp.html)
 
-## Hosted Remote MCP Servers (26 Pre-Built Apify Store Tasks)
+## Hosted Remote MCP Servers (10 Servers, 41 Pre-Built Apify Store Tasks)
 
 ### 1. Multi-ATS Career Jobs MCP
 - Docs Page: https://craftcamp1.github.io/apify-mcp-servers/servers/ats-career-jobs-mcp.html
@@ -41,8 +46,8 @@
 - Glama Connector: https://glama.ai/mcp/connectors/io.github.CraftCamp1/ats-career-jobs-mcp
 - Official Registry ID: `io.github.CraftCamp1/ats-career-jobs-mcp`
 - Tools: `extract_company_jobs`, `detect_company_ats`, `search_jobs_across_companies`
-- Pricing (PPE): `$0.0015`–`$0.0008` per job extracted; `$0.001`–`$0.0005` per ATS detected
-- Live Apify Task Examples:
+- Pricing (PPE): `$0.0015`-`$0.0008` per job extracted; `$0.001`-`$0.0005` per ATS detected
+- Apify Task Examples:
   - [Greenhouse Job Board Scraper & JSON API Extractor](https://apify.com/salmon_chaparral/ats-career-jobs-mcp/examples/greenhouse-jobs-extractor)
   - [Ashby & Lever Career Site Jobs Scraper & API](https://apify.com/salmon_chaparral/ats-career-jobs-mcp/examples/ashby-lever-jobs-extractor)
   - [Workable & SmartRecruiters Career Jobs Scraper & API](https://apify.com/salmon_chaparral/ats-career-jobs-mcp/examples/workable-smartrecruiters-jobs-extractor)
@@ -58,8 +63,8 @@
 - Glama Connector: https://glama.ai/mcp/connectors/io.github.CraftCamp1/domain-contact-tech-enricher
 - Official Registry ID: `io.github.CraftCamp1/domain-contact-tech-enricher`
 - Tools: `enrich_domain`, `verify_email_hygiene`, `detect_tech_stack`
-- Pricing (PPE): `$0.0025`–`$0.0012` per domain enriched
-- Live Apify Task Examples:
+- Pricing (PPE): `$0.0025`-`$0.0012` per domain enriched
+- Apify Task Examples:
   - [Business Email MX, SPF & DMARC Deliverability Checker](https://apify.com/salmon_chaparral/domain-contact-tech-enricher/examples/business-email-mx-dmarc-verifier)
   - [Website Tech Stack Detector & Contact Enricher API](https://apify.com/salmon_chaparral/domain-contact-tech-enricher/examples/website-tech-stack-detector)
   - [Domain DNS, MX, SPF & DMARC Email Security Checker](https://apify.com/salmon_chaparral/domain-contact-tech-enricher/examples/domain-dns-spf-dmarc-security-audit)
@@ -75,8 +80,8 @@
 - Glama Connector: https://glama.ai/mcp/connectors/io.github.CraftCamp1/shopify-store-intel
 - Official Registry ID: `io.github.CraftCamp1/shopify-store-intel`
 - Tools: `profile_shopify_store`, `detect_shopify_apps`, `extract_shopify_products`
-- Pricing (PPE): `$0.003`–`$0.0015` per store profiled; `$0.0005`–`$0.0002` per product row extracted
-- Live Apify Task Examples:
+- Pricing (PPE): `$0.003`-`$0.0015` per store profiled; `$0.0005`-`$0.0002` per product row extracted
+- Apify Task Examples:
   - [Shopify App & Pixel Stack Detector (120+ Apps)](https://apify.com/salmon_chaparral/shopify-store-intel/examples/shopify-app-stack-detector)
   - [Shopify Product Catalog, SKU & Pricing Exporter](https://apify.com/salmon_chaparral/shopify-store-intel/examples/shopify-product-catalog-exporter)
   - [Shopify Store Price & Out-of-Stock Inventory Tracker](https://apify.com/salmon_chaparral/shopify-store-intel/examples/shopify-inventory-pricing-monitor)
@@ -91,8 +96,8 @@
 - Glama Connector: https://glama.ai/mcp/connectors/io.github.CraftCamp1/seo-llms-auditor
 - Official Registry ID: `io.github.CraftCamp1/seo-llms-auditor`
 - Tools: `audit_page_seo`, `audit_ai_readiness`, `extract_sitemap_urls`
-- Pricing (PPE): `$0.004`–`$0.0018` per page audited; `$0.005`–`$0.0025` per site AI-readiness audit
-- Live Apify Task Examples:
+- Pricing (PPE): `$0.004`-`$0.0018` per page audited; `$0.005`-`$0.0025` per site AI-readiness audit
+- Apify Task Examples:
   - [llms.txt & AI Crawler robots.txt Readiness Checker](https://apify.com/salmon_chaparral/seo-llms-auditor/examples/llms-txt-ai-readiness-checker)
   - [Fast XML Sitemap & Gzip Sitemap URL Extractor](https://apify.com/salmon_chaparral/seo-llms-auditor/examples/xml-sitemap-url-extractor)
   - [Technical SEO, OpenGraph & JSON-LD Schema Auditor](https://apify.com/salmon_chaparral/seo-llms-auditor/examples/technical-seo-meta-jsonld-auditor)
@@ -107,12 +112,82 @@
 - Glama Connector: https://glama.ai/mcp/connectors/io.github.CraftCamp1/mobile-app-store-intel
 - Official Registry ID: `io.github.CraftCamp1/mobile-app-store-intel`
 - Tools: `search_mobile_apps`, `get_app_profile`, `get_app_reviews`, `get_app_store_charts`
-- Pricing (PPE): `$0.0015`–`$0.0006` per app profile or chart entry; `$0.0002`–`$0.00008` per review extracted
-- Live Apify Task Examples:
+- Pricing (PPE): `$0.0015`-`$0.0006` per app profile or chart entry; `$0.0002`-`$0.00008` per review extracted
+- Apify Task Examples:
   - [Apple App Store Reviews & Star Ratings Extractor](https://apify.com/salmon_chaparral/mobile-app-store-intel/examples/ios-app-store-reviews-extractor)
   - [Google Play Store App Profile, ASO & Reviews Scraper](https://apify.com/salmon_chaparral/mobile-app-store-intel/examples/google-play-app-aso-reviews-extractor)
   - [iOS App Store Metadata, ASO & Pricing Extractor API](https://apify.com/salmon_chaparral/mobile-app-store-intel/examples/ios-app-store-metadata-aso-extractor)
   - [Google Play Low-Star Reviews & Churn Monitor API](https://apify.com/salmon_chaparral/mobile-app-store-intel/examples/google-play-app-rating-sentiment-monitor)
+
+### 6. Google News, RSS/Atom Feeds & Article Extractor (MCP)
+- Docs Page: https://craftcamp1.github.io/apify-mcp-servers/servers/news-rss-article-mcp.html
+- Apify Store: https://apify.com/salmon_chaparral/news-rss-article-mcp
+- OAuth MCP Endpoint: `https://mcp.apify.com/?tools=salmon_chaparral/news-rss-article-mcp`
+- Direct Standby MCP Endpoint: `https://salmon-chaparral--news-rss-article-mcp.apify.actor/mcp`
+- Glama Connector: https://glama.ai/mcp/connectors/io.github.CraftCamp1/news-rss-article-mcp
+- Official Registry ID: `io.github.CraftCamp1/news-rss-article-mcp`
+- Tools: `search_google_news`, `read_rss_feeds`, `search_hacker_news`, `extract_article_markdown`
+- Pricing (PPE): `$0.0005`-`$0.0002` per news/feed item; `$0.002`-`$0.0008` per article Markdown
+- Apify Task Examples:
+  - [Google News RSS Keyword Monitor & Headline Scraper](https://apify.com/salmon_chaparral/news-rss-article-mcp/examples/google-news-rss-keyword-monitor)
+  - [RSS & Atom Feed Aggregator + Markdown Article Scraper](https://apify.com/salmon_chaparral/news-rss-article-mcp/examples/rss-atom-feed-markdown-extractor)
+  - [Hacker News Algolia Story & Keyword Scraper API](https://apify.com/salmon_chaparral/news-rss-article-mcp/examples/hacker-news-algolia-story-scraper)
+
+### 7. Polymarket, Kalshi & Prediction Markets Odds MCP
+- Docs Page: https://craftcamp1.github.io/apify-mcp-servers/servers/prediction-markets-mcp.html
+- Apify Store: https://apify.com/salmon_chaparral/prediction-markets-mcp
+- OAuth MCP Endpoint: `https://mcp.apify.com/?tools=salmon_chaparral/prediction-markets-mcp`
+- Direct Standby MCP Endpoint: `https://salmon-chaparral--prediction-markets-mcp.apify.actor/mcp`
+- Glama Connector: https://glama.ai/mcp/connectors/io.github.CraftCamp1/prediction-markets-mcp
+- Official Registry ID: `io.github.CraftCamp1/prediction-markets-mcp`
+- Tools: `search_prediction_markets`, `get_market_orderbook`, `compare_cross_venue_odds`, `get_top_movers_and_volume`
+- Pricing (PPE): `$0.001`-`$0.0004` per market; `$0.002`-`$0.0008` per L2 orderbook snapshot
+- Apify Task Examples:
+  - [Polymarket & Kalshi Live Prediction Market Odds API](https://apify.com/salmon_chaparral/prediction-markets-mcp/examples/polymarket-kalshi-live-odds-tracker)
+  - [Polymarket vs Kalshi Cross-Venue Arbitrage Scanner](https://apify.com/salmon_chaparral/prediction-markets-mcp/examples/cross-venue-prediction-arbitrage-scanner)
+  - [Polymarket CLOB & Kalshi L2 Orderbook Depth API](https://apify.com/salmon_chaparral/prediction-markets-mcp/examples/polymarket-kalshi-l2-orderbook-snapshot)
+
+### 8. SEC EDGAR Filings, XBRL, Form 4 & Form D Intel (MCP)
+- Docs Page: https://craftcamp1.github.io/apify-mcp-servers/servers/sec-edgar-filings-mcp.html
+- Apify Store: https://apify.com/salmon_chaparral/sec-edgar-filings-mcp
+- OAuth MCP Endpoint: `https://mcp.apify.com/?tools=salmon_chaparral/sec-edgar-filings-mcp`
+- Direct Standby MCP Endpoint: `https://salmon-chaparral--sec-edgar-filings-mcp.apify.actor/mcp`
+- Glama Connector: https://glama.ai/mcp/connectors/io.github.CraftCamp1/sec-edgar-filings-mcp
+- Official Registry ID: `io.github.CraftCamp1/sec-edgar-filings-mcp`
+- Tools: `get_company_filings`, `get_xbrl_financials`, `get_insider_form4_trades`, `search_formd_funding`, `search_sec_filings_fulltext`
+- Pricing (PPE): `$0.002`-`$0.0008` per filing/Form 4/D record; `$0.005`-`$0.002` per XBRL bundle
+- Apify Task Examples:
+  - [SEC EDGAR 10-K, 10-Q & 8-K Filings Scraper & API](https://apify.com/salmon_chaparral/sec-edgar-filings-mcp/examples/sec-10k-10q-8k-filings-extractor)
+  - [SEC Form 4 Insider Trades & Form D Funding Scraper](https://apify.com/salmon_chaparral/sec-edgar-filings-mcp/examples/sec-form4-insider-trades-formd-funding)
+  - [SEC EDGAR XBRL Company Financials & US-GAAP API](https://apify.com/salmon_chaparral/sec-edgar-filings-mcp/examples/sec-xbrl-company-financials-extractor)
+
+### 9. Substack Newsletters & Podcast Creator Intel (MCP)
+- Docs Page: https://craftcamp1.github.io/apify-mcp-servers/servers/substack-podcast-intel.html
+- Apify Store: https://apify.com/salmon_chaparral/substack-podcast-intel
+- OAuth MCP Endpoint: `https://mcp.apify.com/?tools=salmon_chaparral/substack-podcast-intel`
+- Direct Standby MCP Endpoint: `https://salmon-chaparral--substack-podcast-intel.apify.actor/mcp`
+- Glama Connector: https://glama.ai/mcp/connectors/io.github.CraftCamp1/substack-podcast-intel
+- Official Registry ID: `io.github.CraftCamp1/substack-podcast-intel`
+- Tools: `search_substack_publications`, `get_substack_posts`, `search_podcasts_with_contacts`, `get_podcast_reviews_and_charts`
+- Pricing (PPE): `$0.0025`-`$0.001` per creator/podcast enriched; `$0.0008`-`$0.0003` per post/episode/review
+- Apify Task Examples:
+  - [Substack Newsletter Archive & Post Scraper API](https://apify.com/salmon_chaparral/substack-podcast-intel/examples/substack-newsletter-posts-extractor)
+  - [Podcast RSS Host Email Finder & Episode Scraper API](https://apify.com/salmon_chaparral/substack-podcast-intel/examples/podcast-rss-host-email-contacts-finder)
+  - [Apple Podcasts Top Charts & Show Rankings Scraper](https://apify.com/salmon_chaparral/substack-podcast-intel/examples/apple-podcasts-top-charts-scraper)
+
+### 10. Chrome, Firefox, VS Code & WordPress Plugin Intel (MCP)
+- Docs Page: https://craftcamp1.github.io/apify-mcp-servers/servers/extension-plugin-intel.html
+- Apify Store: https://apify.com/salmon_chaparral/extension-plugin-intel
+- OAuth MCP Endpoint: `https://mcp.apify.com/?tools=salmon_chaparral/extension-plugin-intel`
+- Direct Standby MCP Endpoint: `https://salmon-chaparral--extension-plugin-intel.apify.actor/mcp`
+- Glama Connector: https://glama.ai/mcp/connectors/io.github.CraftCamp1/extension-plugin-intel
+- Official Registry ID: `io.github.CraftCamp1/extension-plugin-intel`
+- Tools: `search_extensions_plugins`, `get_extension_details`, `get_extension_reviews`, `compare_niche_opportunities`
+- Pricing (PPE): `$0.0015`-`$0.0006` per listing profiled; `$0.0003`-`$0.00012` per review extracted
+- Apify Task Examples:
+  - [Chrome Web Store, VS Code & WordPress Plugin Scraper](https://apify.com/salmon_chaparral/extension-plugin-intel/examples/chrome-vscode-wordpress-plugin-search)
+  - [Chrome Web Store & Firefox Add-on Reviews Scraper](https://apify.com/salmon_chaparral/extension-plugin-intel/examples/chrome-firefox-extension-reviews-scraper)
+  - [Chrome, Firefox, VS Code & WordPress Plugin Details API](https://apify.com/salmon_chaparral/extension-plugin-intel/examples/chrome-extension-details-installs-extractor)
 
 ## Quick Connect
 

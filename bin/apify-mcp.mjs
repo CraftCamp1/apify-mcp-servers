@@ -52,6 +52,51 @@ export const SERVERS = {
     glamaUrl: 'https://glama.ai/mcp/connectors/io.github.CraftCamp1/mobile-app-store-intel',
     tools: ['search_mobile_apps', 'get_app_profile', 'get_app_reviews', 'get_app_store_charts'],
   },
+  'news-rss-article-mcp': {
+    title: 'Google News, RSS/Atom Feeds & Article Extractor (MCP)',
+    description: 'Search Google News RSS and Hacker News, aggregate RSS/Atom/JSON feeds, and extract clean Markdown articles.',
+    oauthUrl: 'https://mcp.apify.com/?tools=salmon_chaparral/news-rss-article-mcp',
+    standbyUrl: 'https://salmon-chaparral--news-rss-article-mcp.apify.actor/mcp',
+    storeUrl: 'https://apify.com/salmon_chaparral/news-rss-article-mcp',
+    glamaUrl: 'https://glama.ai/mcp/connectors/io.github.CraftCamp1/news-rss-article-mcp',
+    tools: ['search_google_news', 'read_rss_feeds', 'search_hacker_news', 'extract_article_markdown'],
+  },
+  'prediction-markets-mcp': {
+    title: 'Polymarket, Kalshi & Prediction Markets Odds MCP',
+    description: 'Fetch live prediction market odds, L2 orderbooks, volume leaders, and cross-venue spreads across Polymarket, Kalshi, Manifold, and Metaculus.',
+    oauthUrl: 'https://mcp.apify.com/?tools=salmon_chaparral/prediction-markets-mcp',
+    standbyUrl: 'https://salmon-chaparral--prediction-markets-mcp.apify.actor/mcp',
+    storeUrl: 'https://apify.com/salmon_chaparral/prediction-markets-mcp',
+    glamaUrl: 'https://glama.ai/mcp/connectors/io.github.CraftCamp1/prediction-markets-mcp',
+    tools: ['search_prediction_markets', 'get_market_orderbook', 'compare_cross_venue_odds', 'get_top_movers_and_volume'],
+  },
+  'sec-edgar-filings-mcp': {
+    title: 'SEC EDGAR Filings, XBRL, Form 4 & Form D Intel (MCP)',
+    description: 'Query SEC 10-K/10-Q/8-K filings, normalized XBRL financial statements, Form 4 insider trades, Form D startup raises, and EFTS full-text search.',
+    oauthUrl: 'https://mcp.apify.com/?tools=salmon_chaparral/sec-edgar-filings-mcp',
+    standbyUrl: 'https://salmon-chaparral--sec-edgar-filings-mcp.apify.actor/mcp',
+    storeUrl: 'https://apify.com/salmon_chaparral/sec-edgar-filings-mcp',
+    glamaUrl: 'https://glama.ai/mcp/connectors/io.github.CraftCamp1/sec-edgar-filings-mcp',
+    tools: ['get_company_filings', 'get_xbrl_financials', 'get_insider_form4_trades', 'search_formd_funding', 'search_sec_filings_fulltext'],
+  },
+  'substack-podcast-intel': {
+    title: 'Substack Newsletters & Podcast Creator Intel (MCP)',
+    description: 'Search Substack publications and full Markdown posts, plus Apple Podcasts charts, reviews, RSS episodes, and host contact emails.',
+    oauthUrl: 'https://mcp.apify.com/?tools=salmon_chaparral/substack-podcast-intel',
+    standbyUrl: 'https://salmon-chaparral--substack-podcast-intel.apify.actor/mcp',
+    storeUrl: 'https://apify.com/salmon_chaparral/substack-podcast-intel',
+    glamaUrl: 'https://glama.ai/mcp/connectors/io.github.CraftCamp1/substack-podcast-intel',
+    tools: ['search_substack_publications', 'get_substack_posts', 'search_podcasts_with_contacts', 'get_podcast_reviews_and_charts'],
+  },
+  'extension-plugin-intel': {
+    title: 'Chrome, Firefox, VS Code & WordPress Plugin Intel (MCP)',
+    description: 'Search and profile extensions/plugins across Chrome Web Store, Firefox AMO, VS Code Marketplace, and WordPress.org with reviews and niche scores.',
+    oauthUrl: 'https://mcp.apify.com/?tools=salmon_chaparral/extension-plugin-intel',
+    standbyUrl: 'https://salmon-chaparral--extension-plugin-intel.apify.actor/mcp',
+    storeUrl: 'https://apify.com/salmon_chaparral/extension-plugin-intel',
+    glamaUrl: 'https://glama.ai/mcp/connectors/io.github.CraftCamp1/extension-plugin-intel',
+    tools: ['search_extensions_plugins', 'get_extension_details', 'get_extension_reviews', 'compare_niche_opportunities'],
+  },
 };
 
 export function resolveEndpoint(slug, { direct = false } = {}) {
@@ -194,7 +239,7 @@ function printHelp() {
     '',
     'Available server slugs:',
     ...Object.entries(SERVERS).map(([slug, info]) => `  ${slug.padEnd(30)} ${info.title}`),
-    '  all                            All 5 servers bundled on mcp.apify.com',
+    '  all                            All 10 servers bundled on mcp.apify.com',
   ];
   process.stdout.write(`${lines.join('\n')}\n`);
 }

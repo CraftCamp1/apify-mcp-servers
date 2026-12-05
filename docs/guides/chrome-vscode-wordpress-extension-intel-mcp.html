@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Mine High-Install Low-Rating Chrome, Firefox, VS Code &amp; WordPress Plugins via MCP</title>
+  <meta name="description" content="How to search Chrome Web Store, Firefox AMO, VS Code Marketplace, and WordPress.org, score underserved extension niches, and extract written user reviews via MCP." />
+  <link rel="canonical" href="https://craftcamp1.github.io/apify-mcp-servers/guides/chrome-vscode-wordpress-extension-intel-mcp.html" />
+  <meta property="og:type" content="article" />
+  <meta property="og:site_name" content="CraftCamp1 Apify Remote MCP Servers" />
+  <meta property="og:locale" content="en_US" />
+  <meta property="og:title" content="Mine High-Install Low-Rating Chrome, Firefox, VS Code &amp; WordPress Plugins via MCP" />
+  <meta property="og:description" content="How to search Chrome Web Store, Firefox AMO, VS Code Marketplace, and WordPress.org, score underserved extension niches, and extract written user reviews via MCP." />
+  <meta property="og:url" content="https://craftcamp1.github.io/apify-mcp-servers/guides/chrome-vscode-wordpress-extension-intel-mcp.html" />
+  <meta property="og:image" content="https://craftcamp1.github.io/apify-mcp-servers/og-card.png" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:image:alt" content="Mine High-Install Low-Rating Chrome, Firefox, VS Code &amp; WordPress Plugins via MCP" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Mine High-Install Low-Rating Chrome, Firefox, VS Code &amp; WordPress Plugins via MCP" />
+  <meta name="twitter:description" content="How to search Chrome Web Store, Firefox AMO, VS Code Marketplace, and WordPress.org, score underserved extension niches, and extract written user reviews via MCP." />
+  <meta name="twitter:image" content="https://craftcamp1.github.io/apify-mcp-servers/og-card.png" />
+  <link rel="stylesheet" href="../style.css" />
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "TechArticle",
+      "headline": "Mine High-Install Low-Rating Chrome, Firefox, VS Code & WordPress Plugins via MCP",
+      "description": "How to search Chrome Web Store, Firefox AMO, VS Code Marketplace, and WordPress.org, score underserved extension niches, and extract written user reviews via MCP.",
+      "url": "https://craftcamp1.github.io/apify-mcp-servers/guides/chrome-vscode-wordpress-extension-intel-mcp.html",
+      "datePublished": "2026-12-05",
+      "dateModified": "2026-12-05",
+      "author": {
+        "@type": "Organization",
+        "name": "CraftCamp1",
+        "url": "https://github.com/CraftCamp1"
+      }
+    },
+    {
+      "@type": "HowTo",
+      "name": "Mine High-Install Low-Rating Chrome, Firefox, VS Code & WordPress Plugins via MCP",
+      "description": "How to search Chrome Web Store, Firefox AMO, VS Code Marketplace, and WordPress.org, score underserved extension niches, and extract written user reviews via MCP.",
+      "step": [
+        {
+          "@type": "HowToStep",
+          "position": 1,
+          "name": "Connect Extension & Plugin Intel MCP",
+          "text": "Add `https://mcp.apify.com/?tools=salmon_chaparral/extension-plugin-intel` via Apify OAuth 2.1 or Bearer token."
+        },
+        {
+          "@type": "HowToStep",
+          "position": 2,
+          "name": "Score underserved extension niches",
+          "text": "Call `compare_niche_opportunities` with `minUsers` and `maxRating` to find high-install incumbents with poor ratings or stale updates."
+        },
+        {
+          "@type": "HowToStep",
+          "position": 3,
+          "name": "Profile specific extension IDs across 4 stores",
+          "text": "Call `get_extension_details` or `search_extensions_plugins` across Chrome Web Store, Firefox AMO, VS Code Marketplace, and WordPress.org."
+        },
+        {
+          "@type": "HowToStep",
+          "position": 4,
+          "name": "Mine written user reviews for feature gaps",
+          "text": "Call `get_extension_reviews` on Chrome or Firefox extension IDs to extract recurring complaints and churn reasons."
+        }
+      ]
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Apify Remote MCP Servers",
+          "item": "https://craftcamp1.github.io/apify-mcp-servers/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Mine High-Install Low-Rating Chrome, Firefox, VS Code & WordPress Plugins via MCP",
+          "item": "https://craftcamp1.github.io/apify-mcp-servers/guides/chrome-vscode-wordpress-extension-intel-mcp.html"
+        }
+      ]
+    }
+  ]
+}
+  </script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="wrap">
+      <nav class="breadcrumb" aria-label="Breadcrumb">
+        <a href="../">&larr; All Remote MCP Servers</a> &middot;
+        <a href="../servers/extension-plugin-intel.html">Server Reference</a> &middot;
+        <a href="../llms.txt">llms.txt</a> &middot;
+        <a href="../llms-full.txt">llms-full.txt</a>
+      </nav>
+      <div class="eyebrow">MCP Integration Guide &middot; Pure-HTTP Apify Remote MCP</div>
+      <h1>Mine High-Install Low-Rating Chrome, Firefox, VS Code &amp; WordPress Plugins via MCP</h1>
+      <p class="lead">Find underserved browser, IDE, and WordPress plugin niches with real install data, normalized 0-5 star ratings, stale-update signals, and structured user reviews over pure HTTP.</p>
+      <div class="header-actions">
+        <a class="btn btn-primary" href="https://apify.com/salmon_chaparral/extension-plugin-intel" target="_blank" rel="noopener">Try Live on Apify Store</a>
+        <a class="btn btn-secondary" href="../servers/extension-plugin-intel.html">Full Tool Reference</a>
+        <a class="btn btn-secondary" href="https://github.com/CraftCamp1/apify-mcp-servers" target="_blank" rel="noopener">GitHub Repo</a>
+      </div>
+    </div>
+  </header>
+
+  <main class="wrap page-main">
+    <section class="panel">
+      <h2>Step-by-Step Workflow</h2>
+      <ol class="task-list">
+        <li><strong>Connect Extension &amp; Plugin Intel MCP:</strong> Add `https://mcp.apify.com/?tools=salmon_chaparral/extension-plugin-intel` via Apify OAuth 2.1 or Bearer token.</li>
+        <li><strong>Score underserved extension niches:</strong> Call `compare_niche_opportunities` with `minUsers` and `maxRating` to find high-install incumbents with poor ratings or stale updates.</li>
+        <li><strong>Profile specific extension IDs across 4 stores:</strong> Call `get_extension_details` or `search_extensions_plugins` across Chrome Web Store, Firefox AMO, VS Code Marketplace, and WordPress.org.</li>
+        <li><strong>Mine written user reviews for feature gaps:</strong> Call `get_extension_reviews` on Chrome or Firefox extension IDs to extract recurring complaints and churn reasons.</li>
+      </ol>
+    </section>
+
+    <section class="panel">
+      <h2>Copy-Paste Setup &amp; Examples</h2>
+      <h3>Add to Claude Code</h3>
+      <pre><code>claude mcp add --transport http extension-plugin-intel \
+  &quot;https://mcp.apify.com/?tools=salmon_chaparral/extension-plugin-intel&quot;</code></pre>
+      <h3>Example Agent Prompt</h3>
+      <pre><code>Find Chrome Web Store extensions for invoice automation with over 10,000 users and ratings below 4.0, then extract 20 recent user reviews from the top candidate.</code></pre>
+      <h3>Example Tool Arguments (compare_niche_opportunities)</h3>
+      <pre><code>{
+  &quot;query&quot;: &quot;invoice&quot;,
+  &quot;marketplaces&quot;: [&quot;chrome&quot;, &quot;vscode&quot;],
+  &quot;minUsers&quot;: 10000,
+  &quot;maxRating&quot;: 4.0,
+  &quot;limitPerMarketplace&quot;: 10
+}</code></pre>
+    </section>
+
+    <section class="panel">
+      <h2>One-Click Apify Store Tasks</h2>
+      <p class="note">Pre-configured Apify Store tasks you can run directly in the browser or via REST API:</p>
+      <ul class="task-list">
+        <li><a href="https://apify.com/salmon_chaparral/extension-plugin-intel/examples/chrome-vscode-wordpress-plugin-search" target="_blank" rel="noopener">Chrome Web Store, VS Code &amp; WordPress Plugin Scraper</a></li>
+        <li><a href="https://apify.com/salmon_chaparral/extension-plugin-intel/examples/chrome-firefox-extension-reviews-scraper" target="_blank" rel="noopener">Chrome Web Store &amp; Firefox Add-on Reviews Scraper</a></li>
+        <li><a href="https://apify.com/salmon_chaparral/extension-plugin-intel/examples/chrome-extension-details-installs-extractor" target="_blank" rel="noopener">Chrome, Firefox, VS Code &amp; WordPress Plugin Details API</a></li>
+      </ul>
+    </section>
+
+    <section class="panel">
+      <h2>More MCP Guides</h2>
+      <div class="sibling-links">
+        <a href="./claude-code-apify-mcp-setup.html">Connect Apify Remote MCP Servers to Claude Code, Cursor, VS Code, Windsurf &amp; n8n</a>
+        <a href="./scrape-greenhouse-ashby-lever-jobs-mcp.html">Extract Live Greenhouse, Lever, Ashby &amp; Workable Jobs from AI Agents via MCP</a>
+        <a href="./shopify-competitor-app-stack-audit-mcp.html">Audit Competitor Shopify App Stacks, Pixels &amp; Pricing with an MCP Server</a>
+        <a href="./audit-llms-txt-ai-seo-readiness.html">Audit Technical SEO, XML Sitemaps, robots.txt AI Crawlers &amp; llms.txt via MCP</a>
+        <a href="./enrich-b2b-domains-mx-dmarc-tech-stack.html">Enrich B2B Domains with Emails, DNS MX/SPF/DMARC Hygiene &amp; Tech Stacks via MCP</a>
+        <a href="./sec-edgar-filings-xbrl-form4-mcp.html">Query SEC EDGAR 10-K/10-Q Filings, XBRL Financials, Form 4 &amp; Form D via MCP</a>
+        <a href="./polymarket-kalshi-prediction-markets-mcp.html">Track Polymarket &amp; Kalshi Odds, L2 Orderbooks &amp; Arbitrage Spreads via MCP</a>
+        <a href="./news-rss-hacker-news-markdown-mcp.html">Monitor Google News, RSS/Atom Feeds &amp; Hacker News + Extract Markdown via MCP</a>
+        <a href="./substack-newsletters-podcast-host-emails-mcp.html">Find Podcast Host RSS Emails &amp; Extract Substack Newsletters via MCP</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer wrap">
+    <span>Published by <a href="https://github.com/CraftCamp1">CraftCamp1</a> &middot; <a href="../">Hub</a> &middot; <a href="../llms.txt">llms.txt</a> &middot; <a href="../llms-full.txt">llms-full.txt</a> &middot; <a href="../sitemap.xml">sitemap.xml</a> &middot; <a href="https://craftcamp1.github.io/geminineon-jetbrains-plugins/" target="_blank" rel="noopener">GeminiNeon JetBrains Plugins (41)</a></span>
+  </footer>
+</body>
+</html>

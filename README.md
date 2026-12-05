@@ -26,9 +26,14 @@ Run live against public APIs with zero dependencies (`Node.js >= 20`), then copy
 | **Shopify Store Intel** | `profile_shopify_store`, `detect_shopify_apps`, `extract_shopify_products` | `https://mcp.apify.com/?tools=salmon_chaparral/shopify-store-intel` | [Glama](https://glama.ai/mcp/connectors/io.github.CraftCamp1/shopify-store-intel) | [Store](https://apify.com/salmon_chaparral/shopify-store-intel) |
 | **Technical SEO & `llms.txt` AI Auditor** | `audit_page_seo`, `audit_ai_readiness`, `extract_sitemap_urls` | `https://mcp.apify.com/?tools=salmon_chaparral/seo-llms-auditor` | [Glama](https://glama.ai/mcp/connectors/io.github.CraftCamp1/seo-llms-auditor) | [Store](https://apify.com/salmon_chaparral/seo-llms-auditor) |
 | **Mobile App Store Intel (iOS & Android)** | `search_mobile_apps`, `get_app_profile`, `get_app_reviews`, `get_app_store_charts` | `https://mcp.apify.com/?tools=salmon_chaparral/mobile-app-store-intel` | [Glama](https://glama.ai/mcp/connectors/io.github.CraftCamp1/mobile-app-store-intel) | [Store](https://apify.com/salmon_chaparral/mobile-app-store-intel) |
+| **Google News, RSS/Atom Feeds & Article Extractor** | `search_google_news`, `read_rss_feeds`, `search_hacker_news`, `extract_article_markdown` | `https://mcp.apify.com/?tools=salmon_chaparral/news-rss-article-mcp` | [Glama](https://glama.ai/mcp/connectors/io.github.CraftCamp1/news-rss-article-mcp) | [Store](https://apify.com/salmon_chaparral/news-rss-article-mcp) |
+| **Polymarket, Kalshi & Prediction Markets Odds MCP** | `search_prediction_markets`, `get_market_orderbook`, `compare_cross_venue_odds`, `get_top_movers_and_volume` | `https://mcp.apify.com/?tools=salmon_chaparral/prediction-markets-mcp` | [Glama](https://glama.ai/mcp/connectors/io.github.CraftCamp1/prediction-markets-mcp) | [Store](https://apify.com/salmon_chaparral/prediction-markets-mcp) |
+| **SEC EDGAR Filings, XBRL, Form 4 & Form D Intel** | `get_company_filings`, `get_xbrl_financials`, `get_insider_form4_trades`, `search_formd_funding`, `search_sec_filings_fulltext` | `https://mcp.apify.com/?tools=salmon_chaparral/sec-edgar-filings-mcp` | [Glama](https://glama.ai/mcp/connectors/io.github.CraftCamp1/sec-edgar-filings-mcp) | [Store](https://apify.com/salmon_chaparral/sec-edgar-filings-mcp) |
+| **Substack Newsletters & Podcast Creator Intel** | `search_substack_publications`, `get_substack_posts`, `search_podcasts_with_contacts`, `get_podcast_reviews_and_charts` | `https://mcp.apify.com/?tools=salmon_chaparral/substack-podcast-intel` | [Glama](https://glama.ai/mcp/connectors/io.github.CraftCamp1/substack-podcast-intel) | [Store](https://apify.com/salmon_chaparral/substack-podcast-intel) |
+| **Chrome, Firefox, VS Code & WordPress Plugin Intel** | `search_extensions_plugins`, `get_extension_details`, `get_extension_reviews`, `compare_niche_opportunities` | `https://mcp.apify.com/?tools=salmon_chaparral/extension-plugin-intel` | [Glama](https://glama.ai/mcp/connectors/io.github.CraftCamp1/extension-plugin-intel) | [Store](https://apify.com/salmon_chaparral/extension-plugin-intel) |
 
-> **Bundle all 5 servers in one MCP connection:**
-> `https://mcp.apify.com/?tools=salmon_chaparral/ats-career-jobs-mcp,salmon_chaparral/domain-contact-tech-enricher,salmon_chaparral/shopify-store-intel,salmon_chaparral/seo-llms-auditor,salmon_chaparral/mobile-app-store-intel`
+> **Bundle all 10 servers in one MCP connection:**
+> `https://mcp.apify.com/?tools=salmon_chaparral/ats-career-jobs-mcp,salmon_chaparral/domain-contact-tech-enricher,salmon_chaparral/shopify-store-intel,salmon_chaparral/seo-llms-auditor,salmon_chaparral/mobile-app-store-intel,salmon_chaparral/news-rss-article-mcp,salmon_chaparral/prediction-markets-mcp,salmon_chaparral/sec-edgar-filings-mcp,salmon_chaparral/substack-podcast-intel,salmon_chaparral/extension-plugin-intel`
 
 ---
 
@@ -77,6 +82,21 @@ claude mcp add --transport http seo-llms-auditor \
 
 claude mcp add --transport http mobile-app-intel \
   "https://mcp.apify.com/?tools=salmon_chaparral/mobile-app-store-intel"
+
+claude mcp add --transport http news-rss-article \
+  "https://mcp.apify.com/?tools=salmon_chaparral/news-rss-article-mcp"
+
+claude mcp add --transport http prediction-markets \
+  "https://mcp.apify.com/?tools=salmon_chaparral/prediction-markets-mcp"
+
+claude mcp add --transport http sec-edgar-filings \
+  "https://mcp.apify.com/?tools=salmon_chaparral/sec-edgar-filings-mcp"
+
+claude mcp add --transport http substack-podcast-intel \
+  "https://mcp.apify.com/?tools=salmon_chaparral/substack-podcast-intel"
+
+claude mcp add --transport http extension-plugin-intel \
+  "https://mcp.apify.com/?tools=salmon_chaparral/extension-plugin-intel"
 ```
 
 ### Cursor (`~/.cursor/mcp.json` or `.cursor/mcp.json`)
@@ -164,7 +184,7 @@ npx -y github:CraftCamp1/apify-mcp-servers --list
 # Print ready-to-paste config for claude, cursor, vscode, or windsurf
 npx -y github:CraftCamp1/apify-mcp-servers --config cursor shopify-store-intel
 
-# Run stdio <-> Streamable HTTP MCP bridge for a single server or all 5 bundled
+# Run stdio <-> Streamable HTTP MCP bridge for a single server or all 10 bundled
 APIFY_TOKEN=apify_api_... npx -y github:CraftCamp1/apify-mcp-servers ats-career-jobs-mcp
 APIFY_TOKEN=apify_api_... npx -y github:CraftCamp1/apify-mcp-servers all
 ```
@@ -281,6 +301,122 @@ Pure-HTTP Apple App Store and Google Play intelligence: keyword search, full app
 **Example prompts:**
 - *"Pull the 25 most recent 1-star and 2-star Google Play reviews for `notion.id` and summarize top complaints."*
 - *"Compare the top 20 Apple App Store Top Grossing apps in `us` vs `gb`."*
+
+---
+
+### 6. Google News, RSS/Atom Feeds & Article Extractor (MCP)
+
+Pure-HTTP Google News RSS search, multi-feed RSS 2.0 / Atom 1.0 / JSON Feed 1.1 aggregator with auto-discovery, Hacker News Algolia search, and clean Markdown article extractor.
+
+- **Apify Store:** https://apify.com/salmon_chaparral/news-rss-article-mcp
+- **Remote Endpoint:** `https://mcp.apify.com/?tools=salmon_chaparral/news-rss-article-mcp`
+- **Direct Standby Endpoint:** `https://salmon-chaparral--news-rss-article-mcp.apify.actor/mcp`
+- **Official Registry:** `io.github.CraftCamp1/news-rss-article-mcp`
+- **Glama Connector:** [![Google News, RSS/Atom Feeds & Article Extractor MCP connector](https://glama.ai/mcp/connectors/io.github.CraftCamp1/news-rss-article-mcp/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.CraftCamp1/news-rss-article-mcp)
+- **Pricing (Pay-Per-Event):** `$0.0005`–`$0.0002` per news/feed item extracted, `$0.002`–`$0.0008` per full article Markdown extracted.
+
+**Tools:**
+- `search_google_news` — Search live Google News RSS headlines by keyword, topic, country, language, and recency window (`query`, `topic`, `country`, `language`, `limit`, `sinceHours`).
+- `read_rss_feeds` — Parse RSS 2.0, Atom 1.0, or JSON Feed 1.1 URLs (or auto-discover feeds from a website) with keyword/recency filters (`urls`, `keywordFilter`, `limitPerFeed`, `sinceHours`).
+- `search_hacker_news` — Search Hacker News stories via Algolia sorted by relevance or recency with point/comment filters (`query`, `sortBy`, `minPoints`, `sinceHours`, `limit`).
+- `extract_article_markdown` — Fetch an article URL over pure HTTP and return clean Markdown, author, publish date, reading time, and JSON-LD metadata (`url`, `maxChars`).
+
+**Example prompts:**
+- *"Find the highest-upvoted Hacker News threads about MCP in the last 72 hours and extract clean Markdown from the top 2 articles."*
+- *"Monitor Google News for `Shopify checkout` over the last 24 hours in US English."*
+
+---
+
+### 7. Polymarket, Kalshi & Prediction Markets Odds MCP
+
+Live pure-HTTP prediction market odds, L2 orderbooks, volume leaders, and cross-venue implied probability spreads across Polymarket, Kalshi, Manifold, and Metaculus.
+
+- **Apify Store:** https://apify.com/salmon_chaparral/prediction-markets-mcp
+- **Remote Endpoint:** `https://mcp.apify.com/?tools=salmon_chaparral/prediction-markets-mcp`
+- **Direct Standby Endpoint:** `https://salmon-chaparral--prediction-markets-mcp.apify.actor/mcp`
+- **Official Registry:** `io.github.CraftCamp1/prediction-markets-mcp`
+- **Glama Connector:** [![Polymarket, Kalshi & Prediction Markets Odds MCP connector](https://glama.ai/mcp/connectors/io.github.CraftCamp1/prediction-markets-mcp/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.CraftCamp1/prediction-markets-mcp)
+- **Pricing (Pay-Per-Event):** `$0.001`–`$0.0004` per normalized market, `$0.002`–`$0.0008` per L2 orderbook snapshot.
+
+**Tools:**
+- `search_prediction_markets` — Search and rank open markets across Polymarket, Kalshi, Manifold, and Metaculus with normalized YES/NO probabilities, spreads, and 24h volume (`query`, `venues`, `limitPerVenue`, `minVolumeUsd`).
+- `get_market_orderbook` — Fetch live L2 orderbook bids, asks, mid-price, bid-ask spread (bps), and top-of-book liquidity for Polymarket or Kalshi (`venue`, `marketId`, `depth`).
+- `compare_cross_venue_odds` — Match prediction market questions across venues and compute cross-venue probability spreads (`topic`, `venues`, `minSpreadPct`, `limit`).
+- `get_top_movers_and_volume` — Return highest-volume active markets right now across venues (`venues`, `limit`).
+
+**Example prompts:**
+- *"Compare Polymarket vs Kalshi odds on Fed rate cuts and flag spreads wider than 2%."*
+- *"Pull the top 10 highest-volume markets on Polymarket and inspect the L2 orderbook on the top macro market."*
+
+---
+
+### 8. SEC EDGAR Filings, XBRL, Form 4 & Form D Intel (MCP)
+
+Official pure-HTTP SEC EDGAR API & MCP Server for 10-K/10-Q/8-K filings, normalized XBRL financial statements, Form 4 insider trades, Form D private startup raises, and EFTS full-text search.
+
+- **Apify Store:** https://apify.com/salmon_chaparral/sec-edgar-filings-mcp
+- **Remote Endpoint:** `https://mcp.apify.com/?tools=salmon_chaparral/sec-edgar-filings-mcp`
+- **Direct Standby Endpoint:** `https://salmon-chaparral--sec-edgar-filings-mcp.apify.actor/mcp`
+- **Official Registry:** `io.github.CraftCamp1/sec-edgar-filings-mcp`
+- **Glama Connector:** [![SEC EDGAR Filings, XBRL, Form 4 & Form D Intel MCP connector](https://glama.ai/mcp/connectors/io.github.CraftCamp1/sec-edgar-filings-mcp/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.CraftCamp1/sec-edgar-filings-mcp)
+- **Pricing (Pay-Per-Event):** `$0.002`–`$0.0008` per SEC filing / Form 4 / Form D record, `$0.005`–`$0.002` per XBRL company financial statement bundle.
+
+**Tools:**
+- `get_company_filings` — Resolve ticker or CIK and list recent 10-K, 10-Q, 8-K, S-1, 13F-HR, and DEF 14A filings with direct EDGAR URLs (`tickerOrCik`, `forms`, `limit`).
+- `get_xbrl_financials` — Extract normalized annual/quarterly XBRL fundamentals (revenue, operating income, net income, EPS, balance sheet, cash flows) (`tickerOrCik`, `period`, `years`).
+- `get_insider_form4_trades` — Parse recent SEC Form 4 insider buys and sells with insider role, transaction code, shares, and dollar value (`tickerOrCik`, `days`, `limit`).
+- `search_formd_funding` — Discover newly filed SEC Form D private startup and fund capital raises with offering size, amount sold, industry, and state (`query`, `days`, `minAmountUsd`, `limit`).
+- `search_sec_filings_fulltext` — Full-text EFTS search across SEC EDGAR filings by query, form type, and date range (`query`, `forms`, `dateFrom`, `dateTo`, `limit`).
+
+**Example prompts:**
+- *"Pull NVDA's last 4 annual XBRL income statements and any Form 4 insider trades from the last 30 days."*
+- *"Find SEC Form D startup funding rounds over $5M mentioning `AI` filed in the last 14 days."*
+
+---
+
+### 9. Substack Newsletters & Podcast Creator Intel (MCP)
+
+Pure-HTTP Substack publication discovery, newsletter archives, full Markdown posts, plus Apple Podcasts search, Top Charts, listener reviews, live RSS episodes, and host `<itunes:email>` contact extraction.
+
+- **Apify Store:** https://apify.com/salmon_chaparral/substack-podcast-intel
+- **Remote Endpoint:** `https://mcp.apify.com/?tools=salmon_chaparral/substack-podcast-intel`
+- **Direct Standby Endpoint:** `https://salmon-chaparral--substack-podcast-intel.apify.actor/mcp`
+- **Official Registry:** `io.github.CraftCamp1/substack-podcast-intel`
+- **Glama Connector:** [![Substack Newsletters & Podcast Creator Intel MCP connector](https://glama.ai/mcp/connectors/io.github.CraftCamp1/substack-podcast-intel/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.CraftCamp1/substack-podcast-intel)
+- **Pricing (Pay-Per-Event):** `$0.0025`–`$0.001` per creator publication/podcast enriched, `$0.0008`–`$0.0003` per post/episode/review item.
+
+**Tools:**
+- `search_substack_publications` — Discover Substack newsletters by keyword with author, domain, subscriber tier badge, and description (`query`, `limit`).
+- `get_substack_posts` — Fetch recent posts from any Substack publication (`*.substack.com` or custom domain) with reaction counts and optional full Markdown body (`publicationUrl`, `limit`, `includeBodyMarkdown`).
+- `search_podcasts_with_contacts` — Search Apple Podcasts and parse each show's live RSS feed to extract host `<itunes:email>`, owner name, cadence, and recent episodes (`query`, `country`, `limit`, `episodesPerShow`).
+- `get_podcast_reviews_and_charts` — Fetch Apple Podcasts Top Charts by country or extract recent listener reviews for a podcast ID (`action`, `podcastId`, `country`, `limit`).
+
+**Example prompts:**
+- *"Find 15 B2B SaaS podcasts with verified host RSS contact emails for sponsorship outreach."*
+- *"Fetch the 5 latest posts in Markdown from a Substack publication and summarize recurring themes."*
+
+---
+
+### 10. Chrome, Firefox, VS Code & WordPress Plugin Intel (MCP)
+
+Pure-HTTP extension and plugin intelligence across Chrome Web Store, Firefox Add-ons (AMO), VS Code Marketplace, and WordPress.org Plugins/Themes with install counts, ratings, user reviews, and niche opportunity scoring.
+
+- **Apify Store:** https://apify.com/salmon_chaparral/extension-plugin-intel
+- **Remote Endpoint:** `https://mcp.apify.com/?tools=salmon_chaparral/extension-plugin-intel`
+- **Direct Standby Endpoint:** `https://salmon-chaparral--extension-plugin-intel.apify.actor/mcp`
+- **Official Registry:** `io.github.CraftCamp1/extension-plugin-intel`
+- **Glama Connector:** [![Chrome, Firefox, VS Code & WordPress Plugin Intel MCP connector](https://glama.ai/mcp/connectors/io.github.CraftCamp1/extension-plugin-intel/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.CraftCamp1/extension-plugin-intel)
+- **Pricing (Pay-Per-Event):** `$0.0015`–`$0.0006` per extension/plugin profiled, `$0.0003`–`$0.00012` per review extracted.
+
+**Tools:**
+- `search_extensions_plugins` — Search Chrome Web Store, Firefox AMO, VS Code Marketplace, and WordPress.org in one call with normalized installs, ratings, and version dates (`query`, `marketplaces`, `limitPerMarketplace`).
+- `get_extension_details` — Fetch full normalized metadata for a specific Chrome, Firefox, VS Code, or WordPress extension/plugin ID or URL (`marketplace`, `idOrUrl`).
+- `get_extension_reviews` — Extract structured written user reviews and star ratings from Chrome Web Store or Firefox AMO (`marketplace`, `idOrUrl`, `limit`).
+- `compare_niche_opportunities` — Score market opportunities for a keyword by ranking high-install, low-rating, or stale-update incumbents (`query`, `marketplaces`, `minUsers`, `maxRating`, `limitPerMarketplace`).
+
+**Example prompts:**
+- *"Find Chrome Web Store extensions for `invoice` with over 10,000 users and ratings under 4.0, then extract their recent negative reviews."*
+- *"Compare top `markdown` plugins across VS Code Marketplace and WordPress.org."*
 
 ---
 
