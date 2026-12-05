@@ -9,8 +9,10 @@
 - Official MCP Registry: https://registry.modelcontextprotocol.io/v0/servers?search=CraftCamp1
 - All-in-One 5-Server OAuth MCP Bundle: `https://mcp.apify.com/?tools=salmon_chaparral/ats-career-jobs-mcp,salmon_chaparral/domain-contact-tech-enricher,salmon_chaparral/shopify-store-intel,salmon_chaparral/seo-llms-auditor,salmon_chaparral/mobile-app-store-intel`
 
-## Developer Guides
+## Developer Guides (10)
 
+- [Apple App Store & Google Play ASO, Reviews & Charts API via MCP (vs Sensor Tower & Appfigures)](https://craftcamp1.github.io/apify-mcp-servers/guides/app-store-google-play-aso-intel-mcp-guide.html)
+- [Technical SEO, XML Sitemap & llms.txt AI-Readiness Audit MCP (vs Screaming Frog & Ahrefs)](https://craftcamp1.github.io/apify-mcp-servers/guides/llms-txt-ai-seo-readiness-audit-mcp-guide.html)
 - [Greenhouse, Lever & Ashby Jobs API for Claude Desktop & Cursor (MCP vs Scraping)](https://craftcamp1.github.io/apify-mcp-servers/guides/ats-jobs-api-claude-cursor-mcp-comparison.html)
 - [Shopify Store Catalog, Pricing & App Intelligence API via MCP (Claude & Cursor)](https://craftcamp1.github.io/apify-mcp-servers/guides/shopify-catalog-pricing-intelligence-mcp-guide.html)
 - [B2B Domain Contact, DNS Hygiene & Tech-Stack Enrichment MCP (vs Clearbit & BuiltWith)](https://craftcamp1.github.io/apify-mcp-servers/guides/b2b-domain-enrichment-tech-stack-mcp-guide.html)
