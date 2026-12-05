@@ -424,6 +424,51 @@ a:hover {
   color: #052e16;
 }
 
+.cfg-free-badge {
+  background: rgba(56, 189, 248, 0.08);
+  border: 1px solid rgba(56, 189, 248, 0.28);
+  border-radius: 7px;
+  padding: 8px 12px;
+  font-size: 0.84rem;
+  color: var(--muted);
+}
+
+.cfg-free-badge strong {
+  color: var(--text);
+}
+
+.cfg-free-badge a {
+  color: var(--accent);
+  text-decoration: none;
+  font-weight: 600;
+}
+
+.cfg-free-badge a:hover {
+  text-decoration: underline;
+}
+
+.cfg-actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+}
+
+.cfg-deeplink-btn {
+  background: var(--surface);
+  color: var(--accent);
+  border: 1px solid var(--accent);
+  border-radius: 7px;
+  padding: 6px 12px;
+  font-size: 0.84rem;
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.cfg-deeplink-btn:hover {
+  background: rgba(56, 189, 248, 0.14);
+}
+
 .cfg-pre {
   margin: 0 !important;
   background: var(--code-bg);

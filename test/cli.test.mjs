@@ -112,6 +112,17 @@ test('starter templates contain valid Cursor MCP, n8n workflow JSON, and solutio
   for (const clientId of ['claude-desktop', 'cursor', 'windsurf', 'vscode-copilot', 'cline', 'claude-code']) {
     assert.match(mcpConfigJs, new RegExp(`id:\\s*"${clientId}"`));
   }
+  assert.match(mcpConfigJs, /cursor:\/\/anysphere\.cursor-deeplink\/mcp\/install/);
+  assert.match(mcpConfigJs, /\$0 start/);
+  for (const recipeFile of [
+    'README.md',
+    'shopify-domain-b2b-enrichment.mjs',
+    'polymarket-kalshi-arb-monitor.mjs',
+    'llms-txt-geo-aeo-ci-auditor.mjs',
+  ]) {
+    const content = readFileSync(join('recipes', recipeFile), 'utf8');
+    assert.ok(content.length > 200, `recipes/${recipeFile} should be non-empty`);
+  }
   const aliasHtmlFiles = [
     ['ats-career-jobs-mcp-starter.html', 'greenhouse-lever-ashby-ats-jobs-starter.html', 'ats-career-jobs-mcp'],
     ['prediction-markets-mcp-starter.html', 'polymarket-kalshi-prediction-markets-mcp-starter.html', 'prediction-markets-mcp'],

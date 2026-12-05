@@ -146,6 +146,19 @@
     return "https://salmon-chaparral--" + slug + ".apify.actor/mcp";
   }
 
+  function cursorDeepLink(slug) {
+    var payload = JSON.stringify({
+      url: "https://mcp.apify.com/?tools=salmon_chaparral/" + slug,
+    });
+    var encoded = typeof btoa === "function" ? btoa(payload) : "";
+    return (
+      "cursor://anysphere.cursor-deeplink/mcp/install?name=" +
+      encodeURIComponent(slug) +
+      "&config=" +
+      encodeURIComponent(encoded)
+    );
+  }
+
   function copyText(text, btn) {
     function markCopied() {
       var orig = btn.getAttribute("data-orig-label") || "Copy Config";
@@ -217,6 +230,11 @@
       toolbar.appendChild(selWrap);
     }
 
+    var freeBadge = document.createElement("div");
+    freeBadge.className = "cfg-free-badge";
+    freeBadge.innerHTML =
+      '<strong>$0 start &middot; $5/mo free Apify credits</strong> (no credit card required) &mdash; Pay-Per-Event on returned results only. <a href="https://apify.com/salmon_chaparral" target="_blank" rel="noopener">Open Apify Store &rarr;</a>';
+
     var endpointBar = document.createElement("div");
     endpointBar.className = "cfg-endpoint";
 
@@ -231,14 +249,24 @@
     var pathBadge = document.createElement("span");
     pathBadge.className = "cfg-path";
 
+    var actionGroup = document.createElement("div");
+    actionGroup.className = "cfg-actions";
+
+    var cursorLink = document.createElement("a");
+    cursorLink.className = "cfg-deeplink-btn";
+    cursorLink.textContent = "1-Click Install in Cursor";
+    cursorLink.style.display = "none";
+
     var copyBtn = document.createElement("button");
     copyBtn.type = "button";
     copyBtn.className = "cfg-copy-btn";
     copyBtn.textContent = "Copy Config";
     copyBtn.setAttribute("data-orig-label", "Copy Config");
 
+    actionGroup.appendChild(cursorLink);
+    actionGroup.appendChild(copyBtn);
     metaRow.appendChild(pathBadge);
-    metaRow.appendChild(copyBtn);
+    metaRow.appendChild(actionGroup);
 
     var pre = document.createElement("pre");
     pre.className = "cfg-pre";
@@ -277,6 +305,12 @@
         '<span>Direct Standby URL:</span> <code>' + url + "</code>";
       pathBadge.innerHTML = "Config file: <code>" + activeClient.path + "</code>";
       code.textContent = activeClient.build(activeSlug, url);
+      if (activeClient.id === "cursor") {
+        cursorLink.href = cursorDeepLink(activeSlug);
+        cursorLink.style.display = "inline-block";
+      } else {
+        cursorLink.style.display = "none";
+      }
       tabButtons.forEach(function (b) {
         var isActive = b.getAttribute("data-client") === activeClient.id;
         b.classList.toggle("active", isActive);
@@ -285,6 +319,7 @@
     }
 
     root.innerHTML = "";
+    root.appendChild(freeBadge);
     if (servers.length > 1) root.appendChild(toolbar);
     root.appendChild(endpointBar);
     root.appendChild(tabList);

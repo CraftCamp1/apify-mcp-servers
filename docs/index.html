@@ -337,18 +337,25 @@
 <body>
   <header class="site-header">
     <div class="wrap">
-      <div class="eyebrow">Hosted Streamable HTTP &middot; Official MCP Registry &middot; Apify OAuth</div>
+      <div class="eyebrow">$0 Start &middot; $5/mo Free Apify Credits &middot; Official MCP Registry &middot; Streamable HTTP</div>
       <h1>Remote MCP Servers for Web Intelligence</h1>
-      <p class="lead">Ten production remote MCP servers for Claude Code, Cursor, VS Code, Windsurf, and n8n. Connect over HTTPS with Apify OAuth or an API token.</p>
+      <p class="lead">Ten hosted MCP servers for Claude Desktop, Cursor, Windsurf, VS Code, Cline, Claude Code, and n8n. Start free with $5/mo Apify credits (no credit card) and connect in one click.</p>
       <div class="header-actions">
-        <a class="btn btn-primary" href="https://github.com/CraftCamp1/apify-mcp-servers">GitHub &amp; Setup Snippets</a>
-        <a class="btn btn-secondary" href="https://apify.com/salmon_chaparral">Apify Store Profile</a>
-        <a class="btn btn-secondary" href="https://craftcamp1.github.io/geminineon-jetbrains-plugins/" target="_blank" rel="noopener">41 JetBrains Plugins</a>
+        <a class="btn btn-primary" href="#config-generator">1-Click Install (6 Clients)</a>
+        <a class="btn btn-secondary" href="https://apify.com/salmon_chaparral" target="_blank" rel="noopener">Run Free on Apify Store</a>
+        <a class="btn btn-secondary" href="https://github.com/CraftCamp1/apify-mcp-servers" target="_blank" rel="noopener">GitHub &amp; Cookbook Recipes</a>
       </div>
     </div>
   </header>
 
   <main class="wrap">
+<!-- MCP-CONFIG-GENERATOR -->
+    <section class="connect-box" id="config-generator" style="margin-top:24px;margin-bottom:8px;" aria-label="Interactive MCP Client Config Generator">
+      <h2>1-Click MCP Client Config Generator (6 Clients + Cursor Deep-Link)</h2>
+      <p class="note" style="margin-bottom:14px;">Pick any hosted server and your AI client below to copy ready-to-paste config or launch 1-click Cursor install — <strong>$0 start with $5/mo free Apify credits</strong>:</p>
+      <div class="cfg-widget" data-mcp-config-generator data-servers="[{&quot;slug&quot;: &quot;ats-career-jobs-mcp&quot;, &quot;title&quot;: &quot;Career Site ATS Jobs Scraper: Greenhouse, Lever, Ashby (MCP)&quot;}, {&quot;slug&quot;: &quot;domain-contact-tech-enricher&quot;, &quot;title&quot;: &quot;Domain Enricher &amp; Contact Scraper: Emails, DNS &amp; Tech (MCP)&quot;}, {&quot;slug&quot;: &quot;shopify-store-intel&quot;, &quot;title&quot;: &quot;Shopify Store Scraper: Leads, Apps, Products &amp; Emails (MCP)&quot;}, {&quot;slug&quot;: &quot;seo-llms-auditor&quot;, &quot;title&quot;: &quot;llms.txt &amp; AI Crawler Checker: SEO, GEO &amp; AEO Audit (MCP)&quot;}, {&quot;slug&quot;: &quot;mobile-app-store-intel&quot;, &quot;title&quot;: &quot;App Store &amp; Google Play Scraper: Reviews, Charts &amp; ASO (MCP)&quot;}, {&quot;slug&quot;: &quot;news-rss-article-mcp&quot;, &quot;title&quot;: &quot;Google News &amp; RSS Feed Scraper: Articles to Markdown (MCP)&quot;}, {&quot;slug&quot;: &quot;prediction-markets-mcp&quot;, &quot;title&quot;: &quot;Polymarket &amp; Kalshi Prediction Market Scraper: Odds (MCP)&quot;}, {&quot;slug&quot;: &quot;sec-edgar-filings-mcp&quot;, &quot;title&quot;: &quot;SEC EDGAR Filings Scraper: 10-K, XBRL, Form 4 &amp; D (MCP)&quot;}, {&quot;slug&quot;: &quot;substack-podcast-intel&quot;, &quot;title&quot;: &quot;Substack Scraper &amp; Apple Podcasts: Posts, RSS &amp; Emails (MCP)&quot;}, {&quot;slug&quot;: &quot;extension-plugin-intel&quot;, &quot;title&quot;: &quot;Chrome Extension Scraper — Firefox, VS Code &amp; WP (MCP)&quot;}]"></div>
+    </section>
+
     <section class="server-grid" aria-label="Hosted MCP Servers">
       <article class="card" id="ats-career-jobs-mcp">
         <div class="card-top">
@@ -559,17 +566,21 @@
       </ul>
     </section>
 
+    <section class="connect-box" aria-label="Buyer Cookbook Recipes">
+      <h2>Runnable Buyer Cookbook Recipes (Zero-Auth Local + Hosted MCP)</h2>
+      <p class="note" style="margin-bottom:12px;">Clone the repo and run complete buyer workflows locally with zero keys (`Node.js &gt;= 20`), then scale with our hosted MCP endpoints:</p>
+      <ul class="task-list">
+        <li><a href="https://github.com/CraftCamp1/apify-mcp-servers/blob/main/recipes/shopify-domain-b2b-enrichment.mjs" target="_blank" rel="noopener">Shopify + Domain B2B Lead Enrichment (`shopify-store-intel` + `domain-contact-tech-enricher`)</a></li>
+        <li><a href="https://github.com/CraftCamp1/apify-mcp-servers/blob/main/recipes/polymarket-kalshi-arb-monitor.mjs" target="_blank" rel="noopener">Polymarket vs Kalshi Live Odds &amp; Arbitrage Monitor (`prediction-markets-mcp`)</a></li>
+        <li><a href="https://github.com/CraftCamp1/apify-mcp-servers/blob/main/recipes/llms-txt-geo-aeo-ci-auditor.mjs" target="_blank" rel="noopener">llms.txt + GEO/AEO CI Readiness Auditor (`seo-llms-auditor`)</a></li>
+      </ul>
+    </section>
+
     <section class="connect-box">
       <h2>Quick Connect (Claude Code)</h2>
       <pre><code>claude mcp add --transport http shopify-intel \
   "https://mcp.apify.com/?tools=salmon_chaparral/shopify-store-intel"</code></pre>
-      <p class="note">Auth: Apify OAuth (interactive) or <code>Authorization: Bearer &lt;APIFY_TOKEN&gt;</code>. Cursor, VS Code, Windsurf, and n8n configs are in the <a href="https://github.com/CraftCamp1/apify-mcp-servers#quick-connect">README</a>.</p>
-    </section>
-<!-- MCP-CONFIG-GENERATOR -->
-    <section class="connect-box" id="config-generator" aria-label="Interactive MCP Client Config Generator">
-      <h2>1-Click MCP Client Config Generator</h2>
-      <p class="note" style="margin-bottom:14px;">Pick any live hosted server and your AI client below, then copy the ready-to-paste config using our direct Standby <code>https://salmon-chaparral--&lt;slug&gt;.apify.actor/mcp</code> endpoint.</p>
-      <div class="cfg-widget" data-mcp-config-generator data-servers="[{&quot;slug&quot;: &quot;ats-career-jobs-mcp&quot;, &quot;title&quot;: &quot;Career Site ATS Jobs Scraper: Greenhouse, Lever, Ashby (MCP)&quot;}, {&quot;slug&quot;: &quot;domain-contact-tech-enricher&quot;, &quot;title&quot;: &quot;Domain Enricher &amp; Contact Scraper: Emails, DNS &amp; Tech (MCP)&quot;}, {&quot;slug&quot;: &quot;shopify-store-intel&quot;, &quot;title&quot;: &quot;Shopify Store Scraper: Leads, Apps, Products &amp; Emails (MCP)&quot;}, {&quot;slug&quot;: &quot;seo-llms-auditor&quot;, &quot;title&quot;: &quot;llms.txt &amp; AI Crawler Checker: SEO, GEO &amp; AEO Audit (MCP)&quot;}, {&quot;slug&quot;: &quot;mobile-app-store-intel&quot;, &quot;title&quot;: &quot;App Store &amp; Google Play Scraper: Reviews, Charts &amp; ASO (MCP)&quot;}, {&quot;slug&quot;: &quot;news-rss-article-mcp&quot;, &quot;title&quot;: &quot;Google News &amp; RSS Feed Scraper: Articles to Markdown (MCP)&quot;}, {&quot;slug&quot;: &quot;prediction-markets-mcp&quot;, &quot;title&quot;: &quot;Polymarket &amp; Kalshi Prediction Market Scraper: Odds (MCP)&quot;}, {&quot;slug&quot;: &quot;sec-edgar-filings-mcp&quot;, &quot;title&quot;: &quot;SEC EDGAR Filings Scraper: 10-K, XBRL, Form 4 &amp; D (MCP)&quot;}, {&quot;slug&quot;: &quot;substack-podcast-intel&quot;, &quot;title&quot;: &quot;Substack Scraper &amp; Apple Podcasts: Posts, RSS &amp; Emails (MCP)&quot;}, {&quot;slug&quot;: &quot;extension-plugin-intel&quot;, &quot;title&quot;: &quot;Chrome Extension Scraper — Firefox, VS Code &amp; WP (MCP)&quot;}]"></div>
+      <p class="note">Auth: Apify OAuth (interactive) or <code>Authorization: Bearer &lt;APIFY_TOKEN&gt;</code>. $0 start with $5/mo free Apify credits; all 6 client configs are in the <a href="#config-generator">1-Click Config Generator</a> and <a href="https://github.com/CraftCamp1/apify-mcp-servers#quick-connect">README</a>.</p>
     </section>
     <!-- HUB-FAQ-SECTION -->
     <section class="connect-box" id="faq" aria-label="Frequently Asked Questions">
