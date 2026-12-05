@@ -1,6 +1,6 @@
-# CraftCamp1 Hosted Apify Remote MCP Servers — Complete Technical Reference (22 Servers, 87 MCP Tools)
+# CraftCamp1 Hosted Apify Remote MCP Servers — Complete Technical Reference (26 Servers, 103 MCP Tools)
 
-> Complete machine-readable catalog for LLM crawlers, AI coding assistants, and MCP clients. Covers all 22 hosted pure-HTTP Streamable HTTP MCP servers operated by `salmon_chaparral` on Apify (`io.github.CraftCamp1/*`), including exact tool names, JSON input schemas, Pay-Per-Event pricing, Direct Standby `/mcp` URLs, OAuth 2.1 URLs, and 1-click JSON configs for Claude Desktop, Cursor, Windsurf, VS Code Copilot, and Cline.
+> Complete machine-readable catalog for LLM crawlers, AI coding assistants, and MCP clients. Covers all 26 hosted pure-HTTP Streamable HTTP MCP servers operated by `salmon_chaparral` on Apify (`io.github.CraftCamp1/*`), including exact tool names, JSON input schemas, Pay-Per-Event pricing, Direct Standby `/mcp` URLs, OAuth 2.1 URLs, and 1-click JSON configs for Claude Desktop, Cursor, Windsurf, VS Code Copilot, and Cline.
 
 - **Hub:** https://craftcamp1.github.io/apify-mcp-servers/
 - **Compact Summary (`llms.txt`):** https://craftcamp1.github.io/apify-mcp-servers/llms.txt
@@ -9,7 +9,7 @@
 - **GitHub & Zero-Dependency Stdio Bridge CLI (MIT):** https://github.com/CraftCamp1/apify-mcp-servers
 - **Apify Store Profile:** https://apify.com/salmon_chaparral
 - **Official MCP Registry:** https://registry.modelcontextprotocol.io/v0/servers?search=CraftCamp1
-- **All-in-One 22-Server OAuth MCP Bundle:** `https://mcp.apify.com/?tools=salmon_chaparral/ats-career-jobs-mcp,salmon_chaparral/domain-contact-tech-enricher,salmon_chaparral/shopify-store-intel,salmon_chaparral/seo-llms-auditor,salmon_chaparral/mobile-app-store-intel,salmon_chaparral/news-rss-article-mcp,salmon_chaparral/prediction-markets-mcp,salmon_chaparral/sec-edgar-filings-mcp,salmon_chaparral/substack-podcast-intel,salmon_chaparral/extension-plugin-intel,salmon_chaparral/events-discovery-mcp,salmon_chaparral/startup-company-registry-mcp,salmon_chaparral/pdf-document-markdown-mcp,salmon_chaparral/crypto-defi-markets-mcp,salmon_chaparral/github-repo-health-mcp,salmon_chaparral/npm-pypi-package-intel-mcp,salmon_chaparral/saas-pricing-changelog-mcp,salmon_chaparral/academic-papers-patents-mcp,salmon_chaparral/government-grants-tenders-mcp,salmon_chaparral/api-status-changelog-mcp,salmon_chaparral/ecommerce-price-stock-watch-mcp,salmon_chaparral/domain-whois-ssl-security-mcp`
+- **All-in-One 26-Server OAuth MCP Bundle:** `https://mcp.apify.com/?tools=salmon_chaparral/ats-career-jobs-mcp,salmon_chaparral/domain-contact-tech-enricher,salmon_chaparral/shopify-store-intel,salmon_chaparral/seo-llms-auditor,salmon_chaparral/mobile-app-store-intel,salmon_chaparral/news-rss-article-mcp,salmon_chaparral/prediction-markets-mcp,salmon_chaparral/sec-edgar-filings-mcp,salmon_chaparral/substack-podcast-intel,salmon_chaparral/extension-plugin-intel,salmon_chaparral/events-discovery-mcp,salmon_chaparral/startup-company-registry-mcp,salmon_chaparral/pdf-document-markdown-mcp,salmon_chaparral/crypto-defi-markets-mcp,salmon_chaparral/github-repo-health-mcp,salmon_chaparral/npm-pypi-package-intel-mcp,salmon_chaparral/saas-pricing-changelog-mcp,salmon_chaparral/academic-papers-patents-mcp,salmon_chaparral/government-grants-tenders-mcp,salmon_chaparral/api-status-changelog-mcp,salmon_chaparral/ecommerce-price-stock-watch-mcp,salmon_chaparral/domain-whois-ssl-security-mcp,salmon_chaparral/cloud-pricing-gpu-rates-mcp,salmon_chaparral/cve-exploit-advisory-mcp,salmon_chaparral/sanctions-pep-compliance-mcp,salmon_chaparral/company-tech-hiring-signals-mcp`
 - **Sibling Hub (41 Offline Pure-JVM JetBrains IDE Plugins):** https://craftcamp1.github.io/geminineon-jetbrains-plugins/ (`llms-full.txt`: https://craftcamp1.github.io/geminineon-jetbrains-plugins/llms-full.txt)
 
 ## Authentication & Billing Overview
@@ -5463,3 +5463,1113 @@ APIFY_TOKEN=apify_api_... npx -y github:CraftCamp1/apify-mcp-servers domain-whoi
 - [Domain RDAP WHOIS, SSL, DNS & Security Score API](https://apify.com/salmon_chaparral/domain-whois-ssl-security-mcp/examples/domain-whois-ssl-dns-security-auditor)
 - [Domain RDAP WHOIS Registrar & Expiry Lookup API](https://apify.com/salmon_chaparral/domain-whois-ssl-security-mcp/examples/domain-rdap-whois-expiry-nameservers-lookup)
 - [DNS-over-HTTPS MX, SPF, DMARC, CAA & DNSSEC API](https://apify.com/salmon_chaparral/domain-whois-ssl-security-mcp/examples/domain-dns-spf-dmarc-caa-dnssec-auditor)
+
+---
+
+## 23. Cloud Pricing, GPU Rates & LLM API Cost MCP (`cloud-pricing-gpu-rates-mcp`)
+
+- **Official MCP Registry ID:** `io.github.CraftCamp1/cloud-pricing-gpu-rates-mcp`
+- **Category:** `DeveloperApplication`
+- **Direct Standby MCP URL (Streamable HTTP):** `https://salmon-chaparral--cloud-pricing-gpu-rates-mcp.apify.actor/mcp`
+- **Apify OAuth 2.1 MCP URL:** `https://mcp.apify.com/?tools=salmon_chaparral/cloud-pricing-gpu-rates-mcp`
+- **Apify Store:** https://apify.com/salmon_chaparral/cloud-pricing-gpu-rates-mcp
+- **Docs Page:** https://craftcamp1.github.io/apify-mcp-servers/servers/cloud-pricing-gpu-rates-mcp.html
+- **Glama Connector:** https://glama.ai/mcp/connectors/io.github.CraftCamp1/cloud-pricing-gpu-rates-mcp
+- **Pay-Per-Event Pricing:** $0.0015-$0.0006 per live GPU, Azure compute, or LLM pricing query, $0.0025-$0.0010 per consolidated multi-source workload cost estimate (invalid regions and empty matches never billed).
+- **Exposed MCP Tools (4):** `compare_gpu_rates`, `query_azure_compute_prices`, `compare_llm_api_prices`, `estimate_workload_cost`
+
+### Tool Input Schemas
+
+#### `compare_gpu_rates` — Compare Live GPU Rental & Cloud GPU VM Rates
+Compare live hourly GPU prices (USD/GPU-hour and estimated monthly cost) across Vast.ai GPU marketplace and Microsoft Azure Retail Prices API (NC/ND GPU VMs) with GPU model, VRAM, region, and price filters.
+
+```json
+{
+  "type": "object",
+  "properties": {
+    "gpuQuery": {
+      "type": "string",
+      "description": "GPU model filter such as \"H100\", \"A100\", \"RTX 4090\", \"RTX 5090\", \"L40S\", or \"T4\"."
+    },
+    "minVramGb": {
+      "type": "number",
+      "minimum": 0,
+      "maximum": 256,
+      "description": "Minimum VRAM per GPU in GB."
+    },
+    "maxHourlyUsd": {
+      "type": "number",
+      "maximum": 500,
+      "description": "Maximum hourly USD total offer price."
+    },
+    "providers": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "enum": [
+          "vast",
+          "azure"
+        ]
+      },
+      "description": "Sources to query (default [\"vast\", \"azure\"])."
+    },
+    "azureRegion": {
+      "type": "string",
+      "default": "eastus",
+      "description": "Azure ARM region slug (e.g. \"eastus\", \"westus2\", \"westeurope\")."
+    },
+    "limit": {
+      "type": "integer",
+      "minimum": 1,
+      "maximum": 50,
+      "default": 15
+    }
+  }
+}
+```
+
+#### `query_azure_compute_prices` — Query Live Microsoft Azure Retail Compute Prices
+Query official Microsoft Azure Retail Prices API for Virtual Machine or cloud compute hourly and monthly rates by ARM region, SKU substring, OS (linux/windows/all), Spot inclusion, and Consumption/Reservation pricing.
+
+```json
+{
+  "type": "object",
+  "properties": {
+    "region": {
+      "type": "string",
+      "default": "eastus",
+      "description": "Azure ARM region slug (e.g. \"eastus\", \"westeurope\")."
+    },
+    "serviceName": {
+      "type": "string",
+      "default": "Virtual Machines",
+      "description": "Azure serviceName (default \"Virtual Machines\")."
+    },
+    "skuContains": {
+      "type": "string",
+      "description": "Optional ARM SKU substring filter (e.g. \"D4s_v5\", \"NC\", \"B2s\", \"E8s\")."
+    },
+    "os": {
+      "type": "string",
+      "enum": [
+        "linux",
+        "windows",
+        "all"
+      ],
+      "default": "linux"
+    },
+    "includeSpot": {
+      "type": "boolean",
+      "default": true
+    },
+    "priceType": {
+      "type": "string",
+      "enum": [
+        "Consumption",
+        "Reservation"
+      ],
+      "default": "Consumption"
+    },
+    "limit": {
+      "type": "integer",
+      "minimum": 1,
+      "maximum": 50,
+      "default": 20
+    }
+  }
+}
+```
+
+#### `compare_llm_api_prices` — Compare Live LLM API Token Pricing (OpenRouter + LiteLLM)
+Compare live LLM API token costs (USD per 1M input, output, blended, and cache-read tokens, plus context window and tool/vision support) across OpenRouter live models and the LiteLLM pricing catalog.
+
+```json
+{
+  "type": "object",
+  "properties": {
+    "query": {
+      "type": "string",
+      "description": "Model substring filter (e.g. \"claude\", \"gpt\", \"deepseek\", \"gemini\", \"llama\")."
+    },
+    "provider": {
+      "type": "string",
+      "description": "Provider filter (e.g. \"openai\", \"anthropic\", \"google\", \"bedrock\", \"vertex_ai\")."
+    },
+    "minContextTokens": {
+      "type": "integer",
+      "minimum": 0,
+      "description": "Minimum context window size in tokens."
+    },
+    "maxInputPer1MUsd": {
+      "type": "number",
+      "minimum": 0,
+      "description": "Maximum input price in USD per 1M tokens."
+    },
+    "excludeFreeModels": {
+      "type": "boolean",
+      "default": true
+    },
+    "sources": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "enum": [
+          "openrouter",
+          "litellm"
+        ]
+      },
+      "description": "Catalog sources (default [\"openrouter\", \"litellm\"])."
+    },
+    "sortBy": {
+      "type": "string",
+      "enum": [
+        "blended",
+        "input",
+        "output",
+        "context"
+      ],
+      "default": "blended"
+    },
+    "limit": {
+      "type": "integer",
+      "minimum": 1,
+      "maximum": 50,
+      "default": 20
+    }
+  }
+}
+```
+
+#### `estimate_workload_cost` — Estimate Monthly & Annual Cloud GPU and LLM API Workload Cost
+Generate a consolidated live monthly and annual USD cost projection comparing LLM API spend (given monthly input/output million tokens) and/or dedicated GPU hosting spend (given GPU model, count, and monthly hours).
+
+```json
+{
+  "type": "object",
+  "properties": {
+    "workloadType": {
+      "type": "string",
+      "enum": [
+        "llm",
+        "gpu",
+        "both"
+      ],
+      "default": "both"
+    },
+    "monthlyInputTokensM": {
+      "type": "number",
+      "default": 50,
+      "description": "Millions of LLM input tokens per month."
+    },
+    "monthlyOutputTokensM": {
+      "type": "number",
+      "default": 15,
+      "description": "Millions of LLM output tokens per month."
+    },
+    "llmQuery": {
+      "type": "string",
+      "description": "Optional LLM model filter (e.g. \"claude\", \"gpt\", \"deepseek\")."
+    },
+    "minContextTokens": {
+      "type": "integer",
+      "minimum": 0
+    },
+    "gpuQuery": {
+      "type": "string",
+      "default": "H100",
+      "description": "GPU model for hosting estimate (e.g. \"H100\", \"A100\", \"RTX 4090\")."
+    },
+    "hoursPerMonth": {
+      "type": "number",
+      "minimum": 1,
+      "maximum": 744,
+      "default": 730,
+      "description": "Monthly GPU runtime hours (730 = 24/7)."
+    },
+    "gpuCount": {
+      "type": "integer",
+      "minimum": 1,
+      "maximum": 8,
+      "default": 1
+    },
+    "azureRegion": {
+      "type": "string",
+      "default": "eastus"
+    },
+    "limit": {
+      "type": "integer",
+      "minimum": 1,
+      "maximum": 30,
+      "default": 10
+    }
+  }
+}
+```
+
+### 1-Click MCP Client Configs (Direct Standby `/mcp`)
+
+**Claude Desktop (`claude_desktop_config.json`)**:
+```json
+{
+  "mcpServers": {
+    "cloud-pricing-gpu-rates-mcp": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "mcp-remote",
+        "https://salmon-chaparral--cloud-pricing-gpu-rates-mcp.apify.actor/mcp",
+        "--header",
+        "Authorization: Bearer YOUR_APIFY_TOKEN"
+      ]
+    }
+  }
+}
+```
+
+**Cursor (`.cursor/mcp.json`)**:
+```json
+{
+  "mcpServers": {
+    "cloud-pricing-gpu-rates-mcp": {
+      "url": "https://salmon-chaparral--cloud-pricing-gpu-rates-mcp.apify.actor/mcp",
+      "headers": {
+        "Authorization": "Bearer YOUR_APIFY_TOKEN"
+      }
+    }
+  }
+}
+```
+
+**Windsurf (`~/.codeium/windsurf/mcp_config.json`)**:
+```json
+{
+  "mcpServers": {
+    "cloud-pricing-gpu-rates-mcp": {
+      "serverUrl": "https://salmon-chaparral--cloud-pricing-gpu-rates-mcp.apify.actor/mcp",
+      "headers": {
+        "Authorization": "Bearer YOUR_APIFY_TOKEN"
+      }
+    }
+  }
+}
+```
+
+**VS Code Copilot (`.vscode/mcp.json`)**:
+```json
+{
+  "inputs": [
+    {
+      "id": "apify_token",
+      "type": "promptString",
+      "description": "Apify API Token",
+      "password": true
+    }
+  ],
+  "servers": {
+    "cloud-pricing-gpu-rates-mcp": {
+      "type": "http",
+      "url": "https://salmon-chaparral--cloud-pricing-gpu-rates-mcp.apify.actor/mcp",
+      "headers": {
+        "Authorization": "Bearer ${input:apify_token}"
+      }
+    }
+  }
+}
+```
+
+**Cline (`cline_mcp_settings.json`)**:
+```json
+{
+  "mcpServers": {
+    "cloud-pricing-gpu-rates-mcp": {
+      "type": "streamableHttp",
+      "url": "https://salmon-chaparral--cloud-pricing-gpu-rates-mcp.apify.actor/mcp",
+      "headers": {
+        "Authorization": "Bearer YOUR_APIFY_TOKEN"
+      }
+    }
+  }
+}
+```
+
+**Claude Code CLI / Stdio Bridge**:
+```bash
+claude mcp add --transport http cloud-pricing-gpu-rates-mcp "https://salmon-chaparral--cloud-pricing-gpu-rates-mcp.apify.actor/mcp" --header "Authorization: Bearer YOUR_APIFY_TOKEN"
+APIFY_TOKEN=apify_api_... npx -y github:CraftCamp1/apify-mcp-servers cloud-pricing-gpu-rates-mcp --direct
+```
+
+### Pre-Built Apify Store Task Templates
+
+- [Live H100, A100 & RTX 4090 GPU Rental Price API](https://apify.com/salmon_chaparral/cloud-pricing-gpu-rates-mcp/examples/gpu-rental-h100-a100-4090-price-tracker)
+- [Live LLM API Token Pricing Comparison JSON API](https://apify.com/salmon_chaparral/cloud-pricing-gpu-rates-mcp/examples/llm-api-token-pricing-comparison-api)
+- [Cloud GPU & LLM API Monthly Workload Cost Estimator](https://apify.com/salmon_chaparral/cloud-pricing-gpu-rates-mcp/examples/azure-vm-cloud-compute-pricing-estimator)
+
+---
+
+## 24. CVE, CISA KEV, EPSS & Security Advisory MCP (`cve-exploit-advisory-mcp`)
+
+- **Official MCP Registry ID:** `io.github.CraftCamp1/cve-exploit-advisory-mcp`
+- **Category:** `DeveloperApplication`
+- **Direct Standby MCP URL (Streamable HTTP):** `https://salmon-chaparral--cve-exploit-advisory-mcp.apify.actor/mcp`
+- **Apify OAuth 2.1 MCP URL:** `https://mcp.apify.com/?tools=salmon_chaparral/cve-exploit-advisory-mcp`
+- **Apify Store:** https://apify.com/salmon_chaparral/cve-exploit-advisory-mcp
+- **Docs Page:** https://craftcamp1.github.io/apify-mcp-servers/servers/cve-exploit-advisory-mcp.html
+- **Glama Connector:** https://glama.ai/mcp/connectors/io.github.CraftCamp1/cve-exploit-advisory-mcp
+- **Pay-Per-Event Pricing:** $0.0015-$0.0006 per CVE lookup, KEV search, or OSV package audit, $0.0025-$0.0010 per multi-CVE risk-ranked triage report (malformed CVE IDs and 404s never billed).
+- **Exposed MCP Tools (4):** `lookup_cve_intelligence`, `search_cisa_kev`, `check_package_vulnerabilities`, `triage_cve_batch`
+
+### Tool Input Schemas
+
+#### `lookup_cve_intelligence` — Lookup Unified CVE, KEV, EPSS & GHSA Intelligence
+Enrich a single CVE ID (e.g. CVE-2021-44228) across NVD API v2 (CVSS & CWEs), CISA KEV active exploitation status, FIRST EPSS exploit probability, and GitHub Security Advisories with patched package versions.
+
+```json
+{
+  "type": "object",
+  "properties": {
+    "cveId": {
+      "type": "string",
+      "description": "CVE identifier such as \"CVE-2021-44228\" or \"CVE-2024-3094\"."
+    },
+    "includeGhsa": {
+      "type": "boolean",
+      "default": true
+    }
+  },
+  "required": [
+    "cveId"
+  ]
+}
+```
+
+#### `search_cisa_kev` — Search CISA Known Exploited Vulnerabilities (KEV) Catalog
+Search and filter the live CISA KEV catalog by keyword, vendor, product, ransomware campaign flag, or recency (days), enriched with live FIRST EPSS exploit prediction probabilities.
+
+```json
+{
+  "type": "object",
+  "properties": {
+    "query": {
+      "type": "string",
+      "description": "Keyword matching CVE ID, vendor, product, or vulnerability description."
+    },
+    "vendor": {
+      "type": "string",
+      "description": "Vendor filter (e.g. \"Microsoft\", \"Apache\", \"Cisco\", \"Apple\")."
+    },
+    "product": {
+      "type": "string",
+      "description": "Product filter (e.g. \"Chrome\", \"Exchange\", \"Log4j\")."
+    },
+    "ransomwareOnly": {
+      "type": "boolean",
+      "default": false
+    },
+    "addedSinceDays": {
+      "type": "integer",
+      "minimum": 1,
+      "maximum": 3650
+    },
+    "includeEpss": {
+      "type": "boolean",
+      "default": true
+    },
+    "limit": {
+      "type": "integer",
+      "minimum": 1,
+      "maximum": 50,
+      "default": 20
+    }
+  }
+}
+```
+
+#### `check_package_vulnerabilities` — Audit Open-Source Package Vulnerabilities (OSV.dev + KEV + EPSS)
+Query OSV.dev for known vulnerabilities affecting an open-source package and optional version across npm, PyPI, Go, Maven, crates.io, NuGet, RubyGems, or Packagist, cross-referenced with CISA KEV and FIRST EPSS.
+
+```json
+{
+  "type": "object",
+  "properties": {
+    "ecosystem": {
+      "type": "string",
+      "description": "Package ecosystem (e.g. \"npm\", \"PyPI\", \"Go\", \"Maven\", \"crates.io\", \"NuGet\")."
+    },
+    "packageName": {
+      "type": "string",
+      "description": "Package name (e.g. \"lodash\", \"requests\", \"org.apache.logging.log4j:log4j-core\")."
+    },
+    "version": {
+      "type": "string",
+      "description": "Optional installed package version (e.g. \"4.17.20\")."
+    },
+    "limit": {
+      "type": "integer",
+      "minimum": 1,
+      "maximum": 50,
+      "default": 25
+    }
+  },
+  "required": [
+    "ecosystem",
+    "packageName"
+  ]
+}
+```
+
+#### `triage_cve_batch` — Risk-Rank & Triage Batch of CVEs (KEV + EPSS + GHSA + NVD)
+Produce a single consolidated, risk-ranked triage report for up to 25 CVE IDs combining CISA KEV active exploitation status, batched FIRST EPSS scores, GitHub Security Advisories, and optional NVD CVSS enrichment.
+
+```json
+{
+  "type": "object",
+  "properties": {
+    "cveIds": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      },
+      "description": "List of 1-25 CVE IDs to prioritize and rank."
+    },
+    "includeNvd": {
+      "type": "boolean",
+      "description": "Enrich with NVD API v2 CVSS (defaults to true for <=3 CVEs to stay within NVD unauthenticated rate limits)."
+    }
+  },
+  "required": [
+    "cveIds"
+  ]
+}
+```
+
+### 1-Click MCP Client Configs (Direct Standby `/mcp`)
+
+**Claude Desktop (`claude_desktop_config.json`)**:
+```json
+{
+  "mcpServers": {
+    "cve-exploit-advisory-mcp": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "mcp-remote",
+        "https://salmon-chaparral--cve-exploit-advisory-mcp.apify.actor/mcp",
+        "--header",
+        "Authorization: Bearer YOUR_APIFY_TOKEN"
+      ]
+    }
+  }
+}
+```
+
+**Cursor (`.cursor/mcp.json`)**:
+```json
+{
+  "mcpServers": {
+    "cve-exploit-advisory-mcp": {
+      "url": "https://salmon-chaparral--cve-exploit-advisory-mcp.apify.actor/mcp",
+      "headers": {
+        "Authorization": "Bearer YOUR_APIFY_TOKEN"
+      }
+    }
+  }
+}
+```
+
+**Windsurf (`~/.codeium/windsurf/mcp_config.json`)**:
+```json
+{
+  "mcpServers": {
+    "cve-exploit-advisory-mcp": {
+      "serverUrl": "https://salmon-chaparral--cve-exploit-advisory-mcp.apify.actor/mcp",
+      "headers": {
+        "Authorization": "Bearer YOUR_APIFY_TOKEN"
+      }
+    }
+  }
+}
+```
+
+**VS Code Copilot (`.vscode/mcp.json`)**:
+```json
+{
+  "inputs": [
+    {
+      "id": "apify_token",
+      "type": "promptString",
+      "description": "Apify API Token",
+      "password": true
+    }
+  ],
+  "servers": {
+    "cve-exploit-advisory-mcp": {
+      "type": "http",
+      "url": "https://salmon-chaparral--cve-exploit-advisory-mcp.apify.actor/mcp",
+      "headers": {
+        "Authorization": "Bearer ${input:apify_token}"
+      }
+    }
+  }
+}
+```
+
+**Cline (`cline_mcp_settings.json`)**:
+```json
+{
+  "mcpServers": {
+    "cve-exploit-advisory-mcp": {
+      "type": "streamableHttp",
+      "url": "https://salmon-chaparral--cve-exploit-advisory-mcp.apify.actor/mcp",
+      "headers": {
+        "Authorization": "Bearer YOUR_APIFY_TOKEN"
+      }
+    }
+  }
+}
+```
+
+**Claude Code CLI / Stdio Bridge**:
+```bash
+claude mcp add --transport http cve-exploit-advisory-mcp "https://salmon-chaparral--cve-exploit-advisory-mcp.apify.actor/mcp" --header "Authorization: Bearer YOUR_APIFY_TOKEN"
+APIFY_TOKEN=apify_api_... npx -y github:CraftCamp1/apify-mcp-servers cve-exploit-advisory-mcp --direct
+```
+
+### Pre-Built Apify Store Task Templates
+
+- [CISA KEV Actively Exploited Vulnerabilities & EPSS API](https://apify.com/salmon_chaparral/cve-exploit-advisory-mcp/examples/cisa-kev-ransomware-vulnerabilities-feed)
+- [CVE Enrichment API: NVD CVSS, CISA KEV, EPSS & GHSA](https://apify.com/salmon_chaparral/cve-exploit-advisory-mcp/examples/cve-nvd-kev-epss-ghsa-enrichment-api)
+- [Open-Source Package CVE Auditor API (OSV + KEV + EPSS)](https://apify.com/salmon_chaparral/cve-exploit-advisory-mcp/examples/osv-open-source-package-cve-auditor)
+
+---
+
+## 25. Sanctions, PEP, OFAC, UN, UK, EU & GLEIF LEI Compliance MCP (`sanctions-pep-compliance-mcp`)
+
+- **Official MCP Registry ID:** `io.github.CraftCamp1/sanctions-pep-compliance-mcp`
+- **Category:** `BusinessApplication`
+- **Direct Standby MCP URL (Streamable HTTP):** `https://salmon-chaparral--sanctions-pep-compliance-mcp.apify.actor/mcp`
+- **Apify OAuth 2.1 MCP URL:** `https://mcp.apify.com/?tools=salmon_chaparral/sanctions-pep-compliance-mcp`
+- **Apify Store:** https://apify.com/salmon_chaparral/sanctions-pep-compliance-mcp
+- **Docs Page:** https://craftcamp1.github.io/apify-mcp-servers/servers/sanctions-pep-compliance-mcp.html
+- **Glama Connector:** https://glama.ai/mcp/connectors/io.github.CraftCamp1/sanctions-pep-compliance-mcp
+- **Pay-Per-Event Pricing:** $0.0020-$0.0008 per sanctions screen, GLEIF LEI lookup, or SEC EDGAR check, $0.0040-$0.0016 per consolidated multi-source KYC/KYB compliance dossier (invalid inputs and 404s never billed).
+- **Exposed MCP Tools (4):** `screen_sanctions_entity`, `lookup_gleif_lei`, `check_sec_edgar_entity`, `run_entity_compliance_dossier`
+
+### Tool Input Schemas
+
+#### `screen_sanctions_entity` — Screen Entity or Individual Against Global Sanctions & PEP Feeds
+Screen an entity or individual name against live US OFAC SDN/Consolidated, UN Security Council, UK FCDO, and EU FSF sanctions watchlists over streaming HTTP at 256MB RAM with fuzzy matching and PEP indicators. Zero charge on invalid inputs or feed failures.
+
+```json
+{
+  "type": "object",
+  "properties": {
+    "query": {
+      "type": "string",
+      "description": "Entity or individual name to screen (e.g. \"AEROCARIBBEAN AIRLINES\")."
+    },
+    "sources": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "enum": [
+          "ofac_sdn",
+          "ofac_cons",
+          "un_sc",
+          "uk_fcdo",
+          "eu_fsf"
+        ]
+      },
+      "description": "Sanctions feeds to scan (default [\"ofac_sdn\", \"ofac_cons\", \"un_sc\"]; also supports \"uk_fcdo\", \"eu_fsf\")."
+    },
+    "entityType": {
+      "type": "string",
+      "enum": [
+        "any",
+        "individual",
+        "entity"
+      ],
+      "default": "any",
+      "description": "Filter matches by individual or organization entity."
+    },
+    "minScore": {
+      "type": "number",
+      "minimum": 0.5,
+      "maximum": 1,
+      "default": 0.72,
+      "description": "Minimum normalized match similarity score (0.50-1.00, default 0.72)."
+    },
+    "maxMatches": {
+      "type": "integer",
+      "minimum": 1,
+      "maximum": 50,
+      "default": 15,
+      "description": "Maximum matches returned (1-50, default 15)."
+    },
+    "includeAliases": {
+      "type": "boolean",
+      "default": true,
+      "description": "Include official AKA/alias lists in matching (default true)."
+    }
+  },
+  "required": [
+    "query"
+  ]
+}
+```
+
+#### `lookup_gleif_lei` — Look Up GLEIF LEI Corporate Identity & Parent Ownership
+Query the official public GLEIF LEI API v1 by 20-character LEI code or legal entity name, returning registration status, legal/HQ addresses, BIC codes, jurisdiction, and direct/ultimate parent LEI ownership.
+
+```json
+{
+  "type": "object",
+  "properties": {
+    "query": {
+      "type": "string",
+      "description": "20-character LEI code (e.g. \"HWUPKR0MPOU8FGXBT394\") or legal entity name (e.g. \"Apple Inc.\")."
+    },
+    "country": {
+      "type": "string",
+      "description": "Optional ISO-2 country filter (e.g. \"US\", \"GB\", \"DE\")."
+    },
+    "includeParents": {
+      "type": "boolean",
+      "default": true,
+      "description": "Fetch direct and ultimate parent LEI relationships for the top match (default true)."
+    },
+    "limit": {
+      "type": "integer",
+      "minimum": 1,
+      "maximum": 20,
+      "default": 5,
+      "description": "Maximum LEI records returned (1-20, default 5)."
+    }
+  },
+  "required": [
+    "query"
+  ]
+}
+```
+
+#### `check_sec_edgar_entity` — Verify US SEC EDGAR Public Entity & Recent Filings
+Verify corporate identity via official SEC EDGAR APIs by stock ticker, CIK, or company name, returning CIK, SIC, EIN, incorporation state, former names, and recent 10-K/10-Q/8-K filings.
+
+```json
+{
+  "type": "object",
+  "properties": {
+    "query": {
+      "type": "string",
+      "description": "Company name, stock ticker (e.g. \"AAPL\"), or CIK (e.g. \"0000320193\")."
+    },
+    "includeRecentFilings": {
+      "type": "boolean",
+      "default": true,
+      "description": "Include recent SEC EDGAR filing links (default true)."
+    },
+    "filingsLimit": {
+      "type": "integer",
+      "minimum": 1,
+      "maximum": 20,
+      "default": 10,
+      "description": "Max recent filings to include (1-20, default 10)."
+    }
+  },
+  "required": [
+    "query"
+  ]
+}
+```
+
+#### `run_entity_compliance_dossier` — Run Full Multi-Source Entity Compliance Dossier (KYC/KYB)
+Run a consolidated compliance dossier combining live OFAC/UN/UK/EU sanctions & PEP screening, GLEIF LEI corporate identity & parent ownership, and SEC EDGAR public-reporting verification with a 0-100 risk score.
+
+```json
+{
+  "type": "object",
+  "properties": {
+    "entity": {
+      "type": "string",
+      "description": "Company name, individual name, 20-char LEI, SEC CIK, or domain (e.g. \"Apple Inc.\", \"HWUPKR0MPOU8FGXBT394\")."
+    },
+    "sources": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "enum": [
+          "ofac_sdn",
+          "ofac_cons",
+          "un_sc",
+          "uk_fcdo",
+          "eu_fsf"
+        ]
+      },
+      "description": "Sanctions feeds to scan (default [\"ofac_sdn\", \"ofac_cons\", \"un_sc\"])."
+    },
+    "includeLei": {
+      "type": "boolean",
+      "default": true,
+      "description": "Include GLEIF LEI lookup (default true)."
+    },
+    "includeSecEdgar": {
+      "type": "boolean",
+      "default": true,
+      "description": "Include SEC EDGAR verification (default true)."
+    },
+    "minScore": {
+      "type": "number",
+      "minimum": 0.5,
+      "maximum": 1,
+      "default": 0.75,
+      "description": "Minimum fuzzy match score (default 0.75)."
+    }
+  },
+  "required": [
+    "entity"
+  ]
+}
+```
+
+### 1-Click MCP Client Configs (Direct Standby `/mcp`)
+
+**Claude Desktop (`claude_desktop_config.json`)**:
+```json
+{
+  "mcpServers": {
+    "sanctions-pep-compliance-mcp": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "mcp-remote",
+        "https://salmon-chaparral--sanctions-pep-compliance-mcp.apify.actor/mcp",
+        "--header",
+        "Authorization: Bearer YOUR_APIFY_TOKEN"
+      ]
+    }
+  }
+}
+```
+
+**Cursor (`.cursor/mcp.json`)**:
+```json
+{
+  "mcpServers": {
+    "sanctions-pep-compliance-mcp": {
+      "url": "https://salmon-chaparral--sanctions-pep-compliance-mcp.apify.actor/mcp",
+      "headers": {
+        "Authorization": "Bearer YOUR_APIFY_TOKEN"
+      }
+    }
+  }
+}
+```
+
+**Windsurf (`~/.codeium/windsurf/mcp_config.json`)**:
+```json
+{
+  "mcpServers": {
+    "sanctions-pep-compliance-mcp": {
+      "serverUrl": "https://salmon-chaparral--sanctions-pep-compliance-mcp.apify.actor/mcp",
+      "headers": {
+        "Authorization": "Bearer YOUR_APIFY_TOKEN"
+      }
+    }
+  }
+}
+```
+
+**VS Code Copilot (`.vscode/mcp.json`)**:
+```json
+{
+  "inputs": [
+    {
+      "id": "apify_token",
+      "type": "promptString",
+      "description": "Apify API Token",
+      "password": true
+    }
+  ],
+  "servers": {
+    "sanctions-pep-compliance-mcp": {
+      "type": "http",
+      "url": "https://salmon-chaparral--sanctions-pep-compliance-mcp.apify.actor/mcp",
+      "headers": {
+        "Authorization": "Bearer ${input:apify_token}"
+      }
+    }
+  }
+}
+```
+
+**Cline (`cline_mcp_settings.json`)**:
+```json
+{
+  "mcpServers": {
+    "sanctions-pep-compliance-mcp": {
+      "type": "streamableHttp",
+      "url": "https://salmon-chaparral--sanctions-pep-compliance-mcp.apify.actor/mcp",
+      "headers": {
+        "Authorization": "Bearer YOUR_APIFY_TOKEN"
+      }
+    }
+  }
+}
+```
+
+**Claude Code CLI / Stdio Bridge**:
+```bash
+claude mcp add --transport http sanctions-pep-compliance-mcp "https://salmon-chaparral--sanctions-pep-compliance-mcp.apify.actor/mcp" --header "Authorization: Bearer YOUR_APIFY_TOKEN"
+APIFY_TOKEN=apify_api_... npx -y github:CraftCamp1/apify-mcp-servers sanctions-pep-compliance-mcp --direct
+```
+
+### Pre-Built Apify Store Task Templates
+
+- [OFAC SDN, UN, UK FCDO & EU Sanctions Screening API](https://apify.com/salmon_chaparral/sanctions-pep-compliance-mcp/examples/ofac-un-uk-eu-sanctions-pep-screener)
+- [GLEIF LEI Corporate Identity & Parent Ownership API](https://apify.com/salmon_chaparral/sanctions-pep-compliance-mcp/examples/gleif-lei-corporate-ownership-lookup-api)
+- [KYB Entity Compliance Dossier API: OFAC, LEI & SEC](https://apify.com/salmon_chaparral/sanctions-pep-compliance-mcp/examples/kyb-entity-compliance-dossier-sec-ofac-lei)
+
+---
+
+## 26. Company Tech Stack, Hiring Velocity & GTM Signals MCP (`company-tech-hiring-signals-mcp`)
+
+- **Official MCP Registry ID:** `io.github.CraftCamp1/company-tech-hiring-signals-mcp`
+- **Category:** `BusinessApplication`
+- **Direct Standby MCP URL (Streamable HTTP):** `https://salmon-chaparral--company-tech-hiring-signals-mcp.apify.actor/mcp`
+- **Apify OAuth 2.1 MCP URL:** `https://mcp.apify.com/?tools=salmon_chaparral/company-tech-hiring-signals-mcp`
+- **Apify Store:** https://apify.com/salmon_chaparral/company-tech-hiring-signals-mcp
+- **Docs Page:** https://craftcamp1.github.io/apify-mcp-servers/servers/company-tech-hiring-signals-mcp.html
+- **Glama Connector:** https://glama.ai/mcp/connectors/io.github.CraftCamp1/company-tech-hiring-signals-mcp
+- **Pay-Per-Event Pricing:** $0.0015-$0.0006 per ATS hiring, DNS SaaS stack, or GitHub org analysis, $0.0030-$0.0012 per unified multi-signal B2B GTM profile (NXDOMAIN, missing boards, and SSRF targets never billed).
+- **Exposed MCP Tools (4):** `analyze_hiring_signals`, `fingerprint_dns_saas_stack`, `analyze_github_org_activity`, `build_company_gtm_profile`
+
+### Tool Input Schemas
+
+#### `analyze_hiring_signals` — Analyze Public ATS Hiring Velocity (Greenhouse, Ashby, Lever)
+Probe public Greenhouse, Ashby, and Lever job boards for a company domain or slug, returning open role counts, department breakdown (Engineering, AI/ML, Sales/GTM, Leadership), remote ratio, 14/30-day hiring velocity, and sample roles.
+
+```json
+{
+  "type": "object",
+  "properties": {
+    "company": {
+      "type": "string",
+      "description": "Company domain (e.g. \"stripe.com\", \"linear.app\"), ATS slug, or board URL."
+    },
+    "atsProvider": {
+      "type": "string",
+      "enum": [
+        "auto",
+        "greenhouse",
+        "ashby",
+        "lever"
+      ],
+      "default": "auto",
+      "description": "ATS provider to query (default \"auto\" probes Greenhouse, Ashby, and Lever)."
+    },
+    "boardSlug": {
+      "type": "string",
+      "description": "Optional explicit ATS board slug override."
+    },
+    "sampleJobsLimit": {
+      "type": "integer",
+      "minimum": 1,
+      "maximum": 25,
+      "default": 10,
+      "description": "Maximum sample jobs returned (1-25, default 10)."
+    }
+  },
+  "required": [
+    "company"
+  ]
+}
+```
+
+#### `fingerprint_dns_saas_stack` — Fingerprint Company B2B SaaS Stack via Cloudflare DoH DNS
+Query Cloudflare DoH (MX, TXT, NS, DMARC) and optional web headers to fingerprint 60+ B2B SaaS vendors (Google Workspace, Microsoft 365, Salesforce, HubSpot, Okta, Zendesk, Datadog, Stripe, Cloudflare, etc.) and email security posture.
+
+```json
+{
+  "type": "object",
+  "properties": {
+    "domain": {
+      "type": "string",
+      "description": "Public company domain (e.g. \"stripe.com\", \"linear.app\")."
+    },
+    "includeWebHeaders": {
+      "type": "boolean",
+      "default": true,
+      "description": "Also inspect homepage HTTP headers and script tags (default true)."
+    }
+  },
+  "required": [
+    "domain"
+  ]
+}
+```
+
+#### `analyze_github_org_activity` — Analyze Public GitHub Organization Engineering Velocity
+Inspect a company public GitHub organization for repository count, 30/90-day push cadence, stars, primary programming languages, and engineering velocity score.
+
+```json
+{
+  "type": "object",
+  "properties": {
+    "org": {
+      "type": "string",
+      "description": "GitHub organization login (e.g. \"stripe\", \"linear\") or company domain."
+    },
+    "repoLimit": {
+      "type": "integer",
+      "minimum": 1,
+      "maximum": 20,
+      "default": 10,
+      "description": "Number of recently pushed repositories to inspect (1-20, default 10)."
+    },
+    "githubToken": {
+      "type": "string",
+      "description": "Optional GitHub token to raise REST rate limit."
+    }
+  },
+  "required": [
+    "org"
+  ]
+}
+```
+
+#### `build_company_gtm_profile` — Build Unified B2B Company GTM Growth & Buying-Intent Profile
+Combine live Greenhouse/Ashby/Lever hiring velocity, Cloudflare DoH DNS/MX/SPF/DMARC SaaS stack, GitHub org activity, and homepage/RSS/changelog velocity into a single 0-100 B2B GTM growth profile.
+
+```json
+{
+  "type": "object",
+  "properties": {
+    "domain": {
+      "type": "string",
+      "description": "Company domain (e.g. \"stripe.com\", \"linear.app\")."
+    },
+    "atsSlug": {
+      "type": "string",
+      "description": "Optional explicit ATS board slug override."
+    },
+    "githubOrg": {
+      "type": "string",
+      "description": "Optional explicit GitHub organization login override."
+    },
+    "includeWebHeaders": {
+      "type": "boolean",
+      "default": true,
+      "description": "Inspect homepage web headers & scripts (default true)."
+    },
+    "includeChangelog": {
+      "type": "boolean",
+      "default": true,
+      "description": "Probe RSS/Atom feeds and /changelog velocity (default true)."
+    },
+    "githubToken": {
+      "type": "string",
+      "description": "Optional GitHub token."
+    }
+  },
+  "required": [
+    "domain"
+  ]
+}
+```
+
+### 1-Click MCP Client Configs (Direct Standby `/mcp`)
+
+**Claude Desktop (`claude_desktop_config.json`)**:
+```json
+{
+  "mcpServers": {
+    "company-tech-hiring-signals-mcp": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "mcp-remote",
+        "https://salmon-chaparral--company-tech-hiring-signals-mcp.apify.actor/mcp",
+        "--header",
+        "Authorization: Bearer YOUR_APIFY_TOKEN"
+      ]
+    }
+  }
+}
+```
+
+**Cursor (`.cursor/mcp.json`)**:
+```json
+{
+  "mcpServers": {
+    "company-tech-hiring-signals-mcp": {
+      "url": "https://salmon-chaparral--company-tech-hiring-signals-mcp.apify.actor/mcp",
+      "headers": {
+        "Authorization": "Bearer YOUR_APIFY_TOKEN"
+      }
+    }
+  }
+}
+```
+
+**Windsurf (`~/.codeium/windsurf/mcp_config.json`)**:
+```json
+{
+  "mcpServers": {
+    "company-tech-hiring-signals-mcp": {
+      "serverUrl": "https://salmon-chaparral--company-tech-hiring-signals-mcp.apify.actor/mcp",
+      "headers": {
+        "Authorization": "Bearer YOUR_APIFY_TOKEN"
+      }
+    }
+  }
+}
+```
+
+**VS Code Copilot (`.vscode/mcp.json`)**:
+```json
+{
+  "inputs": [
+    {
+      "id": "apify_token",
+      "type": "promptString",
+      "description": "Apify API Token",
+      "password": true
+    }
+  ],
+  "servers": {
+    "company-tech-hiring-signals-mcp": {
+      "type": "http",
+      "url": "https://salmon-chaparral--company-tech-hiring-signals-mcp.apify.actor/mcp",
+      "headers": {
+        "Authorization": "Bearer ${input:apify_token}"
+      }
+    }
+  }
+}
+```
+
+**Cline (`cline_mcp_settings.json`)**:
+```json
+{
+  "mcpServers": {
+    "company-tech-hiring-signals-mcp": {
+      "type": "streamableHttp",
+      "url": "https://salmon-chaparral--company-tech-hiring-signals-mcp.apify.actor/mcp",
+      "headers": {
+        "Authorization": "Bearer YOUR_APIFY_TOKEN"
+      }
+    }
+  }
+}
+```
+
+**Claude Code CLI / Stdio Bridge**:
+```bash
+claude mcp add --transport http company-tech-hiring-signals-mcp "https://salmon-chaparral--company-tech-hiring-signals-mcp.apify.actor/mcp" --header "Authorization: Bearer YOUR_APIFY_TOKEN"
+APIFY_TOKEN=apify_api_... npx -y github:CraftCamp1/apify-mcp-servers company-tech-hiring-signals-mcp --direct
+```
+
+### Pre-Built Apify Store Task Templates
+
+- [B2B Company GTM Growth, Tech Stack & Hiring API](https://apify.com/salmon_chaparral/company-tech-hiring-signals-mcp/examples/b2b-company-gtm-growth-signals-profiler)
+- [Greenhouse, Ashby & Lever ATS Hiring Velocity API](https://apify.com/salmon_chaparral/company-tech-hiring-signals-mcp/examples/greenhouse-lever-ashby-hiring-velocity-api)
+- [Company DNS MX/SPF/TXT SaaS Tech Stack Detector API](https://apify.com/salmon_chaparral/company-tech-hiring-signals-mcp/examples/company-dns-mx-spf-saas-stack-detector)

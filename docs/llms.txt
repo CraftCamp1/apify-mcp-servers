@@ -7,7 +7,7 @@
 - GitHub & Stdio Bridge CLI (MIT): https://github.com/CraftCamp1/apify-mcp-servers
 - Apify Store Profile: https://apify.com/salmon_chaparral
 - Official MCP Registry: https://registry.modelcontextprotocol.io/v0/servers?search=CraftCamp1
-- All-in-One 22-Server OAuth MCP Bundle: `https://mcp.apify.com/?tools=salmon_chaparral/ats-career-jobs-mcp,salmon_chaparral/domain-contact-tech-enricher,salmon_chaparral/shopify-store-intel,salmon_chaparral/seo-llms-auditor,salmon_chaparral/mobile-app-store-intel,salmon_chaparral/news-rss-article-mcp,salmon_chaparral/prediction-markets-mcp,salmon_chaparral/sec-edgar-filings-mcp,salmon_chaparral/substack-podcast-intel,salmon_chaparral/extension-plugin-intel,salmon_chaparral/events-discovery-mcp,salmon_chaparral/startup-company-registry-mcp,salmon_chaparral/pdf-document-markdown-mcp,salmon_chaparral/crypto-defi-markets-mcp,salmon_chaparral/github-repo-health-mcp,salmon_chaparral/npm-pypi-package-intel-mcp,salmon_chaparral/saas-pricing-changelog-mcp,salmon_chaparral/academic-papers-patents-mcp,salmon_chaparral/government-grants-tenders-mcp,salmon_chaparral/api-status-changelog-mcp,salmon_chaparral/ecommerce-price-stock-watch-mcp,salmon_chaparral/domain-whois-ssl-security-mcp`
+- All-in-One 26-Server OAuth MCP Bundle: `https://mcp.apify.com/?tools=salmon_chaparral/ats-career-jobs-mcp,salmon_chaparral/domain-contact-tech-enricher,salmon_chaparral/shopify-store-intel,salmon_chaparral/seo-llms-auditor,salmon_chaparral/mobile-app-store-intel,salmon_chaparral/news-rss-article-mcp,salmon_chaparral/prediction-markets-mcp,salmon_chaparral/sec-edgar-filings-mcp,salmon_chaparral/substack-podcast-intel,salmon_chaparral/extension-plugin-intel,salmon_chaparral/events-discovery-mcp,salmon_chaparral/startup-company-registry-mcp,salmon_chaparral/pdf-document-markdown-mcp,salmon_chaparral/crypto-defi-markets-mcp,salmon_chaparral/github-repo-health-mcp,salmon_chaparral/npm-pypi-package-intel-mcp,salmon_chaparral/saas-pricing-changelog-mcp,salmon_chaparral/academic-papers-patents-mcp,salmon_chaparral/government-grants-tenders-mcp,salmon_chaparral/api-status-changelog-mcp,salmon_chaparral/ecommerce-price-stock-watch-mcp,salmon_chaparral/domain-whois-ssl-security-mcp,salmon_chaparral/cloud-pricing-gpu-rates-mcp,salmon_chaparral/cve-exploit-advisory-mcp,salmon_chaparral/sanctions-pep-compliance-mcp,salmon_chaparral/company-tech-hiring-signals-mcp`
 
 ## Runnable Zero-Auth Starter Templates (6)
 
@@ -356,3 +356,55 @@ APIFY_TOKEN=apify_api_... npx -y github:CraftCamp1/apify-mcp-servers <slug>
 - Task: [Domain RDAP WHOIS, SSL, DNS & Security Score API](https://apify.com/salmon_chaparral/domain-whois-ssl-security-mcp/examples/domain-whois-ssl-dns-security-auditor)
 - Task: [Domain RDAP WHOIS Registrar & Expiry Lookup API](https://apify.com/salmon_chaparral/domain-whois-ssl-security-mcp/examples/domain-rdap-whois-expiry-nameservers-lookup)
 - Task: [DNS-over-HTTPS MX, SPF, DMARC, CAA & DNSSEC API](https://apify.com/salmon_chaparral/domain-whois-ssl-security-mcp/examples/domain-dns-spf-dmarc-caa-dnssec-auditor)
+
+### 23. Cloud Pricing, GPU Rates & LLM API Cost MCP
+- Docs Page: https://craftcamp1.github.io/apify-mcp-servers/servers/cloud-pricing-gpu-rates-mcp.html
+- Apify Store: https://apify.com/salmon_chaparral/cloud-pricing-gpu-rates-mcp
+- OAuth MCP Endpoint: `https://mcp.apify.com/?tools=salmon_chaparral/cloud-pricing-gpu-rates-mcp`
+- Direct Standby MCP Endpoint: `https://salmon-chaparral--cloud-pricing-gpu-rates-mcp.apify.actor/mcp`
+- Glama Connector: https://glama.ai/mcp/connectors/io.github.CraftCamp1/cloud-pricing-gpu-rates-mcp
+- Official Registry ID: `io.github.CraftCamp1/cloud-pricing-gpu-rates-mcp`
+- Tools: `compare_gpu_rates`, `query_azure_compute_prices`, `compare_llm_api_prices`, `estimate_workload_cost`
+- Pricing: $0.0015-$0.0006 per live GPU, Azure compute, or LLM pricing query, $0.0025-$0.0010 per consolidated multi-source workload cost estimate (invalid regions and empty matches never billed).
+- Task: [Live H100, A100 & RTX 4090 GPU Rental Price API](https://apify.com/salmon_chaparral/cloud-pricing-gpu-rates-mcp/examples/gpu-rental-h100-a100-4090-price-tracker)
+- Task: [Live LLM API Token Pricing Comparison JSON API](https://apify.com/salmon_chaparral/cloud-pricing-gpu-rates-mcp/examples/llm-api-token-pricing-comparison-api)
+- Task: [Cloud GPU & LLM API Monthly Workload Cost Estimator](https://apify.com/salmon_chaparral/cloud-pricing-gpu-rates-mcp/examples/azure-vm-cloud-compute-pricing-estimator)
+
+### 24. CVE, CISA KEV, EPSS & Security Advisory MCP
+- Docs Page: https://craftcamp1.github.io/apify-mcp-servers/servers/cve-exploit-advisory-mcp.html
+- Apify Store: https://apify.com/salmon_chaparral/cve-exploit-advisory-mcp
+- OAuth MCP Endpoint: `https://mcp.apify.com/?tools=salmon_chaparral/cve-exploit-advisory-mcp`
+- Direct Standby MCP Endpoint: `https://salmon-chaparral--cve-exploit-advisory-mcp.apify.actor/mcp`
+- Glama Connector: https://glama.ai/mcp/connectors/io.github.CraftCamp1/cve-exploit-advisory-mcp
+- Official Registry ID: `io.github.CraftCamp1/cve-exploit-advisory-mcp`
+- Tools: `lookup_cve_intelligence`, `search_cisa_kev`, `check_package_vulnerabilities`, `triage_cve_batch`
+- Pricing: $0.0015-$0.0006 per CVE lookup, KEV search, or OSV package audit, $0.0025-$0.0010 per multi-CVE risk-ranked triage report (malformed CVE IDs and 404s never billed).
+- Task: [CISA KEV Actively Exploited Vulnerabilities & EPSS API](https://apify.com/salmon_chaparral/cve-exploit-advisory-mcp/examples/cisa-kev-ransomware-vulnerabilities-feed)
+- Task: [CVE Enrichment API: NVD CVSS, CISA KEV, EPSS & GHSA](https://apify.com/salmon_chaparral/cve-exploit-advisory-mcp/examples/cve-nvd-kev-epss-ghsa-enrichment-api)
+- Task: [Open-Source Package CVE Auditor API (OSV + KEV + EPSS)](https://apify.com/salmon_chaparral/cve-exploit-advisory-mcp/examples/osv-open-source-package-cve-auditor)
+
+### 25. Sanctions, PEP, OFAC, UN, UK, EU & GLEIF LEI Compliance MCP
+- Docs Page: https://craftcamp1.github.io/apify-mcp-servers/servers/sanctions-pep-compliance-mcp.html
+- Apify Store: https://apify.com/salmon_chaparral/sanctions-pep-compliance-mcp
+- OAuth MCP Endpoint: `https://mcp.apify.com/?tools=salmon_chaparral/sanctions-pep-compliance-mcp`
+- Direct Standby MCP Endpoint: `https://salmon-chaparral--sanctions-pep-compliance-mcp.apify.actor/mcp`
+- Glama Connector: https://glama.ai/mcp/connectors/io.github.CraftCamp1/sanctions-pep-compliance-mcp
+- Official Registry ID: `io.github.CraftCamp1/sanctions-pep-compliance-mcp`
+- Tools: `screen_sanctions_entity`, `lookup_gleif_lei`, `check_sec_edgar_entity`, `run_entity_compliance_dossier`
+- Pricing: $0.0020-$0.0008 per sanctions screen, GLEIF LEI lookup, or SEC EDGAR check, $0.0040-$0.0016 per consolidated multi-source KYC/KYB compliance dossier (invalid inputs and 404s never billed).
+- Task: [OFAC SDN, UN, UK FCDO & EU Sanctions Screening API](https://apify.com/salmon_chaparral/sanctions-pep-compliance-mcp/examples/ofac-un-uk-eu-sanctions-pep-screener)
+- Task: [GLEIF LEI Corporate Identity & Parent Ownership API](https://apify.com/salmon_chaparral/sanctions-pep-compliance-mcp/examples/gleif-lei-corporate-ownership-lookup-api)
+- Task: [KYB Entity Compliance Dossier API: OFAC, LEI & SEC](https://apify.com/salmon_chaparral/sanctions-pep-compliance-mcp/examples/kyb-entity-compliance-dossier-sec-ofac-lei)
+
+### 26. Company Tech Stack, Hiring Velocity & GTM Signals MCP
+- Docs Page: https://craftcamp1.github.io/apify-mcp-servers/servers/company-tech-hiring-signals-mcp.html
+- Apify Store: https://apify.com/salmon_chaparral/company-tech-hiring-signals-mcp
+- OAuth MCP Endpoint: `https://mcp.apify.com/?tools=salmon_chaparral/company-tech-hiring-signals-mcp`
+- Direct Standby MCP Endpoint: `https://salmon-chaparral--company-tech-hiring-signals-mcp.apify.actor/mcp`
+- Glama Connector: https://glama.ai/mcp/connectors/io.github.CraftCamp1/company-tech-hiring-signals-mcp
+- Official Registry ID: `io.github.CraftCamp1/company-tech-hiring-signals-mcp`
+- Tools: `analyze_hiring_signals`, `fingerprint_dns_saas_stack`, `analyze_github_org_activity`, `build_company_gtm_profile`
+- Pricing: $0.0015-$0.0006 per ATS hiring, DNS SaaS stack, or GitHub org analysis, $0.0030-$0.0012 per unified multi-signal B2B GTM profile (NXDOMAIN, missing boards, and SSRF targets never billed).
+- Task: [B2B Company GTM Growth, Tech Stack & Hiring API](https://apify.com/salmon_chaparral/company-tech-hiring-signals-mcp/examples/b2b-company-gtm-growth-signals-profiler)
+- Task: [Greenhouse, Ashby & Lever ATS Hiring Velocity API](https://apify.com/salmon_chaparral/company-tech-hiring-signals-mcp/examples/greenhouse-lever-ashby-hiring-velocity-api)
+- Task: [Company DNS MX/SPF/TXT SaaS Tech Stack Detector API](https://apify.com/salmon_chaparral/company-tech-hiring-signals-mcp/examples/company-dns-mx-spf-saas-stack-detector)

@@ -205,6 +205,42 @@ export const SERVERS = {
     glamaUrl: 'https://glama.ai/mcp/connectors/io.github.CraftCamp1/domain-whois-ssl-security-mcp',
     tools: ['audit_domain_security', 'lookup_domain_rdap', 'audit_dns_email_security', 'audit_ssl_http_headers'],
   },
+  'cloud-pricing-gpu-rates-mcp': {
+    title: 'Cloud Pricing, GPU Rates & LLM API Cost MCP',
+    description: 'Compare live hourly GPU rental rates across Vast.ai and Microsoft Azure Retail Prices API, benchmark 7,000+ LLM API token prices on OpenRouter and LiteLLM, and estimate monthly/annual FinOps workload costs over pure HTTP.',
+    oauthUrl: 'https://mcp.apify.com/?tools=salmon_chaparral/cloud-pricing-gpu-rates-mcp',
+    standbyUrl: 'https://salmon-chaparral--cloud-pricing-gpu-rates-mcp.apify.actor/mcp',
+    storeUrl: 'https://apify.com/salmon_chaparral/cloud-pricing-gpu-rates-mcp',
+    glamaUrl: 'https://glama.ai/mcp/connectors/io.github.CraftCamp1/cloud-pricing-gpu-rates-mcp',
+    tools: ['compare_gpu_rates', 'query_azure_compute_prices', 'compare_llm_api_prices', 'estimate_workload_cost'],
+  },
+  'cve-exploit-advisory-mcp': {
+    title: 'CVE, CISA KEV, EPSS & Security Advisory MCP',
+    description: 'Enrich CVEs across NVD API v2, CISA KEV active exploitation status, FIRST EPSS probabilities, OSV.dev package audits, and GitHub Security Advisories with 0-100 risk-ranked batch triage over pure HTTP.',
+    oauthUrl: 'https://mcp.apify.com/?tools=salmon_chaparral/cve-exploit-advisory-mcp',
+    standbyUrl: 'https://salmon-chaparral--cve-exploit-advisory-mcp.apify.actor/mcp',
+    storeUrl: 'https://apify.com/salmon_chaparral/cve-exploit-advisory-mcp',
+    glamaUrl: 'https://glama.ai/mcp/connectors/io.github.CraftCamp1/cve-exploit-advisory-mcp',
+    tools: ['lookup_cve_intelligence', 'search_cisa_kev', 'check_package_vulnerabilities', 'triage_cve_batch'],
+  },
+  'sanctions-pep-compliance-mcp': {
+    title: 'Sanctions, PEP, OFAC, UN, UK, EU & GLEIF LEI Compliance MCP',
+    description: 'Screen entities and individuals against live US OFAC SDN/Consolidated, UN Security Council, UK FCDO, and EU FSF sanctions feeds with fuzzy alias matching, GLEIF LEI parent ownership, and SEC EDGAR KYC/KYB dossiers over pure HTTP.',
+    oauthUrl: 'https://mcp.apify.com/?tools=salmon_chaparral/sanctions-pep-compliance-mcp',
+    standbyUrl: 'https://salmon-chaparral--sanctions-pep-compliance-mcp.apify.actor/mcp',
+    storeUrl: 'https://apify.com/salmon_chaparral/sanctions-pep-compliance-mcp',
+    glamaUrl: 'https://glama.ai/mcp/connectors/io.github.CraftCamp1/sanctions-pep-compliance-mcp',
+    tools: ['screen_sanctions_entity', 'lookup_gleif_lei', 'check_sec_edgar_entity', 'run_entity_compliance_dossier'],
+  },
+  'company-tech-hiring-signals-mcp': {
+    title: 'Company Tech Stack, Hiring Velocity & GTM Signals MCP',
+    description: 'Analyze public Greenhouse, Ashby, and Lever hiring velocity, fingerprint 60+ B2B SaaS vendors from Cloudflare DoH DNS records, measure GitHub org engineering cadence, and score 0-100 B2B GTM buying intent over pure HTTP.',
+    oauthUrl: 'https://mcp.apify.com/?tools=salmon_chaparral/company-tech-hiring-signals-mcp',
+    standbyUrl: 'https://salmon-chaparral--company-tech-hiring-signals-mcp.apify.actor/mcp',
+    storeUrl: 'https://apify.com/salmon_chaparral/company-tech-hiring-signals-mcp',
+    glamaUrl: 'https://glama.ai/mcp/connectors/io.github.CraftCamp1/company-tech-hiring-signals-mcp',
+    tools: ['analyze_hiring_signals', 'fingerprint_dns_saas_stack', 'analyze_github_org_activity', 'build_company_gtm_profile'],
+  },
 };
 
 export function resolveEndpoint(slug, { direct = false } = {}) {
@@ -347,7 +383,7 @@ function printHelp() {
     '',
     'Available server slugs:',
     ...Object.entries(SERVERS).map(([slug, info]) => `  ${slug.padEnd(30)} ${info.title}`),
-    '  all                            All 22 servers bundled on mcp.apify.com',
+    '  all                            All 26 servers bundled on mcp.apify.com',
   ];
   process.stdout.write(`${lines.join('\n')}\n`);
 }

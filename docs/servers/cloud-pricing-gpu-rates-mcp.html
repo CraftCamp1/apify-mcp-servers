@@ -1,0 +1,280 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Cloud Pricing, GPU Rental Rates (Vast.ai &amp; Azure) &amp; LLM API Token Cost MCP Server</title>
+  <meta name="description" content="Pure-HTTP Streamable HTTP MCP server for live Vast.ai GPU rental rates, Microsoft Azure Retail compute VM prices, OpenRouter &amp; LiteLLM token pricing, and FinOps workload cost estimates." />
+  <link rel="canonical" href="https://craftcamp1.github.io/apify-mcp-servers/servers/cloud-pricing-gpu-rates-mcp.html" />
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="CraftCamp1 Apify Remote MCP Servers" />
+  <meta property="og:locale" content="en_US" />
+  <meta property="og:title" content="Cloud Pricing, GPU Rental Rates (Vast.ai &amp; Azure) &amp; LLM API Token Cost MCP Server" />
+  <meta property="og:description" content="Pure-HTTP Streamable HTTP MCP server for live Vast.ai GPU rental rates, Microsoft Azure Retail compute VM prices, OpenRouter &amp; LiteLLM token pricing, and FinOps workload cost estimates." />
+  <meta property="og:url" content="https://craftcamp1.github.io/apify-mcp-servers/servers/cloud-pricing-gpu-rates-mcp.html" />
+  <meta property="og:image" content="https://craftcamp1.github.io/apify-mcp-servers/og-card.png" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:image:alt" content="Cloud Pricing, GPU Rental Rates (Vast.ai &amp; Azure) &amp; LLM API Token Cost MCP Server" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Cloud Pricing, GPU Rental Rates (Vast.ai &amp; Azure) &amp; LLM API Token Cost MCP Server" />
+  <meta name="twitter:description" content="Pure-HTTP Streamable HTTP MCP server for live Vast.ai GPU rental rates, Microsoft Azure Retail compute VM prices, OpenRouter &amp; LiteLLM token pricing, and FinOps workload cost estimates." />
+  <meta name="twitter:image" content="https://craftcamp1.github.io/apify-mcp-servers/og-card.png" />
+  <link rel="stylesheet" href="../style.css" />
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "SoftwareApplication",
+      "name": "Cloud Pricing, GPU Rates & LLM API Cost MCP",
+      "applicationCategory": "DeveloperApplication",
+      "operatingSystem": "Web, Cloud (Streamable HTTP MCP)",
+      "url": "https://craftcamp1.github.io/apify-mcp-servers/servers/cloud-pricing-gpu-rates-mcp.html",
+      "downloadUrl": "https://apify.com/salmon_chaparral/cloud-pricing-gpu-rates-mcp",
+      "installUrl": "https://salmon-chaparral--cloud-pricing-gpu-rates-mcp.apify.actor/mcp",
+      "softwareVersion": "1.0.1",
+      "description": "Pure-HTTP Streamable HTTP MCP server for live Vast.ai GPU rental rates, Microsoft Azure Retail compute VM prices, OpenRouter & LiteLLM token pricing, and FinOps workload cost estimates.",
+      "author": {
+        "@type": "Organization",
+        "name": "CraftCamp1",
+        "url": "https://github.com/CraftCamp1"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "CraftCamp1",
+        "url": "https://github.com/CraftCamp1"
+      },
+      "featureList": [
+        "compare_gpu_rates: Compare live hourly GPU prices (USD/GPU-hour and estimated monthly cost) across Vast.ai GPU marketplace and Microsoft Azure Retail Prices API (NC/ND GPU VMs) with GPU model, VRAM, region, and price filters.",
+        "query_azure_compute_prices: Query official Microsoft Azure Retail Prices API for Virtual Machine or cloud compute hourly and monthly rates by ARM region, SKU substring, OS (linux/windows/all), Spot inclusion, and Consumption/Reservation pricing.",
+        "compare_llm_api_prices: Compare live LLM API token costs (USD per 1M input, output, blended, and cache-read tokens, plus context window and tool/vision support) across OpenRouter live models and the LiteLLM pricing catalog.",
+        "estimate_workload_cost: Generate a consolidated live monthly and annual USD cost projection comparing LLM API spend (given monthly input/output million tokens) and/or dedicated GPU hosting spend (given GPU model, count, and monthly hours)."
+      ],
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "USD",
+        "availability": "https://schema.org/InStock",
+        "description": "$0.0015-$0.0006 per live GPU, Azure compute, or LLM pricing query, $0.0025-$0.0010 per consolidated multi-source workload cost estimate (invalid regions and empty matches never billed)."
+      }
+    },
+    {
+      "@type": "ItemList",
+      "name": "Cloud Pricing, GPU Rates & LLM API Cost MCP \u2014 MCP Tools (4)",
+      "numberOfItems": 4,
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "compare_gpu_rates",
+          "description": "Compare live hourly GPU prices (USD/GPU-hour and estimated monthly cost) across Vast.ai GPU marketplace and Microsoft Azure Retail Prices API (NC/ND GPU VMs) with GPU model, VRAM, region, and price filters.",
+          "url": "https://craftcamp1.github.io/apify-mcp-servers/servers/cloud-pricing-gpu-rates-mcp.html#tools"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "query_azure_compute_prices",
+          "description": "Query official Microsoft Azure Retail Prices API for Virtual Machine or cloud compute hourly and monthly rates by ARM region, SKU substring, OS (linux/windows/all), Spot inclusion, and Consumption/Reservation pricing.",
+          "url": "https://craftcamp1.github.io/apify-mcp-servers/servers/cloud-pricing-gpu-rates-mcp.html#tools"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "compare_llm_api_prices",
+          "description": "Compare live LLM API token costs (USD per 1M input, output, blended, and cache-read tokens, plus context window and tool/vision support) across OpenRouter live models and the LiteLLM pricing catalog.",
+          "url": "https://craftcamp1.github.io/apify-mcp-servers/servers/cloud-pricing-gpu-rates-mcp.html#tools"
+        },
+        {
+          "@type": "ListItem",
+          "position": 4,
+          "name": "estimate_workload_cost",
+          "description": "Generate a consolidated live monthly and annual USD cost projection comparing LLM API spend (given monthly input/output million tokens) and/or dedicated GPU hosting spend (given GPU model, count, and monthly hours).",
+          "url": "https://craftcamp1.github.io/apify-mcp-servers/servers/cloud-pricing-gpu-rates-mcp.html#tools"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Do I need Vast.ai, Azure, or OpenRouter API keys?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. All four pricing sources (Vast.ai public offers, Microsoft Azure Retail Prices API, OpenRouter public models list, and LiteLLM GitHub catalog) run over unauthenticated public HTTPS endpoints at 256MB RAM."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How is blended LLM token price calculated?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Blended price uses a standard 3:1 prompt-to-completion ratio (0.75 * inputPer1MUsd + 0.25 * outputPer1MUsd), or pass custom monthlyInputTokensM and monthlyOutputTokensM into estimate_workload_cost."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How do I connect Cloud Pricing & GPU Rates MCP to Claude Desktop, Cursor, or Cline?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Use https://salmon-chaparral--cloud-pricing-gpu-rates-mcp.apify.actor/mcp with Authorization: Bearer YOUR_APIFY_TOKEN."
+          }
+        }
+      ]
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Apify Remote MCP Servers",
+          "item": "https://craftcamp1.github.io/apify-mcp-servers/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Cloud Pricing, GPU Rates & LLM API Cost MCP",
+          "item": "https://craftcamp1.github.io/apify-mcp-servers/servers/cloud-pricing-gpu-rates-mcp.html"
+        }
+      ]
+    }
+  ]
+}
+  </script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="wrap">
+      <nav class="breadcrumb" aria-label="Breadcrumb">
+        <a href="../">&larr; All Remote MCP Servers</a> &middot;
+        <a href="../llms.txt">llms.txt</a> &middot;
+        <a href="../llms-full.txt">llms-full.txt</a>
+      </nav>
+      <div class="card-top">
+        <div>
+          <div class="eyebrow">Hosted Streamable HTTP MCP &middot; Official Registry <code>io.github.CraftCamp1/cloud-pricing-gpu-rates-mcp</code></div>
+          <h1>Cloud Pricing, GPU Rates &amp; LLM API Cost MCP</h1>
+        </div>
+        <a href="https://glama.ai/mcp/connectors/io.github.CraftCamp1/cloud-pricing-gpu-rates-mcp" target="_blank" rel="noopener">
+          <img src="https://glama.ai/mcp/connectors/io.github.CraftCamp1/cloud-pricing-gpu-rates-mcp/badges/score.svg" alt="Cloud Pricing, GPU Rates &amp; LLM API Cost MCP Glama connector score" height="24" />
+        </a>
+      </div>
+      <p class="lead">Compare live hourly GPU rental rates across Vast.ai and Microsoft Azure Retail Prices API, benchmark 7,000+ LLM API token prices on OpenRouter and LiteLLM, and estimate monthly/annual FinOps workload costs over pure HTTP.</p>
+      <div class="header-actions">
+        <a class="btn btn-primary" href="https://apify.com/salmon_chaparral/cloud-pricing-gpu-rates-mcp" target="_blank" rel="noopener">Open on Apify Store</a>
+        <a class="btn btn-secondary" href="https://glama.ai/mcp/connectors/io.github.CraftCamp1/cloud-pricing-gpu-rates-mcp" target="_blank" rel="noopener">Glama Connector</a>
+        <a class="btn btn-secondary" href="https://github.com/CraftCamp1/apify-mcp-servers" target="_blank" rel="noopener">GitHub &amp; CLI Bridge</a>
+      </div>
+    </div>
+  </header>
+
+  <main class="wrap page-main">
+    <section class="panel">
+      <h2>Endpoints &amp; Pricing</h2>
+      <p><strong>Direct Standby Endpoint (Bearer Token):</strong></p>
+      <div class="endpoint"><code>https://salmon-chaparral--cloud-pricing-gpu-rates-mcp.apify.actor/mcp</code></div>
+      <p style="margin-top:12px;"><strong>OAuth / Apify Proxy Endpoint:</strong></p>
+      <div class="endpoint"><code>https://mcp.apify.com/?tools=salmon_chaparral/cloud-pricing-gpu-rates-mcp</code></div>
+      <p class="note" style="margin-top:12px;"><strong>Pay-Per-Event Pricing:</strong> $0.0015-$0.0006 per live GPU, Azure compute, or LLM pricing query, $0.0025-$0.0010 per consolidated multi-source workload cost estimate (invalid regions and empty matches never billed).</p>
+    </section>
+
+    <section class="panel" id="tools">
+      <h2>MCP Tools</h2>
+      <div class="table-wrap">
+        <table class="tool-table">
+          <thead>
+            <tr><th>Tool</th><th>Key Parameters</th><th>Description</th></tr>
+          </thead>
+          <tbody>
+          <tr><td><code>compare_gpu_rates</code></td><td><code>gpuQuery, minVramGb, maxHourlyUsd, providers, azureRegion, limit</code></td><td>Compare live hourly GPU prices (USD/GPU-hour and estimated monthly cost) across Vast.ai marketplace and Microsoft Azure Retail Prices API.</td></tr>
+          <tr><td><code>query_azure_compute_prices</code></td><td><code>region, serviceName, skuContains, os, includeSpot, priceType, limit</code></td><td>Query official Microsoft Azure Retail Prices API for Virtual Machine or cloud compute hourly and monthly rates by ARM region, SKU, OS, and Spot/Reservation tier.</td></tr>
+          <tr><td><code>compare_llm_api_prices</code></td><td><code>query, provider, minContextTokens, maxInputPer1MUsd, excludeFreeModels, sources, sortBy, limit</code></td><td>Compare live LLM API token costs (per-1M input, output, blended, and cache-read USD) across OpenRouter live models and the LiteLLM catalog.</td></tr>
+          <tr><td><code>estimate_workload_cost</code></td><td><code>workloadType, monthlyInputTokensM, monthlyOutputTokensM, llmQuery, gpuQuery, hoursPerMonth, gpuCount, azureRegion</code></td><td>Generate a consolidated monthly and annual USD cost projection comparing LLM API token spend against dedicated GPU hosting.</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+<!-- MCP-CONFIG-GENERATOR -->
+    <section class="panel" id="config-generator" aria-label="Interactive MCP Client Config Generator">
+      <h2>1-Click MCP Client Config Generator</h2>
+      <p class="note" style="margin-bottom:14px;">Select your AI client and click <strong>Copy Config</strong> to connect directly to <code>https://salmon-chaparral--cloud-pricing-gpu-rates-mcp.apify.actor/mcp</code>.</p>
+      <div class="cfg-widget" data-mcp-config-generator data-slug="cloud-pricing-gpu-rates-mcp" data-title="Cloud Pricing, GPU Rates &amp; LLM API Cost MCP"></div>
+    </section>
+
+    <section class="panel">
+      <h2>CLI &amp; Advanced Connect Options</h2>
+      <h3>Claude Code</h3>
+      <pre><code>claude mcp add --transport http cloud-pricing-gpu-rates \
+  "https://salmon-chaparral--cloud-pricing-gpu-rates-mcp.apify.actor/mcp" --header "Authorization: Bearer YOUR_APIFY_TOKEN"</code></pre>
+      <h3>Stdio-Only Clients (Zero-Dependency CLI Bridge)</h3>
+      <pre><code>APIFY_TOKEN=apify_api_... npx -y github:CraftCamp1/apify-mcp-servers cloud-pricing-gpu-rates-mcp --direct</code></pre>
+    </section>
+
+    <section class="panel">
+      <h2>Ready-to-Run Apify Task Templates</h2>
+      <p class="note">Pre-configured Apify Store tasks you can run in one click or invoke via API:</p>
+      <ul class="task-list">
+        <li><a href="https://apify.com/salmon_chaparral/cloud-pricing-gpu-rates-mcp/examples/gpu-rental-h100-a100-4090-price-tracker" target="_blank" rel="noopener">Live H100, A100 &amp; RTX 4090 GPU Rental Price API</a></li>
+        <li><a href="https://apify.com/salmon_chaparral/cloud-pricing-gpu-rates-mcp/examples/llm-api-token-pricing-comparison-api" target="_blank" rel="noopener">Live LLM API Token Pricing Comparison JSON API</a></li>
+        <li><a href="https://apify.com/salmon_chaparral/cloud-pricing-gpu-rates-mcp/examples/azure-vm-cloud-compute-pricing-estimator" target="_blank" rel="noopener">Cloud GPU &amp; LLM API Monthly Workload Cost Estimator</a></li>
+      </ul>
+    </section>
+
+    <section class="panel">
+      <h2>FAQ</h2>
+      <details class="faq-item"><summary>Do I need Vast.ai, Azure, or OpenRouter API keys?</summary><p>No. All four pricing sources (Vast.ai public offers, Microsoft Azure Retail Prices API, OpenRouter public models list, and LiteLLM GitHub catalog) run over unauthenticated public HTTPS endpoints at 256MB RAM.</p></details>
+      <details class="faq-item"><summary>How is blended LLM token price calculated?</summary><p>Blended price uses a standard 3:1 prompt-to-completion ratio (0.75 * inputPer1MUsd + 0.25 * outputPer1MUsd), or pass custom monthlyInputTokensM and monthlyOutputTokensM into estimate_workload_cost.</p></details>
+      <details class="faq-item"><summary>How do I connect Cloud Pricing &amp; GPU Rates MCP to Claude Desktop, Cursor, or Cline?</summary><p>Use https://salmon-chaparral--cloud-pricing-gpu-rates-mcp.apify.actor/mcp with Authorization: Bearer YOUR_APIFY_TOKEN.</p></details>
+    </section>
+
+    <section class="panel">
+      <h2>More Hosted MCP Servers</h2>
+      <div class="sibling-links">
+        <a href="./ats-career-jobs-mcp.html">Multi-ATS Career Jobs MCP</a>
+        <a href="./domain-contact-tech-enricher.html">Domain Contact &amp; Tech Stack Enricher</a>
+        <a href="./shopify-store-intel.html">Shopify Store Intel</a>
+        <a href="./seo-llms-auditor.html">Technical SEO &amp; llms.txt AI Auditor</a>
+        <a href="./mobile-app-store-intel.html">Mobile App Store Intel (iOS &amp; Android)</a>
+        <a href="./news-rss-article-mcp.html">Google News, RSS/Atom Feeds &amp; Article Extractor (MCP)</a>
+        <a href="./prediction-markets-mcp.html">Polymarket, Kalshi &amp; Prediction Markets Odds MCP</a>
+        <a href="./sec-edgar-filings-mcp.html">SEC EDGAR Filings, XBRL, Form 4 &amp; Form D Intel (MCP)</a>
+        <a href="./substack-podcast-intel.html">Substack Newsletters &amp; Podcast Creator Intel (MCP)</a>
+        <a href="./extension-plugin-intel.html">Chrome, Firefox, VS Code &amp; WordPress Plugin Intel (MCP)</a>
+        <a href="./events-discovery-mcp.html">Luma, Eventbrite &amp; Meetup Events + Organizer Intel (MCP)</a>
+        <a href="./startup-company-registry-mcp.html">YC Startups, UK Companies House, SIRENE &amp; GLEIF MCP</a>
+        <a href="./pdf-document-markdown-mcp.html">PDF, Office &amp; Webpage-to-Markdown Extractor + RAG Chunker (MCP)</a>
+        <a href="./crypto-defi-markets-mcp.html">Crypto, DeFi &amp; Perps Intel: DexScreener, DefiLlama &amp; Perps MCP</a>
+        <a href="./github-repo-health-mcp.html">GitHub Repo Health, Bus-Factor &amp; Dependency Intel MCP</a>
+        <a href="./npm-pypi-package-intel-mcp.html">npm &amp; PyPI Package Health, Downloads &amp; OSV Vulnerability MCP</a>
+        <a href="./saas-pricing-changelog-mcp.html">SaaS Pricing, Changelog, RSS &amp; Status Page Intel MCP</a>
+        <a href="./academic-papers-patents-mcp.html">arXiv, OpenAlex, Crossref, PubMed &amp; Patents Intel MCP</a>
+        <a href="./government-grants-tenders-mcp.html">US Grants.gov, USAspending, TED EU &amp; UK Tenders MCP</a>
+        <a href="./api-status-changelog-mcp.html">API Statuspage, Incidents &amp; Developer Changelog MCP</a>
+        <a href="./ecommerce-price-stock-watch-mcp.html">E-Commerce Price, Discount &amp; Stock Watcher MCP</a>
+        <a href="./domain-whois-ssl-security-mcp.html">Domain WHOIS, SSL, DNS &amp; Security Headers MCP</a>
+        <a href="./cve-exploit-advisory-mcp.html">CVE, CISA KEV, EPSS &amp; Security Advisory MCP</a>
+        <a href="./sanctions-pep-compliance-mcp.html">Sanctions, PEP, OFAC, UN, UK, EU &amp; GLEIF LEI Compliance MCP</a>
+        <a href="./company-tech-hiring-signals-mcp.html">Company Tech Stack, Hiring Velocity &amp; GTM Signals MCP</a>
+      </div>
+    </section>
+
+    <!-- GEMININEON-CROSS-LINK -->
+    <section class="cross-promo" aria-label="GeminiNeon JetBrains Marketplace Plugins">
+      <div class="cross-promo-copy">
+        <div class="cross-promo-kicker">Sibling Developer Tools &middot; GeminiNeon</div>
+        <h2>Building in IntelliJ IDEA, WebStorm, PyCharm, GoLand, or Rider?</h2>
+        <p>Explore our <strong>41 offline, pure-JVM JetBrains Marketplace plugins</strong> for OpenAPI, Docker/K8s, Terraform, CloudFormation, CI/CD, and security linting &mdash; free core tier + 30-day Pro trial.</p>
+      </div>
+      <a class="btn btn-primary" href="https://craftcamp1.github.io/geminineon-jetbrains-plugins/" target="_blank" rel="noopener">Browse 41 JetBrains Plugins &rarr;</a>
+    </section>
+  </main>
+
+  <footer class="site-footer wrap">
+    <span>Published by <a href="https://github.com/CraftCamp1">CraftCamp1</a> &middot; <a href="../">Hub</a> &middot; <a href="../llms.txt">llms.txt</a> &middot; <a href="../llms-full.txt">llms-full.txt</a> &middot; <a href="../sitemap.xml">sitemap.xml</a> &middot; <a href="https://craftcamp1.github.io/geminineon-jetbrains-plugins/" target="_blank" rel="noopener">GeminiNeon JetBrains Plugins (41)</a></span>
+  </footer>
+  <script src="../mcp-config.js"></script>
+</body>
+</html>
