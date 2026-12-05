@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Substack Newsletters &amp; Podcast Host RSS Email Finder + MCP Starter (Claude Code, Cursor, n8n, LangChain)</title>
+  <meta name="description" content="Zero-auth runnable Node.js starter and copy-paste Claude Code, Cursor, n8n, and LangChain MCP configs for extracting podcast host RSS emails, Substack newsletters, and Apple Podcasts charts." />
+  <link rel="canonical" href="https://craftcamp1.github.io/apify-mcp-servers/templates/substack-podcast-intel-starter.html" />
+  <meta property="og:type" content="article" />
+  <meta property="og:site_name" content="CraftCamp1 Apify Remote MCP Servers" />
+  <meta property="og:locale" content="en_US" />
+  <meta property="og:title" content="Substack Newsletters &amp; Podcast Host RSS Email Finder + MCP Starter" />
+  <meta property="og:description" content="Run a zero-auth Node.js podcast RSS host email finder right away, then connect Claude Code, Cursor, n8n, or LangChain to Substack &amp; Podcast Creator Intel MCP." />
+  <meta property="og:url" content="https://craftcamp1.github.io/apify-mcp-servers/templates/substack-podcast-intel-starter.html" />
+  <meta property="og:image" content="https://craftcamp1.github.io/apify-mcp-servers/og-card.png" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:image:alt" content="Substack Newsletters &amp; Podcast Host RSS Email Finder + MCP Starter" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Substack Newsletters &amp; Podcast Host RSS Email Finder + MCP Starter" />
+  <meta name="twitter:description" content="Zero-auth Node.js demo plus copy-paste Claude Code, Cursor, n8n, and LangChain MCP setups for podcast host RSS emails and Substack newsletter intelligence." />
+  <meta name="twitter:image" content="https://craftcamp1.github.io/apify-mcp-servers/og-card.png" />
+  <link rel="stylesheet" href="../style.css" />
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "TechArticle",
+      "headline": "Substack Newsletters & Podcast Host RSS Email Finder + MCP Starter (Claude Code, Cursor, n8n, LangChain)",
+      "description": "Zero-auth runnable Node.js starter and copy-paste Claude Code, Cursor, n8n, and LangChain MCP configs for extracting podcast host RSS emails, Substack newsletters, and Apple Podcasts charts.",
+      "url": "https://craftcamp1.github.io/apify-mcp-servers/templates/substack-podcast-intel-starter.html",
+      "datePublished": "2026-12-05",
+      "dateModified": "2026-12-05",
+      "author": {
+        "@type": "Organization",
+        "name": "CraftCamp1",
+        "url": "https://github.com/CraftCamp1"
+      }
+    },
+    {
+      "@type": "SoftwareSourceCode",
+      "name": "Substack Newsletters & Podcast Host RSS Email Finder + MCP Starter",
+      "codeRepository": "https://github.com/CraftCamp1/apify-mcp-servers/tree/main/templates/substack-podcast-intel",
+      "programmingLanguage": ["JavaScript", "Python", "JSON"],
+      "runtimePlatform": "Node.js >= 20, Claude Code, Cursor, n8n, LangChain",
+      "license": "https://opensource.org/licenses/MIT"
+    },
+    {
+      "@type": "HowTo",
+      "name": "Run the Substack & Podcast Creator Intel Starter and Connect MCP",
+      "step": [
+        {
+          "@type": "HowToStep",
+          "position": 1,
+          "name": "Run the zero-auth Node.js podcast RSS email extractor",
+          "text": "Run `node templates/substack-podcast-intel/demo.mjs --query \"developer tools\" --limit 5` to search Apple Podcasts and parse live RSS feeds for host emails with zero API keys."
+        },
+        {
+          "@type": "HowToStep",
+          "position": 2,
+          "name": "Connect Claude Code or Cursor to the hosted MCP server",
+          "text": "Add `https://mcp.apify.com/?tools=salmon_chaparral/substack-podcast-intel` via Apify OAuth or Bearer token to add Substack publication search, post extraction, and Apple Podcasts reviews."
+        },
+        {
+          "@type": "HowToStep",
+          "position": 3,
+          "name": "Automate in n8n or LangChain",
+          "text": "Import `n8n-workflow.json` or run `langchain_agent.py` with `langchain-mcp-adapters` to invoke `search_podcasts_with_contacts`, `search_substack_publications`, `get_substack_posts`, and `get_podcast_reviews_and_charts`."
+        }
+      ]
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Apify Remote MCP Servers",
+          "item": "https://craftcamp1.github.io/apify-mcp-servers/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Substack & Podcast Creator Intel MCP Starter",
+          "item": "https://craftcamp1.github.io/apify-mcp-servers/templates/substack-podcast-intel-starter.html"
+        }
+      ]
+    }
+  ]
+}
+  </script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="wrap">
+      <nav class="breadcrumb" aria-label="Breadcrumb">
+        <a href="../">&larr; All Remote MCP Servers</a> &middot;
+        <a href="../servers/substack-podcast-intel.html">Server Reference</a> &middot;
+        <a href="../guides/substack-newsletters-podcast-host-emails-mcp.html">Substack &amp; Podcasts Guide</a> &middot;
+        <a href="../llms.txt">llms.txt</a>
+      </nav>
+      <div class="eyebrow">Runnable Starter Template &middot; Zero-Auth Demo + MCP Setup</div>
+      <h1>Substack Newsletters &amp; Podcast Host RSS Email Finder + MCP Starter</h1>
+      <p class="lead">Run a zero-dependency Node.js script to search Apple Podcasts and parse live RSS feeds for host <code>&lt;itunes:email&gt;</code> contacts, then connect Claude Code, Cursor, n8n, or LangChain to Substack &amp; Podcast Creator Intel MCP for Substack discovery and podcast reviews.</p>
+      <div class="header-actions">
+        <a class="btn btn-primary" href="https://apify.com/salmon_chaparral/substack-podcast-intel" target="_blank" rel="noopener">Open on Apify Store</a>
+        <a class="btn btn-secondary" href="https://github.com/CraftCamp1/apify-mcp-servers/tree/main/templates/substack-podcast-intel" target="_blank" rel="noopener">Template Source Files</a>
+        <a class="btn btn-secondary" href="https://glama.ai/mcp/connectors/io.github.CraftCamp1/substack-podcast-intel" target="_blank" rel="noopener">Glama Connector</a>
+      </div>
+    </div>
+  </header>
+
+  <main class="wrap page-main">
+    <section class="panel">
+      <h2>1. Zero-Auth Local Demo (Node.js &gt;= 20)</h2>
+      <p class="note">No API key, no browser, no npm install. Searches public Apple Podcasts and extracts host emails &amp; latest episodes from each show's RSS feed:</p>
+      <pre><code>git clone https://github.com/CraftCamp1/apify-mcp-servers.git
+cd apify-mcp-servers
+node templates/substack-podcast-intel/demo.mjs --query "developer tools" --limit 5</code></pre>
+    </section>
+
+    <section class="panel">
+      <h2>2. Copy-Paste MCP Setups (Podcast Host Outreach + Substack Intelligence)</h2>
+      <h3>Claude Code (Apify OAuth 2.1)</h3>
+      <pre><code>claude mcp add --transport http substack-podcast-intel \
+  "https://mcp.apify.com/?tools=salmon_chaparral/substack-podcast-intel"</code></pre>
+
+      <h3>Cursor (<code>.cursor/mcp.json</code>)</h3>
+      <pre><code>{
+  "mcpServers": {
+    "substack-podcast-intel": {
+      "url": "https://mcp.apify.com/?tools=salmon_chaparral/substack-podcast-intel",
+      "headers": {
+        "Authorization": "Bearer YOUR_APIFY_TOKEN"
+      }
+    }
+  }
+}</code></pre>
+
+      <h3>n8n Workflow (Importable JSON)</h3>
+      <p class="note">Download and import <a href="https://github.com/CraftCamp1/apify-mcp-servers/blob/main/templates/substack-podcast-intel/n8n-workflow.json" target="_blank" rel="noopener"><code>templates/substack-podcast-intel/n8n-workflow.json</code></a> with an n8n Header Auth credential (<code>Authorization: Bearer YOUR_APIFY_TOKEN</code>).</p>
+
+      <h3>LangChain (Python <code>langchain-mcp-adapters</code>)</h3>
+      <pre><code>from langchain_mcp_adapters.client import MultiServerMCPClient
+
+client = MultiServerMCPClient({
+    "substack-podcast-intel": {
+        "transport": "streamable_http",
+        "url": "https://mcp.apify.com/?tools=salmon_chaparral/substack-podcast-intel",
+        "headers": {"Authorization": f"Bearer {APIFY_TOKEN}"},
+    }
+})
+tools = await client.get_tools()</code></pre>
+    </section>
+
+    <section class="panel">
+      <h2>More Runnable MCP Starter Templates</h2>
+      <div class="sibling-links">
+        <a href="./news-rss-article-mcp-starter.html">Google News RSS, Feeds &amp; Hacker News Markdown Extractor MCP Starter</a>
+        <a href="./extension-plugin-intel-starter.html">Chrome, Firefox, VS Code &amp; WordPress Extension Intel MCP Starter</a>
+        <a href="../servers/substack-podcast-intel.html">Substack &amp; Podcast Creator Intel MCP Full Tool Reference</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer wrap">
+    <span>Published by <a href="https://github.com/CraftCamp1">CraftCamp1</a> &middot; <a href="../">Hub</a> &middot; <a href="../llms.txt">llms.txt</a> &middot; <a href="../llms-full.txt">llms-full.txt</a> &middot; <a href="../sitemap.xml">sitemap.xml</a></span>
+  </footer>
+</body>
+</html>

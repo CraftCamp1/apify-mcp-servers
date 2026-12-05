@@ -88,6 +88,9 @@ test('starter templates contain valid Cursor MCP, n8n workflow JSON, and solutio
     ['shopify-store-intel', 'shopify-store-intel', 'shopify-store-intel-starter.html'],
     ['seo-llms-auditor', 'seo-llms-auditor', 'seo-llms-auditor-starter.html'],
     ['domain-contact-tech-enricher', 'domain-contact-tech-enricher', 'domain-contact-tech-enricher-starter.html'],
+    ['news-rss-article-mcp', 'news-rss-article-mcp', 'news-rss-article-mcp-starter.html'],
+    ['substack-podcast-intel', 'substack-podcast-intel', 'substack-podcast-intel-starter.html'],
+    ['extension-plugin-intel', 'extension-plugin-intel', 'extension-plugin-intel-starter.html'],
   ];
   for (const [dir, slug, htmlFile] of starters) {
     const cursorCfg = JSON.parse(readFileSync(join('templates', dir, 'cursor-mcp.json'), 'utf8'));
@@ -97,5 +100,13 @@ test('starter templates contain valid Cursor MCP, n8n workflow JSON, and solutio
     const html = readFileSync(join('docs', 'templates', htmlFile), 'utf8');
     assert.match(html, /"@type": "SoftwareSourceCode"/);
     assert.match(html, /"@type": "BreadcrumbList"/);
+  }
+  const aliasHtmlFiles = [
+    ['prediction-markets-mcp-starter.html', 'polymarket-kalshi-prediction-markets-mcp-starter.html'],
+    ['sec-edgar-filings-mcp-starter.html', 'sec-edgar-10k-8k-filings-mcp-starter.html'],
+  ];
+  for (const [aliasFile, canonicalFile] of aliasHtmlFiles) {
+    const html = readFileSync(join('docs', 'templates', aliasFile), 'utf8');
+    assert.match(html, new RegExp(`rel="canonical" href="https://craftcamp1\\.github\\.io/apify-mcp-servers/templates/${canonicalFile}"`));
   }
 });

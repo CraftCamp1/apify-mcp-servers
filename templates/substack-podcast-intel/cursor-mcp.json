@@ -1,0 +1,10 @@
+{
+  "mcpServers": {
+    "substack-podcast-intel": {
+      "url": "https://mcp.apify.com/?tools=salmon_chaparral/substack-podcast-intel",
+      "headers": {
+        "Authorization": "Bearer YOUR_APIFY_TOKEN"
+      }
+    }
+  }
+}

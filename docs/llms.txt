@@ -9,7 +9,7 @@
 - Official MCP Registry: https://registry.modelcontextprotocol.io/v0/servers?search=CraftCamp1
 - All-in-One 10-Server OAuth MCP Bundle: `https://mcp.apify.com/?tools=salmon_chaparral/ats-career-jobs-mcp,salmon_chaparral/domain-contact-tech-enricher,salmon_chaparral/shopify-store-intel,salmon_chaparral/seo-llms-auditor,salmon_chaparral/mobile-app-store-intel,salmon_chaparral/news-rss-article-mcp,salmon_chaparral/prediction-markets-mcp,salmon_chaparral/sec-edgar-filings-mcp,salmon_chaparral/substack-podcast-intel,salmon_chaparral/extension-plugin-intel`
 
-## Runnable Zero-Auth Starter Templates (6)
+## Runnable Zero-Auth Starter Templates (9)
 
 - [Greenhouse, Lever & Ashby ATS Jobs Scraper + MCP Starter](https://craftcamp1.github.io/apify-mcp-servers/templates/greenhouse-lever-ashby-ats-jobs-starter.html) (`templates/greenhouse-lever-ashby-ats-jobs/`: zero-auth Node.js demo + Claude Code, Cursor, n8n, LangChain setups)
 - [Polymarket + Kalshi Prediction Markets Odds & Orderbooks MCP Starter](https://craftcamp1.github.io/apify-mcp-servers/templates/polymarket-kalshi-prediction-markets-mcp-starter.html) (`templates/polymarket-kalshi-prediction-markets-mcp/`: zero-auth Node.js demo + Claude Code, Cursor, n8n, LangChain setups)
@@ -17,6 +17,9 @@
 - [Shopify Store Intel, App Stack & Catalog Scraper + MCP Starter](https://craftcamp1.github.io/apify-mcp-servers/templates/shopify-store-intel-starter.html) (`templates/shopify-store-intel/`: zero-auth Node.js demo + Claude Code, Cursor, n8n, LangChain setups)
 - [Technical SEO, XML Sitemap & llms.txt AI Readiness Auditor + MCP Starter](https://craftcamp1.github.io/apify-mcp-servers/templates/seo-llms-auditor-starter.html) (`templates/seo-llms-auditor/`: zero-auth Node.js demo + Claude Code, Cursor, n8n, LangChain setups)
 - [B2B Domain Contact, DNS MX/SPF/DMARC & Tech-Stack Enricher + MCP Starter](https://craftcamp1.github.io/apify-mcp-servers/templates/domain-contact-tech-enricher-starter.html) (`templates/domain-contact-tech-enricher/`: zero-auth Node.js demo + Claude Code, Cursor, n8n, LangChain setups)
+- [Google News RSS, Feeds & Hacker News Markdown Extractor + MCP Starter](https://craftcamp1.github.io/apify-mcp-servers/templates/news-rss-article-mcp-starter.html) (`templates/news-rss-article-mcp/`: zero-auth Node.js demo + Claude Code, Cursor, n8n, LangChain setups)
+- [Substack Newsletters & Podcast Host RSS Email Finder + MCP Starter](https://craftcamp1.github.io/apify-mcp-servers/templates/substack-podcast-intel-starter.html) (`templates/substack-podcast-intel/`: zero-auth Node.js demo + Claude Code, Cursor, n8n, LangChain setups)
+- [Chrome, Firefox, VS Code & WordPress Extension / Plugin Intel + MCP Starter](https://craftcamp1.github.io/apify-mcp-servers/templates/extension-plugin-intel-starter.html) (`templates/extension-plugin-intel/`: zero-auth Node.js demo + Claude Code, Cursor, n8n, LangChain setups)
 
 ## Developer Guides (15)
 
