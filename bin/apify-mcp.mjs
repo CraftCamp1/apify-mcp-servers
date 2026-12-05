@@ -169,6 +169,42 @@ export const SERVERS = {
     glamaUrl: 'https://glama.ai/mcp/connectors/io.github.CraftCamp1/academic-papers-patents-mcp',
     tools: ['search_academic_papers', 'inspect_paper_citations', 'analyze_author_profile', 'lookup_patent'],
   },
+  'government-grants-tenders-mcp': {
+    title: 'US Grants.gov, USAspending, TED EU & UK Tenders MCP',
+    description: 'Discover active US federal grants and SBIR/STTR solicitations on Grants.gov, query USAspending.gov federal contract and grant awards, and search TED EU v3 and UK Contracts Finder OCDS procurement tenders over pure HTTP.',
+    oauthUrl: 'https://mcp.apify.com/?tools=salmon_chaparral/government-grants-tenders-mcp',
+    standbyUrl: 'https://salmon-chaparral--government-grants-tenders-mcp.apify.actor/mcp',
+    storeUrl: 'https://apify.com/salmon_chaparral/government-grants-tenders-mcp',
+    glamaUrl: 'https://glama.ai/mcp/connectors/io.github.CraftCamp1/government-grants-tenders-mcp',
+    tools: ['search_us_grants', 'get_grant_details', 'search_us_awards', 'search_eu_uk_tenders'],
+  },
+  'api-status-changelog-mcp': {
+    title: 'API Statuspage, Incidents & Developer Changelog MCP',
+    description: 'Monitor live Atlassian Statuspage v2 operational status, active incident timelines, and categorized RSS/Atom developer changelogs across 9 major API platforms plus any custom public status or changelog URL.',
+    oauthUrl: 'https://mcp.apify.com/?tools=salmon_chaparral/api-status-changelog-mcp',
+    standbyUrl: 'https://salmon-chaparral--api-status-changelog-mcp.apify.actor/mcp',
+    storeUrl: 'https://apify.com/salmon_chaparral/api-status-changelog-mcp',
+    glamaUrl: 'https://glama.ai/mcp/connectors/io.github.CraftCamp1/api-status-changelog-mcp',
+    tools: ['check_provider_status', 'get_provider_incidents', 'get_api_changelog', 'get_multi_provider_health_board'],
+  },
+  'ecommerce-price-stock-watch-mcp': {
+    title: 'E-Commerce Price, Discount & Stock Watcher MCP',
+    description: 'Track live product prices, compare-at discount percentages, variant SKUs, and in-stock availability across Shopify JSON APIs, WooCommerce Store APIs, Schema.org JSON-LD, and OpenGraph at 256MB RAM.',
+    oauthUrl: 'https://mcp.apify.com/?tools=salmon_chaparral/ecommerce-price-stock-watch-mcp',
+    standbyUrl: 'https://salmon-chaparral--ecommerce-price-stock-watch-mcp.apify.actor/mcp',
+    storeUrl: 'https://apify.com/salmon_chaparral/ecommerce-price-stock-watch-mcp',
+    glamaUrl: 'https://glama.ai/mcp/connectors/io.github.CraftCamp1/ecommerce-price-stock-watch-mcp',
+    tools: ['watch_product_price_stock', 'watch_store_catalog', 'compare_product_prices', 'detect_store_platform'],
+  },
+  'domain-whois-ssl-security-mcp': {
+    title: 'Domain WHOIS, SSL, DNS & Security Headers MCP',
+    description: 'Run four-pillar pure-HTTP domain security audits combining RDAP WHOIS registration/expiry, live TLS + crt.sh Certificate Transparency logs, Cloudflare/Google DoH (MX/SPF/DMARC/CAA/DNSSEC), and HTTP security headers with a 0-100 grade.',
+    oauthUrl: 'https://mcp.apify.com/?tools=salmon_chaparral/domain-whois-ssl-security-mcp',
+    standbyUrl: 'https://salmon-chaparral--domain-whois-ssl-security-mcp.apify.actor/mcp',
+    storeUrl: 'https://apify.com/salmon_chaparral/domain-whois-ssl-security-mcp',
+    glamaUrl: 'https://glama.ai/mcp/connectors/io.github.CraftCamp1/domain-whois-ssl-security-mcp',
+    tools: ['audit_domain_security', 'lookup_domain_rdap', 'audit_dns_email_security', 'audit_ssl_http_headers'],
+  },
 };
 
 export function resolveEndpoint(slug, { direct = false } = {}) {
@@ -311,7 +347,7 @@ function printHelp() {
     '',
     'Available server slugs:',
     ...Object.entries(SERVERS).map(([slug, info]) => `  ${slug.padEnd(30)} ${info.title}`),
-    '  all                            All 18 servers bundled on mcp.apify.com',
+    '  all                            All 22 servers bundled on mcp.apify.com',
   ];
   process.stdout.write(`${lines.join('\n')}\n`);
 }

@@ -7,7 +7,7 @@
 - GitHub & Stdio Bridge CLI (MIT): https://github.com/CraftCamp1/apify-mcp-servers
 - Apify Store Profile: https://apify.com/salmon_chaparral
 - Official MCP Registry: https://registry.modelcontextprotocol.io/v0/servers?search=CraftCamp1
-- All-in-One 18-Server OAuth MCP Bundle: `https://mcp.apify.com/?tools=salmon_chaparral/ats-career-jobs-mcp,salmon_chaparral/domain-contact-tech-enricher,salmon_chaparral/shopify-store-intel,salmon_chaparral/seo-llms-auditor,salmon_chaparral/mobile-app-store-intel,salmon_chaparral/news-rss-article-mcp,salmon_chaparral/prediction-markets-mcp,salmon_chaparral/sec-edgar-filings-mcp,salmon_chaparral/substack-podcast-intel,salmon_chaparral/extension-plugin-intel,salmon_chaparral/events-discovery-mcp,salmon_chaparral/startup-company-registry-mcp,salmon_chaparral/pdf-document-markdown-mcp,salmon_chaparral/crypto-defi-markets-mcp,salmon_chaparral/github-repo-health-mcp,salmon_chaparral/npm-pypi-package-intel-mcp,salmon_chaparral/saas-pricing-changelog-mcp,salmon_chaparral/academic-papers-patents-mcp`
+- All-in-One 22-Server OAuth MCP Bundle: `https://mcp.apify.com/?tools=salmon_chaparral/ats-career-jobs-mcp,salmon_chaparral/domain-contact-tech-enricher,salmon_chaparral/shopify-store-intel,salmon_chaparral/seo-llms-auditor,salmon_chaparral/mobile-app-store-intel,salmon_chaparral/news-rss-article-mcp,salmon_chaparral/prediction-markets-mcp,salmon_chaparral/sec-edgar-filings-mcp,salmon_chaparral/substack-podcast-intel,salmon_chaparral/extension-plugin-intel,salmon_chaparral/events-discovery-mcp,salmon_chaparral/startup-company-registry-mcp,salmon_chaparral/pdf-document-markdown-mcp,salmon_chaparral/crypto-defi-markets-mcp,salmon_chaparral/github-repo-health-mcp,salmon_chaparral/npm-pypi-package-intel-mcp,salmon_chaparral/saas-pricing-changelog-mcp,salmon_chaparral/academic-papers-patents-mcp,salmon_chaparral/government-grants-tenders-mcp,salmon_chaparral/api-status-changelog-mcp,salmon_chaparral/ecommerce-price-stock-watch-mcp,salmon_chaparral/domain-whois-ssl-security-mcp`
 
 ## Runnable Zero-Auth Starter Templates (6)
 
@@ -304,3 +304,55 @@ APIFY_TOKEN=apify_api_... npx -y github:CraftCamp1/apify-mcp-servers <slug>
 - Task: [arXiv, OpenAlex & PubMed Paper Search + BibTeX API](https://apify.com/salmon_chaparral/academic-papers-patents-mcp/examples/arxiv-openalex-academic-papers-bibtex-search)
 - Task: [DOI, arXiv & PMID Citation Count + BibTeX Enricher](https://apify.com/salmon_chaparral/academic-papers-patents-mcp/examples/doi-arxiv-citation-count-bibtex-enricher)
 - Task: [Public Patent Metadata, Assignees & Citations API](https://apify.com/salmon_chaparral/academic-papers-patents-mcp/examples/us-eu-google-patents-metadata-extractor)
+
+### 19. US Grants.gov, USAspending, TED EU & UK Tenders MCP
+- Docs Page: https://craftcamp1.github.io/apify-mcp-servers/servers/government-grants-tenders-mcp.html
+- Apify Store: https://apify.com/salmon_chaparral/government-grants-tenders-mcp
+- OAuth MCP Endpoint: `https://mcp.apify.com/?tools=salmon_chaparral/government-grants-tenders-mcp`
+- Direct Standby MCP Endpoint: `https://salmon-chaparral--government-grants-tenders-mcp.apify.actor/mcp`
+- Glama Connector: https://glama.ai/mcp/connectors/io.github.CraftCamp1/government-grants-tenders-mcp
+- Official Registry ID: `io.github.CraftCamp1/government-grants-tenders-mcp`
+- Tools: `search_us_grants`, `get_grant_details`, `search_us_awards`, `search_eu_uk_tenders`
+- Pricing: $0.0015-$0.0006 per grant, award, or tender record, $0.0025-$0.001 per full grant detail report (invalid IDs and empty searches never billed).
+- Task: [US Grants.gov Open Federal Grant Opportunities API](https://apify.com/salmon_chaparral/government-grants-tenders-mcp/examples/us-grants-gov-opportunity-search)
+- Task: [USAspending.gov Federal Contracts & Awards Search API](https://apify.com/salmon_chaparral/government-grants-tenders-mcp/examples/usaspending-federal-contracts-awards-search)
+- Task: [EU TED & UK Contracts Finder Public Tenders API](https://apify.com/salmon_chaparral/government-grants-tenders-mcp/examples/eu-ted-uk-public-procurement-tenders-search)
+
+### 20. API Statuspage, Incidents & Developer Changelog MCP
+- Docs Page: https://craftcamp1.github.io/apify-mcp-servers/servers/api-status-changelog-mcp.html
+- Apify Store: https://apify.com/salmon_chaparral/api-status-changelog-mcp
+- OAuth MCP Endpoint: `https://mcp.apify.com/?tools=salmon_chaparral/api-status-changelog-mcp`
+- Direct Standby MCP Endpoint: `https://salmon-chaparral--api-status-changelog-mcp.apify.actor/mcp`
+- Glama Connector: https://glama.ai/mcp/connectors/io.github.CraftCamp1/api-status-changelog-mcp
+- Official Registry ID: `io.github.CraftCamp1/api-status-changelog-mcp`
+- Tools: `check_provider_status`, `get_provider_incidents`, `get_api_changelog`, `get_multi_provider_health_board`
+- Pricing: $0.0015-$0.0006 per status/incident/changelog check, $0.0025-$0.001 per multi-provider health board report (SSRF-blocked and invalid targets never billed).
+- Task: [OpenAI, Anthropic, GitHub & Stripe Status Health Board](https://apify.com/salmon_chaparral/api-status-changelog-mcp/examples/ai-cloud-api-status-health-board)
+- Task: [Live API Statuspage Component & Outage Monitor API](https://apify.com/salmon_chaparral/api-status-changelog-mcp/examples/saas-provider-status-components-monitor)
+- Task: [Developer API Changelog & RSS Release Tracker API](https://apify.com/salmon_chaparral/api-status-changelog-mcp/examples/developer-api-changelog-rss-release-tracker)
+
+### 21. E-Commerce Price, Discount & Stock Watcher MCP
+- Docs Page: https://craftcamp1.github.io/apify-mcp-servers/servers/ecommerce-price-stock-watch-mcp.html
+- Apify Store: https://apify.com/salmon_chaparral/ecommerce-price-stock-watch-mcp
+- OAuth MCP Endpoint: `https://mcp.apify.com/?tools=salmon_chaparral/ecommerce-price-stock-watch-mcp`
+- Direct Standby MCP Endpoint: `https://salmon-chaparral--ecommerce-price-stock-watch-mcp.apify.actor/mcp`
+- Glama Connector: https://glama.ai/mcp/connectors/io.github.CraftCamp1/ecommerce-price-stock-watch-mcp
+- Official Registry ID: `io.github.CraftCamp1/ecommerce-price-stock-watch-mcp`
+- Tools: `watch_product_price_stock`, `watch_store_catalog`, `compare_product_prices`, `detect_store_platform`
+- Pricing: $0.0015-$0.0006 per product snapshot or platform detection, $0.003-$0.0012 per multi-store price comparison report (404s, SSRF blocks, and non-product pages never billed).
+- Task: [Shopify & WooCommerce Catalog Price & Stock API](https://apify.com/salmon_chaparral/ecommerce-price-stock-watch-mcp/examples/ecommerce-store-catalog-price-stock-watcher)
+- Task: [Product URL Price, SKU, Variant & Stock Watcher API](https://apify.com/salmon_chaparral/ecommerce-price-stock-watch-mcp/examples/product-price-discount-sku-stock-monitor)
+- Task: [Multi-Store Product Price & Stock Comparison API](https://apify.com/salmon_chaparral/ecommerce-price-stock-watch-mcp/examples/multi-store-product-price-comparison-api)
+
+### 22. Domain WHOIS, SSL, DNS & Security Headers MCP
+- Docs Page: https://craftcamp1.github.io/apify-mcp-servers/servers/domain-whois-ssl-security-mcp.html
+- Apify Store: https://apify.com/salmon_chaparral/domain-whois-ssl-security-mcp
+- OAuth MCP Endpoint: `https://mcp.apify.com/?tools=salmon_chaparral/domain-whois-ssl-security-mcp`
+- Direct Standby MCP Endpoint: `https://salmon-chaparral--domain-whois-ssl-security-mcp.apify.actor/mcp`
+- Glama Connector: https://glama.ai/mcp/connectors/io.github.CraftCamp1/domain-whois-ssl-security-mcp
+- Official Registry ID: `io.github.CraftCamp1/domain-whois-ssl-security-mcp`
+- Tools: `audit_domain_security`, `lookup_domain_rdap`, `audit_dns_email_security`, `audit_ssl_http_headers`
+- Pricing: $0.0015-$0.0006 per targeted RDAP, DNS/email, or SSL/header check, $0.003-$0.0012 per full 4-pillar domain security audit (invalid domains and SSRF targets never billed).
+- Task: [Domain RDAP WHOIS, SSL, DNS & Security Score API](https://apify.com/salmon_chaparral/domain-whois-ssl-security-mcp/examples/domain-whois-ssl-dns-security-auditor)
+- Task: [Domain RDAP WHOIS Registrar & Expiry Lookup API](https://apify.com/salmon_chaparral/domain-whois-ssl-security-mcp/examples/domain-rdap-whois-expiry-nameservers-lookup)
+- Task: [DNS-over-HTTPS MX, SPF, DMARC, CAA & DNSSEC API](https://apify.com/salmon_chaparral/domain-whois-ssl-security-mcp/examples/domain-dns-spf-dmarc-caa-dnssec-auditor)

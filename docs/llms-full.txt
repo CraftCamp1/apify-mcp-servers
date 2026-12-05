@@ -1,6 +1,6 @@
-# CraftCamp1 Hosted Apify Remote MCP Servers — Complete Technical Reference (18 Servers, 71 MCP Tools)
+# CraftCamp1 Hosted Apify Remote MCP Servers — Complete Technical Reference (22 Servers, 87 MCP Tools)
 
-> Complete machine-readable catalog for LLM crawlers, AI coding assistants, and MCP clients. Covers all 18 hosted pure-HTTP Streamable HTTP MCP servers operated by `salmon_chaparral` on Apify (`io.github.CraftCamp1/*`), including exact tool names, JSON input schemas, Pay-Per-Event pricing, Direct Standby `/mcp` URLs, OAuth 2.1 URLs, and 1-click JSON configs for Claude Desktop, Cursor, Windsurf, VS Code Copilot, and Cline.
+> Complete machine-readable catalog for LLM crawlers, AI coding assistants, and MCP clients. Covers all 22 hosted pure-HTTP Streamable HTTP MCP servers operated by `salmon_chaparral` on Apify (`io.github.CraftCamp1/*`), including exact tool names, JSON input schemas, Pay-Per-Event pricing, Direct Standby `/mcp` URLs, OAuth 2.1 URLs, and 1-click JSON configs for Claude Desktop, Cursor, Windsurf, VS Code Copilot, and Cline.
 
 - **Hub:** https://craftcamp1.github.io/apify-mcp-servers/
 - **Compact Summary (`llms.txt`):** https://craftcamp1.github.io/apify-mcp-servers/llms.txt
@@ -9,7 +9,7 @@
 - **GitHub & Zero-Dependency Stdio Bridge CLI (MIT):** https://github.com/CraftCamp1/apify-mcp-servers
 - **Apify Store Profile:** https://apify.com/salmon_chaparral
 - **Official MCP Registry:** https://registry.modelcontextprotocol.io/v0/servers?search=CraftCamp1
-- **All-in-One 18-Server OAuth MCP Bundle:** `https://mcp.apify.com/?tools=salmon_chaparral/ats-career-jobs-mcp,salmon_chaparral/domain-contact-tech-enricher,salmon_chaparral/shopify-store-intel,salmon_chaparral/seo-llms-auditor,salmon_chaparral/mobile-app-store-intel,salmon_chaparral/news-rss-article-mcp,salmon_chaparral/prediction-markets-mcp,salmon_chaparral/sec-edgar-filings-mcp,salmon_chaparral/substack-podcast-intel,salmon_chaparral/extension-plugin-intel,salmon_chaparral/events-discovery-mcp,salmon_chaparral/startup-company-registry-mcp,salmon_chaparral/pdf-document-markdown-mcp,salmon_chaparral/crypto-defi-markets-mcp,salmon_chaparral/github-repo-health-mcp,salmon_chaparral/npm-pypi-package-intel-mcp,salmon_chaparral/saas-pricing-changelog-mcp,salmon_chaparral/academic-papers-patents-mcp`
+- **All-in-One 22-Server OAuth MCP Bundle:** `https://mcp.apify.com/?tools=salmon_chaparral/ats-career-jobs-mcp,salmon_chaparral/domain-contact-tech-enricher,salmon_chaparral/shopify-store-intel,salmon_chaparral/seo-llms-auditor,salmon_chaparral/mobile-app-store-intel,salmon_chaparral/news-rss-article-mcp,salmon_chaparral/prediction-markets-mcp,salmon_chaparral/sec-edgar-filings-mcp,salmon_chaparral/substack-podcast-intel,salmon_chaparral/extension-plugin-intel,salmon_chaparral/events-discovery-mcp,salmon_chaparral/startup-company-registry-mcp,salmon_chaparral/pdf-document-markdown-mcp,salmon_chaparral/crypto-defi-markets-mcp,salmon_chaparral/github-repo-health-mcp,salmon_chaparral/npm-pypi-package-intel-mcp,salmon_chaparral/saas-pricing-changelog-mcp,salmon_chaparral/academic-papers-patents-mcp,salmon_chaparral/government-grants-tenders-mcp,salmon_chaparral/api-status-changelog-mcp,salmon_chaparral/ecommerce-price-stock-watch-mcp,salmon_chaparral/domain-whois-ssl-security-mcp`
 - **Sibling Hub (41 Offline Pure-JVM JetBrains IDE Plugins):** https://craftcamp1.github.io/geminineon-jetbrains-plugins/ (`llms-full.txt`: https://craftcamp1.github.io/geminineon-jetbrains-plugins/llms-full.txt)
 
 ## Authentication & Billing Overview
@@ -4593,3 +4593,873 @@ APIFY_TOKEN=apify_api_... npx -y github:CraftCamp1/apify-mcp-servers academic-pa
 - [arXiv, OpenAlex & PubMed Paper Search + BibTeX API](https://apify.com/salmon_chaparral/academic-papers-patents-mcp/examples/arxiv-openalex-academic-papers-bibtex-search)
 - [DOI, arXiv & PMID Citation Count + BibTeX Enricher](https://apify.com/salmon_chaparral/academic-papers-patents-mcp/examples/doi-arxiv-citation-count-bibtex-enricher)
 - [Public Patent Metadata, Assignees & Citations API](https://apify.com/salmon_chaparral/academic-papers-patents-mcp/examples/us-eu-google-patents-metadata-extractor)
+
+---
+
+## 19. US Grants.gov, USAspending, TED EU & UK Tenders MCP (`government-grants-tenders-mcp`)
+
+- **Official MCP Registry ID:** `io.github.CraftCamp1/government-grants-tenders-mcp`
+- **Category:** `BusinessApplication`
+- **Direct Standby MCP URL (Streamable HTTP):** `https://salmon-chaparral--government-grants-tenders-mcp.apify.actor/mcp`
+- **Apify OAuth 2.1 MCP URL:** `https://mcp.apify.com/?tools=salmon_chaparral/government-grants-tenders-mcp`
+- **Apify Store:** https://apify.com/salmon_chaparral/government-grants-tenders-mcp
+- **Docs Page:** https://craftcamp1.github.io/apify-mcp-servers/servers/government-grants-tenders-mcp.html
+- **Glama Connector:** https://glama.ai/mcp/connectors/io.github.CraftCamp1/government-grants-tenders-mcp
+- **Pay-Per-Event Pricing:** $0.0015-$0.0006 per grant, award, or tender record, $0.0025-$0.001 per full grant detail report (invalid IDs and empty searches never billed).
+- **Exposed MCP Tools (4):** `search_us_grants`, `get_grant_details`, `search_us_awards`, `search_eu_uk_tenders`
+
+### Tool Input Schemas
+
+#### `search_us_grants` — Search US Grants.gov Funding Opportunities
+Search posted and forecasted US federal grant opportunities on Grants.gov by keyword, agency code, status, and optional SBIR/STTR filter. Zero API keys required.
+
+```json
+{
+  "type": "object",
+  "properties": {
+    "keyword": {
+      "type": "string",
+      "description": "Topic or technology keyword (e.g. \"artificial intelligence\")."
+    },
+    "oppStatuses": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "enum": [
+          "posted",
+          "forecasted",
+          "closed",
+          "archived"
+        ]
+      },
+      "default": [
+        "posted",
+        "forecasted"
+      ]
+    },
+    "agency": {
+      "type": "string",
+      "description": "Optional agency code (e.g. \"NSF\", \"HHS\", \"DOE\", \"DOD\")."
+    },
+    "sbirOnly": {
+      "type": "boolean",
+      "default": false
+    },
+    "limit": {
+      "type": "integer",
+      "minimum": 1,
+      "maximum": 40,
+      "default": 10
+    }
+  },
+  "required": [
+    "keyword"
+  ]
+}
+```
+
+#### `get_grant_details` — Get US Grants.gov Opportunity Synopsis & Ceiling
+Retrieve full Grants.gov opportunity details by numeric ID: award ceiling/floor, cost sharing, applicant eligibility, CFDA codes, agency contact email, and synopsis.
+
+```json
+{
+  "type": "object",
+  "properties": {
+    "opportunityId": {
+      "type": "string",
+      "description": "Numeric Grants.gov opportunity ID (e.g. \"320753\")."
+    }
+  },
+  "required": [
+    "opportunityId"
+  ]
+}
+```
+
+#### `search_us_awards` — Search USAspending.gov Federal Contracts & Grants Awards
+Search awarded US federal contracts or grants on USAspending.gov by keyword and date range with recipient names, USD amounts, agencies, and descriptions.
+
+```json
+{
+  "type": "object",
+  "properties": {
+    "keyword": {
+      "type": "string",
+      "description": "Keyword (e.g. \"cybersecurity\", \"cloud\", \"SBIR\")."
+    },
+    "awardType": {
+      "type": "string",
+      "enum": [
+        "contracts",
+        "grants"
+      ],
+      "default": "contracts"
+    },
+    "dateFrom": {
+      "type": "string",
+      "default": "2025-01-01"
+    },
+    "dateTo": {
+      "type": "string",
+      "default": "2026-12-31"
+    },
+    "limit": {
+      "type": "integer",
+      "minimum": 1,
+      "maximum": 40,
+      "default": 10
+    }
+  },
+  "required": [
+    "keyword"
+  ]
+}
+```
+
+#### `search_eu_uk_tenders` — Search TED EU & UK Contracts Finder Public Tenders
+Search European Union TED API v3 and UK Contracts Finder OCDS public procurement notices by keyword, jurisdiction, and publication date.
+
+```json
+{
+  "type": "object",
+  "properties": {
+    "keyword": {
+      "type": "string",
+      "description": "Procurement keyword (e.g. \"software\", \"cloud\", \"medical\")."
+    },
+    "jurisdictions": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "enum": [
+          "eu_ted",
+          "uk_contracts"
+        ]
+      },
+      "default": [
+        "eu_ted",
+        "uk_contracts"
+      ]
+    },
+    "dateFrom": {
+      "type": "string",
+      "default": "2026-01-01"
+    },
+    "limit": {
+      "type": "integer",
+      "minimum": 1,
+      "maximum": 40,
+      "default": 10
+    }
+  },
+  "required": [
+    "keyword"
+  ]
+}
+```
+
+### 1-Click MCP Client Configs (Direct Standby `/mcp`)
+
+**Claude Desktop (`claude_desktop_config.json`)**:
+```json
+{
+  "mcpServers": {
+    "government-grants-tenders-mcp": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "mcp-remote",
+        "https://salmon-chaparral--government-grants-tenders-mcp.apify.actor/mcp",
+        "--header",
+        "Authorization: Bearer YOUR_APIFY_TOKEN"
+      ]
+    }
+  }
+}
+```
+
+**Cursor (`.cursor/mcp.json`)**:
+```json
+{
+  "mcpServers": {
+    "government-grants-tenders-mcp": {
+      "url": "https://salmon-chaparral--government-grants-tenders-mcp.apify.actor/mcp",
+      "headers": {
+        "Authorization": "Bearer YOUR_APIFY_TOKEN"
+      }
+    }
+  }
+}
+```
+
+**Windsurf (`~/.codeium/windsurf/mcp_config.json`)**:
+```json
+{
+  "mcpServers": {
+    "government-grants-tenders-mcp": {
+      "serverUrl": "https://salmon-chaparral--government-grants-tenders-mcp.apify.actor/mcp",
+      "headers": {
+        "Authorization": "Bearer YOUR_APIFY_TOKEN"
+      }
+    }
+  }
+}
+```
+
+**VS Code Copilot (`.vscode/mcp.json`)**:
+```json
+{
+  "inputs": [
+    {
+      "id": "apify_token",
+      "type": "promptString",
+      "description": "Apify API Token",
+      "password": true
+    }
+  ],
+  "servers": {
+    "government-grants-tenders-mcp": {
+      "type": "http",
+      "url": "https://salmon-chaparral--government-grants-tenders-mcp.apify.actor/mcp",
+      "headers": {
+        "Authorization": "Bearer ${input:apify_token}"
+      }
+    }
+  }
+}
+```
+
+**Cline (`cline_mcp_settings.json`)**:
+```json
+{
+  "mcpServers": {
+    "government-grants-tenders-mcp": {
+      "type": "streamableHttp",
+      "url": "https://salmon-chaparral--government-grants-tenders-mcp.apify.actor/mcp",
+      "headers": {
+        "Authorization": "Bearer YOUR_APIFY_TOKEN"
+      }
+    }
+  }
+}
+```
+
+**Claude Code CLI / Stdio Bridge**:
+```bash
+claude mcp add --transport http government-grants-tenders-mcp "https://salmon-chaparral--government-grants-tenders-mcp.apify.actor/mcp" --header "Authorization: Bearer YOUR_APIFY_TOKEN"
+APIFY_TOKEN=apify_api_... npx -y github:CraftCamp1/apify-mcp-servers government-grants-tenders-mcp --direct
+```
+
+### Pre-Built Apify Store Task Templates
+
+- [US Grants.gov Open Federal Grant Opportunities API](https://apify.com/salmon_chaparral/government-grants-tenders-mcp/examples/us-grants-gov-opportunity-search)
+- [USAspending.gov Federal Contracts & Awards Search API](https://apify.com/salmon_chaparral/government-grants-tenders-mcp/examples/usaspending-federal-contracts-awards-search)
+- [EU TED & UK Contracts Finder Public Tenders API](https://apify.com/salmon_chaparral/government-grants-tenders-mcp/examples/eu-ted-uk-public-procurement-tenders-search)
+
+---
+
+## 20. API Statuspage, Incidents & Developer Changelog MCP (`api-status-changelog-mcp`)
+
+- **Official MCP Registry ID:** `io.github.CraftCamp1/api-status-changelog-mcp`
+- **Category:** `DeveloperApplication`
+- **Direct Standby MCP URL (Streamable HTTP):** `https://salmon-chaparral--api-status-changelog-mcp.apify.actor/mcp`
+- **Apify OAuth 2.1 MCP URL:** `https://mcp.apify.com/?tools=salmon_chaparral/api-status-changelog-mcp`
+- **Apify Store:** https://apify.com/salmon_chaparral/api-status-changelog-mcp
+- **Docs Page:** https://craftcamp1.github.io/apify-mcp-servers/servers/api-status-changelog-mcp.html
+- **Glama Connector:** https://glama.ai/mcp/connectors/io.github.CraftCamp1/api-status-changelog-mcp
+- **Pay-Per-Event Pricing:** $0.0015-$0.0006 per status/incident/changelog check, $0.0025-$0.001 per multi-provider health board report (SSRF-blocked and invalid targets never billed).
+- **Exposed MCP Tools (4):** `check_provider_status`, `get_provider_incidents`, `get_api_changelog`, `get_multi_provider_health_board`
+
+### Tool Input Schemas
+
+#### `check_provider_status` — Check Developer API Provider Status
+Check live operational status, component breakdown, active incidents, and maintenances for Stripe, OpenAI, Anthropic, GitHub, Cloudflare, Vercel, Supabase, Datadog, Twilio, or any custom public Statuspage URL.
+
+```json
+{
+  "type": "object",
+  "properties": {
+    "provider": {
+      "type": "string",
+      "description": "Provider slug (e.g. \"openai\", \"anthropic\", \"stripe\", \"github\") or custom Statuspage URL."
+    },
+    "includeComponents": {
+      "type": "boolean",
+      "default": true
+    }
+  },
+  "required": [
+    "provider"
+  ]
+}
+```
+
+#### `get_provider_incidents` — Get API Provider Active & Historical Incidents
+Fetch live active and historical incidents from Statuspage /api/v2/incidents.json or RSS/Atom incident feeds for built-in developer platforms or custom Statuspage URLs.
+
+```json
+{
+  "type": "object",
+  "properties": {
+    "provider": {
+      "type": "string",
+      "description": "Provider slug (e.g. \"openai\", \"github\", \"datadog\") or custom Statuspage URL."
+    },
+    "activeOnly": {
+      "type": "boolean",
+      "default": false
+    },
+    "limit": {
+      "type": "integer",
+      "minimum": 1,
+      "maximum": 50,
+      "default": 15
+    }
+  },
+  "required": [
+    "provider"
+  ]
+}
+```
+
+#### `get_api_changelog` — Get API Changelog & RSS/Atom Release Notes
+Extract categorized developer API changelog entries (breaking changes, deprecations, features, fixes, version tags) for built-in platforms (github, cloudflare, vercel, supabase, stripe, etc.) or custom RSS/Atom/HTML URLs.
+
+```json
+{
+  "type": "object",
+  "properties": {
+    "target": {
+      "type": "string",
+      "description": "Provider slug (e.g. \"github\", \"cloudflare\", \"vercel\") or direct changelog/RSS URL."
+    },
+    "limit": {
+      "type": "integer",
+      "minimum": 1,
+      "maximum": 50,
+      "default": 15
+    }
+  },
+  "required": [
+    "target"
+  ]
+}
+```
+
+#### `get_multi_provider_health_board` — Get Multi-Provider API Health Board
+Scan multiple developer API platforms concurrently (defaults to all 9: openai, anthropic, github, cloudflare, vercel, supabase, stripe, datadog, twilio) into one consolidated health board.
+
+```json
+{
+  "type": "object",
+  "properties": {
+    "providers": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      },
+      "description": "Optional list of provider slugs or custom Statuspage URLs."
+    }
+  }
+}
+```
+
+### 1-Click MCP Client Configs (Direct Standby `/mcp`)
+
+**Claude Desktop (`claude_desktop_config.json`)**:
+```json
+{
+  "mcpServers": {
+    "api-status-changelog-mcp": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "mcp-remote",
+        "https://salmon-chaparral--api-status-changelog-mcp.apify.actor/mcp",
+        "--header",
+        "Authorization: Bearer YOUR_APIFY_TOKEN"
+      ]
+    }
+  }
+}
+```
+
+**Cursor (`.cursor/mcp.json`)**:
+```json
+{
+  "mcpServers": {
+    "api-status-changelog-mcp": {
+      "url": "https://salmon-chaparral--api-status-changelog-mcp.apify.actor/mcp",
+      "headers": {
+        "Authorization": "Bearer YOUR_APIFY_TOKEN"
+      }
+    }
+  }
+}
+```
+
+**Windsurf (`~/.codeium/windsurf/mcp_config.json`)**:
+```json
+{
+  "mcpServers": {
+    "api-status-changelog-mcp": {
+      "serverUrl": "https://salmon-chaparral--api-status-changelog-mcp.apify.actor/mcp",
+      "headers": {
+        "Authorization": "Bearer YOUR_APIFY_TOKEN"
+      }
+    }
+  }
+}
+```
+
+**VS Code Copilot (`.vscode/mcp.json`)**:
+```json
+{
+  "inputs": [
+    {
+      "id": "apify_token",
+      "type": "promptString",
+      "description": "Apify API Token",
+      "password": true
+    }
+  ],
+  "servers": {
+    "api-status-changelog-mcp": {
+      "type": "http",
+      "url": "https://salmon-chaparral--api-status-changelog-mcp.apify.actor/mcp",
+      "headers": {
+        "Authorization": "Bearer ${input:apify_token}"
+      }
+    }
+  }
+}
+```
+
+**Cline (`cline_mcp_settings.json`)**:
+```json
+{
+  "mcpServers": {
+    "api-status-changelog-mcp": {
+      "type": "streamableHttp",
+      "url": "https://salmon-chaparral--api-status-changelog-mcp.apify.actor/mcp",
+      "headers": {
+        "Authorization": "Bearer YOUR_APIFY_TOKEN"
+      }
+    }
+  }
+}
+```
+
+**Claude Code CLI / Stdio Bridge**:
+```bash
+claude mcp add --transport http api-status-changelog-mcp "https://salmon-chaparral--api-status-changelog-mcp.apify.actor/mcp" --header "Authorization: Bearer YOUR_APIFY_TOKEN"
+APIFY_TOKEN=apify_api_... npx -y github:CraftCamp1/apify-mcp-servers api-status-changelog-mcp --direct
+```
+
+### Pre-Built Apify Store Task Templates
+
+- [OpenAI, Anthropic, GitHub & Stripe Status Health Board](https://apify.com/salmon_chaparral/api-status-changelog-mcp/examples/ai-cloud-api-status-health-board)
+- [Live API Statuspage Component & Outage Monitor API](https://apify.com/salmon_chaparral/api-status-changelog-mcp/examples/saas-provider-status-components-monitor)
+- [Developer API Changelog & RSS Release Tracker API](https://apify.com/salmon_chaparral/api-status-changelog-mcp/examples/developer-api-changelog-rss-release-tracker)
+
+---
+
+## 21. E-Commerce Price, Discount & Stock Watcher MCP (`ecommerce-price-stock-watch-mcp`)
+
+- **Official MCP Registry ID:** `io.github.CraftCamp1/ecommerce-price-stock-watch-mcp`
+- **Category:** `BusinessApplication`
+- **Direct Standby MCP URL (Streamable HTTP):** `https://salmon-chaparral--ecommerce-price-stock-watch-mcp.apify.actor/mcp`
+- **Apify OAuth 2.1 MCP URL:** `https://mcp.apify.com/?tools=salmon_chaparral/ecommerce-price-stock-watch-mcp`
+- **Apify Store:** https://apify.com/salmon_chaparral/ecommerce-price-stock-watch-mcp
+- **Docs Page:** https://craftcamp1.github.io/apify-mcp-servers/servers/ecommerce-price-stock-watch-mcp.html
+- **Glama Connector:** https://glama.ai/mcp/connectors/io.github.CraftCamp1/ecommerce-price-stock-watch-mcp
+- **Pay-Per-Event Pricing:** $0.0015-$0.0006 per product snapshot or platform detection, $0.003-$0.0012 per multi-store price comparison report (404s, SSRF blocks, and non-product pages never billed).
+- **Exposed MCP Tools (4):** `watch_product_price_stock`, `watch_store_catalog`, `compare_product_prices`, `detect_store_platform`
+
+### Tool Input Schemas
+
+#### `watch_product_price_stock` — Watch Product Price, Discount & Stock
+Extract structured product title, SKU, variants, price, compare-at discount %, currency, and in-stock status from any public store URL (Shopify /products/*.json, WooCommerce Store API, Schema.org JSON-LD, OpenGraph).
+
+```json
+{
+  "type": "object",
+  "properties": {
+    "url": {
+      "type": "string",
+      "description": "Public e-commerce product or store URL (e.g. \"https://www.allbirds.com/products/...\")."
+    },
+    "includeVariants": {
+      "type": "boolean",
+      "default": true,
+      "description": "Include full per-variant SKU, price, discount, options, and stock breakdown (default true)."
+    }
+  },
+  "required": [
+    "url"
+  ]
+}
+```
+
+#### `watch_store_catalog` — Watch E-Commerce Store Catalog
+Monitor structured product titles, SKUs, prices, compare-at discounts, currencies, variants, and stock counts from a public Shopify or WooCommerce storefront over pure HTTP.
+
+```json
+{
+  "type": "object",
+  "properties": {
+    "storeUrl": {
+      "type": "string",
+      "description": "Public store root URL (e.g. \"https://www.allbirds.com\" or \"https://www.beardbrand.com\")."
+    },
+    "limit": {
+      "type": "integer",
+      "minimum": 1,
+      "maximum": 50,
+      "default": 5,
+      "description": "Maximum number of products to extract (1-50, default 5)."
+    },
+    "includeVariants": {
+      "type": "boolean",
+      "default": true,
+      "description": "Include full per-variant SKU, price, discount, and stock breakdown (default true)."
+    }
+  },
+  "required": [
+    "storeUrl"
+  ]
+}
+```
+
+#### `compare_product_prices` — Compare Product Prices & Stock
+Compare 2-20 public product URLs side-by-side to identify lowest price, highest compare-at discount %, price spread, currencies, and in-stock status.
+
+```json
+{
+  "type": "object",
+  "properties": {
+    "urls": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      },
+      "description": "List of public product or store URLs to compare."
+    }
+  },
+  "required": [
+    "urls"
+  ]
+}
+```
+
+#### `detect_store_platform` — Detect E-Commerce Store Platform
+Probe a public store URL over pure HTTP to detect Shopify JSON API, WooCommerce Store API, Schema.org JSON-LD Product markup, and OpenGraph product meta tags.
+
+```json
+{
+  "type": "object",
+  "properties": {
+    "url": {
+      "type": "string",
+      "description": "Public store URL or domain (e.g. \"https://www.allbirds.com\")."
+    }
+  },
+  "required": [
+    "url"
+  ]
+}
+```
+
+### 1-Click MCP Client Configs (Direct Standby `/mcp`)
+
+**Claude Desktop (`claude_desktop_config.json`)**:
+```json
+{
+  "mcpServers": {
+    "ecommerce-price-stock-watch-mcp": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "mcp-remote",
+        "https://salmon-chaparral--ecommerce-price-stock-watch-mcp.apify.actor/mcp",
+        "--header",
+        "Authorization: Bearer YOUR_APIFY_TOKEN"
+      ]
+    }
+  }
+}
+```
+
+**Cursor (`.cursor/mcp.json`)**:
+```json
+{
+  "mcpServers": {
+    "ecommerce-price-stock-watch-mcp": {
+      "url": "https://salmon-chaparral--ecommerce-price-stock-watch-mcp.apify.actor/mcp",
+      "headers": {
+        "Authorization": "Bearer YOUR_APIFY_TOKEN"
+      }
+    }
+  }
+}
+```
+
+**Windsurf (`~/.codeium/windsurf/mcp_config.json`)**:
+```json
+{
+  "mcpServers": {
+    "ecommerce-price-stock-watch-mcp": {
+      "serverUrl": "https://salmon-chaparral--ecommerce-price-stock-watch-mcp.apify.actor/mcp",
+      "headers": {
+        "Authorization": "Bearer YOUR_APIFY_TOKEN"
+      }
+    }
+  }
+}
+```
+
+**VS Code Copilot (`.vscode/mcp.json`)**:
+```json
+{
+  "inputs": [
+    {
+      "id": "apify_token",
+      "type": "promptString",
+      "description": "Apify API Token",
+      "password": true
+    }
+  ],
+  "servers": {
+    "ecommerce-price-stock-watch-mcp": {
+      "type": "http",
+      "url": "https://salmon-chaparral--ecommerce-price-stock-watch-mcp.apify.actor/mcp",
+      "headers": {
+        "Authorization": "Bearer ${input:apify_token}"
+      }
+    }
+  }
+}
+```
+
+**Cline (`cline_mcp_settings.json`)**:
+```json
+{
+  "mcpServers": {
+    "ecommerce-price-stock-watch-mcp": {
+      "type": "streamableHttp",
+      "url": "https://salmon-chaparral--ecommerce-price-stock-watch-mcp.apify.actor/mcp",
+      "headers": {
+        "Authorization": "Bearer YOUR_APIFY_TOKEN"
+      }
+    }
+  }
+}
+```
+
+**Claude Code CLI / Stdio Bridge**:
+```bash
+claude mcp add --transport http ecommerce-price-stock-watch-mcp "https://salmon-chaparral--ecommerce-price-stock-watch-mcp.apify.actor/mcp" --header "Authorization: Bearer YOUR_APIFY_TOKEN"
+APIFY_TOKEN=apify_api_... npx -y github:CraftCamp1/apify-mcp-servers ecommerce-price-stock-watch-mcp --direct
+```
+
+### Pre-Built Apify Store Task Templates
+
+- [Shopify & WooCommerce Catalog Price & Stock API](https://apify.com/salmon_chaparral/ecommerce-price-stock-watch-mcp/examples/ecommerce-store-catalog-price-stock-watcher)
+- [Product URL Price, SKU, Variant & Stock Watcher API](https://apify.com/salmon_chaparral/ecommerce-price-stock-watch-mcp/examples/product-price-discount-sku-stock-monitor)
+- [Multi-Store Product Price & Stock Comparison API](https://apify.com/salmon_chaparral/ecommerce-price-stock-watch-mcp/examples/multi-store-product-price-comparison-api)
+
+---
+
+## 22. Domain WHOIS, SSL, DNS & Security Headers MCP (`domain-whois-ssl-security-mcp`)
+
+- **Official MCP Registry ID:** `io.github.CraftCamp1/domain-whois-ssl-security-mcp`
+- **Category:** `DeveloperApplication`
+- **Direct Standby MCP URL (Streamable HTTP):** `https://salmon-chaparral--domain-whois-ssl-security-mcp.apify.actor/mcp`
+- **Apify OAuth 2.1 MCP URL:** `https://mcp.apify.com/?tools=salmon_chaparral/domain-whois-ssl-security-mcp`
+- **Apify Store:** https://apify.com/salmon_chaparral/domain-whois-ssl-security-mcp
+- **Docs Page:** https://craftcamp1.github.io/apify-mcp-servers/servers/domain-whois-ssl-security-mcp.html
+- **Glama Connector:** https://glama.ai/mcp/connectors/io.github.CraftCamp1/domain-whois-ssl-security-mcp
+- **Pay-Per-Event Pricing:** $0.0015-$0.0006 per targeted RDAP, DNS/email, or SSL/header check, $0.003-$0.0012 per full 4-pillar domain security audit (invalid domains and SSRF targets never billed).
+- **Exposed MCP Tools (4):** `audit_domain_security`, `lookup_domain_rdap`, `audit_dns_email_security`, `audit_ssl_http_headers`
+
+### Tool Input Schemas
+
+#### `audit_domain_security` — Full Domain Security Audit (RDAP + SSL/CT + DoH + Headers)
+Audit any public domain across RDAP WHOIS (rdap.org), live TLS + crt.sh Certificate Transparency logs, DNS-over-HTTPS (MX, SPF, DMARC, CAA, DNSSEC), and HTTP security headers (HSTS, CSP, X-Frame-Options, CDN fingerprint) with a 0-100 security score.
+
+```json
+{
+  "type": "object",
+  "properties": {
+    "domain": {
+      "type": "string",
+      "description": "Public domain or URL (e.g. \"github.com\" or \"https://cloudflare.com\")."
+    },
+    "includeCtLogs": {
+      "type": "boolean",
+      "default": true,
+      "description": "Include crt.sh Certificate Transparency log lookup alongside live TLS inspection (default true)."
+    }
+  },
+  "required": [
+    "domain"
+  ]
+}
+```
+
+#### `lookup_domain_rdap` — RDAP Domain WHOIS Lookup
+Query rdap.org for domain registrar, handle, transfer lock statuses, nameservers, registration/expiration dates, days until expiry, and DNSSEC delegation status.
+
+```json
+{
+  "type": "object",
+  "properties": {
+    "domain": {
+      "type": "string",
+      "description": "Public domain or URL (e.g. \"github.com\")."
+    }
+  },
+  "required": [
+    "domain"
+  ]
+}
+```
+
+#### `audit_dns_email_security` — Audit DNS & Email Security (DoH)
+Query Cloudflare/Google DNS-over-HTTPS for MX, SPF, DMARC policy, CAA certificate authority restrictions, NS, A/AAAA, and DNSSEC status.
+
+```json
+{
+  "type": "object",
+  "properties": {
+    "domain": {
+      "type": "string",
+      "description": "Public domain or URL (e.g. \"cloudflare.com\")."
+    }
+  },
+  "required": [
+    "domain"
+  ]
+}
+```
+
+#### `audit_ssl_http_headers` — Audit SSL/TLS, crt.sh CT Logs & HTTP Security Headers
+Inspect live TLS certificate expiry/SANs/protocol, crt.sh Certificate Transparency logs, HSTS, CSP, X-Frame-Options, X-Content-Type-Options, Referrer-Policy, and server/CDN fingerprint.
+
+```json
+{
+  "type": "object",
+  "properties": {
+    "domain": {
+      "type": "string",
+      "description": "Public domain or URL (e.g. \"github.com\")."
+    },
+    "includeCtLogs": {
+      "type": "boolean",
+      "default": true,
+      "description": "Include crt.sh Certificate Transparency logs (default true)."
+    }
+  },
+  "required": [
+    "domain"
+  ]
+}
+```
+
+### 1-Click MCP Client Configs (Direct Standby `/mcp`)
+
+**Claude Desktop (`claude_desktop_config.json`)**:
+```json
+{
+  "mcpServers": {
+    "domain-whois-ssl-security-mcp": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "mcp-remote",
+        "https://salmon-chaparral--domain-whois-ssl-security-mcp.apify.actor/mcp",
+        "--header",
+        "Authorization: Bearer YOUR_APIFY_TOKEN"
+      ]
+    }
+  }
+}
+```
+
+**Cursor (`.cursor/mcp.json`)**:
+```json
+{
+  "mcpServers": {
+    "domain-whois-ssl-security-mcp": {
+      "url": "https://salmon-chaparral--domain-whois-ssl-security-mcp.apify.actor/mcp",
+      "headers": {
+        "Authorization": "Bearer YOUR_APIFY_TOKEN"
+      }
+    }
+  }
+}
+```
+
+**Windsurf (`~/.codeium/windsurf/mcp_config.json`)**:
+```json
+{
+  "mcpServers": {
+    "domain-whois-ssl-security-mcp": {
+      "serverUrl": "https://salmon-chaparral--domain-whois-ssl-security-mcp.apify.actor/mcp",
+      "headers": {
+        "Authorization": "Bearer YOUR_APIFY_TOKEN"
+      }
+    }
+  }
+}
+```
+
+**VS Code Copilot (`.vscode/mcp.json`)**:
+```json
+{
+  "inputs": [
+    {
+      "id": "apify_token",
+      "type": "promptString",
+      "description": "Apify API Token",
+      "password": true
+    }
+  ],
+  "servers": {
+    "domain-whois-ssl-security-mcp": {
+      "type": "http",
+      "url": "https://salmon-chaparral--domain-whois-ssl-security-mcp.apify.actor/mcp",
+      "headers": {
+        "Authorization": "Bearer ${input:apify_token}"
+      }
+    }
+  }
+}
+```
+
+**Cline (`cline_mcp_settings.json`)**:
+```json
+{
+  "mcpServers": {
+    "domain-whois-ssl-security-mcp": {
+      "type": "streamableHttp",
+      "url": "https://salmon-chaparral--domain-whois-ssl-security-mcp.apify.actor/mcp",
+      "headers": {
+        "Authorization": "Bearer YOUR_APIFY_TOKEN"
+      }
+    }
+  }
+}
+```
+
+**Claude Code CLI / Stdio Bridge**:
+```bash
+claude mcp add --transport http domain-whois-ssl-security-mcp "https://salmon-chaparral--domain-whois-ssl-security-mcp.apify.actor/mcp" --header "Authorization: Bearer YOUR_APIFY_TOKEN"
+APIFY_TOKEN=apify_api_... npx -y github:CraftCamp1/apify-mcp-servers domain-whois-ssl-security-mcp --direct
+```
+
+### Pre-Built Apify Store Task Templates
+
+- [Domain RDAP WHOIS, SSL, DNS & Security Score API](https://apify.com/salmon_chaparral/domain-whois-ssl-security-mcp/examples/domain-whois-ssl-dns-security-auditor)
+- [Domain RDAP WHOIS Registrar & Expiry Lookup API](https://apify.com/salmon_chaparral/domain-whois-ssl-security-mcp/examples/domain-rdap-whois-expiry-nameservers-lookup)
+- [DNS-over-HTTPS MX, SPF, DMARC, CAA & DNSSEC API](https://apify.com/salmon_chaparral/domain-whois-ssl-security-mcp/examples/domain-dns-spf-dmarc-caa-dnssec-auditor)
