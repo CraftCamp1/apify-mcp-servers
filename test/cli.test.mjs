@@ -3,6 +3,7 @@ import { readdirSync, readFileSync, statSync } from 'node:fs';
 import { join } from 'node:path';
 import test from 'node:test';
 import {
+  ALL_REGISTRY_SLUGS,
   RUN_ACTORS,
   SERVERS,
   extractJsonRpcMessages,
@@ -10,6 +11,7 @@ import {
   forwardJsonRpc,
   resolveEndpoint,
 } from '../bin/apify-mcp.mjs';
+import { REGISTRY_SERVERS, buildManifest } from '../scripts/generate_mcp_manifests.mjs';
 
 test('resolveEndpoint returns OAuth proxy and direct Standby URLs', () => {
   assert.equal(
@@ -29,8 +31,17 @@ test('resolveEndpoint returns OAuth proxy and direct Standby URLs', () => {
     'https://salmon-chaparral--prediction-markets-mcp.apify.actor/mcp',
   );
   assert.match(resolveEndpoint('all'), /^https:\/\/mcp\.apify\.com\/\?tools=salmon_chaparral\//);
-  assert.equal(resolveEndpoint('all').split(',').length, 10);
+  assert.equal(resolveEndpoint('all').split(',').length, 15);
+  assert.equal(ALL_REGISTRY_SLUGS.length, 15);
   assert.equal(Object.keys(SERVERS).length, 10);
+  assert.equal(
+    resolveEndpoint('website-markdown-rag-crawler'),
+    'https://mcp.apify.com/?tools=salmon_chaparral/website-markdown-rag-crawler',
+  );
+  assert.equal(
+    resolveEndpoint('keyword-autocomplete-scraper', { direct: true }),
+    'https://mcp.apify.com/?tools=salmon_chaparral/keyword-autocomplete-scraper',
+  );
   assert.equal(SERVERS['domain-contact-tech-enricher'].title, 'Domain & Company Enricher: Emails, Phones, DNS & Tech');
   assert.equal(SERVERS['shopify-store-intel'].title, 'Shopify Store Leads Scraper: Products, Apps, Emails & API');
   assert.equal(SERVERS['seo-llms-auditor'].title, 'llms.txt & AI Crawler Checker: GPTBot, ClaudeBot, Readiness');
@@ -68,6 +79,10 @@ test('formatClientConfig outputs valid snippets for all clients', () => {
   assert.equal(
     cline.mcpServers['shopify-store-intel'].url,
     'https://mcp.apify.com/?tools=salmon_chaparral/shopify-store-intel',
+  );
+  assert.match(
+    formatClientConfig('claude', 'website-markdown-rag-crawler'),
+    /https:\/\/mcp\.apify\.com\/\?tools=salmon_chaparral\/website-markdown-rag-crawler/,
   );
 });
 
@@ -273,27 +288,60 @@ test('5 pure-HTTP Apify Store RUN scrapers and 14 public Saved Tasks are synced 
   const llmsFullTxt = readFileSync(join('docs', 'llms-full.txt'), 'utf8');
   const sitemapXml = readFileSync(join('docs', 'sitemap.xml'), 'utf8');
 
+  const expectedTieredCopy = {
+    'youtube-transcript-scraper': 'from $1',
+    'website-markdown-rag-crawler': 'from $0.50/1K',
+    'youtube-channel-video-scraper': 'from $0.25/1K',
+    'google-trends-fast-scraper': 'from $0.60/1K',
+    'keyword-autocomplete-scraper': 'from $0.30/1K',
+  };
+  assert.equal(
+    RUN_ACTORS['website-markdown-rag-crawler'].title,
+    'Website to Markdown Crawler: Docs, Sitemaps & LLM RAG',
+  );
+  assert.equal(
+    RUN_ACTORS['keyword-autocomplete-scraper'].title,
+    'Keyword Autocomplete Scraper: Google, YouTube & Amazon SEO',
+  );
+  assert.deepEqual(RUN_ACTORS['youtube-transcript-scraper'].categories, ['VIDEOS', 'AI', 'DEVELOPER_TOOLS']);
+  assert.deepEqual(RUN_ACTORS['keyword-autocomplete-scraper'].categories, ['SEO_TOOLS', 'MARKETING', 'ECOMMERCE']);
+
   let totalPublicTasks = 0;
   for (const [slug, actor] of Object.entries(RUN_ACTORS)) {
+    const expectedOauthUrl = `https://mcp.apify.com/?tools=salmon_chaparral/${slug}`;
+    const expectedRegistryId = `io.github.CraftCamp1/${slug}`;
     assert.equal(actor.usesStandbyMode, false, `${slug} must be usesStandbyMode: false`);
     assert.equal(actor.mode, 'run', `${slug} must be pure RUN mode`);
     assert.equal('standbyUrl' in actor, false, `${slug} must not expose fake Standby /mcp URL`);
-    assert.equal('oauthUrl' in actor, false, `${slug} must not expose fake MCP OAuth URL`);
+    assert.equal(actor.oauthUrl, expectedOauthUrl, `${slug} must expose RUN-mode Hosted MCP oauthUrl`);
+    assert.equal(actor.registryId, expectedRegistryId, `${slug} must expose Official MCP Registry ID`);
+    assert.ok(actor.pricing.includes(expectedTieredCopy[slug]), `${slug} pricing must include ${expectedTieredCopy[slug]}`);
     assert.match(actor.consoleUrl, /^https:\/\/console\.apify\.com\/actors\/[A-Za-z0-9]+\/input$/);
     assert.ok(readme.includes(actor.consoleUrl), `README.md missing consoleUrl for ${slug}`);
+    assert.ok(readme.includes(expectedOauthUrl), `README.md missing Hosted MCP URL for ${slug}`);
+    assert.ok(readme.includes(expectedRegistryId), `README.md missing Registry ID for ${slug}`);
     assert.ok(indexHtml.includes(actor.consoleUrl), `docs/index.html missing consoleUrl for ${slug}`);
+    assert.ok(indexHtml.includes(expectedOauthUrl), `docs/index.html missing Hosted MCP URL for ${slug}`);
+    assert.ok(indexHtml.includes(expectedRegistryId), `docs/index.html missing Registry ID for ${slug}`);
     assert.ok(llmsTxt.includes(actor.consoleUrl), `docs/llms.txt missing consoleUrl for ${slug}`);
+    assert.ok(llmsTxt.includes(expectedOauthUrl), `docs/llms.txt missing Hosted MCP URL for ${slug}`);
+    assert.ok(llmsTxt.includes(expectedRegistryId), `docs/llms.txt missing Registry ID for ${slug}`);
     assert.ok(llmsFullTxt.includes(actor.consoleUrl), `docs/llms-full.txt missing consoleUrl for ${slug}`);
+    assert.ok(llmsFullTxt.includes(expectedOauthUrl), `docs/llms-full.txt missing Hosted MCP URL for ${slug}`);
+    assert.ok(llmsFullTxt.includes(expectedRegistryId), `docs/llms-full.txt missing Registry ID for ${slug}`);
     assert.ok(sitemapXml.includes(`/actors/${slug}.html`), `docs/sitemap.xml missing actors/${slug}.html`);
 
     const actorHtml = readFileSync(join('docs', 'actors', `${slug}.html`), 'utf8');
     const titleMatch = actorHtml.match(/<title>(.*?)<\/title>/);
     assert.ok(titleMatch, `docs/actors/${slug}.html missing <title>`);
     assert.equal(titleMatch[1].replaceAll('&amp;', '&'), actor.title);
+    assert.ok(actorHtml.includes(expectedOauthUrl), `docs/actors/${slug}.html missing Hosted MCP URL`);
+    assert.ok(actorHtml.includes(expectedRegistryId), `docs/actors/${slug}.html missing Official Registry ID`);
+    assert.ok(actorHtml.includes(expectedTieredCopy[slug]), `docs/actors/${slug}.html missing tiered PPE copy`);
     assert.doesNotMatch(
       actorHtml,
-      new RegExp(`salmon-chaparral--${slug}\\.apify\\.actor/mcp|mcp\\.apify\\.com/\\?tools=salmon_chaparral/${slug}`),
-      `docs/actors/${slug}.html must not claim Standby /mcp endpoint`,
+      new RegExp(`salmon-chaparral--${slug}\\.apify\\.actor/mcp`),
+      `docs/actors/${slug}.html must not claim disabled Standby /mcp endpoint`,
     );
 
     for (const task of actor.tasks) {
@@ -395,4 +443,30 @@ test('hub docs, config generator, and starters use active mcp.apify.com RUN-mode
   assert.doesNotMatch(RUN_ACTORS['youtube-transcript-scraper'].description, /channel RSS/i);
   const ytHtml = readFileSync(join('docs', 'actors', 'youtube-transcript-scraper.html'), 'utf8');
   assert.doesNotMatch(ytHtml, /Shorts, and channel RSS feeds/i);
+});
+
+test('Official MCP Registry manifest generator and OIDC workflow stay synced on 15/15 RUN-mode actors and Node-24 checkout', () => {
+  assert.equal(REGISTRY_SERVERS.length, 15);
+  assert.deepEqual(
+    REGISTRY_SERVERS.map((s) => s.slug),
+    ALL_REGISTRY_SLUGS,
+  );
+  const bySlug = Object.fromEntries(REGISTRY_SERVERS.map((s) => [s.slug, s]));
+  assert.equal(
+    bySlug['website-markdown-rag-crawler'].title,
+    'Website to Markdown Crawler: Docs, Sitemaps & LLM RAG',
+  );
+  assert.equal(
+    bySlug['keyword-autocomplete-scraper'].title,
+    'Keyword Autocomplete Scraper: Google, YouTube & Amazon SEO',
+  );
+  for (const entry of REGISTRY_SERVERS) {
+    const manifest = buildManifest(entry);
+    assert.equal(manifest.name, `io.github.CraftCamp1/${entry.slug}`);
+    assert.equal(manifest.remotes.length, 1);
+    assert.equal(manifest.remotes[0].url, `https://mcp.apify.com/?tools=salmon_chaparral/${entry.slug}`);
+  }
+  const workflow = readFileSync(join('.github', 'workflows', 'publish-mcp-registry.yml'), 'utf8');
+  assert.doesNotMatch(workflow, /actions\/checkout@v4\b/, 'workflow must not use deprecated Node 20 actions/checkout@v4');
+  assert.match(workflow, /actions\/checkout@v[5-9]\b/, 'workflow must use Node 24+ actions/checkout');
 });

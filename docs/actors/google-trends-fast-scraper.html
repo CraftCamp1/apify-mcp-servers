@@ -4,13 +4,13 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Google Trends Scraper: Daily Trending Searches &amp; Keywords</title>
-  <meta name="description" content="Google Trends scraper for daily trending searches, search traffic volumes &amp; linked news across any country, plus Knowledge Graph autocomplete topics, Hacker News &amp; Wikipedia velocity — no browser or API key. Export JSON/CSV via API. $0 start, $1/1K records ($0.001); errors free." />
+  <meta name="description" content="Google Trends scraper for daily trending searches, search traffic volumes &amp; linked news across any country, plus Knowledge Graph autocomplete topics, Hacker News &amp; Wikipedia velocity — no browser or API key. Export JSON/CSV via API. $0 start, from $0.60/1K records ($1 → $0.60/1K tiered PPE); errors free." />
   <link rel="canonical" href="https://craftcamp1.github.io/apify-mcp-servers/actors/google-trends-fast-scraper.html" />
   <meta property="og:type" content="website" />
   <meta property="og:site_name" content="CraftCamp1 Apify Web Scrapers &amp; MCP Servers" />
   <meta property="og:locale" content="en_US" />
   <meta property="og:title" content="Google Trends Scraper: Daily Trending Searches &amp; Keywords" />
-  <meta property="og:description" content="Google Trends scraper for daily trending searches, search traffic volumes &amp; linked news across any country, plus Knowledge Graph autocomplete topics, Hacker News &amp; Wikipedia velocity — no browser or API key. Export JSON/CSV via API. $0 start, $1/1K records ($0.001); errors free." />
+  <meta property="og:description" content="Google Trends scraper for daily trending searches, search traffic volumes &amp; linked news across any country, plus Knowledge Graph autocomplete topics, Hacker News &amp; Wikipedia velocity — no browser or API key. Export JSON/CSV via API. $0 start, from $0.60/1K records ($1 → $0.60/1K tiered PPE); errors free." />
   <meta property="og:url" content="https://craftcamp1.github.io/apify-mcp-servers/actors/google-trends-fast-scraper.html" />
   <meta property="og:image" content="https://craftcamp1.github.io/apify-mcp-servers/og-card.png" />
   <meta property="og:image:width" content="1200" />
@@ -18,7 +18,7 @@
   <meta property="og:image:alt" content="Google Trends Scraper: Daily Trending Searches &amp; Keywords" />
   <meta name="twitter:card" content="summary_large_image" />
   <meta name="twitter:title" content="Google Trends Scraper: Daily Trending Searches &amp; Keywords" />
-  <meta name="twitter:description" content="Google Trends scraper for daily trending searches, search traffic volumes &amp; linked news across any country, plus Knowledge Graph autocomplete topics, Hacker News &amp; Wikipedia velocity — no browser or API key. Export JSON/CSV via API. $0 start, $1/1K records ($0.001); errors free." />
+  <meta name="twitter:description" content="Google Trends scraper for daily trending searches, search traffic volumes &amp; linked news across any country, plus Knowledge Graph autocomplete topics, Hacker News &amp; Wikipedia velocity — no browser or API key. Export JSON/CSV via API. $0 start, from $0.60/1K records ($1 → $0.60/1K tiered PPE); errors free." />
   <meta name="twitter:image" content="https://craftcamp1.github.io/apify-mcp-servers/og-card.png" />
   <link rel="stylesheet" href="../style.css" />
   <script type="application/ld+json">
@@ -29,12 +29,12 @@
       "@type": "SoftwareApplication",
       "name": "Google Trends Scraper: Daily Trending Searches & Keywords",
       "applicationCategory": "BusinessApplication",
-      "operatingSystem": "Web, Cloud (Apify REST API & Console)",
+      "operatingSystem": "Web, Cloud (Apify REST API, Console & Hosted Streamable HTTP MCP)",
       "url": "https://craftcamp1.github.io/apify-mcp-servers/actors/google-trends-fast-scraper.html",
       "downloadUrl": "https://apify.com/salmon_chaparral/google-trends-fast-scraper",
       "installUrl": "https://console.apify.com/actors/6OEAOwIJVmIgVJnsk/input",
       "softwareVersion": "1.0.0",
-      "description": "Google Trends scraper for daily trending searches, search traffic volumes & linked news across any country, plus Knowledge Graph autocomplete topics, Hacker News & Wikipedia velocity — no browser or API key. Export JSON/CSV via API. $0 start, $1/1K records ($0.001); errors free.",
+      "description": "Google Trends scraper for daily trending searches, search traffic volumes & linked news across any country, plus Knowledge Graph autocomplete topics, Hacker News & Wikipedia velocity — no browser or API key. Export JSON/CSV via API. $0 start, from $0.60/1K records ($1 -> $0.60/1K tiered PPE); errors free.",
       "author": {
         "@type": "Organization",
         "name": "CraftCamp1",
@@ -55,7 +55,7 @@
         "price": "0",
         "priceCurrency": "USD",
         "availability": "https://schema.org/InStock",
-        "description": "$0.001 per daily trend or keyword velocity record ($1.00/1K records); $0 Actor start fee, $5/month free Apify credit; empty results, invalid geo codes, and upstream errors are never charged."
+        "description": "from $0.60/1K records ($1.00/1K Free to $0.60/1K Gold+; $0.001-$0.0006 per record); $0 Actor start fee, $5/month free Apify credit; empty results, invalid geo codes, and upstream errors are never charged."
       }
     },
     {
@@ -99,7 +99,7 @@
           "name": "Is this an Apify RUN Actor or a Standby MCP server?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "It is a pure-HTTP Apify RUN Actor (usesStandbyMode: false). Launch it from Apify Console, pre-built Saved Tasks, or synchronously via POST /v2/acts/salmon_chaparral~google-trends-fast-scraper/run-sync-get-dataset-items."
+            "text": "It is a pure-HTTP Apify RUN Actor (usesStandbyMode: false) registered on the Official MCP Registry (io.github.CraftCamp1/google-trends-fast-scraper) via Hosted Apify MCP (https://mcp.apify.com/?tools=salmon_chaparral/google-trends-fast-scraper). Launch it from Apify Console, pre-built Saved Tasks, Hosted MCP, or synchronously via POST /v2/acts/salmon_chaparral~google-trends-fast-scraper/run-sync-get-dataset-items."
           }
         },
         {
@@ -142,9 +142,9 @@
         <a href="../llms.txt">llms.txt</a> &middot;
         <a href="../llms-full.txt">llms-full.txt</a>
       </nav>
-      <div class="eyebrow">Pure-HTTP Apify Store RUN Actor &middot; Categories: <code>SEO_TOOLS, NEWS, MARKETING</code> &middot; Non-MCP REST API</div>
+      <div class="eyebrow">Pure-HTTP Apify Store RUN Actor &middot; Categories: <code>SEO_TOOLS, NEWS, MARKETING</code> &middot; Official Registry <code>io.github.CraftCamp1/google-trends-fast-scraper</code></div>
       <h1>Google Trends Scraper: Daily Trending Searches &amp; Keywords</h1>
-      <p class="lead">Google Trends scraper for daily trending searches, search traffic volumes &amp; linked news across any country, plus Knowledge Graph autocomplete topics, Hacker News &amp; Wikipedia velocity — no browser or API key. Export JSON/CSV via API. $0 start, $1/1K records ($0.001); errors free.</p>
+      <p class="lead">Google Trends scraper for daily trending searches, search traffic volumes &amp; linked news across any country, plus Knowledge Graph autocomplete topics, Hacker News &amp; Wikipedia velocity — no browser or API key. Export JSON/CSV via API. $0 start, from $0.60/1K records ($1 &rarr; $0.60/1K tiered PPE); errors free.</p>
       <div class="header-actions">
         <a class="btn btn-primary" href="https://console.apify.com/actors/6OEAOwIJVmIgVJnsk/input" target="_blank" rel="noopener">Run in Console &rarr;</a>
         <a class="btn btn-secondary" href="https://apify.com/salmon_chaparral/google-trends-fast-scraper" target="_blank" rel="noopener">Open on Apify Store</a>
@@ -156,11 +156,13 @@
 
   <main class="wrap page-main">
     <section class="panel">
-      <h2>REST API Endpoint &amp; Pricing</h2>
-      <p><strong>Synchronous Dataset API (<code>POST</code> with Bearer token):</strong></p>
+      <h2>Hosted MCP, REST API Endpoint &amp; Tiered Pricing</h2>
+      <p><strong>Hosted Streamable HTTP MCP (RUN mode &middot; Official Registry <code>io.github.CraftCamp1/google-trends-fast-scraper</code>):</strong></p>
+      <div class="endpoint"><code>https://mcp.apify.com/?tools=salmon_chaparral/google-trends-fast-scraper</code></div>
+      <p style="margin-top:12px;"><strong>Synchronous Dataset API (<code>POST</code> with Bearer token):</strong></p>
       <div class="endpoint"><code>https://api.apify.com/v2/acts/salmon_chaparral~google-trends-fast-scraper/run-sync-get-dataset-items</code></div>
       <p class="note" style="margin-top:12px;"><strong>Execution Mode:</strong> Pure-HTTP Apify RUN Actor (<code>usesStandbyMode: false</code>, 256 MB RAM, zero headless browser). Run directly in <a href="https://console.apify.com/actors/6OEAOwIJVmIgVJnsk/input" target="_blank" rel="noopener">Apify Console</a>, via Saved Tasks below, or via the Apify REST API.</p>
-      <p class="note" style="margin-top:8px;"><strong>Pay-Per-Event Pricing:</strong> $0.001 per daily trend or keyword velocity record ($1.00/1K records); $0 Actor start fee, $5/month free Apify credit; empty results, invalid geo codes, and upstream errors are never charged.</p>
+      <p class="note" style="margin-top:8px;"><strong>Tiered Pay-Per-Event Pricing:</strong> from $0.60/1K records ($1.00/1K Free &rarr; $0.60/1K Gold+; $0.001&ndash;$0.0006 per record); $0 Actor start fee, $5/month free Apify credit; empty results, invalid geo codes, and upstream errors are never charged.</p>
     </section>
 
     <section class="panel" id="input-schema">
@@ -256,7 +258,7 @@ print(len(items), items[0])</code></pre>
     <section class="panel">
       <h2>FAQ</h2>
       <details class="faq-item"><summary>Can I monitor multiple countries in a single run?</summary><p>Yes. Pass geos as an array of ISO-2 country codes (for example [&quot;US&quot;, &quot;GB&quot;, &quot;DE&quot;]) to fetch daily trending searches and linked news stories in parallel.</p></details>
-      <details class="faq-item"><summary>Is this an Apify RUN Actor or a Standby MCP server?</summary><p>It is a pure-HTTP Apify RUN Actor (usesStandbyMode: false). Launch it from Apify Console, pre-built Saved Tasks, or synchronously via POST /v2/acts/salmon_chaparral~google-trends-fast-scraper/run-sync-get-dataset-items.</p></details>
+      <details class="faq-item"><summary>Is this an Apify RUN Actor or a Standby MCP server?</summary><p>It is a pure-HTTP Apify RUN Actor (usesStandbyMode: false) registered on the Official MCP Registry (<code>io.github.CraftCamp1/google-trends-fast-scraper</code>) via Hosted Apify MCP (<code>https://mcp.apify.com/?tools=salmon_chaparral/google-trends-fast-scraper</code>). Launch it from Apify Console, pre-built Saved Tasks, Hosted MCP, or synchronously via POST /v2/acts/salmon_chaparral~google-trends-fast-scraper/run-sync-get-dataset-items.</p></details>
       <details class="faq-item"><summary>What enrichment signals are included for seed keywords?</summary><p>Each keyword can be enriched with Google Trends Knowledge Graph autocomplete entities, 30-day Hacker News Algolia discussion velocity, and 14-day Wikipedia pageview momentum.</p></details>
     </section>
 
@@ -264,10 +266,10 @@ print(len(items), items[0])</code></pre>
       <h2>More Pure-HTTP Apify Store Scrapers</h2>
       <div class="sibling-links">
         <a href="./youtube-transcript-scraper.html">YouTube Transcript Scraper API: Subtitles, SRT &amp; AI Markdown</a>
-        <a href="./website-markdown-rag-crawler.html">Website Content Crawler to Markdown: Docs, Sitemaps &amp; RAG</a>
+        <a href="./website-markdown-rag-crawler.html">Website to Markdown Crawler: Docs, Sitemaps &amp; LLM RAG</a>
         <a href="./youtube-channel-video-scraper.html">YouTube Channel Scraper: Videos, Playlists, Views &amp; Stats</a>
-        <a href="./keyword-autocomplete-scraper.html">Google Autocomplete Scraper: Keyword Suggestions &amp; YouTube</a>
-        <a href="../">&larr; All 10 Hosted Remote MCP Servers</a>
+        <a href="./keyword-autocomplete-scraper.html">Keyword Autocomplete Scraper: Google, YouTube &amp; Amazon SEO</a>
+        <a href="../">&larr; All 15 Official MCP Registry Actors &amp; Hub</a>
       </div>
     </section>
     <!-- GEMININEON-CROSS-LINK -->

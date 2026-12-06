@@ -1,13 +1,13 @@
 # CraftCamp1 Remote MCP Servers for Web Intelligence (Apify)
 
-> Ten hosted, pure-HTTP Streamable HTTP MCP servers operated on Apify (`salmon_chaparral`) and registered on the Official MCP Registry (`io.github.CraftCamp1/*`). Connect from Claude Code, Cursor, VS Code, Windsurf, or n8n via native Apify OAuth 2.1 or `Authorization: Bearer <APIFY_TOKEN>`. Free Apify accounts include $5/month in platform credits; Pay-Per-Event billing charges only on successful results.
+> Fifteen hosted, pure-HTTP RUN-mode Apify Actors (10 multi-tool MCP servers + 5 pure-HTTP scrapers, **15/15** registered on the Official MCP Registry under `io.github.CraftCamp1/*`) operated by `salmon_chaparral`. Connect any of the 15 Actors from Claude Code, Cursor, VS Code, Windsurf, Cline, or n8n via RUN-mode Hosted MCP (`https://mcp.apify.com/?tools=salmon_chaparral/<slug>`) using native Apify OAuth 2.1 or `Authorization: Bearer <APIFY_TOKEN>`, or call any Actor directly over REST. Free Apify accounts include $5/month in platform credits; tiered Pay-Per-Event billing charges only on successful results.
 
 - Hub: https://craftcamp1.github.io/apify-mcp-servers/
 - Full Schema & Config Reference (llms-full.txt): https://craftcamp1.github.io/apify-mcp-servers/llms-full.txt
 - GitHub & Stdio Bridge CLI (MIT): https://github.com/CraftCamp1/apify-mcp-servers
 - Apify Store Profile: https://apify.com/salmon_chaparral
-- Official MCP Registry: https://registry.modelcontextprotocol.io/v0/servers?search=CraftCamp1
-- All-in-One 10-Server OAuth MCP Bundle: `https://mcp.apify.com/?tools=salmon_chaparral/ats-career-jobs-mcp,salmon_chaparral/domain-contact-tech-enricher,salmon_chaparral/shopify-store-intel,salmon_chaparral/seo-llms-auditor,salmon_chaparral/mobile-app-store-intel,salmon_chaparral/news-rss-article-mcp,salmon_chaparral/prediction-markets-mcp,salmon_chaparral/sec-edgar-filings-mcp,salmon_chaparral/substack-podcast-intel,salmon_chaparral/extension-plugin-intel`
+- Official MCP Registry (15/15): https://registry.modelcontextprotocol.io/v0/servers?search=CraftCamp1
+- All-in-One 15-Actor OAuth MCP Bundle: `https://mcp.apify.com/?tools=salmon_chaparral/ats-career-jobs-mcp,salmon_chaparral/domain-contact-tech-enricher,salmon_chaparral/shopify-store-intel,salmon_chaparral/seo-llms-auditor,salmon_chaparral/mobile-app-store-intel,salmon_chaparral/news-rss-article-mcp,salmon_chaparral/prediction-markets-mcp,salmon_chaparral/sec-edgar-filings-mcp,salmon_chaparral/substack-podcast-intel,salmon_chaparral/extension-plugin-intel,salmon_chaparral/youtube-transcript-scraper,salmon_chaparral/website-markdown-rag-crawler,salmon_chaparral/youtube-channel-video-scraper,salmon_chaparral/google-trends-fast-scraper,salmon_chaparral/keyword-autocomplete-scraper`
 
 ## Runnable Zero-Auth Starter Templates (10)
 
@@ -203,30 +203,34 @@
   - [Chrome Web Store & Firefox Add-on Reviews Scraper](https://apify.com/salmon_chaparral/extension-plugin-intel/examples/chrome-firefox-extension-reviews-scraper)
   - [Chrome, Firefox, VS Code & WordPress Plugin Details API](https://apify.com/salmon_chaparral/extension-plugin-intel/examples/chrome-extension-details-installs-extractor)
 
-## Pure-HTTP Apify Store Scraper Actors (5 Actors, 14 Public Saved Tasks — REST API & Console, Non-MCP)
+## Pure-HTTP Apify Store Scraper Actors (5 Actors, 14 Public Saved Tasks — Hosted MCP, REST API & Console)
 
-> Dedicated pure-HTTP Apify RUN scrapers (`usesStandbyMode: false`, 256MB RAM, zero browser). Invoke via 1-click Apify Console, pre-configured public Saved Tasks, or synchronous REST (`POST https://api.apify.com/v2/acts/salmon_chaparral~<slug>/run-sync-get-dataset-items`). These 5 actors are pure RUN scrapers and do not expose Standby `/mcp` endpoints.
+> Dedicated pure-HTTP Apify RUN scrapers (`usesStandbyMode: false`, 256MB RAM, zero browser) — all 5/5 are registered on the Official MCP Registry (`io.github.CraftCamp1/<slug>`) via RUN-mode Hosted MCP (`https://mcp.apify.com/?tools=salmon_chaparral/<slug>`). Also invoke via 1-click Apify Console, pre-configured public Saved Tasks, or synchronous REST (`POST https://api.apify.com/v2/acts/salmon_chaparral~<slug>/run-sync-get-dataset-items`).
 
 ### 1. YouTube Transcript Scraper API: Subtitles, SRT & AI Markdown
 - Docs Page: https://craftcamp1.github.io/apify-mcp-servers/actors/youtube-transcript-scraper.html
 - 1-Click Console Run: https://console.apify.com/actors/CAXlffv2WMpuUDgdM/input
 - Apify Store: https://apify.com/salmon_chaparral/youtube-transcript-scraper
+- Hosted MCP Endpoint (RUN mode): `https://mcp.apify.com/?tools=salmon_chaparral/youtube-transcript-scraper`
+- Official Registry ID: `io.github.CraftCamp1/youtube-transcript-scraper`
 - Sync REST API: `https://api.apify.com/v2/acts/salmon_chaparral~youtube-transcript-scraper/run-sync-get-dataset-items`
-- Execution Mode: Pure-HTTP RUN Actor (`usesStandbyMode: false`, non-MCP)
-- Apify Store Categories: `SOCIAL_MEDIA`, `VIDEOS`, `AI`
-- Pricing (PPE): $0 start fee · $0.002/transcript ($2.00/1K transcripts)
+- Execution Mode: Pure-HTTP RUN Actor (`usesStandbyMode: false`, Hosted MCP + REST API)
+- Apify Store Categories: `VIDEOS`, `AI`, `DEVELOPER_TOOLS`
+- Pricing (Tiered PPE): $0 start fee · from $1.00/1K transcripts ($2.00/1K Free → $1.00/1K Gold+; $0.002–$0.001/transcript)
 - Apify Saved Task Examples (2):
   - [YouTube Transcript to Clean AI Markdown & RAG Chunks API](https://apify.com/salmon_chaparral/youtube-transcript-scraper/examples/youtube-video-transcript-rag-markdown)
   - [Bulk YouTube SRT Subtitles & Timed Captions Scraper API](https://apify.com/salmon_chaparral/youtube-transcript-scraper/examples/youtube-bulk-srt-subtitles-extractor)
 
-### 2. Website Content Crawler to Markdown: Docs, Sitemaps & RAG
+### 2. Website to Markdown Crawler: Docs, Sitemaps & LLM RAG
 - Docs Page: https://craftcamp1.github.io/apify-mcp-servers/actors/website-markdown-rag-crawler.html
 - 1-Click Console Run: https://console.apify.com/actors/7IAeONVOMutndReP6/input
 - Apify Store: https://apify.com/salmon_chaparral/website-markdown-rag-crawler
+- Hosted MCP Endpoint (RUN mode): `https://mcp.apify.com/?tools=salmon_chaparral/website-markdown-rag-crawler`
+- Official Registry ID: `io.github.CraftCamp1/website-markdown-rag-crawler`
 - Sync REST API: `https://api.apify.com/v2/acts/salmon_chaparral~website-markdown-rag-crawler/run-sync-get-dataset-items`
-- Execution Mode: Pure-HTTP RUN Actor (`usesStandbyMode: false`, non-MCP)
+- Execution Mode: Pure-HTTP RUN Actor (`usesStandbyMode: false`, Hosted MCP + REST API)
 - Apify Store Categories: `AI`, `DEVELOPER_TOOLS`, `AUTOMATION`
-- Pricing (PPE): $0 start fee · $0.001/page ($1.00/1K pages)
+- Pricing (Tiered PPE): $0 start fee · from $0.50/1K pages ($1.00/1K Free → $0.50/1K Gold+; $0.001–$0.0005/page)
 - Apify Saved Task Examples (3):
   - [Docs & llms.txt to Clean Markdown & LLM RAG Chunker API](https://apify.com/salmon_chaparral/website-markdown-rag-crawler/examples/docs-llms-txt-to-rag-markdown-chunks)
   - [Sitemap.xml Website to Clean GFM Markdown Crawler API](https://apify.com/salmon_chaparral/website-markdown-rag-crawler/examples/sitemap-xml-website-to-markdown-crawler)
@@ -236,10 +240,12 @@
 - Docs Page: https://craftcamp1.github.io/apify-mcp-servers/actors/youtube-channel-video-scraper.html
 - 1-Click Console Run: https://console.apify.com/actors/kzc9EpOcsagyOVL92/input
 - Apify Store: https://apify.com/salmon_chaparral/youtube-channel-video-scraper
+- Hosted MCP Endpoint (RUN mode): `https://mcp.apify.com/?tools=salmon_chaparral/youtube-channel-video-scraper`
+- Official Registry ID: `io.github.CraftCamp1/youtube-channel-video-scraper`
 - Sync REST API: `https://api.apify.com/v2/acts/salmon_chaparral~youtube-channel-video-scraper/run-sync-get-dataset-items`
-- Execution Mode: Pure-HTTP RUN Actor (`usesStandbyMode: false`, non-MCP)
+- Execution Mode: Pure-HTTP RUN Actor (`usesStandbyMode: false`, Hosted MCP + REST API)
 - Apify Store Categories: `SOCIAL_MEDIA`, `VIDEOS`, `LEAD_GENERATION`
-- Pricing (PPE): $0 start fee · $0.0005/video ($0.50/1K videos)
+- Pricing (Tiered PPE): $0 start fee · from $0.25/1K videos ($0.50/1K Free → $0.25/1K Gold+; $0.0005–$0.00025/video)
 - Apify Saved Task Examples (3):
   - [YouTube Channel Latest Videos, Views & Likes Scraper API](https://apify.com/salmon_chaparral/youtube-channel-video-scraper/examples/youtube-channel-latest-videos-monitor)
   - [YouTube Playlist Video URLs, Views & Duration Scraper](https://apify.com/salmon_chaparral/youtube-channel-video-scraper/examples/youtube-playlist-videos-metadata-extractor)
@@ -249,23 +255,27 @@
 - Docs Page: https://craftcamp1.github.io/apify-mcp-servers/actors/google-trends-fast-scraper.html
 - 1-Click Console Run: https://console.apify.com/actors/6OEAOwIJVmIgVJnsk/input
 - Apify Store: https://apify.com/salmon_chaparral/google-trends-fast-scraper
+- Hosted MCP Endpoint (RUN mode): `https://mcp.apify.com/?tools=salmon_chaparral/google-trends-fast-scraper`
+- Official Registry ID: `io.github.CraftCamp1/google-trends-fast-scraper`
 - Sync REST API: `https://api.apify.com/v2/acts/salmon_chaparral~google-trends-fast-scraper/run-sync-get-dataset-items`
-- Execution Mode: Pure-HTTP RUN Actor (`usesStandbyMode: false`, non-MCP)
+- Execution Mode: Pure-HTTP RUN Actor (`usesStandbyMode: false`, Hosted MCP + REST API)
 - Apify Store Categories: `SEO_TOOLS`, `NEWS`, `MARKETING`
-- Pricing (PPE): $0 start fee · $0.001/trend ($1.00/1K records)
+- Pricing (Tiered PPE): $0 start fee · from $0.60/1K records ($1.00/1K Free → $0.60/1K Gold+; $0.001–$0.0006/record)
 - Apify Saved Task Examples (3):
   - [Google Trends US Daily Trending Searches & News JSON API](https://apify.com/salmon_chaparral/google-trends-fast-scraper/examples/google-trends-us-daily-trending-searches)
   - [Multi-Country Google Trends Daily Searches API (US/UK/DE)](https://apify.com/salmon_chaparral/google-trends-fast-scraper/examples/google-trends-multi-country-global-tracker)
   - [Keyword Velocity API: Google Autocomplete, HN & Wikipedia](https://apify.com/salmon_chaparral/google-trends-fast-scraper/examples/keyword-autocomplete-hn-wikipedia-velocity)
 
-### 5. Google Autocomplete Scraper: Keyword Suggestions & YouTube
+### 5. Keyword Autocomplete Scraper: Google, YouTube & Amazon SEO
 - Docs Page: https://craftcamp1.github.io/apify-mcp-servers/actors/keyword-autocomplete-scraper.html
 - 1-Click Console Run: https://console.apify.com/actors/NINMXuG3irrGyiGyq/input
 - Apify Store: https://apify.com/salmon_chaparral/keyword-autocomplete-scraper
+- Hosted MCP Endpoint (RUN mode): `https://mcp.apify.com/?tools=salmon_chaparral/keyword-autocomplete-scraper`
+- Official Registry ID: `io.github.CraftCamp1/keyword-autocomplete-scraper`
 - Sync REST API: `https://api.apify.com/v2/acts/salmon_chaparral~keyword-autocomplete-scraper/run-sync-get-dataset-items`
-- Execution Mode: Pure-HTTP RUN Actor (`usesStandbyMode: false`, non-MCP)
-- Apify Store Categories: `SEO_TOOLS`, `MARKETING`, `BUSINESS`
-- Pricing (PPE): $0 start fee · $0.0005/suggestion ($0.50/1K suggestions)
+- Execution Mode: Pure-HTTP RUN Actor (`usesStandbyMode: false`, Hosted MCP + REST API)
+- Apify Store Categories: `SEO_TOOLS`, `MARKETING`, `ECOMMERCE`
+- Pricing (Tiered PPE): $0 start fee · from $0.30/1K suggestions ($0.50/1K Free → $0.30/1K Gold+; $0.0005–$0.0003/suggestion)
 - Apify Saved Task Examples (3):
   - [Multi-Engine SEO Keyword Autocomplete API (Google/Bing)](https://apify.com/salmon_chaparral/keyword-autocomplete-scraper/examples/multi-engine-seo-keyword-suggestions-api)
   - [Google & YouTube Question & Comparison Keywords Scraper](https://apify.com/salmon_chaparral/keyword-autocomplete-scraper/examples/google-youtube-questions-comparison-keywords)

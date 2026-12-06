@@ -99,7 +99,7 @@ export const REGISTRY_SERVERS = [
     slug: 'website-markdown-rag-crawler',
     wave: 'w3',
     version: '1.0.0',
-    title: 'Website Content Crawler to Markdown: Docs, Sitemaps & RAG',
+    title: 'Website to Markdown Crawler: Docs, Sitemaps & LLM RAG',
     description: 'Crawl websites, docs, sitemaps & llms.txt into clean GFM Markdown & RAG chunks via MCP. $0 start.',
   },
   {
@@ -120,7 +120,7 @@ export const REGISTRY_SERVERS = [
     slug: 'keyword-autocomplete-scraper',
     wave: 'w3',
     version: '1.0.0',
-    title: 'Google Autocomplete Scraper: Keyword Suggestions & YouTube',
+    title: 'Keyword Autocomplete Scraper: Google, YouTube & Amazon SEO',
     description: 'Scrape keyword autocomplete from Google, YouTube, Bing, Amazon & DuckDuckGo via MCP. $0 start.',
   },
 ];

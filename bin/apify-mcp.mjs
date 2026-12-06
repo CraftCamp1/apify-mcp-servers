@@ -15,6 +15,7 @@ export const SERVERS = {
     standbyUrl: 'https://salmon-chaparral--ats-career-jobs-mcp.apify.actor/mcp',
     storeUrl: 'https://apify.com/salmon_chaparral/ats-career-jobs-mcp',
     consoleUrl: 'https://console.apify.com/actors/aD85ep1wmsQuhOzfv/input',
+    registryId: 'io.github.CraftCamp1/ats-career-jobs-mcp',
     glamaUrl: 'https://glama.ai/mcp/connectors/io.github.CraftCamp1/ats-career-jobs-mcp',
     tools: ['extract_company_jobs', 'detect_company_ats', 'search_jobs_across_companies'],
   },
@@ -26,6 +27,7 @@ export const SERVERS = {
     standbyUrl: 'https://salmon-chaparral--domain-contact-tech-enricher.apify.actor/mcp',
     storeUrl: 'https://apify.com/salmon_chaparral/domain-contact-tech-enricher',
     consoleUrl: 'https://console.apify.com/actors/ueoAuiJgX2e8HRrfR/input',
+    registryId: 'io.github.CraftCamp1/domain-contact-tech-enricher',
     glamaUrl: 'https://glama.ai/mcp/connectors/io.github.CraftCamp1/domain-contact-tech-enricher',
     tools: ['enrich_domain', 'verify_email_hygiene', 'detect_tech_stack'],
   },
@@ -37,6 +39,7 @@ export const SERVERS = {
     standbyUrl: 'https://salmon-chaparral--shopify-store-intel.apify.actor/mcp',
     storeUrl: 'https://apify.com/salmon_chaparral/shopify-store-intel',
     consoleUrl: 'https://console.apify.com/actors/BQjxwAVGyzqRGfzzz/input',
+    registryId: 'io.github.CraftCamp1/shopify-store-intel',
     glamaUrl: 'https://glama.ai/mcp/connectors/io.github.CraftCamp1/shopify-store-intel',
     tools: ['profile_shopify_store', 'detect_shopify_apps', 'extract_shopify_products'],
   },
@@ -48,6 +51,7 @@ export const SERVERS = {
     standbyUrl: 'https://salmon-chaparral--seo-llms-auditor.apify.actor/mcp',
     storeUrl: 'https://apify.com/salmon_chaparral/seo-llms-auditor',
     consoleUrl: 'https://console.apify.com/actors/W564ZQxxanExzD14D/input',
+    registryId: 'io.github.CraftCamp1/seo-llms-auditor',
     glamaUrl: 'https://glama.ai/mcp/connectors/io.github.CraftCamp1/seo-llms-auditor',
     tools: ['audit_page_seo', 'audit_ai_readiness', 'extract_sitemap_urls'],
   },
@@ -59,6 +63,7 @@ export const SERVERS = {
     standbyUrl: 'https://salmon-chaparral--mobile-app-store-intel.apify.actor/mcp',
     storeUrl: 'https://apify.com/salmon_chaparral/mobile-app-store-intel',
     consoleUrl: 'https://console.apify.com/actors/Btx9uMGL3PJlYNTKj/input',
+    registryId: 'io.github.CraftCamp1/mobile-app-store-intel',
     glamaUrl: 'https://glama.ai/mcp/connectors/io.github.CraftCamp1/mobile-app-store-intel',
     tools: ['search_mobile_apps', 'get_app_profile', 'get_app_reviews', 'get_app_store_charts'],
   },
@@ -70,6 +75,7 @@ export const SERVERS = {
     standbyUrl: 'https://salmon-chaparral--news-rss-article-mcp.apify.actor/mcp',
     storeUrl: 'https://apify.com/salmon_chaparral/news-rss-article-mcp',
     consoleUrl: 'https://console.apify.com/actors/oBbjL4OeFidiDIYZQ/input',
+    registryId: 'io.github.CraftCamp1/news-rss-article-mcp',
     glamaUrl: 'https://glama.ai/mcp/connectors/io.github.CraftCamp1/news-rss-article-mcp',
     tools: ['search_google_news', 'read_rss_feeds', 'search_hacker_news', 'extract_article_markdown'],
   },
@@ -81,6 +87,7 @@ export const SERVERS = {
     standbyUrl: 'https://salmon-chaparral--prediction-markets-mcp.apify.actor/mcp',
     storeUrl: 'https://apify.com/salmon_chaparral/prediction-markets-mcp',
     consoleUrl: 'https://console.apify.com/actors/SrOg1wbukRC3KGGaz/input',
+    registryId: 'io.github.CraftCamp1/prediction-markets-mcp',
     glamaUrl: 'https://glama.ai/mcp/connectors/io.github.CraftCamp1/prediction-markets-mcp',
     tools: ['search_prediction_markets', 'get_market_orderbook', 'compare_cross_venue_odds', 'get_top_movers_and_volume'],
   },
@@ -92,6 +99,7 @@ export const SERVERS = {
     standbyUrl: 'https://salmon-chaparral--sec-edgar-filings-mcp.apify.actor/mcp',
     storeUrl: 'https://apify.com/salmon_chaparral/sec-edgar-filings-mcp',
     consoleUrl: 'https://console.apify.com/actors/MUnpYGUk252SXAgrV/input',
+    registryId: 'io.github.CraftCamp1/sec-edgar-filings-mcp',
     glamaUrl: 'https://glama.ai/mcp/connectors/io.github.CraftCamp1/sec-edgar-filings-mcp',
     tools: ['get_company_filings', 'get_xbrl_financials', 'get_insider_form4_trades', 'search_formd_funding', 'search_sec_filings_fulltext'],
   },
@@ -103,6 +111,7 @@ export const SERVERS = {
     standbyUrl: 'https://salmon-chaparral--substack-podcast-intel.apify.actor/mcp',
     storeUrl: 'https://apify.com/salmon_chaparral/substack-podcast-intel',
     consoleUrl: 'https://console.apify.com/actors/RbxjFNTfSaP4g1bPA/input',
+    registryId: 'io.github.CraftCamp1/substack-podcast-intel',
     glamaUrl: 'https://glama.ai/mcp/connectors/io.github.CraftCamp1/substack-podcast-intel',
     tools: ['search_substack_publications', 'get_substack_posts', 'search_podcasts_with_contacts', 'get_podcast_reviews_and_charts'],
   },
@@ -114,6 +123,7 @@ export const SERVERS = {
     standbyUrl: 'https://salmon-chaparral--extension-plugin-intel.apify.actor/mcp',
     storeUrl: 'https://apify.com/salmon_chaparral/extension-plugin-intel',
     consoleUrl: 'https://console.apify.com/actors/lqy7ad8dPDMPsAHWm/input',
+    registryId: 'io.github.CraftCamp1/extension-plugin-intel',
     glamaUrl: 'https://glama.ai/mcp/connectors/io.github.CraftCamp1/extension-plugin-intel',
     tools: ['search_extensions_plugins', 'get_extension_details', 'get_extension_reviews', 'compare_niche_opportunities'],
   },
@@ -123,11 +133,13 @@ export const RUN_ACTORS = {
   'youtube-transcript-scraper': {
     actorId: 'CAXlffv2WMpuUDgdM',
     title: 'YouTube Transcript Scraper API: Subtitles, SRT & AI Markdown',
-    categories: ['SOCIAL_MEDIA', 'VIDEOS', 'AI'],
+    categories: ['VIDEOS', 'AI', 'DEVELOPER_TOOLS'],
     mode: 'run',
     usesStandbyMode: false,
-    pricing: '$0 start fee · $0.002/transcript ($2.00/1K)',
-    description: "YouTube transcript scraper for manual or auto-generated captions, timestamped segments, SRT subtitles & RAG Markdown chunks from video URLs, Shorts & IDs — no YouTube API key or browser. Export JSON, CSV or SRT. $0 start, $2/1K transcripts ($0.002 each); failed videos never charged.",
+    pricing: '$0 start fee · from $1.00/1K transcripts ($2.00/1K Free → $1.00/1K Gold+; $0.002–$0.001/transcript)',
+    description: "YouTube transcript scraper for manual or auto-generated captions, timestamped segments, SRT subtitles & RAG Markdown chunks from video URLs, Shorts & IDs — no YouTube API key or browser. Export JSON, CSV or SRT. $0 start, from $1/1K transcripts ($2 → $1/1K tiered PPE); failed videos never charged.",
+    oauthUrl: 'https://mcp.apify.com/?tools=salmon_chaparral/youtube-transcript-scraper',
+    registryId: 'io.github.CraftCamp1/youtube-transcript-scraper',
     storeUrl: 'https://apify.com/salmon_chaparral/youtube-transcript-scraper',
     consoleUrl: 'https://console.apify.com/actors/CAXlffv2WMpuUDgdM/input',
     runSyncUrl: 'https://api.apify.com/v2/acts/salmon_chaparral~youtube-transcript-scraper/run-sync-get-dataset-items',
@@ -147,12 +159,14 @@ export const RUN_ACTORS = {
   },
   'website-markdown-rag-crawler': {
     actorId: '7IAeONVOMutndReP6',
-    title: 'Website Content Crawler to Markdown: Docs, Sitemaps & RAG',
+    title: 'Website to Markdown Crawler: Docs, Sitemaps & LLM RAG',
     categories: ['AI', 'DEVELOPER_TOOLS', 'AUTOMATION'],
     mode: 'run',
     usesStandbyMode: false,
-    pricing: '$0 start fee · $0.001/page ($1.00/1K)',
-    description: "Website to Markdown crawler & Website Content Crawler: crawl websites, docs, llms.txt & sitemap.xml into clean text, GitHub-Flavored Markdown, metadata & RAG chunks for LLMs and vector databases — no browser or API key. Export JSON/CSV. $0 start, $1/1K pages; failed pages free.",
+    pricing: '$0 start fee · from $0.50/1K pages ($1.00/1K Free → $0.50/1K Gold+; $0.001–$0.0005/page)',
+    description: "Website to Markdown crawler & Website Content Crawler: crawl websites, docs, llms.txt & sitemap.xml into clean text, GitHub-Flavored Markdown, metadata & RAG chunks for LLMs and vector databases — no browser or API key. Export JSON/CSV. $0 start, from $0.50/1K pages ($1 → $0.50/1K tiered PPE); failed pages free.",
+    oauthUrl: 'https://mcp.apify.com/?tools=salmon_chaparral/website-markdown-rag-crawler',
+    registryId: 'io.github.CraftCamp1/website-markdown-rag-crawler',
     storeUrl: 'https://apify.com/salmon_chaparral/website-markdown-rag-crawler',
     consoleUrl: 'https://console.apify.com/actors/7IAeONVOMutndReP6/input',
     runSyncUrl: 'https://api.apify.com/v2/acts/salmon_chaparral~website-markdown-rag-crawler/run-sync-get-dataset-items',
@@ -181,8 +195,10 @@ export const RUN_ACTORS = {
     categories: ['SOCIAL_MEDIA', 'VIDEOS', 'LEAD_GENERATION'],
     mode: 'run',
     usesStandbyMode: false,
-    pricing: '$0 start fee · $0.0005/video ($0.50/1K)',
-    description: "YouTube Channel Scraper for channels, @handles, playlists & videos — no YouTube API key, login or browser. Extract subscriber counts, channel profiles, video titles, views, likes, durations, publish dates & thumbnails. Export JSON/CSV via API. $0 start, $0.50/1K videos.",
+    pricing: '$0 start fee · from $0.25/1K videos ($0.50/1K Free → $0.25/1K Gold+; $0.0005–$0.00025/video)',
+    description: "YouTube Channel Scraper for channels, @handles, playlists & videos — no YouTube API key, login or browser. Extract subscriber counts, channel profiles, video titles, views, likes, durations, publish dates & thumbnails. Export JSON/CSV via API. $0 start, from $0.25/1K videos ($0.50 → $0.25/1K tiered PPE).",
+    oauthUrl: 'https://mcp.apify.com/?tools=salmon_chaparral/youtube-channel-video-scraper',
+    registryId: 'io.github.CraftCamp1/youtube-channel-video-scraper',
     storeUrl: 'https://apify.com/salmon_chaparral/youtube-channel-video-scraper',
     consoleUrl: 'https://console.apify.com/actors/kzc9EpOcsagyOVL92/input',
     runSyncUrl: 'https://api.apify.com/v2/acts/salmon_chaparral~youtube-channel-video-scraper/run-sync-get-dataset-items',
@@ -211,8 +227,10 @@ export const RUN_ACTORS = {
     categories: ['SEO_TOOLS', 'NEWS', 'MARKETING'],
     mode: 'run',
     usesStandbyMode: false,
-    pricing: '$0 start fee · $0.001/trend ($1.00/1K)',
-    description: "Google Trends scraper for daily trending searches, search traffic volumes & linked news across any country, plus Knowledge Graph autocomplete topics, Hacker News & Wikipedia velocity — no browser or API key. Export JSON/CSV via API. $0 start, $1/1K records ($0.001); errors free.",
+    pricing: '$0 start fee · from $0.60/1K records ($1.00/1K Free → $0.60/1K Gold+; $0.001–$0.0006/record)',
+    description: "Google Trends scraper for daily trending searches, search traffic volumes & linked news across any country, plus Knowledge Graph autocomplete topics, Hacker News & Wikipedia velocity — no browser or API key. Export JSON/CSV via API. $0 start, from $0.60/1K records ($1 → $0.60/1K tiered PPE); errors free.",
+    oauthUrl: 'https://mcp.apify.com/?tools=salmon_chaparral/google-trends-fast-scraper',
+    registryId: 'io.github.CraftCamp1/google-trends-fast-scraper',
     storeUrl: 'https://apify.com/salmon_chaparral/google-trends-fast-scraper',
     consoleUrl: 'https://console.apify.com/actors/6OEAOwIJVmIgVJnsk/input',
     runSyncUrl: 'https://api.apify.com/v2/acts/salmon_chaparral~google-trends-fast-scraper/run-sync-get-dataset-items',
@@ -237,12 +255,14 @@ export const RUN_ACTORS = {
   },
   'keyword-autocomplete-scraper': {
     actorId: 'NINMXuG3irrGyiGyq',
-    title: 'Google Autocomplete Scraper: Keyword Suggestions & YouTube',
-    categories: ['SEO_TOOLS', 'MARKETING', 'BUSINESS'],
+    title: 'Keyword Autocomplete Scraper: Google, YouTube & Amazon SEO',
+    categories: ['SEO_TOOLS', 'MARKETING', 'ECOMMERCE'],
     mode: 'run',
     usesStandbyMode: false,
-    pricing: '$0 start fee · $0.0005/suggestion ($0.50/1K)',
-    description: "Keyword autocomplete scraper (Google Suggest) for SEO keyword research across Google, YouTube, Bing, Amazon & DuckDuckGo in any country/language — no API key or browser. Deduplicated long-tail, A-Z & question keywords with intent tags. Export JSON/CSV. $0 start, $0.50/1K.",
+    pricing: '$0 start fee · from $0.30/1K suggestions ($0.50/1K Free → $0.30/1K Gold+; $0.0005–$0.0003/suggestion)',
+    description: "Keyword autocomplete scraper (Google Suggest) for SEO keyword research across Google, YouTube, Bing, Amazon & DuckDuckGo in any country/language — no API key or browser. Deduplicated long-tail, A-Z & question keywords with intent tags. Export JSON/CSV. $0 start, from $0.30/1K suggestions ($0.50 → $0.30/1K tiered PPE).",
+    oauthUrl: 'https://mcp.apify.com/?tools=salmon_chaparral/keyword-autocomplete-scraper',
+    registryId: 'io.github.CraftCamp1/keyword-autocomplete-scraper',
     storeUrl: 'https://apify.com/salmon_chaparral/keyword-autocomplete-scraper',
     consoleUrl: 'https://console.apify.com/actors/NINMXuG3irrGyiGyq/input',
     runSyncUrl: 'https://api.apify.com/v2/acts/salmon_chaparral~keyword-autocomplete-scraper/run-sync-get-dataset-items',
@@ -267,18 +287,20 @@ export const RUN_ACTORS = {
   },
 };
 
+export const ALL_REGISTRY_SLUGS = [...Object.keys(SERVERS), ...Object.keys(RUN_ACTORS)];
+
 export function resolveEndpoint(slug, { direct = false } = {}) {
   if (slug === 'all') {
-    const tools = Object.keys(SERVERS)
+    const tools = ALL_REGISTRY_SLUGS
       .map((s) => `salmon_chaparral/${s}`)
       .join(',');
     return `https://mcp.apify.com/?tools=${tools}`;
   }
-  const server = SERVERS[slug];
+  const server = SERVERS[slug] || RUN_ACTORS[slug];
   if (!server) {
-    throw new Error(`Unknown server "${slug}". Valid slugs: ${Object.keys(SERVERS).join(', ')}, all`);
+    throw new Error(`Unknown server "${slug}". Valid slugs: ${ALL_REGISTRY_SLUGS.join(', ')}, all`);
   }
-  return direct ? server.standbyUrl : server.oauthUrl;
+  return direct && server.standbyUrl ? server.standbyUrl : server.oauthUrl;
 }
 
 export function extractJsonRpcMessages(bodyText, contentType = '') {
@@ -428,12 +450,12 @@ function printHelp() {
     '  apify-mcp-servers --config <claude|cursor|vscode|windsurf|cline> [slug|all]',
     '  APIFY_TOKEN=<token> apify-mcp-servers <slug|all> [--direct]',
     '',
-    'Available MCP server slugs (Streamable HTTP MCP):',
+    'Available MCP server slugs (Streamable HTTP MCP via mcp.apify.com, 15/15 Official MCP Registry):',
     ...Object.entries(SERVERS).map(([slug, info]) => `  ${slug.padEnd(30)} ${info.title}`),
-    '  all                            All 10 MCP servers bundled on mcp.apify.com',
     '',
-    'Pure-HTTP Apify Store RUN scrapers (REST API & Saved Tasks, non-MCP):',
+    'Pure-HTTP Apify Store RUN scrapers (REST API, Saved Tasks & Hosted MCP via mcp.apify.com):',
     ...Object.entries(RUN_ACTORS).map(([slug, info]) => `  ${slug.padEnd(30)} ${info.title}`),
+    '  all                            All 15 Official MCP Registry actors bundled on mcp.apify.com',
   ];
   process.stdout.write(`${lines.join('\n')}\n`);
 }

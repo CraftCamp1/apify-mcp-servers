@@ -4,13 +4,13 @@
  * Verifies:
  *   1. All GitHub Pages URLs in docs/sitemap.xml + robots.txt
  *   2. All Apify Store & SEO Task URLs in docs/llms.txt
- *   3. All Glama connector pages & score badges for SERVERS in bin/apify-mcp.mjs
- *   4. All Official MCP Registry entries for SERVERS in bin/apify-mcp.mjs
+ *   3. All Glama connector pages & score badges for SERVERS in bin/apify-mcp.mjs (10)
+ *   4. All Official MCP Registry entries for ALL_REGISTRY_SLUGS in bin/apify-mcp.mjs (15/15, RUN-mode mcp.apify.com)
  */
 import { readFileSync } from 'node:fs';
 import { dirname, join } from 'node:path';
 import { fileURLToPath } from 'node:url';
-import { SERVERS } from '../bin/apify-mcp.mjs';
+import { ALL_REGISTRY_SLUGS, SERVERS } from '../bin/apify-mcp.mjs';
 
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), '..');
 const CONCURRENCY = 6;
@@ -72,8 +72,8 @@ async function main() {
 
   const results = await runPool(queue);
 
-  // Verify Official MCP Registry (paginate through all version rows via nextCursor)
-  const indexed = new Set();
+  // Verify Official MCP Registry for all 15 public Actors (paginate through all version rows via nextCursor)
+  const latestByName = new Map();
   let cursor = null;
   for (let page = 0; page < 20; page++) {
     const regUrl = new URL('https://registry.modelcontextprotocol.io/v0/servers');
@@ -89,15 +89,27 @@ async function main() {
     const regJson = await regRes.json();
     for (const item of regJson.servers || []) {
       if (item?._meta?.['io.modelcontextprotocol.registry/official']?.isLatest) {
-        indexed.add((item.server || item).name);
+        const srv = item.server || item;
+        latestByName.set(srv.name, srv);
       }
     }
     cursor = regJson?.metadata?.nextCursor || null;
     if (!cursor) break;
   }
-  const missingRegistry = slugs
-    .map((s) => `io.github.CraftCamp1/${s}`)
-    .filter((name) => !indexed.has(name));
+  const registryErrors = [];
+  for (const slug of ALL_REGISTRY_SLUGS) {
+    const name = `io.github.CraftCamp1/${slug}`;
+    const expectedRemote = `https://mcp.apify.com/?tools=salmon_chaparral/${slug}`;
+    const live = latestByName.get(name);
+    if (!live) {
+      registryErrors.push(`missing ${name}`);
+      continue;
+    }
+    const remotes = (live.remotes || []).map((r) => r.url);
+    if (remotes.length !== 1 || remotes[0] !== expectedRemote) {
+      registryErrors.push(`${name}: remotes=${JSON.stringify(remotes)} != [${expectedRemote}]`);
+    }
+  }
 
   const byLabel = {};
   const failures = [];
@@ -115,19 +127,21 @@ async function main() {
   for (const [label, counts] of Object.entries(byLabel)) {
     console.log(`  ${label.padEnd(14)} ${counts.ok}/${counts.ok + counts.fail} HTTP 200`);
   }
-  console.log(`  mcp-registry   ${slugs.length - missingRegistry.length}/${slugs.length} indexed (isLatest)`);
+  console.log(
+    `  mcp-registry   ${ALL_REGISTRY_SLUGS.length - registryErrors.length}/${ALL_REGISTRY_SLUGS.length} indexed (isLatest, RUN-mode mcp.apify.com)`,
+  );
 
-  if (failures.length > 0 || missingRegistry.length > 0) {
+  if (failures.length > 0 || registryErrors.length > 0) {
     for (const f of failures) {
       console.error(`FAIL [${f.label}] ${f.status} ${f.url} ${f.error || ''}`);
     }
-    for (const m of missingRegistry) {
-      console.error(`FAIL [mcp-registry] missing ${m}`);
+    for (const err of registryErrors) {
+      console.error(`FAIL [mcp-registry] ${err}`);
     }
     process.exit(1);
   }
 
-  console.log(`PASS: ${results.length} URLs + ${slugs.length} registry entries verified (0 broken links).`);
+  console.log(`PASS: ${results.length} URLs + ${ALL_REGISTRY_SLUGS.length} registry entries verified (0 broken links).`);
 }
 
 main().catch((err) => {
