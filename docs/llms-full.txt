@@ -42,6 +42,7 @@
 
 - **Official MCP Registry ID:** `io.github.CraftCamp1/ats-career-jobs-mcp`
 - **Category:** `BusinessApplication`
+- **Apify Store Categories:** `JOBS`, `DEVELOPER_TOOLS`, `AUTOMATION`
 - **Direct Standby MCP URL (Streamable HTTP):** `https://salmon-chaparral--ats-career-jobs-mcp.apify.actor/mcp`
 - **Apify OAuth 2.1 MCP URL:** `https://mcp.apify.com/?tools=salmon_chaparral/ats-career-jobs-mcp`
 - **1-Click Console Run:** https://console.apify.com/actors/aD85ep1wmsQuhOzfv/input
@@ -300,7 +301,7 @@ APIFY_TOKEN=apify_api_... npx -y github:CraftCamp1/apify-mcp-servers ats-career-
 
 ---
 
-## 2. Domain Enricher & Email Finder: Contacts, DNS & Tech Stack (`domain-contact-tech-enricher`)
+## 2. Domain & Company Enricher: Emails, Phones, DNS & Tech (`domain-contact-tech-enricher`)
 
 - **Official MCP Registry ID:** `io.github.CraftCamp1/domain-contact-tech-enricher`
 - **Category:** `BusinessApplication`
@@ -515,7 +516,7 @@ APIFY_TOKEN=apify_api_... npx -y github:CraftCamp1/apify-mcp-servers domain-cont
 
 ---
 
-## 3. Shopify Store Scraper: Products, Apps, Leads & Emails API (`shopify-store-intel`)
+## 3. Shopify Store Leads Scraper: Products, Apps, Emails & API (`shopify-store-intel`)
 
 - **Official MCP Registry ID:** `io.github.CraftCamp1/shopify-store-intel`
 - **Category:** `BusinessApplication`
@@ -722,7 +723,7 @@ APIFY_TOKEN=apify_api_... npx -y github:CraftCamp1/apify-mcp-servers shopify-sto
 
 ---
 
-## 4. llms.txt & AI Crawler Checker: Technical SEO & GEO Auditor (`seo-llms-auditor`)
+## 4. llms.txt & AI Crawler Checker: GPTBot, ClaudeBot, Readiness (`seo-llms-auditor`)
 
 - **Official MCP Registry ID:** `io.github.CraftCamp1/seo-llms-auditor`
 - **Category:** `DeveloperApplication`

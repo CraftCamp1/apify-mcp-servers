@@ -218,9 +218,9 @@ Run live against public APIs with zero dependencies (`Node.js >= 20`), then copy
 | Server | Tools | Remote MCP Endpoint (OAuth / Bearer) | 1-Click Console Run | Registry & Store |
 | :--- | :--- | :--- | :--- | :--- |
 | **ATS Jobs Scraper & API — Greenhouse, Lever, Ashby & Workable** | `extract_company_jobs`, `detect_company_ats`, `search_jobs_across_companies` | `https://mcp.apify.com/?tools=salmon_chaparral/ats-career-jobs-mcp` | [**Run in Console →**](https://console.apify.com/actors/aD85ep1wmsQuhOzfv/input) | [Glama](https://glama.ai/mcp/connectors/io.github.CraftCamp1/ats-career-jobs-mcp) · [Store](https://apify.com/salmon_chaparral/ats-career-jobs-mcp) |
-| **Domain Enricher & Email Finder: Contacts, DNS & Tech Stack** | `enrich_domain`, `verify_email_hygiene`, `detect_tech_stack` | `https://mcp.apify.com/?tools=salmon_chaparral/domain-contact-tech-enricher` | [**Run in Console →**](https://console.apify.com/actors/ueoAuiJgX2e8HRrfR/input) | [Glama](https://glama.ai/mcp/connectors/io.github.CraftCamp1/domain-contact-tech-enricher) · [Store](https://apify.com/salmon_chaparral/domain-contact-tech-enricher) |
-| **Shopify Store Scraper: Products, Apps, Leads & Emails API** | `profile_shopify_store`, `detect_shopify_apps`, `extract_shopify_products` | `https://mcp.apify.com/?tools=salmon_chaparral/shopify-store-intel` | [**Run in Console →**](https://console.apify.com/actors/BQjxwAVGyzqRGfzzz/input) | [Glama](https://glama.ai/mcp/connectors/io.github.CraftCamp1/shopify-store-intel) · [Store](https://apify.com/salmon_chaparral/shopify-store-intel) |
-| **llms.txt & AI Crawler Checker: Technical SEO & GEO Auditor** | `audit_page_seo`, `audit_ai_readiness`, `extract_sitemap_urls` | `https://mcp.apify.com/?tools=salmon_chaparral/seo-llms-auditor` | [**Run in Console →**](https://console.apify.com/actors/W564ZQxxanExzD14D/input) | [Glama](https://glama.ai/mcp/connectors/io.github.CraftCamp1/seo-llms-auditor) · [Store](https://apify.com/salmon_chaparral/seo-llms-auditor) |
+| **Domain & Company Enricher: Emails, Phones, DNS & Tech** | `enrich_domain`, `verify_email_hygiene`, `detect_tech_stack` | `https://mcp.apify.com/?tools=salmon_chaparral/domain-contact-tech-enricher` | [**Run in Console →**](https://console.apify.com/actors/ueoAuiJgX2e8HRrfR/input) | [Glama](https://glama.ai/mcp/connectors/io.github.CraftCamp1/domain-contact-tech-enricher) · [Store](https://apify.com/salmon_chaparral/domain-contact-tech-enricher) |
+| **Shopify Store Leads Scraper: Products, Apps, Emails & API** | `profile_shopify_store`, `detect_shopify_apps`, `extract_shopify_products` | `https://mcp.apify.com/?tools=salmon_chaparral/shopify-store-intel` | [**Run in Console →**](https://console.apify.com/actors/BQjxwAVGyzqRGfzzz/input) | [Glama](https://glama.ai/mcp/connectors/io.github.CraftCamp1/shopify-store-intel) · [Store](https://apify.com/salmon_chaparral/shopify-store-intel) |
+| **llms.txt & AI Crawler Checker: GPTBot, ClaudeBot, Readiness** | `audit_page_seo`, `audit_ai_readiness`, `extract_sitemap_urls` | `https://mcp.apify.com/?tools=salmon_chaparral/seo-llms-auditor` | [**Run in Console →**](https://console.apify.com/actors/W564ZQxxanExzD14D/input) | [Glama](https://glama.ai/mcp/connectors/io.github.CraftCamp1/seo-llms-auditor) · [Store](https://apify.com/salmon_chaparral/seo-llms-auditor) |
 | **App Store Reviews & Google Play Scraper: iOS/Android & ASO** | `search_mobile_apps`, `get_app_profile`, `get_app_reviews`, `get_app_store_charts` | `https://mcp.apify.com/?tools=salmon_chaparral/mobile-app-store-intel` | [**Run in Console →**](https://console.apify.com/actors/Btx9uMGL3PJlYNTKj/input) | [Glama](https://glama.ai/mcp/connectors/io.github.CraftCamp1/mobile-app-store-intel) · [Store](https://apify.com/salmon_chaparral/mobile-app-store-intel) |
 | **Google News & RSS News Scraper: Feeds & Articles to Markdown** | `search_google_news`, `read_rss_feeds`, `search_hacker_news`, `extract_article_markdown` | `https://mcp.apify.com/?tools=salmon_chaparral/news-rss-article-mcp` | [**Run in Console →**](https://console.apify.com/actors/oBbjL4OeFidiDIYZQ/input) | [Glama](https://glama.ai/mcp/connectors/io.github.CraftCamp1/news-rss-article-mcp) · [Store](https://apify.com/salmon_chaparral/news-rss-article-mcp) |
 | **Polymarket & Kalshi Scraper: Prediction Markets Odds & API** | `search_prediction_markets`, `get_market_orderbook`, `compare_cross_venue_odds`, `get_top_movers_and_volume` | `https://mcp.apify.com/?tools=salmon_chaparral/prediction-markets-mcp` | [**Run in Console →**](https://console.apify.com/actors/SrOg1wbukRC3KGGaz/input) | [Glama](https://glama.ai/mcp/connectors/io.github.CraftCamp1/prediction-markets-mcp) · [Store](https://apify.com/salmon_chaparral/prediction-markets-mcp) |
@@ -429,7 +429,7 @@ Scrape live open jobs from company career sites across Greenhouse, Lever, Ashby,
 
 ---
 
-### 2. Domain Enricher & Email Finder: Contacts, DNS & Tech Stack
+### 2. Domain & Company Enricher: Emails, Phones, DNS & Tech
 
 Bulk domain & lead enrichment from any website or URL list: extract B2B emails, phone numbers, social profiles, DNS MX/SPF/DMARC deliverability hygiene & 70+ tech stack signals — no API key needed. Export JSON/CSV or connect via Standby MCP server. $0 start, $2.50/1K domains.
 
@@ -438,7 +438,7 @@ Bulk domain & lead enrichment from any website or URL list: extract B2B emails, 
 - **Remote Endpoint:** `https://mcp.apify.com/?tools=salmon_chaparral/domain-contact-tech-enricher`
 - **Direct Standby Endpoint:** `https://salmon-chaparral--domain-contact-tech-enricher.apify.actor/mcp`
 - **Official Registry:** `io.github.CraftCamp1/domain-contact-tech-enricher`
-- **Glama Connector:** [![Domain Enricher & Email Finder: Contacts, DNS & Tech Stack MCP connector](https://glama.ai/mcp/connectors/io.github.CraftCamp1/domain-contact-tech-enricher/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.CraftCamp1/domain-contact-tech-enricher)
+- **Glama Connector:** [![Domain & Company Enricher: Emails, Phones, DNS & Tech MCP connector](https://glama.ai/mcp/connectors/io.github.CraftCamp1/domain-contact-tech-enricher/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.CraftCamp1/domain-contact-tech-enricher)
 - **Pricing (Pay-Per-Event):** `$0.0025`–`$0.0012` per domain enriched (only charged on successful lookups).
 
 **Tools:**
@@ -452,7 +452,7 @@ Bulk domain & lead enrichment from any website or URL list: extract B2B emails, 
 
 ---
 
-### 3. Shopify Store Scraper: Products, Apps, Leads & Emails API
+### 3. Shopify Store Leads Scraper: Products, Apps, Emails & API
 
 Scrape any Shopify store for B2B leads, catalogs & competitive intel: extract products, variant prices, inventory, store emails & social links, plus detect 130+ installed Shopify apps & pixels — no API key. Export JSON/CSV or connect via Standby MCP. $0 start, $0.50/1K products.
 
@@ -475,7 +475,7 @@ Scrape any Shopify store for B2B leads, catalogs & competitive intel: extract pr
 
 ---
 
-### 4. llms.txt & AI Crawler Checker: Technical SEO & GEO Auditor
+### 4. llms.txt & AI Crawler Checker: GPTBot, ClaudeBot, Readiness
 
 Check if GPTBot, ClaudeBot, PerplexityBot & OAI-SearchBot can access your sites. Bulk-audit `llms.txt`, `llms-full.txt`, `robots.txt`, XML sitemaps, meta tags, canonicals & JSON-LD for technical SEO, GEO & AEO readiness — no API key. JSON/CSV or Standby MCP. $0 start, $4/1K pages.
 
@@ -484,7 +484,7 @@ Check if GPTBot, ClaudeBot, PerplexityBot & OAI-SearchBot can access your sites.
 - **Remote Endpoint:** `https://mcp.apify.com/?tools=salmon_chaparral/seo-llms-auditor`
 - **Direct Standby Endpoint:** `https://salmon-chaparral--seo-llms-auditor.apify.actor/mcp`
 - **Official Registry:** `io.github.CraftCamp1/seo-llms-auditor`
-- **Glama Connector:** [![llms.txt & AI Crawler Checker: Technical SEO & GEO Auditor MCP connector](https://glama.ai/mcp/connectors/io.github.CraftCamp1/seo-llms-auditor/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.CraftCamp1/seo-llms-auditor)
+- **Glama Connector:** [![llms.txt & AI Crawler Checker: GPTBot, ClaudeBot, Readiness MCP connector](https://glama.ai/mcp/connectors/io.github.CraftCamp1/seo-llms-auditor/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.CraftCamp1/seo-llms-auditor)
 - **Pricing (Pay-Per-Event):** `$0.004`–`$0.0018` per page audited, `$0.005` per site AI-readiness audit.
 
 **Tools:**

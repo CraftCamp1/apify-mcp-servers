@@ -30,6 +30,10 @@ test('resolveEndpoint returns OAuth proxy and direct Standby URLs', () => {
   assert.match(resolveEndpoint('all'), /^https:\/\/mcp\.apify\.com\/\?tools=salmon_chaparral\//);
   assert.equal(resolveEndpoint('all').split(',').length, 10);
   assert.equal(Object.keys(SERVERS).length, 10);
+  assert.equal(SERVERS['domain-contact-tech-enricher'].title, 'Domain & Company Enricher: Emails, Phones, DNS & Tech');
+  assert.equal(SERVERS['shopify-store-intel'].title, 'Shopify Store Leads Scraper: Products, Apps, Emails & API');
+  assert.equal(SERVERS['seo-llms-auditor'].title, 'llms.txt & AI Crawler Checker: GPTBot, ClaudeBot, Readiness');
+  assert.deepEqual(SERVERS['ats-career-jobs-mcp'].categories, ['JOBS', 'DEVELOPER_TOOLS', 'AUTOMATION']);
   assert.throws(() => resolveEndpoint('does-not-exist'), /Unknown server/);
 });
 
