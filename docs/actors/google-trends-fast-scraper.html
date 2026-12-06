@@ -1,0 +1,288 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Google Trends Scraper: Daily Trending Searches &amp; Keywords</title>
+  <meta name="description" content="Scrape real-time Google Trends daily trending searches across any country, Knowledge Graph autocomplete topics, plus Hacker News &amp; Wikipedia pageview velocity — no browser or API key needed. Export structured JSON/CSV with $0 start fee and $0.001/trend ($1/1K)." />
+  <link rel="canonical" href="https://craftcamp1.github.io/apify-mcp-servers/actors/google-trends-fast-scraper.html" />
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="CraftCamp1 Apify Web Scrapers &amp; MCP Servers" />
+  <meta property="og:locale" content="en_US" />
+  <meta property="og:title" content="Google Trends Scraper: Daily Trending Searches &amp; Keywords" />
+  <meta property="og:description" content="Scrape real-time Google Trends daily trending searches across any country, Knowledge Graph autocomplete topics, plus Hacker News &amp; Wikipedia pageview velocity — no browser or API key needed. Export structured JSON/CSV with $0 start fee and $0.001/trend ($1/1K)." />
+  <meta property="og:url" content="https://craftcamp1.github.io/apify-mcp-servers/actors/google-trends-fast-scraper.html" />
+  <meta property="og:image" content="https://craftcamp1.github.io/apify-mcp-servers/og-card.png" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:image:alt" content="Google Trends Scraper: Daily Trending Searches &amp; Keywords" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Google Trends Scraper: Daily Trending Searches &amp; Keywords" />
+  <meta name="twitter:description" content="Scrape real-time Google Trends daily trending searches across any country, Knowledge Graph autocomplete topics, plus Hacker News &amp; Wikipedia pageview velocity — no browser or API key needed. Export structured JSON/CSV with $0 start fee and $0.001/trend ($1/1K)." />
+  <meta name="twitter:image" content="https://craftcamp1.github.io/apify-mcp-servers/og-card.png" />
+  <link rel="stylesheet" href="../style.css" />
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "SoftwareApplication",
+      "name": "Google Trends Scraper: Daily Trending Searches & Keywords",
+      "applicationCategory": "BusinessApplication",
+      "operatingSystem": "Web, Cloud (Apify REST API & Console)",
+      "url": "https://craftcamp1.github.io/apify-mcp-servers/actors/google-trends-fast-scraper.html",
+      "downloadUrl": "https://apify.com/salmon_chaparral/google-trends-fast-scraper",
+      "installUrl": "https://console.apify.com/actors/6OEAOwIJVmIgVJnsk/input",
+      "softwareVersion": "1.0.0",
+      "description": "Scrape real-time Google Trends daily trending searches across any country, Knowledge Graph autocomplete topics, plus Hacker News & Wikipedia pageview velocity — no browser or API key needed. Export structured JSON/CSV with $0 start fee and $0.001/trend ($1/1K).",
+      "author": {
+        "@type": "Organization",
+        "name": "CraftCamp1",
+        "url": "https://github.com/CraftCamp1"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "CraftCamp1",
+        "url": "https://github.com/CraftCamp1"
+      },
+      "featureList": [
+        "Google Trends US Daily Trending Searches & News JSON API (google-trends-us-daily-trending-searches)",
+        "Multi-Country Google Trends Daily Searches API (US/UK/DE) (google-trends-multi-country-global-tracker)",
+        "Keyword Velocity API: Google Autocomplete, HN & Wikipedia (keyword-autocomplete-hn-wikipedia-velocity)"
+      ],
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "USD",
+        "availability": "https://schema.org/InStock",
+        "description": "$0.001 per daily trend or keyword velocity record ($1.00/1K records); $0 Actor start fee, $5/month free Apify credit; empty results, invalid geo codes, and upstream errors are never charged."
+      }
+    },
+    {
+      "@type": "ItemList",
+      "name": "Google Trends Scraper: Daily Trending Searches & Keywords — Public Apify Saved Tasks (3)",
+      "numberOfItems": 3,
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Google Trends US Daily Trending Searches & News JSON API",
+          "url": "https://apify.com/salmon_chaparral/google-trends-fast-scraper/examples/google-trends-us-daily-trending-searches"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Multi-Country Google Trends Daily Searches API (US/UK/DE)",
+          "url": "https://apify.com/salmon_chaparral/google-trends-fast-scraper/examples/google-trends-multi-country-global-tracker"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Keyword Velocity API: Google Autocomplete, HN & Wikipedia",
+          "url": "https://apify.com/salmon_chaparral/google-trends-fast-scraper/examples/keyword-autocomplete-hn-wikipedia-velocity"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Can I monitor multiple countries in a single run?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. Pass geos as an array of ISO-2 country codes (for example [\"US\", \"GB\", \"DE\"]) to fetch daily trending searches and linked news stories in parallel."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Is this an Apify RUN Actor or a Standby MCP server?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "It is a pure-HTTP Apify RUN Actor (usesStandbyMode: false). Launch it from Apify Console, pre-built Saved Tasks, or synchronously via POST /v2/acts/salmon_chaparral~google-trends-fast-scraper/run-sync-get-dataset-items."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What enrichment signals are included for seed keywords?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Each keyword can be enriched with Google Trends Knowledge Graph autocomplete entities, 30-day Hacker News Algolia discussion velocity, and 14-day Wikipedia pageview momentum."
+          }
+        }
+      ]
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Apify Web Scrapers & MCP Servers",
+          "item": "https://craftcamp1.github.io/apify-mcp-servers/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Google Trends Scraper: Daily Trending Searches & Keywords",
+          "item": "https://craftcamp1.github.io/apify-mcp-servers/actors/google-trends-fast-scraper.html"
+        }
+      ]
+    }
+  ]
+}
+  </script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="wrap">
+      <nav class="breadcrumb" aria-label="Breadcrumb">
+        <a href="../">&larr; All Apify Scrapers &amp; MCP Servers</a> &middot;
+        <a href="../#scraper-actors">Pure-HTTP Scrapers</a> &middot;
+        <a href="../llms.txt">llms.txt</a> &middot;
+        <a href="../llms-full.txt">llms-full.txt</a>
+      </nav>
+      <div class="eyebrow">Pure-HTTP Apify Store RUN Actor &middot; Categories: <code>SEO_TOOLS, NEWS, MARKETING</code> &middot; Non-MCP REST API</div>
+      <h1>Google Trends Scraper: Daily Trending Searches &amp; Keywords</h1>
+      <p class="lead">Scrape real-time Google Trends daily trending searches across any country, Knowledge Graph autocomplete topics, plus Hacker News &amp; Wikipedia pageview velocity — no browser or API key needed. Export structured JSON/CSV with $0 start fee and $0.001/trend ($1/1K).</p>
+      <div class="header-actions">
+        <a class="btn btn-primary" href="https://console.apify.com/actors/6OEAOwIJVmIgVJnsk/input" target="_blank" rel="noopener">Run in Console &rarr;</a>
+        <a class="btn btn-secondary" href="https://apify.com/salmon_chaparral/google-trends-fast-scraper" target="_blank" rel="noopener">Open on Apify Store</a>
+        <a class="btn btn-secondary" href="#saved-tasks">Public Saved Tasks (3)</a>
+        <a class="btn btn-secondary" href="https://github.com/CraftCamp1/apify-mcp-servers" target="_blank" rel="noopener">GitHub Repo</a>
+      </div>
+    </div>
+  </header>
+
+  <main class="wrap page-main">
+    <section class="panel">
+      <h2>REST API Endpoint &amp; Pricing</h2>
+      <p><strong>Synchronous Dataset API (<code>POST</code> with Bearer token):</strong></p>
+      <div class="endpoint"><code>https://api.apify.com/v2/acts/salmon_chaparral~google-trends-fast-scraper/run-sync-get-dataset-items</code></div>
+      <p class="note" style="margin-top:12px;"><strong>Execution Mode:</strong> Pure-HTTP Apify RUN Actor (<code>usesStandbyMode: false</code>, 256 MB RAM, zero headless browser). Run directly in <a href="https://console.apify.com/actors/6OEAOwIJVmIgVJnsk/input" target="_blank" rel="noopener">Apify Console</a>, via Saved Tasks below, or via the Apify REST API.</p>
+      <p class="note" style="margin-top:8px;"><strong>Pay-Per-Event Pricing:</strong> $0.001 per daily trend or keyword velocity record ($1.00/1K records); $0 Actor start fee, $5/month free Apify credit; empty results, invalid geo codes, and upstream errors are never charged.</p>
+    </section>
+
+    <section class="panel" id="input-schema">
+      <h2>Key Input Parameters</h2>
+      <div class="table-wrap">
+        <table class="tool-table">
+          <thead>
+            <tr><th>Field</th><th>Type &amp; Default</th><th>Description</th></tr>
+          </thead>
+          <tbody>
+          <tr><td><code>geo</code></td><td><code>string</code> (default: <code>&quot;US&quot;</code>)</td><td>Two-letter country code for Google Trends daily RSS feed (e.g. US, GB, DE, JP, IN, CA, AU).</td></tr>
+          <tr><td><code>geos</code></td><td><code>array</code> (default: <code>[]</code>)</td><td>Optional list of ISO-2 country codes to scrape in parallel (e.g. [&quot;US&quot;, &quot;GB&quot;, &quot;DE&quot;]). When provided, overrides single geo.</td></tr>
+          <tr><td><code>keywords</code></td><td><code>array</code> (default: <code>[&quot;ai agents&quot;,&quot;apify&quot;]</code>)</td><td>Keywords to enrich with Google Trends autocomplete entities, Hacker News Algolia discussion velocity, and Wikipedia 14-day pageview momentum.</td></tr>
+          <tr><td><code>hl</code></td><td><code>string</code> (default: <code>&quot;en-US&quot;</code>)</td><td>Locale parameter for Google Trends autocomplete (e.g. en-US, en-GB, de-DE).</td></tr>
+          <tr><td><code>includeDailyTrends</code></td><td><code>boolean</code> (default: <code>true</code>)</td><td>Fetch live Google Trends daily trending searches and linked news articles for each geo.</td></tr>
+          <tr><td><code>includeAutocomplete</code></td><td><code>boolean</code> (default: <code>true</code>)</td><td>Fetch Knowledge Graph topic entities from Google Trends autocomplete for each keyword.</td></tr>
+          <tr><td><code>includeHnVelocity</code></td><td><code>boolean</code> (default: <code>true</code>)</td><td>Enrich keywords with 30-day Hacker News story mentions, points, and top discussion link.</td></tr>
+          <tr><td><code>includeWikiPageviews</code></td><td><code>boolean</code> (default: <code>true</code>)</td><td>Enrich keywords with 14-day English Wikipedia pageviews and 7d-over-7d momentum percentage.</td></tr>
+          <tr><td><code>maxTrendsPerGeo</code></td><td><code>integer</code> (default: <code>20</code>)</td><td>Maximum number of daily trend items to return per country (1-50).</td></tr>
+          <tr><td><code>requestTimeoutSecs</code></td><td><code>integer</code> (default: <code>15</code>)</td><td>Per-HTTP request timeout in seconds (5-30).</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <section class="panel" id="api-examples">
+      <h2>Copy-Paste REST API Examples</h2>
+      <h3>curl</h3>
+      <pre><code>curl -sS -X POST \
+  "https://api.apify.com/v2/acts/salmon_chaparral~google-trends-fast-scraper/run-sync-get-dataset-items" \
+  -H "Authorization: Bearer $APIFY_TOKEN" \
+  -H "Content-Type: application/json" \
+  -d '{&quot;geo&quot;:&quot;US&quot;,&quot;keywords&quot;:[&quot;ai agents&quot;,&quot;apify&quot;],&quot;includeDailyTrends&quot;:true,&quot;includeAutocomplete&quot;:true,&quot;includeHnVelocity&quot;:true,&quot;includeWikiPageviews&quot;:true,&quot;maxTrendsPerGeo&quot;:20}'</code></pre>
+
+      <h3>Node.js (&gt;= 20, zero dependencies)</h3>
+      <pre><code>const res = await fetch("https://api.apify.com/v2/acts/salmon_chaparral~google-trends-fast-scraper/run-sync-get-dataset-items", {
+  method: "POST",
+  headers: {
+    Authorization: `Bearer ${process.env.APIFY_TOKEN}`,
+    "Content-Type": "application/json",
+  },
+  body: JSON.stringify({
+    &quot;geo&quot;: &quot;US&quot;,
+    &quot;keywords&quot;: [
+      &quot;ai agents&quot;,
+      &quot;apify&quot;
+    ],
+    &quot;includeDailyTrends&quot;: true,
+    &quot;includeAutocomplete&quot;: true,
+    &quot;includeHnVelocity&quot;: true,
+    &quot;includeWikiPageviews&quot;: true,
+    &quot;maxTrendsPerGeo&quot;: 20
+  }),
+});
+const items = await res.json();
+console.log(items.length, items[0]);</code></pre>
+
+      <h3>Python (<code>requests</code>)</h3>
+      <pre><code>import os, requests
+
+resp = requests.post(
+    "https://api.apify.com/v2/acts/salmon_chaparral~google-trends-fast-scraper/run-sync-get-dataset-items",
+    headers={"Authorization": f"Bearer {os.environ['APIFY_TOKEN']}"},
+    json={
+      &quot;geo&quot;: &quot;US&quot;,
+      &quot;keywords&quot;: [
+        &quot;ai agents&quot;,
+        &quot;apify&quot;
+      ],
+      &quot;includeDailyTrends&quot;: True,
+      &quot;includeAutocomplete&quot;: True,
+      &quot;includeHnVelocity&quot;: True,
+      &quot;includeWikiPageviews&quot;: True,
+      &quot;maxTrendsPerGeo&quot;: 20
+    },
+    timeout=120,
+)
+resp.raise_for_status()
+items = resp.json()
+print(len(items), items[0])</code></pre>
+    </section>
+
+    <section class="panel" id="saved-tasks">
+      <h2>Ready-to-Run Public Apify Saved Tasks (3)</h2>
+      <p class="note">Pre-configured public Apify Store tasks you can launch in one click or invoke via REST API:</p>
+      <ul class="task-list">
+        <li><a href="https://apify.com/salmon_chaparral/google-trends-fast-scraper/examples/google-trends-us-daily-trending-searches" target="_blank" rel="noopener">Google Trends US Daily Trending Searches &amp; News JSON API</a></li>
+        <li><a href="https://apify.com/salmon_chaparral/google-trends-fast-scraper/examples/google-trends-multi-country-global-tracker" target="_blank" rel="noopener">Multi-Country Google Trends Daily Searches API (US/UK/DE)</a></li>
+        <li><a href="https://apify.com/salmon_chaparral/google-trends-fast-scraper/examples/keyword-autocomplete-hn-wikipedia-velocity" target="_blank" rel="noopener">Keyword Velocity API: Google Autocomplete, HN &amp; Wikipedia</a></li>
+      </ul>
+    </section>
+
+    <section class="panel">
+      <h2>FAQ</h2>
+      <details class="faq-item"><summary>Can I monitor multiple countries in a single run?</summary><p>Yes. Pass geos as an array of ISO-2 country codes (for example [&quot;US&quot;, &quot;GB&quot;, &quot;DE&quot;]) to fetch daily trending searches and linked news stories in parallel.</p></details>
+      <details class="faq-item"><summary>Is this an Apify RUN Actor or a Standby MCP server?</summary><p>It is a pure-HTTP Apify RUN Actor (usesStandbyMode: false). Launch it from Apify Console, pre-built Saved Tasks, or synchronously via POST /v2/acts/salmon_chaparral~google-trends-fast-scraper/run-sync-get-dataset-items.</p></details>
+      <details class="faq-item"><summary>What enrichment signals are included for seed keywords?</summary><p>Each keyword can be enriched with Google Trends Knowledge Graph autocomplete entities, 30-day Hacker News Algolia discussion velocity, and 14-day Wikipedia pageview momentum.</p></details>
+    </section>
+
+    <section class="panel">
+      <h2>More Pure-HTTP Apify Store Scrapers</h2>
+      <div class="sibling-links">
+        <a href="./youtube-transcript-scraper.html">YouTube Transcript Scraper API: Subtitles, SRT &amp; AI Markdown</a>
+        <a href="./website-markdown-rag-crawler.html">Website Content Crawler to Markdown: Docs, Sitemaps &amp; RAG</a>
+        <a href="./youtube-channel-video-scraper.html">YouTube Channel Scraper: Videos, Playlists, Views &amp; Stats</a>
+        <a href="./keyword-autocomplete-scraper.html">Google Autocomplete Scraper: Keyword Suggestions &amp; YouTube</a>
+        <a href="../">&larr; All 10 Hosted Remote MCP Servers</a>
+      </div>
+    </section>
+    <!-- GEMININEON-CROSS-LINK -->
+    <section class="cross-promo" aria-label="GeminiNeon JetBrains Marketplace Plugins">
+      <div class="cross-promo-copy">
+        <div class="cross-promo-kicker">Sibling Developer Tools &middot; GeminiNeon</div>
+        <h2>Building in IntelliJ IDEA, WebStorm, PyCharm, GoLand, or Rider?</h2>
+        <p>Explore our <strong>41 offline, pure-JVM JetBrains Marketplace plugins</strong> for OpenAPI, Docker/K8s, Terraform, CloudFormation, CI/CD, and security linting &mdash; free core tier + 30-day Pro trial.</p>
+      </div>
+      <a class="btn btn-primary" href="https://craftcamp1.github.io/geminineon-jetbrains-plugins/" target="_blank" rel="noopener">Browse 41 JetBrains Plugins &rarr;</a>
+    </section>
+  </main>
+
+  <footer class="site-footer wrap">
+    <span>Published by <a href="https://github.com/CraftCamp1">CraftCamp1</a> &middot; <a href="../">Hub</a> &middot; <a href="../llms.txt">llms.txt</a> &middot; <a href="../llms-full.txt">llms-full.txt</a> &middot; <a href="../sitemap.xml">sitemap.xml</a> &middot; <a href="https://craftcamp1.github.io/geminineon-jetbrains-plugins/" target="_blank" rel="noopener">GeminiNeon JetBrains Plugins (41)</a></span>
+  </footer>
+</body>
+</html>

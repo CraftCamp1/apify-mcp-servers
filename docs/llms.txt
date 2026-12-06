@@ -17,10 +17,10 @@
 - [Shopify Store Leads Scraper: Products, Apps, Emails & API + MCP Starter](https://craftcamp1.github.io/apify-mcp-servers/templates/shopify-store-intel-starter.html) (`templates/shopify-store-intel/`: zero-auth Node.js demo + 1-click Claude Desktop, Cursor, Windsurf, VS Code, Cline, Claude Code, n8n, LangChain, CrewAI, OpenAI Agents SDK setups)
 - [llms.txt & AI Crawler Checker: GPTBot, ClaudeBot, Readiness + MCP Starter](https://craftcamp1.github.io/apify-mcp-servers/templates/seo-llms-auditor-starter.html) (`templates/seo-llms-auditor/`: zero-auth Node.js demo + 1-click Claude Desktop, Cursor, Windsurf, VS Code, Cline, Claude Code, n8n, LangChain, CrewAI, OpenAI Agents SDK setups)
 - [Domain & Company Enricher: Emails, Phones, DNS & Tech + MCP Starter](https://craftcamp1.github.io/apify-mcp-servers/templates/domain-contact-tech-enricher-starter.html) (`templates/domain-contact-tech-enricher/`: zero-auth Node.js demo + 1-click Claude Desktop, Cursor, Windsurf, VS Code, Cline, Claude Code, n8n, LangChain, CrewAI, OpenAI Agents SDK setups)
-- [App Store Reviews & Google Play Scraper: iOS/Android & ASO + MCP Starter](https://craftcamp1.github.io/apify-mcp-servers/templates/mobile-app-store-intel-starter.html) (`templates/mobile-app-store-intel/`: zero-auth Node.js demo + 1-click Claude Desktop, Cursor, Windsurf, VS Code, Cline, Claude Code, n8n, LangChain, CrewAI, OpenAI Agents SDK setups)
+- [App Store & Google Play Scraper: Reviews, Charts, iOS & ASO + MCP Starter](https://craftcamp1.github.io/apify-mcp-servers/templates/mobile-app-store-intel-starter.html) (`templates/mobile-app-store-intel/`: zero-auth Node.js demo + 1-click Claude Desktop, Cursor, Windsurf, VS Code, Cline, Claude Code, n8n, LangChain, CrewAI, OpenAI Agents SDK setups)
 - [Google News & RSS News Scraper: Feeds & Articles to Markdown + MCP Starter](https://craftcamp1.github.io/apify-mcp-servers/templates/news-rss-article-mcp-starter.html) (`templates/news-rss-article-mcp/`: zero-auth Node.js demo + 1-click Claude Desktop, Cursor, Windsurf, VS Code, Cline, Claude Code, n8n, LangChain, CrewAI, OpenAI Agents SDK setups)
 - [Substack Scraper & Podcast Scraper: Posts, RSS & Host Emails + MCP Starter](https://craftcamp1.github.io/apify-mcp-servers/templates/substack-podcast-intel-starter.html) (`templates/substack-podcast-intel/`: zero-auth Node.js demo + 1-click Claude Desktop, Cursor, Windsurf, VS Code, Cline, Claude Code, n8n, LangChain, CrewAI, OpenAI Agents SDK setups)
-- [Chrome Extension Scraper: Web Store, Firefox, VS Code & WP + MCP Starter](https://craftcamp1.github.io/apify-mcp-servers/templates/extension-plugin-intel-starter.html) (`templates/extension-plugin-intel/`: zero-auth Node.js demo + 1-click Claude Desktop, Cursor, Windsurf, VS Code, Cline, Claude Code, n8n, LangChain, CrewAI, OpenAI Agents SDK setups)
+- [Chrome Web Store Scraper: Extensions, Firefox, VS Code & WP + MCP Starter](https://craftcamp1.github.io/apify-mcp-servers/templates/extension-plugin-intel-starter.html) (`templates/extension-plugin-intel/`: zero-auth Node.js demo + 1-click Claude Desktop, Cursor, Windsurf, VS Code, Cline, Claude Code, n8n, LangChain, CrewAI, OpenAI Agents SDK setups)
 
 ## Developer Guides (15)
 
@@ -112,7 +112,7 @@
   - [robots.txt AI Bot Policy Checker (GPTBot & ClaudeBot)](https://apify.com/salmon_chaparral/seo-llms-auditor/examples/robots-txt-ai-bot-policy-checker)
   - [Meta Tags, Canonical URL & OpenGraph SEO Checker API](https://apify.com/salmon_chaparral/seo-llms-auditor/examples/meta-tags-canonical-opengraph-checker)
 
-### 5. App Store Reviews & Google Play Scraper: iOS/Android & ASO
+### 5. App Store & Google Play Scraper: Reviews, Charts, iOS & ASO
 - Docs Page: https://craftcamp1.github.io/apify-mcp-servers/servers/mobile-app-store-intel.html
 - 1-Click Console Run: https://console.apify.com/actors/Btx9uMGL3PJlYNTKj/input
 - Apify Store: https://apify.com/salmon_chaparral/mobile-app-store-intel
@@ -188,7 +188,7 @@
   - [Podcast RSS Host Email Finder & Episode Scraper API](https://apify.com/salmon_chaparral/substack-podcast-intel/examples/podcast-rss-host-email-contacts-finder)
   - [Apple Podcasts Top Charts & Show Rankings Scraper](https://apify.com/salmon_chaparral/substack-podcast-intel/examples/apple-podcasts-top-charts-scraper)
 
-### 10. Chrome Extension Scraper: Web Store, Firefox, VS Code & WP
+### 10. Chrome Web Store Scraper: Extensions, Firefox, VS Code & WP
 - Docs Page: https://craftcamp1.github.io/apify-mcp-servers/servers/extension-plugin-intel.html
 - 1-Click Console Run: https://console.apify.com/actors/lqy7ad8dPDMPsAHWm/input
 - Apify Store: https://apify.com/salmon_chaparral/extension-plugin-intel
@@ -202,6 +202,74 @@
   - [Chrome Web Store, VS Code & WordPress Plugin Scraper](https://apify.com/salmon_chaparral/extension-plugin-intel/examples/chrome-vscode-wordpress-plugin-search)
   - [Chrome Web Store & Firefox Add-on Reviews Scraper](https://apify.com/salmon_chaparral/extension-plugin-intel/examples/chrome-firefox-extension-reviews-scraper)
   - [Chrome, Firefox, VS Code & WordPress Plugin Details API](https://apify.com/salmon_chaparral/extension-plugin-intel/examples/chrome-extension-details-installs-extractor)
+
+## Pure-HTTP Apify Store Scraper Actors (5 Actors, 14 Public Saved Tasks — REST API & Console, Non-MCP)
+
+> Dedicated pure-HTTP Apify RUN scrapers (`usesStandbyMode: false`, 256MB RAM, zero browser). Invoke via 1-click Apify Console, pre-configured public Saved Tasks, or synchronous REST (`POST https://api.apify.com/v2/acts/salmon_chaparral~<slug>/run-sync-get-dataset-items`). These 5 actors are pure RUN scrapers and do not expose Standby `/mcp` endpoints.
+
+### 1. YouTube Transcript Scraper API: Subtitles, SRT & AI Markdown
+- Docs Page: https://craftcamp1.github.io/apify-mcp-servers/actors/youtube-transcript-scraper.html
+- 1-Click Console Run: https://console.apify.com/actors/CAXlffv2WMpuUDgdM/input
+- Apify Store: https://apify.com/salmon_chaparral/youtube-transcript-scraper
+- Sync REST API: `https://api.apify.com/v2/acts/salmon_chaparral~youtube-transcript-scraper/run-sync-get-dataset-items`
+- Execution Mode: Pure-HTTP RUN Actor (`usesStandbyMode: false`, non-MCP)
+- Apify Store Categories: `SOCIAL_MEDIA`, `VIDEOS`, `AI`
+- Pricing (PPE): $0 start fee · $0.002/transcript ($2.00/1K transcripts)
+- Apify Saved Task Examples (2):
+  - [YouTube Transcript to Clean AI Markdown & RAG Chunks API](https://apify.com/salmon_chaparral/youtube-transcript-scraper/examples/youtube-video-transcript-rag-markdown)
+  - [Bulk YouTube SRT Subtitles & Timed Captions Scraper API](https://apify.com/salmon_chaparral/youtube-transcript-scraper/examples/youtube-bulk-srt-subtitles-extractor)
+
+### 2. Website Content Crawler to Markdown: Docs, Sitemaps & RAG
+- Docs Page: https://craftcamp1.github.io/apify-mcp-servers/actors/website-markdown-rag-crawler.html
+- 1-Click Console Run: https://console.apify.com/actors/7IAeONVOMutndReP6/input
+- Apify Store: https://apify.com/salmon_chaparral/website-markdown-rag-crawler
+- Sync REST API: `https://api.apify.com/v2/acts/salmon_chaparral~website-markdown-rag-crawler/run-sync-get-dataset-items`
+- Execution Mode: Pure-HTTP RUN Actor (`usesStandbyMode: false`, non-MCP)
+- Apify Store Categories: `AI`, `DEVELOPER_TOOLS`, `AUTOMATION`
+- Pricing (PPE): $0 start fee · $0.001/page ($1.00/1K pages)
+- Apify Saved Task Examples (3):
+  - [Docs & llms.txt to Clean Markdown & LLM RAG Chunker API](https://apify.com/salmon_chaparral/website-markdown-rag-crawler/examples/docs-llms-txt-to-rag-markdown-chunks)
+  - [Sitemap.xml Website to Clean GFM Markdown Crawler API](https://apify.com/salmon_chaparral/website-markdown-rag-crawler/examples/sitemap-xml-website-to-markdown-crawler)
+  - [Bulk Webpage URLs to Clean LLM Markdown & Metadata API](https://apify.com/salmon_chaparral/website-markdown-rag-crawler/examples/bulk-webpages-to-llm-markdown-extractor)
+
+### 3. YouTube Channel Scraper: Videos, Playlists, Views & Stats
+- Docs Page: https://craftcamp1.github.io/apify-mcp-servers/actors/youtube-channel-video-scraper.html
+- 1-Click Console Run: https://console.apify.com/actors/kzc9EpOcsagyOVL92/input
+- Apify Store: https://apify.com/salmon_chaparral/youtube-channel-video-scraper
+- Sync REST API: `https://api.apify.com/v2/acts/salmon_chaparral~youtube-channel-video-scraper/run-sync-get-dataset-items`
+- Execution Mode: Pure-HTTP RUN Actor (`usesStandbyMode: false`, non-MCP)
+- Apify Store Categories: `SOCIAL_MEDIA`, `VIDEOS`, `LEAD_GENERATION`
+- Pricing (PPE): $0 start fee · $0.0005/video ($0.50/1K videos)
+- Apify Saved Task Examples (3):
+  - [YouTube Channel Latest Videos, Views & Likes Scraper API](https://apify.com/salmon_chaparral/youtube-channel-video-scraper/examples/youtube-channel-latest-videos-monitor)
+  - [YouTube Playlist Video URLs, Views & Duration Scraper](https://apify.com/salmon_chaparral/youtube-channel-video-scraper/examples/youtube-playlist-videos-metadata-extractor)
+  - [Bulk YouTube Video Metadata, Views & Duration Scraper](https://apify.com/salmon_chaparral/youtube-channel-video-scraper/examples/youtube-bulk-video-stats-metadata-api)
+
+### 4. Google Trends Scraper: Daily Trending Searches & Keywords
+- Docs Page: https://craftcamp1.github.io/apify-mcp-servers/actors/google-trends-fast-scraper.html
+- 1-Click Console Run: https://console.apify.com/actors/6OEAOwIJVmIgVJnsk/input
+- Apify Store: https://apify.com/salmon_chaparral/google-trends-fast-scraper
+- Sync REST API: `https://api.apify.com/v2/acts/salmon_chaparral~google-trends-fast-scraper/run-sync-get-dataset-items`
+- Execution Mode: Pure-HTTP RUN Actor (`usesStandbyMode: false`, non-MCP)
+- Apify Store Categories: `SEO_TOOLS`, `NEWS`, `MARKETING`
+- Pricing (PPE): $0 start fee · $0.001/trend ($1.00/1K records)
+- Apify Saved Task Examples (3):
+  - [Google Trends US Daily Trending Searches & News JSON API](https://apify.com/salmon_chaparral/google-trends-fast-scraper/examples/google-trends-us-daily-trending-searches)
+  - [Multi-Country Google Trends Daily Searches API (US/UK/DE)](https://apify.com/salmon_chaparral/google-trends-fast-scraper/examples/google-trends-multi-country-global-tracker)
+  - [Keyword Velocity API: Google Autocomplete, HN & Wikipedia](https://apify.com/salmon_chaparral/google-trends-fast-scraper/examples/keyword-autocomplete-hn-wikipedia-velocity)
+
+### 5. Google Autocomplete Scraper: Keyword Suggestions & YouTube
+- Docs Page: https://craftcamp1.github.io/apify-mcp-servers/actors/keyword-autocomplete-scraper.html
+- 1-Click Console Run: https://console.apify.com/actors/NINMXuG3irrGyiGyq/input
+- Apify Store: https://apify.com/salmon_chaparral/keyword-autocomplete-scraper
+- Sync REST API: `https://api.apify.com/v2/acts/salmon_chaparral~keyword-autocomplete-scraper/run-sync-get-dataset-items`
+- Execution Mode: Pure-HTTP RUN Actor (`usesStandbyMode: false`, non-MCP)
+- Apify Store Categories: `SEO_TOOLS`, `MARKETING`, `BUSINESS`
+- Pricing (PPE): $0 start fee · $0.0005/suggestion ($0.50/1K suggestions)
+- Apify Saved Task Examples (3):
+  - [Multi-Engine SEO Keyword Autocomplete API (Google/Bing)](https://apify.com/salmon_chaparral/keyword-autocomplete-scraper/examples/multi-engine-seo-keyword-suggestions-api)
+  - [Google & YouTube Question & Comparison Keywords Scraper](https://apify.com/salmon_chaparral/keyword-autocomplete-scraper/examples/google-youtube-questions-comparison-keywords)
+  - [Amazon & Google A-Z Long-Tail Buyer Keywords Scraper API](https://apify.com/salmon_chaparral/keyword-autocomplete-scraper/examples/amazon-ecommerce-az-longtail-keywords-scraper)
 
 ## Quick Connect
 

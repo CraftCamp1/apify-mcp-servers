@@ -52,8 +52,8 @@ export const SERVERS = {
     tools: ['audit_page_seo', 'audit_ai_readiness', 'extract_sitemap_urls'],
   },
   'mobile-app-store-intel': {
-    title: 'App Store Reviews & Google Play Scraper: iOS/Android & ASO',
-    categories: ['DEVELOPER_TOOLS', 'LEAD_GENERATION', 'SEO_TOOLS'],
+    title: 'App Store & Google Play Scraper: Reviews, Charts, iOS & ASO',
+    categories: ['DEVELOPER_TOOLS', 'ECOMMERCE', 'AUTOMATION'],
     description: 'Search Apple App Store and Google Play, fetch app profiles, extract filtered reviews, and pull top country charts.',
     oauthUrl: 'https://mcp.apify.com/?tools=salmon_chaparral/mobile-app-store-intel',
     standbyUrl: 'https://salmon-chaparral--mobile-app-store-intel.apify.actor/mcp',
@@ -107,7 +107,7 @@ export const SERVERS = {
     tools: ['search_substack_publications', 'get_substack_posts', 'search_podcasts_with_contacts', 'get_podcast_reviews_and_charts'],
   },
   'extension-plugin-intel': {
-    title: 'Chrome Extension Scraper: Web Store, Firefox, VS Code & WP',
+    title: 'Chrome Web Store Scraper: Extensions, Firefox, VS Code & WP',
     categories: ['DEVELOPER_TOOLS', 'AUTOMATION', 'ECOMMERCE'],
     description: 'Search and profile extensions/plugins across Chrome Web Store, Firefox AMO, VS Code Marketplace, and WordPress.org with reviews and niche scores.',
     oauthUrl: 'https://mcp.apify.com/?tools=salmon_chaparral/extension-plugin-intel',
@@ -116,6 +116,154 @@ export const SERVERS = {
     consoleUrl: 'https://console.apify.com/actors/lqy7ad8dPDMPsAHWm/input',
     glamaUrl: 'https://glama.ai/mcp/connectors/io.github.CraftCamp1/extension-plugin-intel',
     tools: ['search_extensions_plugins', 'get_extension_details', 'get_extension_reviews', 'compare_niche_opportunities'],
+  },
+};
+
+export const RUN_ACTORS = {
+  'youtube-transcript-scraper': {
+    actorId: 'CAXlffv2WMpuUDgdM',
+    title: 'YouTube Transcript Scraper API: Subtitles, SRT & AI Markdown',
+    categories: ['SOCIAL_MEDIA', 'VIDEOS', 'AI'],
+    mode: 'run',
+    usesStandbyMode: false,
+    pricing: '$0 start fee · $0.002/transcript ($2.00/1K)',
+    description: 'Extract clean YouTube transcripts, timestamped segments, SRT subtitles & RAG-ready Markdown chunks from bulk video URLs, IDs, Shorts, and channel RSS feeds — no browser or API key needed.',
+    storeUrl: 'https://apify.com/salmon_chaparral/youtube-transcript-scraper',
+    consoleUrl: 'https://console.apify.com/actors/CAXlffv2WMpuUDgdM/input',
+    runSyncUrl: 'https://api.apify.com/v2/acts/salmon_chaparral~youtube-transcript-scraper/run-sync-get-dataset-items',
+    docsUrl: 'https://craftcamp1.github.io/apify-mcp-servers/actors/youtube-transcript-scraper.html',
+    tasks: [
+      {
+        name: 'youtube-video-transcript-rag-markdown',
+        title: 'YouTube Transcript to Clean AI Markdown & RAG Chunks API',
+        url: 'https://apify.com/salmon_chaparral/youtube-transcript-scraper/examples/youtube-video-transcript-rag-markdown',
+      },
+      {
+        name: 'youtube-bulk-srt-subtitles-extractor',
+        title: 'Bulk YouTube SRT Subtitles & Timed Captions Scraper API',
+        url: 'https://apify.com/salmon_chaparral/youtube-transcript-scraper/examples/youtube-bulk-srt-subtitles-extractor',
+      },
+    ],
+  },
+  'website-markdown-rag-crawler': {
+    actorId: '7IAeONVOMutndReP6',
+    title: 'Website Content Crawler to Markdown: Docs, Sitemaps & RAG',
+    categories: ['AI', 'DEVELOPER_TOOLS', 'AUTOMATION'],
+    mode: 'run',
+    usesStandbyMode: false,
+    pricing: '$0 start fee · $0.001/page ($1.00/1K)',
+    description: 'Fast Website Content Crawler for websites, docs, llms.txt & sitemap.xml: extract clean GitHub-Flavored Markdown, outlines, metadata & token-sized LLM RAG chunks over pure HTTP — no browser or API key needed.',
+    storeUrl: 'https://apify.com/salmon_chaparral/website-markdown-rag-crawler',
+    consoleUrl: 'https://console.apify.com/actors/7IAeONVOMutndReP6/input',
+    runSyncUrl: 'https://api.apify.com/v2/acts/salmon_chaparral~website-markdown-rag-crawler/run-sync-get-dataset-items',
+    docsUrl: 'https://craftcamp1.github.io/apify-mcp-servers/actors/website-markdown-rag-crawler.html',
+    tasks: [
+      {
+        name: 'docs-llms-txt-to-rag-markdown-chunks',
+        title: 'Docs & llms.txt to Clean Markdown & LLM RAG Chunker API',
+        url: 'https://apify.com/salmon_chaparral/website-markdown-rag-crawler/examples/docs-llms-txt-to-rag-markdown-chunks',
+      },
+      {
+        name: 'sitemap-xml-website-to-markdown-crawler',
+        title: 'Sitemap.xml Website to Clean GFM Markdown Crawler API',
+        url: 'https://apify.com/salmon_chaparral/website-markdown-rag-crawler/examples/sitemap-xml-website-to-markdown-crawler',
+      },
+      {
+        name: 'bulk-webpages-to-llm-markdown-extractor',
+        title: 'Bulk Webpage URLs to Clean LLM Markdown & Metadata API',
+        url: 'https://apify.com/salmon_chaparral/website-markdown-rag-crawler/examples/bulk-webpages-to-llm-markdown-extractor',
+      },
+    ],
+  },
+  'youtube-channel-video-scraper': {
+    actorId: 'kzc9EpOcsagyOVL92',
+    title: 'YouTube Channel Scraper: Videos, Playlists, Views & Stats',
+    categories: ['SOCIAL_MEDIA', 'VIDEOS', 'LEAD_GENERATION'],
+    mode: 'run',
+    usesStandbyMode: false,
+    pricing: '$0 start fee · $0.0005/video ($0.50/1K)',
+    description: 'Fast pure-HTTP YouTube Channel Scraper for channels, playlists, and video metadata at 256MB RAM. Extract channel profiles, video titles, URLs, publish dates, view/like counts, durations, descriptions & thumbnails.',
+    storeUrl: 'https://apify.com/salmon_chaparral/youtube-channel-video-scraper',
+    consoleUrl: 'https://console.apify.com/actors/kzc9EpOcsagyOVL92/input',
+    runSyncUrl: 'https://api.apify.com/v2/acts/salmon_chaparral~youtube-channel-video-scraper/run-sync-get-dataset-items',
+    docsUrl: 'https://craftcamp1.github.io/apify-mcp-servers/actors/youtube-channel-video-scraper.html',
+    tasks: [
+      {
+        name: 'youtube-channel-latest-videos-monitor',
+        title: 'YouTube Channel Latest Videos, Views & Likes Scraper API',
+        url: 'https://apify.com/salmon_chaparral/youtube-channel-video-scraper/examples/youtube-channel-latest-videos-monitor',
+      },
+      {
+        name: 'youtube-playlist-videos-metadata-extractor',
+        title: 'YouTube Playlist Video URLs, Views & Duration Scraper',
+        url: 'https://apify.com/salmon_chaparral/youtube-channel-video-scraper/examples/youtube-playlist-videos-metadata-extractor',
+      },
+      {
+        name: 'youtube-bulk-video-stats-metadata-api',
+        title: 'Bulk YouTube Video Metadata, Views & Duration Scraper',
+        url: 'https://apify.com/salmon_chaparral/youtube-channel-video-scraper/examples/youtube-bulk-video-stats-metadata-api',
+      },
+    ],
+  },
+  'google-trends-fast-scraper': {
+    actorId: '6OEAOwIJVmIgVJnsk',
+    title: 'Google Trends Scraper: Daily Trending Searches & Keywords',
+    categories: ['SEO_TOOLS', 'NEWS', 'MARKETING'],
+    mode: 'run',
+    usesStandbyMode: false,
+    pricing: '$0 start fee · $0.001/trend ($1.00/1K)',
+    description: 'Scrape real-time Google Trends daily trending searches across any country, Knowledge Graph autocomplete topics, plus Hacker News & Wikipedia pageview velocity — no browser or API key needed.',
+    storeUrl: 'https://apify.com/salmon_chaparral/google-trends-fast-scraper',
+    consoleUrl: 'https://console.apify.com/actors/6OEAOwIJVmIgVJnsk/input',
+    runSyncUrl: 'https://api.apify.com/v2/acts/salmon_chaparral~google-trends-fast-scraper/run-sync-get-dataset-items',
+    docsUrl: 'https://craftcamp1.github.io/apify-mcp-servers/actors/google-trends-fast-scraper.html',
+    tasks: [
+      {
+        name: 'google-trends-us-daily-trending-searches',
+        title: 'Google Trends US Daily Trending Searches & News JSON API',
+        url: 'https://apify.com/salmon_chaparral/google-trends-fast-scraper/examples/google-trends-us-daily-trending-searches',
+      },
+      {
+        name: 'google-trends-multi-country-global-tracker',
+        title: 'Multi-Country Google Trends Daily Searches API (US/UK/DE)',
+        url: 'https://apify.com/salmon_chaparral/google-trends-fast-scraper/examples/google-trends-multi-country-global-tracker',
+      },
+      {
+        name: 'keyword-autocomplete-hn-wikipedia-velocity',
+        title: 'Keyword Velocity API: Google Autocomplete, HN & Wikipedia',
+        url: 'https://apify.com/salmon_chaparral/google-trends-fast-scraper/examples/keyword-autocomplete-hn-wikipedia-velocity',
+      },
+    ],
+  },
+  'keyword-autocomplete-scraper': {
+    actorId: 'NINMXuG3irrGyiGyq',
+    title: 'Google Autocomplete Scraper: Keyword Suggestions & YouTube',
+    categories: ['SEO_TOOLS', 'MARKETING', 'BUSINESS'],
+    mode: 'run',
+    usesStandbyMode: false,
+    pricing: '$0 start fee · $0.0005/suggestion ($0.50/1K)',
+    description: 'Google Autocomplete & multi-engine keyword suggestions scraper across Google, YouTube, Bing, Amazon & DuckDuckGo in any country/language — no browser or API key needed.',
+    storeUrl: 'https://apify.com/salmon_chaparral/keyword-autocomplete-scraper',
+    consoleUrl: 'https://console.apify.com/actors/NINMXuG3irrGyiGyq/input',
+    runSyncUrl: 'https://api.apify.com/v2/acts/salmon_chaparral~keyword-autocomplete-scraper/run-sync-get-dataset-items',
+    docsUrl: 'https://craftcamp1.github.io/apify-mcp-servers/actors/keyword-autocomplete-scraper.html',
+    tasks: [
+      {
+        name: 'multi-engine-seo-keyword-suggestions-api',
+        title: 'Multi-Engine SEO Keyword Autocomplete API (Google/Bing)',
+        url: 'https://apify.com/salmon_chaparral/keyword-autocomplete-scraper/examples/multi-engine-seo-keyword-suggestions-api',
+      },
+      {
+        name: 'google-youtube-questions-comparison-keywords',
+        title: 'Google & YouTube Question & Comparison Keywords Scraper',
+        url: 'https://apify.com/salmon_chaparral/keyword-autocomplete-scraper/examples/google-youtube-questions-comparison-keywords',
+      },
+      {
+        name: 'amazon-ecommerce-az-longtail-keywords-scraper',
+        title: 'Amazon & Google A-Z Long-Tail Buyer Keywords Scraper API',
+        url: 'https://apify.com/salmon_chaparral/keyword-autocomplete-scraper/examples/amazon-ecommerce-az-longtail-keywords-scraper',
+      },
+    ],
   },
 };
 
@@ -276,12 +424,16 @@ function printHelp() {
     '',
     'Usage:',
     '  apify-mcp-servers --list',
+    '  apify-mcp-servers --list-actors',
     '  apify-mcp-servers --config <claude|cursor|vscode|windsurf|cline> [slug|all]',
     '  APIFY_TOKEN=<token> apify-mcp-servers <slug|all> [--direct]',
     '',
-    'Available server slugs:',
+    'Available MCP server slugs (Streamable HTTP MCP):',
     ...Object.entries(SERVERS).map(([slug, info]) => `  ${slug.padEnd(30)} ${info.title}`),
-    '  all                            All 10 servers bundled on mcp.apify.com',
+    '  all                            All 10 MCP servers bundled on mcp.apify.com',
+    '',
+    'Pure-HTTP Apify Store RUN scrapers (REST API & Saved Tasks, non-MCP):',
+    ...Object.entries(RUN_ACTORS).map(([slug, info]) => `  ${slug.padEnd(30)} ${info.title}`),
   ];
   process.stdout.write(`${lines.join('\n')}\n`);
 }
@@ -333,6 +485,10 @@ async function main(argv = process.argv.slice(2)) {
   }
   if (argv.includes('--list')) {
     process.stdout.write(`${JSON.stringify(SERVERS, null, 2)}\n`);
+    return;
+  }
+  if (argv.includes('--list-actors')) {
+    process.stdout.write(`${JSON.stringify(RUN_ACTORS, null, 2)}\n`);
     return;
   }
   const cfgIdx = argv.indexOf('--config');

@@ -1,0 +1,282 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Website Content Crawler to Markdown: Docs, Sitemaps &amp; RAG</title>
+  <meta name="description" content="Fast Website Content Crawler for websites, docs, llms.txt &amp; sitemap.xml: extract clean GitHub-Flavored Markdown, outlines, metadata &amp; token-sized LLM RAG chunks over pure HTTP — no browser or API key needed. Export JSON/CSV. $0 start, $0.001/page ($1/1K)." />
+  <link rel="canonical" href="https://craftcamp1.github.io/apify-mcp-servers/actors/website-markdown-rag-crawler.html" />
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="CraftCamp1 Apify Web Scrapers &amp; MCP Servers" />
+  <meta property="og:locale" content="en_US" />
+  <meta property="og:title" content="Website Content Crawler to Markdown: Docs, Sitemaps &amp; RAG" />
+  <meta property="og:description" content="Fast Website Content Crawler for websites, docs, llms.txt &amp; sitemap.xml: extract clean GitHub-Flavored Markdown, outlines, metadata &amp; token-sized LLM RAG chunks over pure HTTP — no browser or API key needed. Export JSON/CSV. $0 start, $0.001/page ($1/1K)." />
+  <meta property="og:url" content="https://craftcamp1.github.io/apify-mcp-servers/actors/website-markdown-rag-crawler.html" />
+  <meta property="og:image" content="https://craftcamp1.github.io/apify-mcp-servers/og-card.png" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:image:alt" content="Website Content Crawler to Markdown: Docs, Sitemaps &amp; RAG" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Website Content Crawler to Markdown: Docs, Sitemaps &amp; RAG" />
+  <meta name="twitter:description" content="Fast Website Content Crawler for websites, docs, llms.txt &amp; sitemap.xml: extract clean GitHub-Flavored Markdown, outlines, metadata &amp; token-sized LLM RAG chunks over pure HTTP — no browser or API key needed. Export JSON/CSV. $0 start, $0.001/page ($1/1K)." />
+  <meta name="twitter:image" content="https://craftcamp1.github.io/apify-mcp-servers/og-card.png" />
+  <link rel="stylesheet" href="../style.css" />
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "SoftwareApplication",
+      "name": "Website Content Crawler to Markdown: Docs, Sitemaps & RAG",
+      "applicationCategory": "DeveloperApplication",
+      "operatingSystem": "Web, Cloud (Apify REST API & Console)",
+      "url": "https://craftcamp1.github.io/apify-mcp-servers/actors/website-markdown-rag-crawler.html",
+      "downloadUrl": "https://apify.com/salmon_chaparral/website-markdown-rag-crawler",
+      "installUrl": "https://console.apify.com/actors/7IAeONVOMutndReP6/input",
+      "softwareVersion": "1.0.0",
+      "description": "Fast Website Content Crawler for websites, docs, llms.txt & sitemap.xml: extract clean GitHub-Flavored Markdown, outlines, metadata & token-sized LLM RAG chunks over pure HTTP — no browser or API key needed. Export JSON/CSV. $0 start, $0.001/page ($1/1K).",
+      "author": {
+        "@type": "Organization",
+        "name": "CraftCamp1",
+        "url": "https://github.com/CraftCamp1"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "CraftCamp1",
+        "url": "https://github.com/CraftCamp1"
+      },
+      "featureList": [
+        "Docs & llms.txt to Clean Markdown & LLM RAG Chunker API (docs-llms-txt-to-rag-markdown-chunks)",
+        "Sitemap.xml Website to Clean GFM Markdown Crawler API (sitemap-xml-website-to-markdown-crawler)",
+        "Bulk Webpage URLs to Clean LLM Markdown & Metadata API (bulk-webpages-to-llm-markdown-extractor)"
+      ],
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "USD",
+        "availability": "https://schema.org/InStock",
+        "description": "$0.001 per crawled webpage ($1.00/1K pages); $0 Actor start fee, $5/month free Apify credit; failed fetches, HTTP errors, empty pages, and SSRF-blocked URLs are never charged."
+      }
+    },
+    {
+      "@type": "ItemList",
+      "name": "Website Content Crawler to Markdown: Docs, Sitemaps & RAG — Public Apify Saved Tasks (3)",
+      "numberOfItems": 3,
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Docs & llms.txt to Clean Markdown & LLM RAG Chunker API",
+          "url": "https://apify.com/salmon_chaparral/website-markdown-rag-crawler/examples/docs-llms-txt-to-rag-markdown-chunks"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Sitemap.xml Website to Clean GFM Markdown Crawler API",
+          "url": "https://apify.com/salmon_chaparral/website-markdown-rag-crawler/examples/sitemap-xml-website-to-markdown-crawler"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Bulk Webpage URLs to Clean LLM Markdown & Metadata API",
+          "url": "https://apify.com/salmon_chaparral/website-markdown-rag-crawler/examples/bulk-webpages-to-llm-markdown-extractor"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "How does Website Content Crawler discover pages on documentation sites?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "It automatically probes /llms.txt and /sitemap.xml on each seed origin and optionally follows same-origin links up to maxDepth, stripping navigation/footer boilerplate into clean GFM Markdown and RAG chunks."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Is this an Apify RUN Actor or a Standby MCP server?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "It is a pure-HTTP Apify RUN Actor (usesStandbyMode: false). Invoke it via 1-click Apify Console, pre-built Saved Tasks, or the synchronous REST endpoint POST /v2/acts/salmon_chaparral~website-markdown-rag-crawler/run-sync-get-dataset-items."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How much does it cost to crawl 1,000 documentation pages?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Pay-Per-Event pricing is $0.001 per successfully crawled page ($1.00/1K pages) with $0 start fee. Free Apify accounts ($5/month credit) cover up to 5,000 pages/month."
+          }
+        }
+      ]
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Apify Web Scrapers & MCP Servers",
+          "item": "https://craftcamp1.github.io/apify-mcp-servers/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Website Content Crawler to Markdown: Docs, Sitemaps & RAG",
+          "item": "https://craftcamp1.github.io/apify-mcp-servers/actors/website-markdown-rag-crawler.html"
+        }
+      ]
+    }
+  ]
+}
+  </script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="wrap">
+      <nav class="breadcrumb" aria-label="Breadcrumb">
+        <a href="../">&larr; All Apify Scrapers &amp; MCP Servers</a> &middot;
+        <a href="../#scraper-actors">Pure-HTTP Scrapers</a> &middot;
+        <a href="../llms.txt">llms.txt</a> &middot;
+        <a href="../llms-full.txt">llms-full.txt</a>
+      </nav>
+      <div class="eyebrow">Pure-HTTP Apify Store RUN Actor &middot; Categories: <code>AI, DEVELOPER_TOOLS, AUTOMATION</code> &middot; Non-MCP REST API</div>
+      <h1>Website Content Crawler to Markdown: Docs, Sitemaps &amp; RAG</h1>
+      <p class="lead">Fast Website Content Crawler for websites, docs, llms.txt &amp; sitemap.xml: extract clean GitHub-Flavored Markdown, outlines, metadata &amp; token-sized LLM RAG chunks over pure HTTP — no browser or API key needed. Export JSON/CSV. $0 start, $0.001/page ($1/1K).</p>
+      <div class="header-actions">
+        <a class="btn btn-primary" href="https://console.apify.com/actors/7IAeONVOMutndReP6/input" target="_blank" rel="noopener">Run in Console &rarr;</a>
+        <a class="btn btn-secondary" href="https://apify.com/salmon_chaparral/website-markdown-rag-crawler" target="_blank" rel="noopener">Open on Apify Store</a>
+        <a class="btn btn-secondary" href="#saved-tasks">Public Saved Tasks (3)</a>
+        <a class="btn btn-secondary" href="https://github.com/CraftCamp1/apify-mcp-servers" target="_blank" rel="noopener">GitHub Repo</a>
+      </div>
+    </div>
+  </header>
+
+  <main class="wrap page-main">
+    <section class="panel">
+      <h2>REST API Endpoint &amp; Pricing</h2>
+      <p><strong>Synchronous Dataset API (<code>POST</code> with Bearer token):</strong></p>
+      <div class="endpoint"><code>https://api.apify.com/v2/acts/salmon_chaparral~website-markdown-rag-crawler/run-sync-get-dataset-items</code></div>
+      <p class="note" style="margin-top:12px;"><strong>Execution Mode:</strong> Pure-HTTP Apify RUN Actor (<code>usesStandbyMode: false</code>, 256 MB RAM, zero headless browser). Run directly in <a href="https://console.apify.com/actors/7IAeONVOMutndReP6/input" target="_blank" rel="noopener">Apify Console</a>, via Saved Tasks below, or via the Apify REST API.</p>
+      <p class="note" style="margin-top:8px;"><strong>Pay-Per-Event Pricing:</strong> $0.001 per crawled webpage ($1.00/1K pages); $0 Actor start fee, $5/month free Apify credit; failed fetches, HTTP errors, empty pages, and SSRF-blocked URLs are never charged.</p>
+    </section>
+
+    <section class="panel" id="input-schema">
+      <h2>Key Input Parameters</h2>
+      <div class="table-wrap">
+        <table class="tool-table">
+          <thead>
+            <tr><th>Field</th><th>Type &amp; Default</th><th>Description</th></tr>
+          </thead>
+          <tbody>
+          <tr><td><code>startUrls</code></td><td><code>array</code> (default: <code>[&quot;https://modelcontextprotocol.io/llms.txt&quot;,&quot;https://docs.python.org/3/tutorial/introduction.html&quot;]</code>)</td><td>Public HTTP(S) page URLs, documentation roots, sitemap.xml URLs, or llms.txt URLs to crawl.</td></tr>
+          <tr><td><code>discoverLlmsTxt</code></td><td><code>boolean</code> (default: <code>true</code>)</td><td>Automatically probe /llms.txt on each seed origin and parse Markdown link indexes when a start URL points to llms.txt.</td></tr>
+          <tr><td><code>discoverSitemap</code></td><td><code>boolean</code> (default: <code>true</code>)</td><td>Automatically probe /sitemap.xml on each seed origin (and parse direct sitemap XML URLs) to enqueue same-origin pages.</td></tr>
+          <tr><td><code>crawlLinks</code></td><td><code>boolean</code> (default: <code>true</code>)</td><td>Recursively follow same-origin HTML hyperlinks up to maxDepth.</td></tr>
+          <tr><td><code>samePathPrefixOnly</code></td><td><code>boolean</code> (default: <code>false</code>)</td><td>When enabled, discovered links and sitemap URLs are restricted to the parent path prefix of each seed URL (ignored for root or llms.txt/sitemap.xml seeds).</td></tr>
+          <tr><td><code>includeUrlPatterns</code></td><td><code>array</code> (default: <code>[]</code>)</td><td>Optional substrings or simple * wildcard patterns that discovered URLs must match (e.g. &quot;/docs/*&quot;, &quot;/guides/&quot;).</td></tr>
+          <tr><td><code>excludeUrlPatterns</code></td><td><code>array</code> (default: <code>[]</code>)</td><td>Optional substrings or * wildcard patterns to skip during discovery (e.g. &quot;/changelog*&quot;, &quot;/blog/*&quot;).</td></tr>
+          <tr><td><code>maxPages</code></td><td><code>integer</code> (default: <code>10</code>)</td><td>Hard cap on successfully crawled pages pushed to the dataset (1-500).</td></tr>
+          <tr><td><code>maxDepth</code></td><td><code>integer</code> (default: <code>1</code>)</td><td>Maximum link traversal depth from seed URLs (0 = seeds only, up to 5).</td></tr>
+          <tr><td><code>mainContentOnly</code></td><td><code>boolean</code> (default: <code>true</code>)</td><td>Prefer &lt;main&gt; or &lt;article&gt; containers and strip nav, header, footer, aside, script, and style boilerplate.</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <section class="panel" id="api-examples">
+      <h2>Copy-Paste REST API Examples</h2>
+      <h3>curl</h3>
+      <pre><code>curl -sS -X POST \
+  "https://api.apify.com/v2/acts/salmon_chaparral~website-markdown-rag-crawler/run-sync-get-dataset-items" \
+  -H "Authorization: Bearer $APIFY_TOKEN" \
+  -H "Content-Type: application/json" \
+  -d '{&quot;startUrls&quot;:[&quot;https://modelcontextprotocol.io/llms.txt&quot;],&quot;discoverLlmsTxt&quot;:true,&quot;discoverSitemap&quot;:true,&quot;maxPages&quot;:10,&quot;mainContentOnly&quot;:true}'</code></pre>
+
+      <h3>Node.js (&gt;= 20, zero dependencies)</h3>
+      <pre><code>const res = await fetch("https://api.apify.com/v2/acts/salmon_chaparral~website-markdown-rag-crawler/run-sync-get-dataset-items", {
+  method: "POST",
+  headers: {
+    Authorization: `Bearer ${process.env.APIFY_TOKEN}`,
+    "Content-Type": "application/json",
+  },
+  body: JSON.stringify({
+    &quot;startUrls&quot;: [
+      &quot;https://modelcontextprotocol.io/llms.txt&quot;
+    ],
+    &quot;discoverLlmsTxt&quot;: true,
+    &quot;discoverSitemap&quot;: true,
+    &quot;maxPages&quot;: 10,
+    &quot;mainContentOnly&quot;: true
+  }),
+});
+const items = await res.json();
+console.log(items.length, items[0]);</code></pre>
+
+      <h3>Python (<code>requests</code>)</h3>
+      <pre><code>import os, requests
+
+resp = requests.post(
+    "https://api.apify.com/v2/acts/salmon_chaparral~website-markdown-rag-crawler/run-sync-get-dataset-items",
+    headers={"Authorization": f"Bearer {os.environ['APIFY_TOKEN']}"},
+    json={
+      &quot;startUrls&quot;: [
+        &quot;https://modelcontextprotocol.io/llms.txt&quot;
+      ],
+      &quot;discoverLlmsTxt&quot;: True,
+      &quot;discoverSitemap&quot;: True,
+      &quot;maxPages&quot;: 10,
+      &quot;mainContentOnly&quot;: True
+    },
+    timeout=120,
+)
+resp.raise_for_status()
+items = resp.json()
+print(len(items), items[0])</code></pre>
+    </section>
+
+    <section class="panel" id="saved-tasks">
+      <h2>Ready-to-Run Public Apify Saved Tasks (3)</h2>
+      <p class="note">Pre-configured public Apify Store tasks you can launch in one click or invoke via REST API:</p>
+      <ul class="task-list">
+        <li><a href="https://apify.com/salmon_chaparral/website-markdown-rag-crawler/examples/docs-llms-txt-to-rag-markdown-chunks" target="_blank" rel="noopener">Docs &amp; llms.txt to Clean Markdown &amp; LLM RAG Chunker API</a></li>
+        <li><a href="https://apify.com/salmon_chaparral/website-markdown-rag-crawler/examples/sitemap-xml-website-to-markdown-crawler" target="_blank" rel="noopener">Sitemap.xml Website to Clean GFM Markdown Crawler API</a></li>
+        <li><a href="https://apify.com/salmon_chaparral/website-markdown-rag-crawler/examples/bulk-webpages-to-llm-markdown-extractor" target="_blank" rel="noopener">Bulk Webpage URLs to Clean LLM Markdown &amp; Metadata API</a></li>
+      </ul>
+    </section>
+
+    <section class="panel">
+      <h2>FAQ</h2>
+      <details class="faq-item"><summary>How does Website Content Crawler discover pages on documentation sites?</summary><p>It automatically probes /llms.txt and /sitemap.xml on each seed origin and optionally follows same-origin links up to maxDepth, stripping navigation/footer boilerplate into clean GFM Markdown and RAG chunks.</p></details>
+      <details class="faq-item"><summary>Is this an Apify RUN Actor or a Standby MCP server?</summary><p>It is a pure-HTTP Apify RUN Actor (usesStandbyMode: false). Invoke it via 1-click Apify Console, pre-built Saved Tasks, or the synchronous REST endpoint POST /v2/acts/salmon_chaparral~website-markdown-rag-crawler/run-sync-get-dataset-items.</p></details>
+      <details class="faq-item"><summary>How much does it cost to crawl 1,000 documentation pages?</summary><p>Pay-Per-Event pricing is $0.001 per successfully crawled page ($1.00/1K pages) with $0 start fee. Free Apify accounts ($5/month credit) cover up to 5,000 pages/month.</p></details>
+    </section>
+
+    <section class="panel">
+      <h2>More Pure-HTTP Apify Store Scrapers</h2>
+      <div class="sibling-links">
+        <a href="./youtube-transcript-scraper.html">YouTube Transcript Scraper API: Subtitles, SRT &amp; AI Markdown</a>
+        <a href="./youtube-channel-video-scraper.html">YouTube Channel Scraper: Videos, Playlists, Views &amp; Stats</a>
+        <a href="./google-trends-fast-scraper.html">Google Trends Scraper: Daily Trending Searches &amp; Keywords</a>
+        <a href="./keyword-autocomplete-scraper.html">Google Autocomplete Scraper: Keyword Suggestions &amp; YouTube</a>
+        <a href="../">&larr; All 10 Hosted Remote MCP Servers</a>
+      </div>
+    </section>
+    <!-- GEMININEON-CROSS-LINK -->
+    <section class="cross-promo" aria-label="GeminiNeon JetBrains Marketplace Plugins">
+      <div class="cross-promo-copy">
+        <div class="cross-promo-kicker">Sibling Developer Tools &middot; GeminiNeon</div>
+        <h2>Building in IntelliJ IDEA, WebStorm, PyCharm, GoLand, or Rider?</h2>
+        <p>Explore our <strong>41 offline, pure-JVM JetBrains Marketplace plugins</strong> for OpenAPI, Docker/K8s, Terraform, CloudFormation, CI/CD, and security linting &mdash; free core tier + 30-day Pro trial.</p>
+      </div>
+      <a class="btn btn-primary" href="https://craftcamp1.github.io/geminineon-jetbrains-plugins/" target="_blank" rel="noopener">Browse 41 JetBrains Plugins &rarr;</a>
+    </section>
+  </main>
+
+  <footer class="site-footer wrap">
+    <span>Published by <a href="https://github.com/CraftCamp1">CraftCamp1</a> &middot; <a href="../">Hub</a> &middot; <a href="../llms.txt">llms.txt</a> &middot; <a href="../llms-full.txt">llms-full.txt</a> &middot; <a href="../sitemap.xml">sitemap.xml</a> &middot; <a href="https://craftcamp1.github.io/geminineon-jetbrains-plugins/" target="_blank" rel="noopener">GeminiNeon JetBrains Plugins (41)</a></span>
+  </footer>
+</body>
+</html>

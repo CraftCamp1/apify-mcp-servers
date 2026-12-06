@@ -1,0 +1,271 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>YouTube Transcript Scraper API: Subtitles, SRT &amp; AI Markdown</title>
+  <meta name="description" content="Extract clean YouTube transcripts, timestamped segments, SRT subtitles &amp; RAG-ready Markdown chunks from bulk video URLs, IDs, Shorts, and channel RSS feeds — no browser or API key needed. Export JSON, CSV, or SRT with $0 start fee and $0.002/transcript ($2/1K)." />
+  <link rel="canonical" href="https://craftcamp1.github.io/apify-mcp-servers/actors/youtube-transcript-scraper.html" />
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="CraftCamp1 Apify Web Scrapers &amp; MCP Servers" />
+  <meta property="og:locale" content="en_US" />
+  <meta property="og:title" content="YouTube Transcript Scraper API: Subtitles, SRT &amp; AI Markdown" />
+  <meta property="og:description" content="Extract clean YouTube transcripts, timestamped segments, SRT subtitles &amp; RAG-ready Markdown chunks from bulk video URLs, IDs, Shorts, and channel RSS feeds — no browser or API key needed. Export JSON, CSV, or SRT with $0 start fee and $0.002/transcript ($2/1K)." />
+  <meta property="og:url" content="https://craftcamp1.github.io/apify-mcp-servers/actors/youtube-transcript-scraper.html" />
+  <meta property="og:image" content="https://craftcamp1.github.io/apify-mcp-servers/og-card.png" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:image:alt" content="YouTube Transcript Scraper API: Subtitles, SRT &amp; AI Markdown" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="YouTube Transcript Scraper API: Subtitles, SRT &amp; AI Markdown" />
+  <meta name="twitter:description" content="Extract clean YouTube transcripts, timestamped segments, SRT subtitles &amp; RAG-ready Markdown chunks from bulk video URLs, IDs, Shorts, and channel RSS feeds — no browser or API key needed. Export JSON, CSV, or SRT with $0 start fee and $0.002/transcript ($2/1K)." />
+  <meta name="twitter:image" content="https://craftcamp1.github.io/apify-mcp-servers/og-card.png" />
+  <link rel="stylesheet" href="../style.css" />
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "SoftwareApplication",
+      "name": "YouTube Transcript Scraper API: Subtitles, SRT & AI Markdown",
+      "applicationCategory": "DeveloperApplication",
+      "operatingSystem": "Web, Cloud (Apify REST API & Console)",
+      "url": "https://craftcamp1.github.io/apify-mcp-servers/actors/youtube-transcript-scraper.html",
+      "downloadUrl": "https://apify.com/salmon_chaparral/youtube-transcript-scraper",
+      "installUrl": "https://console.apify.com/actors/CAXlffv2WMpuUDgdM/input",
+      "softwareVersion": "1.0.0",
+      "description": "Extract clean YouTube transcripts, timestamped segments, SRT subtitles & RAG-ready Markdown chunks from bulk video URLs, IDs, Shorts, and channel RSS feeds — no browser or API key needed. Export JSON, CSV, or SRT with $0 start fee and $0.002/transcript ($2/1K).",
+      "author": {
+        "@type": "Organization",
+        "name": "CraftCamp1",
+        "url": "https://github.com/CraftCamp1"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "CraftCamp1",
+        "url": "https://github.com/CraftCamp1"
+      },
+      "featureList": [
+        "YouTube Transcript to Clean AI Markdown & RAG Chunks API (youtube-video-transcript-rag-markdown)",
+        "Bulk YouTube SRT Subtitles & Timed Captions Scraper API (youtube-bulk-srt-subtitles-extractor)"
+      ],
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "USD",
+        "availability": "https://schema.org/InStock",
+        "description": "$0.002 per transcript extracted ($2.00/1K transcripts); $0 Actor start fee, $5/month free Apify credit; videos with disabled captions or errors are never charged."
+      }
+    },
+    {
+      "@type": "ItemList",
+      "name": "YouTube Transcript Scraper API: Subtitles, SRT & AI Markdown — Public Apify Saved Tasks (2)",
+      "numberOfItems": 2,
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "YouTube Transcript to Clean AI Markdown & RAG Chunks API",
+          "url": "https://apify.com/salmon_chaparral/youtube-transcript-scraper/examples/youtube-video-transcript-rag-markdown"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Bulk YouTube SRT Subtitles & Timed Captions Scraper API",
+          "url": "https://apify.com/salmon_chaparral/youtube-transcript-scraper/examples/youtube-bulk-srt-subtitles-extractor"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Does YouTube Transcript Scraper require a headless browser or YouTube Data API key?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. It runs over pure HTTP at 256 MB RAM with zero browser overhead and zero YouTube API key required, returning plain text, timestamped segments, SRT subtitles, and token-sized RAG Markdown chunks."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Is this an Apify RUN Actor or a Standby MCP server?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "It is a pure-HTTP Apify RUN Actor (usesStandbyMode: false). Run it in 1 click on Apify Console, via a pre-configured public Saved Task, or synchronously over REST using POST /v2/acts/salmon_chaparral~youtube-transcript-scraper/run-sync-get-dataset-items."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Am I charged if a video has captions disabled or fails?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. Pay-Per-Event billing charges $0.002 only per successfully extracted transcript ($0 start fee; $5/mo free Apify credits cover 2,500 transcripts/month)."
+          }
+        }
+      ]
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Apify Web Scrapers & MCP Servers",
+          "item": "https://craftcamp1.github.io/apify-mcp-servers/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "YouTube Transcript Scraper API: Subtitles, SRT & AI Markdown",
+          "item": "https://craftcamp1.github.io/apify-mcp-servers/actors/youtube-transcript-scraper.html"
+        }
+      ]
+    }
+  ]
+}
+  </script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="wrap">
+      <nav class="breadcrumb" aria-label="Breadcrumb">
+        <a href="../">&larr; All Apify Scrapers &amp; MCP Servers</a> &middot;
+        <a href="../#scraper-actors">Pure-HTTP Scrapers</a> &middot;
+        <a href="../llms.txt">llms.txt</a> &middot;
+        <a href="../llms-full.txt">llms-full.txt</a>
+      </nav>
+      <div class="eyebrow">Pure-HTTP Apify Store RUN Actor &middot; Categories: <code>SOCIAL_MEDIA, VIDEOS, AI</code> &middot; Non-MCP REST API</div>
+      <h1>YouTube Transcript Scraper API: Subtitles, SRT &amp; AI Markdown</h1>
+      <p class="lead">Extract clean YouTube transcripts, timestamped segments, SRT subtitles &amp; RAG-ready Markdown chunks from bulk video URLs, IDs, Shorts, and channel RSS feeds — no browser or API key needed. Export JSON, CSV, or SRT with $0 start fee and $0.002/transcript ($2/1K).</p>
+      <div class="header-actions">
+        <a class="btn btn-primary" href="https://console.apify.com/actors/CAXlffv2WMpuUDgdM/input" target="_blank" rel="noopener">Run in Console &rarr;</a>
+        <a class="btn btn-secondary" href="https://apify.com/salmon_chaparral/youtube-transcript-scraper" target="_blank" rel="noopener">Open on Apify Store</a>
+        <a class="btn btn-secondary" href="#saved-tasks">Public Saved Tasks (2)</a>
+        <a class="btn btn-secondary" href="https://github.com/CraftCamp1/apify-mcp-servers" target="_blank" rel="noopener">GitHub Repo</a>
+      </div>
+    </div>
+  </header>
+
+  <main class="wrap page-main">
+    <section class="panel">
+      <h2>REST API Endpoint &amp; Pricing</h2>
+      <p><strong>Synchronous Dataset API (<code>POST</code> with Bearer token):</strong></p>
+      <div class="endpoint"><code>https://api.apify.com/v2/acts/salmon_chaparral~youtube-transcript-scraper/run-sync-get-dataset-items</code></div>
+      <p class="note" style="margin-top:12px;"><strong>Execution Mode:</strong> Pure-HTTP Apify RUN Actor (<code>usesStandbyMode: false</code>, 256 MB RAM, zero headless browser). Run directly in <a href="https://console.apify.com/actors/CAXlffv2WMpuUDgdM/input" target="_blank" rel="noopener">Apify Console</a>, via Saved Tasks below, or via the Apify REST API.</p>
+      <p class="note" style="margin-top:8px;"><strong>Pay-Per-Event Pricing:</strong> $0.002 per transcript extracted ($2.00/1K transcripts); $0 Actor start fee, $5/month free Apify credit; videos with disabled captions or errors are never charged.</p>
+    </section>
+
+    <section class="panel" id="input-schema">
+      <h2>Key Input Parameters</h2>
+      <div class="table-wrap">
+        <table class="tool-table">
+          <thead>
+            <tr><th>Field</th><th>Type &amp; Default</th><th>Description</th></tr>
+          </thead>
+          <tbody>
+          <tr><td><code>videoUrls</code></td><td><code>array</code> (default: <code>[&quot;https://www.youtube.com/watch?v=dQw4w9WgXcQ&quot;]</code>)</td><td>List of YouTube video URLs (watch, youtu.be, shorts, embed, live) or 11-character video IDs (e.g. dQw4w9WgXcQ). Channel URLs and RSS feeds placed here are also expanded automatically.</td></tr>
+          <tr><td><code>channelUrls</code></td><td><code>array</code> (default: <code>—</code>)</td><td>Optional list of channel IDs (UC...), channel URLs (/channel/UC... or /@handle), or YouTube RSS feed URLs (https://www.youtube.com/feeds/videos.xml?channel_id=...). Latest videos are fetched via pure-HTTP RSS.</td></tr>
+          <tr><td><code>maxVideosPerChannel</code></td><td><code>integer</code> (default: <code>15</code>)</td><td>Maximum number of latest videos to pull from each channel RSS feed (YouTube RSS serves up to 15 latest videos).</td></tr>
+          <tr><td><code>language</code></td><td><code>string</code> (default: <code>&quot;en&quot;</code>)</td><td>Preferred ISO caption language code (e.g. en, es, fr, de, ja, pt-BR). Falls back to English or the first available caption track when unavailable.</td></tr>
+          <tr><td><code>preferManualCaptions</code></td><td><code>boolean</code> (default: <code>true</code>)</td><td>When both human-authored and auto-generated (ASR) captions exist for the target language, pick the human-authored track first.</td></tr>
+          <tr><td><code>chunkMaxChars</code></td><td><code>integer</code> (default: <code>1500</code>)</td><td>Target maximum character count per Markdown chunk in markdownChunks (ideal for LLM context windows and RAG vector indexing).</td></tr>
+          <tr><td><code>concurrency</code></td><td><code>integer</code> (default: <code>5</code>)</td><td>Number of videos to extract concurrently.</td></tr>
+          <tr><td><code>requestTimeoutMs</code></td><td><code>integer</code> (default: <code>15000</code>)</td><td>HTTP timeout in milliseconds for each YouTube API or caption fetch.</td></tr>
+          <tr><td><code>proxyConfiguration</code></td><td><code>object</code> (default: <code>{&quot;useApifyProxy&quot;:false}</code>)</td><td>Optional proxy settings (Apify Residential Proxy or custom proxy URLs) for high-volume extraction or if YouTube rate-limits datacenter IPs.</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <section class="panel" id="api-examples">
+      <h2>Copy-Paste REST API Examples</h2>
+      <h3>curl</h3>
+      <pre><code>curl -sS -X POST \
+  "https://api.apify.com/v2/acts/salmon_chaparral~youtube-transcript-scraper/run-sync-get-dataset-items" \
+  -H "Authorization: Bearer $APIFY_TOKEN" \
+  -H "Content-Type: application/json" \
+  -d '{&quot;videoUrls&quot;:[&quot;https://www.youtube.com/watch?v=dQw4w9WgXcQ&quot;],&quot;language&quot;:&quot;en&quot;,&quot;preferManualCaptions&quot;:true,&quot;chunkMaxChars&quot;:1500}'</code></pre>
+
+      <h3>Node.js (&gt;= 20, zero dependencies)</h3>
+      <pre><code>const res = await fetch("https://api.apify.com/v2/acts/salmon_chaparral~youtube-transcript-scraper/run-sync-get-dataset-items", {
+  method: "POST",
+  headers: {
+    Authorization: `Bearer ${process.env.APIFY_TOKEN}`,
+    "Content-Type": "application/json",
+  },
+  body: JSON.stringify({
+    &quot;videoUrls&quot;: [
+      &quot;https://www.youtube.com/watch?v=dQw4w9WgXcQ&quot;
+    ],
+    &quot;language&quot;: &quot;en&quot;,
+    &quot;preferManualCaptions&quot;: true,
+    &quot;chunkMaxChars&quot;: 1500
+  }),
+});
+const items = await res.json();
+console.log(items.length, items[0]);</code></pre>
+
+      <h3>Python (<code>requests</code>)</h3>
+      <pre><code>import os, requests
+
+resp = requests.post(
+    "https://api.apify.com/v2/acts/salmon_chaparral~youtube-transcript-scraper/run-sync-get-dataset-items",
+    headers={"Authorization": f"Bearer {os.environ['APIFY_TOKEN']}"},
+    json={
+      &quot;videoUrls&quot;: [
+        &quot;https://www.youtube.com/watch?v=dQw4w9WgXcQ&quot;
+      ],
+      &quot;language&quot;: &quot;en&quot;,
+      &quot;preferManualCaptions&quot;: True,
+      &quot;chunkMaxChars&quot;: 1500
+    },
+    timeout=120,
+)
+resp.raise_for_status()
+items = resp.json()
+print(len(items), items[0])</code></pre>
+    </section>
+
+    <section class="panel" id="saved-tasks">
+      <h2>Ready-to-Run Public Apify Saved Tasks (2)</h2>
+      <p class="note">Pre-configured public Apify Store tasks you can launch in one click or invoke via REST API:</p>
+      <ul class="task-list">
+        <li><a href="https://apify.com/salmon_chaparral/youtube-transcript-scraper/examples/youtube-video-transcript-rag-markdown" target="_blank" rel="noopener">YouTube Transcript to Clean AI Markdown &amp; RAG Chunks API</a></li>
+        <li><a href="https://apify.com/salmon_chaparral/youtube-transcript-scraper/examples/youtube-bulk-srt-subtitles-extractor" target="_blank" rel="noopener">Bulk YouTube SRT Subtitles &amp; Timed Captions Scraper API</a></li>
+      </ul>
+    </section>
+
+    <section class="panel">
+      <h2>FAQ</h2>
+      <details class="faq-item"><summary>Does YouTube Transcript Scraper require a headless browser or YouTube Data API key?</summary><p>No. It runs over pure HTTP at 256 MB RAM with zero browser overhead and zero YouTube API key required, returning plain text, timestamped segments, SRT subtitles, and token-sized RAG Markdown chunks.</p></details>
+      <details class="faq-item"><summary>Is this an Apify RUN Actor or a Standby MCP server?</summary><p>It is a pure-HTTP Apify RUN Actor (usesStandbyMode: false). Run it in 1 click on Apify Console, via a pre-configured public Saved Task, or synchronously over REST using POST /v2/acts/salmon_chaparral~youtube-transcript-scraper/run-sync-get-dataset-items.</p></details>
+      <details class="faq-item"><summary>Am I charged if a video has captions disabled or fails?</summary><p>No. Pay-Per-Event billing charges $0.002 only per successfully extracted transcript ($0 start fee; $5/mo free Apify credits cover 2,500 transcripts/month).</p></details>
+    </section>
+
+    <section class="panel">
+      <h2>More Pure-HTTP Apify Store Scrapers</h2>
+      <div class="sibling-links">
+        <a href="./website-markdown-rag-crawler.html">Website Content Crawler to Markdown: Docs, Sitemaps &amp; RAG</a>
+        <a href="./youtube-channel-video-scraper.html">YouTube Channel Scraper: Videos, Playlists, Views &amp; Stats</a>
+        <a href="./google-trends-fast-scraper.html">Google Trends Scraper: Daily Trending Searches &amp; Keywords</a>
+        <a href="./keyword-autocomplete-scraper.html">Google Autocomplete Scraper: Keyword Suggestions &amp; YouTube</a>
+        <a href="../">&larr; All 10 Hosted Remote MCP Servers</a>
+      </div>
+    </section>
+    <!-- GEMININEON-CROSS-LINK -->
+    <section class="cross-promo" aria-label="GeminiNeon JetBrains Marketplace Plugins">
+      <div class="cross-promo-copy">
+        <div class="cross-promo-kicker">Sibling Developer Tools &middot; GeminiNeon</div>
+        <h2>Building in IntelliJ IDEA, WebStorm, PyCharm, GoLand, or Rider?</h2>
+        <p>Explore our <strong>41 offline, pure-JVM JetBrains Marketplace plugins</strong> for OpenAPI, Docker/K8s, Terraform, CloudFormation, CI/CD, and security linting &mdash; free core tier + 30-day Pro trial.</p>
+      </div>
+      <a class="btn btn-primary" href="https://craftcamp1.github.io/geminineon-jetbrains-plugins/" target="_blank" rel="noopener">Browse 41 JetBrains Plugins &rarr;</a>
+    </section>
+  </main>
+
+  <footer class="site-footer wrap">
+    <span>Published by <a href="https://github.com/CraftCamp1">CraftCamp1</a> &middot; <a href="../">Hub</a> &middot; <a href="../llms.txt">llms.txt</a> &middot; <a href="../llms-full.txt">llms-full.txt</a> &middot; <a href="../sitemap.xml">sitemap.xml</a> &middot; <a href="https://craftcamp1.github.io/geminineon-jetbrains-plugins/" target="_blank" rel="noopener">GeminiNeon JetBrains Plugins (41)</a></span>
+  </footer>
+</body>
+</html>

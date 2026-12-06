@@ -1,8 +1,9 @@
 import assert from 'node:assert/strict';
-import { readFileSync } from 'node:fs';
+import { readdirSync, readFileSync, statSync } from 'node:fs';
 import { join } from 'node:path';
 import test from 'node:test';
 import {
+  RUN_ACTORS,
   SERVERS,
   extractJsonRpcMessages,
   formatClientConfig,
@@ -33,6 +34,9 @@ test('resolveEndpoint returns OAuth proxy and direct Standby URLs', () => {
   assert.equal(SERVERS['domain-contact-tech-enricher'].title, 'Domain & Company Enricher: Emails, Phones, DNS & Tech');
   assert.equal(SERVERS['shopify-store-intel'].title, 'Shopify Store Leads Scraper: Products, Apps, Emails & API');
   assert.equal(SERVERS['seo-llms-auditor'].title, 'llms.txt & AI Crawler Checker: GPTBot, ClaudeBot, Readiness');
+  assert.equal(SERVERS['mobile-app-store-intel'].title, 'App Store & Google Play Scraper: Reviews, Charts, iOS & ASO');
+  assert.deepEqual(SERVERS['mobile-app-store-intel'].categories, ['DEVELOPER_TOOLS', 'ECOMMERCE', 'AUTOMATION']);
+  assert.equal(SERVERS['extension-plugin-intel'].title, 'Chrome Web Store Scraper: Extensions, Firefox, VS Code & WP');
   assert.deepEqual(SERVERS['ats-career-jobs-mcp'].categories, ['JOBS', 'DEVELOPER_TOOLS', 'AUTOMATION']);
   assert.throws(() => resolveEndpoint('does-not-exist'), /Unknown server/);
 });
@@ -251,4 +255,119 @@ test('buyer scraper workflow funnel leads README and GitHub Pages with 1-click C
       assert.ok(tplHtml.includes(info.consoleUrl), `docs/templates/${tplFile} missing consoleUrl`);
     }
   }
+});
+
+test('5 pure-HTTP Apify Store RUN scrapers and 14 public Saved Tasks are synced with 0 private leaks and valid JSON-LD', () => {
+  const expectedSlugs = [
+    'youtube-transcript-scraper',
+    'website-markdown-rag-crawler',
+    'youtube-channel-video-scraper',
+    'google-trends-fast-scraper',
+    'keyword-autocomplete-scraper',
+  ];
+  assert.deepEqual(Object.keys(RUN_ACTORS), expectedSlugs);
+
+  const readme = readFileSync('README.md', 'utf8');
+  const indexHtml = readFileSync(join('docs', 'index.html'), 'utf8');
+  const llmsTxt = readFileSync(join('docs', 'llms.txt'), 'utf8');
+  const llmsFullTxt = readFileSync(join('docs', 'llms-full.txt'), 'utf8');
+  const sitemapXml = readFileSync(join('docs', 'sitemap.xml'), 'utf8');
+
+  let totalPublicTasks = 0;
+  for (const [slug, actor] of Object.entries(RUN_ACTORS)) {
+    assert.equal(actor.usesStandbyMode, false, `${slug} must be usesStandbyMode: false`);
+    assert.equal(actor.mode, 'run', `${slug} must be pure RUN mode`);
+    assert.equal('standbyUrl' in actor, false, `${slug} must not expose fake Standby /mcp URL`);
+    assert.equal('oauthUrl' in actor, false, `${slug} must not expose fake MCP OAuth URL`);
+    assert.match(actor.consoleUrl, /^https:\/\/console\.apify\.com\/actors\/[A-Za-z0-9]+\/input$/);
+    assert.ok(readme.includes(actor.consoleUrl), `README.md missing consoleUrl for ${slug}`);
+    assert.ok(indexHtml.includes(actor.consoleUrl), `docs/index.html missing consoleUrl for ${slug}`);
+    assert.ok(llmsTxt.includes(actor.consoleUrl), `docs/llms.txt missing consoleUrl for ${slug}`);
+    assert.ok(llmsFullTxt.includes(actor.consoleUrl), `docs/llms-full.txt missing consoleUrl for ${slug}`);
+    assert.ok(sitemapXml.includes(`/actors/${slug}.html`), `docs/sitemap.xml missing actors/${slug}.html`);
+
+    const actorHtml = readFileSync(join('docs', 'actors', `${slug}.html`), 'utf8');
+    const titleMatch = actorHtml.match(/<title>(.*?)<\/title>/);
+    assert.ok(titleMatch, `docs/actors/${slug}.html missing <title>`);
+    assert.equal(titleMatch[1].replaceAll('&amp;', '&'), actor.title);
+    assert.doesNotMatch(
+      actorHtml,
+      new RegExp(`salmon-chaparral--${slug}\\.apify\\.actor/mcp|mcp\\.apify\\.com/\\?tools=salmon_chaparral/${slug}`),
+      `docs/actors/${slug}.html must not claim Standby /mcp endpoint`,
+    );
+
+    for (const task of actor.tasks) {
+      totalPublicTasks += 1;
+      assert.ok(actorHtml.includes(task.url), `docs/actors/${slug}.html missing task ${task.name}`);
+      assert.ok(indexHtml.includes(task.url), `docs/index.html missing task ${task.name}`);
+      assert.ok(llmsTxt.includes(task.url), `docs/llms.txt missing task ${task.name}`);
+      assert.ok(llmsFullTxt.includes(task.url), `docs/llms-full.txt missing task ${task.name}`);
+      assert.ok(readme.includes(task.url), `README.md missing task ${task.name}`);
+    }
+  }
+  assert.equal(totalPublicTasks, 14, 'Exactly 14 public Wave-3 Saved Tasks must be published');
+
+  // Verify ALL HTML files under docs/ have strictly valid JSON-LD and 0 private actor/task leaks
+  const privateLeakPattern = new RegExp(
+    [
+      'events-discovery-mcp',
+      'startup-company-registry-mcp',
+      'pdf-document-markdown-mcp',
+      'crypto-defi-markets-mcp',
+      'youtube-channel-rss-latest-transcripts',
+      'github-repo-health-mcp',
+      'npm-pypi-package-intel-mcp',
+      'domain-whois-ssl-security-mcp',
+      'cve-exploit-advisory-mcp',
+      'saas-pricing-changelog-mcp',
+      'hn-reddit-producthunt-pulse-mcp',
+      'academic-papers-patents-mcp',
+      'flights-weather-geodata-mcp',
+      'ecommerce-price-stock-watch-mcp',
+      'email-dns-deliverability-mcp',
+      'ai-models-benchmarks-pricing-mcp',
+      'cloud-pricing-gpu-rates-mcp',
+      'api-status-changelog-mcp',
+      'company-tech-hiring-signals-mcp',
+      'open-science-arxiv-pubmed-mcp',
+      'sanctions-pep-compliance-mcp',
+      'government-grants-tenders-mcp',
+      'real-estate-macro-rates-mcp',
+      'docker-helm-k8s-registry-mcp',
+      'onchain-wallet-gas-security-mcp',
+      'b2b-entity-lei-registry-mcp',
+      'wayback-web-archive-diff-mcp',
+      'cybersecurity-threat-ioc-mcp',
+    ].join('|'),
+  );
+
+  function walk(dir) {
+    const out = [];
+    for (const entry of readdirSync(dir)) {
+      const full = join(dir, entry);
+      if (statSync(full).isDirectory()) out.push(...walk(full));
+      else out.push(full);
+    }
+    return out;
+  }
+
+  const docsFiles = walk('docs');
+  let htmlChecked = 0;
+  let jsonLdBlocksChecked = 0;
+  for (const file of ['README.md', join('bin', 'apify-mcp.mjs'), ...docsFiles]) {
+    if (file.endsWith('.png')) continue;
+    const content = readFileSync(file, 'utf8');
+    assert.doesNotMatch(content, privateLeakPattern, `Private actor/task leak found in ${file}`);
+    if (file.endsWith('.html')) {
+      htmlChecked += 1;
+      const matches = [...content.matchAll(/<script type="application\/ld\+json">([\s\S]*?)<\/script>/g)];
+      assert.ok(matches.length >= 1, `${file} missing JSON-LD script block`);
+      for (const m of matches) {
+        assert.doesNotThrow(() => JSON.parse(m[1]), `Invalid JSON-LD in ${file}`);
+        jsonLdBlocksChecked += 1;
+      }
+    }
+  }
+  assert.ok(htmlChecked >= 40, `Expected >=40 HTML pages checked, got ${htmlChecked}`);
+  assert.ok(jsonLdBlocksChecked >= 40, `Expected >=40 JSON-LD blocks validated, got ${jsonLdBlocksChecked}`);
 });

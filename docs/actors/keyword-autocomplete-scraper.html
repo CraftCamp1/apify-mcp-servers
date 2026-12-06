@@ -1,0 +1,296 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Google Autocomplete Scraper: Keyword Suggestions &amp; YouTube</title>
+  <meta name="description" content="Google Autocomplete &amp; multi-engine keyword suggestions scraper across Google, YouTube, Bing, Amazon &amp; DuckDuckGo in any country/language — no browser or API key needed. Export deduplicated A-Z &amp; buyer question keywords with intent tags. $0 start, $0.50/1K." />
+  <link rel="canonical" href="https://craftcamp1.github.io/apify-mcp-servers/actors/keyword-autocomplete-scraper.html" />
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="CraftCamp1 Apify Web Scrapers &amp; MCP Servers" />
+  <meta property="og:locale" content="en_US" />
+  <meta property="og:title" content="Google Autocomplete Scraper: Keyword Suggestions &amp; YouTube" />
+  <meta property="og:description" content="Google Autocomplete &amp; multi-engine keyword suggestions scraper across Google, YouTube, Bing, Amazon &amp; DuckDuckGo in any country/language — no browser or API key needed. Export deduplicated A-Z &amp; buyer question keywords with intent tags. $0 start, $0.50/1K." />
+  <meta property="og:url" content="https://craftcamp1.github.io/apify-mcp-servers/actors/keyword-autocomplete-scraper.html" />
+  <meta property="og:image" content="https://craftcamp1.github.io/apify-mcp-servers/og-card.png" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:image:alt" content="Google Autocomplete Scraper: Keyword Suggestions &amp; YouTube" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Google Autocomplete Scraper: Keyword Suggestions &amp; YouTube" />
+  <meta name="twitter:description" content="Google Autocomplete &amp; multi-engine keyword suggestions scraper across Google, YouTube, Bing, Amazon &amp; DuckDuckGo in any country/language — no browser or API key needed. Export deduplicated A-Z &amp; buyer question keywords with intent tags. $0 start, $0.50/1K." />
+  <meta name="twitter:image" content="https://craftcamp1.github.io/apify-mcp-servers/og-card.png" />
+  <link rel="stylesheet" href="../style.css" />
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "SoftwareApplication",
+      "name": "Google Autocomplete Scraper: Keyword Suggestions & YouTube",
+      "applicationCategory": "BusinessApplication",
+      "operatingSystem": "Web, Cloud (Apify REST API & Console)",
+      "url": "https://craftcamp1.github.io/apify-mcp-servers/actors/keyword-autocomplete-scraper.html",
+      "downloadUrl": "https://apify.com/salmon_chaparral/keyword-autocomplete-scraper",
+      "installUrl": "https://console.apify.com/actors/NINMXuG3irrGyiGyq/input",
+      "softwareVersion": "1.0.0",
+      "description": "Google Autocomplete & multi-engine keyword suggestions scraper across Google, YouTube, Bing, Amazon & DuckDuckGo in any country/language — no browser or API key needed. Export deduplicated A-Z & buyer question keywords with intent tags. $0 start, $0.50/1K.",
+      "author": {
+        "@type": "Organization",
+        "name": "CraftCamp1",
+        "url": "https://github.com/CraftCamp1"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "CraftCamp1",
+        "url": "https://github.com/CraftCamp1"
+      },
+      "featureList": [
+        "Multi-Engine SEO Keyword Autocomplete API (Google/Bing) (multi-engine-seo-keyword-suggestions-api)",
+        "Google & YouTube Question & Comparison Keywords Scraper (google-youtube-questions-comparison-keywords)",
+        "Amazon & Google A-Z Long-Tail Buyer Keywords Scraper API (amazon-ecommerce-az-longtail-keywords-scraper)"
+      ],
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "USD",
+        "availability": "https://schema.org/InStock",
+        "description": "$0.0005 per deduplicated keyword suggestion ($0.50/1K suggestions); $0 Actor start fee, $5/month free Apify credit; failed or empty engine requests are never charged."
+      }
+    },
+    {
+      "@type": "ItemList",
+      "name": "Google Autocomplete Scraper: Keyword Suggestions & YouTube — Public Apify Saved Tasks (3)",
+      "numberOfItems": 3,
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Multi-Engine SEO Keyword Autocomplete API (Google/Bing)",
+          "url": "https://apify.com/salmon_chaparral/keyword-autocomplete-scraper/examples/multi-engine-seo-keyword-suggestions-api"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Google & YouTube Question & Comparison Keywords Scraper",
+          "url": "https://apify.com/salmon_chaparral/keyword-autocomplete-scraper/examples/google-youtube-questions-comparison-keywords"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Amazon & Google A-Z Long-Tail Buyer Keywords Scraper API",
+          "url": "https://apify.com/salmon_chaparral/keyword-autocomplete-scraper/examples/amazon-ecommerce-az-longtail-keywords-scraper"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Which search engines and expansion modes are supported?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "It queries Google, YouTube, Bing, Amazon, and DuckDuckGo in parallel with optional question/comparison expansion (how, what, why, best, vs) and A-Z wildcard expansion."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Is this an Apify RUN Actor or a Standby MCP server?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "It is a pure-HTTP Apify RUN Actor (usesStandbyMode: false). Run it in Apify Console, via Saved Tasks, or over REST using POST /v2/acts/salmon_chaparral~keyword-autocomplete-scraper/run-sync-get-dataset-items."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How does cross-engine deduplication affect billing?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "In cross-engine mode, identical suggestions across multiple engines are merged into a single enriched row with engineCount and intent tags, billed once at $0.0005 per deduplicated suggestion."
+          }
+        }
+      ]
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Apify Web Scrapers & MCP Servers",
+          "item": "https://craftcamp1.github.io/apify-mcp-servers/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Google Autocomplete Scraper: Keyword Suggestions & YouTube",
+          "item": "https://craftcamp1.github.io/apify-mcp-servers/actors/keyword-autocomplete-scraper.html"
+        }
+      ]
+    }
+  ]
+}
+  </script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="wrap">
+      <nav class="breadcrumb" aria-label="Breadcrumb">
+        <a href="../">&larr; All Apify Scrapers &amp; MCP Servers</a> &middot;
+        <a href="../#scraper-actors">Pure-HTTP Scrapers</a> &middot;
+        <a href="../llms.txt">llms.txt</a> &middot;
+        <a href="../llms-full.txt">llms-full.txt</a>
+      </nav>
+      <div class="eyebrow">Pure-HTTP Apify Store RUN Actor &middot; Categories: <code>SEO_TOOLS, MARKETING, BUSINESS</code> &middot; Non-MCP REST API</div>
+      <h1>Google Autocomplete Scraper: Keyword Suggestions &amp; YouTube</h1>
+      <p class="lead">Google Autocomplete &amp; multi-engine keyword suggestions scraper across Google, YouTube, Bing, Amazon &amp; DuckDuckGo in any country/language — no browser or API key needed. Export deduplicated A-Z &amp; buyer question keywords with intent tags. $0 start, $0.50/1K.</p>
+      <div class="header-actions">
+        <a class="btn btn-primary" href="https://console.apify.com/actors/NINMXuG3irrGyiGyq/input" target="_blank" rel="noopener">Run in Console &rarr;</a>
+        <a class="btn btn-secondary" href="https://apify.com/salmon_chaparral/keyword-autocomplete-scraper" target="_blank" rel="noopener">Open on Apify Store</a>
+        <a class="btn btn-secondary" href="#saved-tasks">Public Saved Tasks (3)</a>
+        <a class="btn btn-secondary" href="https://github.com/CraftCamp1/apify-mcp-servers" target="_blank" rel="noopener">GitHub Repo</a>
+      </div>
+    </div>
+  </header>
+
+  <main class="wrap page-main">
+    <section class="panel">
+      <h2>REST API Endpoint &amp; Pricing</h2>
+      <p><strong>Synchronous Dataset API (<code>POST</code> with Bearer token):</strong></p>
+      <div class="endpoint"><code>https://api.apify.com/v2/acts/salmon_chaparral~keyword-autocomplete-scraper/run-sync-get-dataset-items</code></div>
+      <p class="note" style="margin-top:12px;"><strong>Execution Mode:</strong> Pure-HTTP Apify RUN Actor (<code>usesStandbyMode: false</code>, 256 MB RAM, zero headless browser). Run directly in <a href="https://console.apify.com/actors/NINMXuG3irrGyiGyq/input" target="_blank" rel="noopener">Apify Console</a>, via Saved Tasks below, or via the Apify REST API.</p>
+      <p class="note" style="margin-top:8px;"><strong>Pay-Per-Event Pricing:</strong> $0.0005 per deduplicated keyword suggestion ($0.50/1K suggestions); $0 Actor start fee, $5/month free Apify credit; failed or empty engine requests are never charged.</p>
+    </section>
+
+    <section class="panel" id="input-schema">
+      <h2>Key Input Parameters</h2>
+      <div class="table-wrap">
+        <table class="tool-table">
+          <thead>
+            <tr><th>Field</th><th>Type &amp; Default</th><th>Description</th></tr>
+          </thead>
+          <tbody>
+          <tr><td><code>seedKeywords</code></td><td><code>array</code> (default: <code>[&quot;ai agent&quot;,&quot;web scraping&quot;]</code>)</td><td>List of seed keywords or topics to expand via autocomplete (e.g. 'ai agent', 'web scraping').</td></tr>
+          <tr><td><code>engines</code></td><td><code>array</code> (default: <code>[&quot;google&quot;,&quot;youtube&quot;,&quot;bing&quot;,&quot;amazon&quot;,&quot;duckduckgo&quot;]</code>)</td><td>Public autocomplete sources to query in parallel. Each engine falls back cleanly on errors without charging failed requests.</td></tr>
+          <tr><td><code>hl</code></td><td><code>string</code> (default: <code>&quot;en&quot;</code>)</td><td>Two-letter ISO language code for autocomplete localization (e.g. en, de, es, fr, ja, pt).</td></tr>
+          <tr><td><code>gl</code></td><td><code>string</code> (default: <code>&quot;us&quot;</code>)</td><td>Two-letter ISO country code for geo-targeted suggestions and Amazon regional marketplace routing (e.g. us, gb, de, ca, au, fr, jp).</td></tr>
+          <tr><td><code>expandQuestions</code></td><td><code>boolean</code> (default: <code>false</code>)</td><td>Query each seed with question/comparison prefixes (e.g. 'how &lt;seed&gt;', 'what &lt;seed&gt;', 'why &lt;seed&gt;', 'best &lt;seed&gt;', '&lt;seed&gt; vs').</td></tr>
+          <tr><td><code>questionPrefixes</code></td><td><code>array</code> (default: <code>[&quot;how&quot;,&quot;what&quot;,&quot;why&quot;,&quot;best&quot;,&quot;vs&quot;]</code>)</td><td>Modifiers used when expandQuestions is enabled. Comparison terms like 'vs' or 'versus' append after the seed automatically.</td></tr>
+          <tr><td><code>expandAlphabet</code></td><td><code>boolean</code> (default: <code>false</code>)</td><td>Expand each seed keyword with letters a through z (e.g. '&lt;seed&gt; a' .. '&lt;seed&gt; z') to uncover hundreds of long-tail keywords.</td></tr>
+          <tr><td><code>alphabetPosition</code></td><td><code>string</code> (default: <code>&quot;suffix&quot;</code>)</td><td>Where to place the a-z wildcard letter relative to each seed keyword when expandAlphabet is enabled.</td></tr>
+          <tr><td><code>deduplicateMode</code></td><td><code>string</code> (default: <code>&quot;cross-engine&quot;</code>)</td><td>Choose whether to merge identical suggestions across engines into one enriched record with engineCount (cross-engine) or emit one row per engine (per-engine).</td></tr>
+          <tr><td><code>excludeExactSeed</code></td><td><code>boolean</code> (default: <code>true</code>)</td><td>Skip suggestions that exactly match the input seed keyword (case-insensitive) so only expanded keyword ideas are returned.</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <section class="panel" id="api-examples">
+      <h2>Copy-Paste REST API Examples</h2>
+      <h3>curl</h3>
+      <pre><code>curl -sS -X POST \
+  "https://api.apify.com/v2/acts/salmon_chaparral~keyword-autocomplete-scraper/run-sync-get-dataset-items" \
+  -H "Authorization: Bearer $APIFY_TOKEN" \
+  -H "Content-Type: application/json" \
+  -d '{&quot;seedKeywords&quot;:[&quot;ai agent&quot;,&quot;web scraping&quot;],&quot;engines&quot;:[&quot;google&quot;,&quot;youtube&quot;,&quot;bing&quot;,&quot;amazon&quot;,&quot;duckduckgo&quot;],&quot;hl&quot;:&quot;en&quot;,&quot;gl&quot;:&quot;us&quot;,&quot;maxTotalSuggestions&quot;:200}'</code></pre>
+
+      <h3>Node.js (&gt;= 20, zero dependencies)</h3>
+      <pre><code>const res = await fetch("https://api.apify.com/v2/acts/salmon_chaparral~keyword-autocomplete-scraper/run-sync-get-dataset-items", {
+  method: "POST",
+  headers: {
+    Authorization: `Bearer ${process.env.APIFY_TOKEN}`,
+    "Content-Type": "application/json",
+  },
+  body: JSON.stringify({
+    &quot;seedKeywords&quot;: [
+      &quot;ai agent&quot;,
+      &quot;web scraping&quot;
+    ],
+    &quot;engines&quot;: [
+      &quot;google&quot;,
+      &quot;youtube&quot;,
+      &quot;bing&quot;,
+      &quot;amazon&quot;,
+      &quot;duckduckgo&quot;
+    ],
+    &quot;hl&quot;: &quot;en&quot;,
+    &quot;gl&quot;: &quot;us&quot;,
+    &quot;maxTotalSuggestions&quot;: 200
+  }),
+});
+const items = await res.json();
+console.log(items.length, items[0]);</code></pre>
+
+      <h3>Python (<code>requests</code>)</h3>
+      <pre><code>import os, requests
+
+resp = requests.post(
+    "https://api.apify.com/v2/acts/salmon_chaparral~keyword-autocomplete-scraper/run-sync-get-dataset-items",
+    headers={"Authorization": f"Bearer {os.environ['APIFY_TOKEN']}"},
+    json={
+      &quot;seedKeywords&quot;: [
+        &quot;ai agent&quot;,
+        &quot;web scraping&quot;
+      ],
+      &quot;engines&quot;: [
+        &quot;google&quot;,
+        &quot;youtube&quot;,
+        &quot;bing&quot;,
+        &quot;amazon&quot;,
+        &quot;duckduckgo&quot;
+      ],
+      &quot;hl&quot;: &quot;en&quot;,
+      &quot;gl&quot;: &quot;us&quot;,
+      &quot;maxTotalSuggestions&quot;: 200
+    },
+    timeout=120,
+)
+resp.raise_for_status()
+items = resp.json()
+print(len(items), items[0])</code></pre>
+    </section>
+
+    <section class="panel" id="saved-tasks">
+      <h2>Ready-to-Run Public Apify Saved Tasks (3)</h2>
+      <p class="note">Pre-configured public Apify Store tasks you can launch in one click or invoke via REST API:</p>
+      <ul class="task-list">
+        <li><a href="https://apify.com/salmon_chaparral/keyword-autocomplete-scraper/examples/multi-engine-seo-keyword-suggestions-api" target="_blank" rel="noopener">Multi-Engine SEO Keyword Autocomplete API (Google/Bing)</a></li>
+        <li><a href="https://apify.com/salmon_chaparral/keyword-autocomplete-scraper/examples/google-youtube-questions-comparison-keywords" target="_blank" rel="noopener">Google &amp; YouTube Question &amp; Comparison Keywords Scraper</a></li>
+        <li><a href="https://apify.com/salmon_chaparral/keyword-autocomplete-scraper/examples/amazon-ecommerce-az-longtail-keywords-scraper" target="_blank" rel="noopener">Amazon &amp; Google A-Z Long-Tail Buyer Keywords Scraper API</a></li>
+      </ul>
+    </section>
+
+    <section class="panel">
+      <h2>FAQ</h2>
+      <details class="faq-item"><summary>Which search engines and expansion modes are supported?</summary><p>It queries Google, YouTube, Bing, Amazon, and DuckDuckGo in parallel with optional question/comparison expansion (how, what, why, best, vs) and A-Z wildcard expansion.</p></details>
+      <details class="faq-item"><summary>Is this an Apify RUN Actor or a Standby MCP server?</summary><p>It is a pure-HTTP Apify RUN Actor (usesStandbyMode: false). Run it in Apify Console, via Saved Tasks, or over REST using POST /v2/acts/salmon_chaparral~keyword-autocomplete-scraper/run-sync-get-dataset-items.</p></details>
+      <details class="faq-item"><summary>How does cross-engine deduplication affect billing?</summary><p>In cross-engine mode, identical suggestions across multiple engines are merged into a single enriched row with engineCount and intent tags, billed once at $0.0005 per deduplicated suggestion.</p></details>
+    </section>
+
+    <section class="panel">
+      <h2>More Pure-HTTP Apify Store Scrapers</h2>
+      <div class="sibling-links">
+        <a href="./youtube-transcript-scraper.html">YouTube Transcript Scraper API: Subtitles, SRT &amp; AI Markdown</a>
+        <a href="./website-markdown-rag-crawler.html">Website Content Crawler to Markdown: Docs, Sitemaps &amp; RAG</a>
+        <a href="./youtube-channel-video-scraper.html">YouTube Channel Scraper: Videos, Playlists, Views &amp; Stats</a>
+        <a href="./google-trends-fast-scraper.html">Google Trends Scraper: Daily Trending Searches &amp; Keywords</a>
+        <a href="../">&larr; All 10 Hosted Remote MCP Servers</a>
+      </div>
+    </section>
+    <!-- GEMININEON-CROSS-LINK -->
+    <section class="cross-promo" aria-label="GeminiNeon JetBrains Marketplace Plugins">
+      <div class="cross-promo-copy">
+        <div class="cross-promo-kicker">Sibling Developer Tools &middot; GeminiNeon</div>
+        <h2>Building in IntelliJ IDEA, WebStorm, PyCharm, GoLand, or Rider?</h2>
+        <p>Explore our <strong>41 offline, pure-JVM JetBrains Marketplace plugins</strong> for OpenAPI, Docker/K8s, Terraform, CloudFormation, CI/CD, and security linting &mdash; free core tier + 30-day Pro trial.</p>
+      </div>
+      <a class="btn btn-primary" href="https://craftcamp1.github.io/geminineon-jetbrains-plugins/" target="_blank" rel="noopener">Browse 41 JetBrains Plugins &rarr;</a>
+    </section>
+  </main>
+
+  <footer class="site-footer wrap">
+    <span>Published by <a href="https://github.com/CraftCamp1">CraftCamp1</a> &middot; <a href="../">Hub</a> &middot; <a href="../llms.txt">llms.txt</a> &middot; <a href="../llms-full.txt">llms-full.txt</a> &middot; <a href="../sitemap.xml">sitemap.xml</a> &middot; <a href="https://craftcamp1.github.io/geminineon-jetbrains-plugins/" target="_blank" rel="noopener">GeminiNeon JetBrains Plugins (41)</a></span>
+  </footer>
+</body>
+</html>

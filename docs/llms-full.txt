@@ -934,10 +934,11 @@ APIFY_TOKEN=apify_api_... npx -y github:CraftCamp1/apify-mcp-servers seo-llms-au
 
 ---
 
-## 5. App Store Reviews & Google Play Scraper: iOS/Android & ASO (`mobile-app-store-intel`)
+## 5. App Store & Google Play Scraper: Reviews, Charts, iOS & ASO (`mobile-app-store-intel`)
 
 - **Official MCP Registry ID:** `io.github.CraftCamp1/mobile-app-store-intel`
 - **Category:** `BusinessApplication`
+- **Apify Store Categories:** `DEVELOPER_TOOLS`, `ECOMMERCE`, `AUTOMATION`
 - **Direct Standby MCP URL (Streamable HTTP):** `https://salmon-chaparral--mobile-app-store-intel.apify.actor/mcp`
 - **Apify OAuth 2.1 MCP URL:** `https://mcp.apify.com/?tools=salmon_chaparral/mobile-app-store-intel`
 - **1-Click Console Run:** https://console.apify.com/actors/Btx9uMGL3PJlYNTKj/input
@@ -2262,7 +2263,7 @@ APIFY_TOKEN=apify_api_... npx -y github:CraftCamp1/apify-mcp-servers substack-po
 
 ---
 
-## 10. Chrome Extension Scraper: Web Store, Firefox, VS Code & WP (`extension-plugin-intel`)
+## 10. Chrome Web Store Scraper: Extensions, Firefox, VS Code & WP (`extension-plugin-intel`)
 
 - **Official MCP Registry ID:** `io.github.CraftCamp1/extension-plugin-intel`
 - **Category:** `DeveloperApplication`
@@ -2504,3 +2505,512 @@ APIFY_TOKEN=apify_api_... npx -y github:CraftCamp1/apify-mcp-servers extension-p
 - [Chrome Web Store, VS Code & WordPress Plugin Scraper](https://apify.com/salmon_chaparral/extension-plugin-intel/examples/chrome-vscode-wordpress-plugin-search)
 - [Chrome Web Store & Firefox Add-on Reviews Scraper](https://apify.com/salmon_chaparral/extension-plugin-intel/examples/chrome-firefox-extension-reviews-scraper)
 - [Chrome, Firefox, VS Code & WordPress Plugin Details API](https://apify.com/salmon_chaparral/extension-plugin-intel/examples/chrome-extension-details-installs-extractor)
+
+---
+
+# Pure-HTTP Apify Store Scraper Actors — Complete REST API Reference (5 Actors, 14 Public Saved Tasks)
+
+> Dedicated pure-HTTP Apify RUN scrapers (`usesStandbyMode: false`, 256MB RAM, zero headless browser) operated by `salmon_chaparral` on Apify. These 5 actors are non-MCP pure RUN scrapers invoked via 1-click Apify Console, pre-configured public Saved Tasks, or synchronous REST (`POST /v2/acts/salmon_chaparral~<slug>/run-sync-get-dataset-items`).
+
+## R1. YouTube Transcript Scraper API: Subtitles, SRT & AI Markdown (`youtube-transcript-scraper`)
+
+- **Execution Mode:** Pure-HTTP Apify RUN Actor (`usesStandbyMode: false`, non-MCP)
+- **Actor ID:** `CAXlffv2WMpuUDgdM`
+- **Category:** `DeveloperApplication`
+- **Apify Store Categories:** `SOCIAL_MEDIA`, `VIDEOS`, `AI`
+- **Synchronous REST Endpoint:** `POST https://api.apify.com/v2/acts/salmon_chaparral~youtube-transcript-scraper/run-sync-get-dataset-items`
+- **1-Click Console Run:** https://console.apify.com/actors/CAXlffv2WMpuUDgdM/input
+- **Apify Store:** https://apify.com/salmon_chaparral/youtube-transcript-scraper
+- **Docs Page:** https://craftcamp1.github.io/apify-mcp-servers/actors/youtube-transcript-scraper.html
+- **Pay-Per-Event Pricing:** $0.002 per transcript extracted ($2.00/1K transcripts); $0 Actor start fee, $5/month free Apify credit; videos with disabled captions or errors are never charged.
+
+### Input Schema
+
+```json
+{
+  "type": "object",
+  "properties": {
+    "videoUrls": {
+      "type": "array",
+      "default": [
+        "https://www.youtube.com/watch?v=dQw4w9WgXcQ"
+      ],
+      "description": "List of YouTube video URLs (watch, youtu.be, shorts, embed, live) or 11-character video IDs (e.g. dQw4w9WgXcQ). Channel URLs and RSS feeds placed here are also expanded automatically."
+    },
+    "channelUrls": {
+      "type": "array",
+      "description": "Optional list of channel IDs (UC...), channel URLs (/channel/UC... or /@handle), or YouTube RSS feed URLs (https://www.youtube.com/feeds/videos.xml?channel_id=...). Latest videos are fetched via pure-HTTP RSS."
+    },
+    "maxVideosPerChannel": {
+      "type": "integer",
+      "default": 15,
+      "description": "Maximum number of latest videos to pull from each channel RSS feed (YouTube RSS serves up to 15 latest videos)."
+    },
+    "language": {
+      "type": "string",
+      "default": "en",
+      "description": "Preferred ISO caption language code (e.g. en, es, fr, de, ja, pt-BR). Falls back to English or the first available caption track when unavailable."
+    },
+    "preferManualCaptions": {
+      "type": "boolean",
+      "default": true,
+      "description": "When both human-authored and auto-generated (ASR) captions exist for the target language, pick the human-authored track first."
+    },
+    "chunkMaxChars": {
+      "type": "integer",
+      "default": 1500,
+      "description": "Target maximum character count per Markdown chunk in markdownChunks (ideal for LLM context windows and RAG vector indexing)."
+    },
+    "concurrency": {
+      "type": "integer",
+      "default": 5,
+      "description": "Number of videos to extract concurrently."
+    },
+    "requestTimeoutMs": {
+      "type": "integer",
+      "default": 15000,
+      "description": "HTTP timeout in milliseconds for each YouTube API or caption fetch."
+    },
+    "proxyConfiguration": {
+      "type": "object",
+      "default": {
+        "useApifyProxy": false
+      },
+      "description": "Optional proxy settings (Apify Residential Proxy or custom proxy URLs) for high-volume extraction or if YouTube rate-limits datacenter IPs."
+    }
+  }
+}
+```
+
+### Quick REST Call (`curl`)
+
+```bash
+curl -sS -X POST "https://api.apify.com/v2/acts/salmon_chaparral~youtube-transcript-scraper/run-sync-get-dataset-items" \
+  -H "Authorization: Bearer $APIFY_TOKEN" \
+  -H "Content-Type: application/json" \
+  -d '{"videoUrls":["https://www.youtube.com/watch?v=dQw4w9WgXcQ"],"language":"en","preferManualCaptions":true,"chunkMaxChars":1500}'
+```
+
+### Public Apify Store Saved Tasks (2)
+
+- [YouTube Transcript to Clean AI Markdown & RAG Chunks API](https://apify.com/salmon_chaparral/youtube-transcript-scraper/examples/youtube-video-transcript-rag-markdown)
+- [Bulk YouTube SRT Subtitles & Timed Captions Scraper API](https://apify.com/salmon_chaparral/youtube-transcript-scraper/examples/youtube-bulk-srt-subtitles-extractor)
+
+## R2. Website Content Crawler to Markdown: Docs, Sitemaps & RAG (`website-markdown-rag-crawler`)
+
+- **Execution Mode:** Pure-HTTP Apify RUN Actor (`usesStandbyMode: false`, non-MCP)
+- **Actor ID:** `7IAeONVOMutndReP6`
+- **Category:** `DeveloperApplication`
+- **Apify Store Categories:** `AI`, `DEVELOPER_TOOLS`, `AUTOMATION`
+- **Synchronous REST Endpoint:** `POST https://api.apify.com/v2/acts/salmon_chaparral~website-markdown-rag-crawler/run-sync-get-dataset-items`
+- **1-Click Console Run:** https://console.apify.com/actors/7IAeONVOMutndReP6/input
+- **Apify Store:** https://apify.com/salmon_chaparral/website-markdown-rag-crawler
+- **Docs Page:** https://craftcamp1.github.io/apify-mcp-servers/actors/website-markdown-rag-crawler.html
+- **Pay-Per-Event Pricing:** $0.001 per crawled webpage ($1.00/1K pages); $0 Actor start fee, $5/month free Apify credit; failed fetches, HTTP errors, empty pages, and SSRF-blocked URLs are never charged.
+
+### Input Schema
+
+```json
+{
+  "type": "object",
+  "properties": {
+    "startUrls": {
+      "type": "array",
+      "default": [
+        "https://modelcontextprotocol.io/llms.txt",
+        "https://docs.python.org/3/tutorial/introduction.html"
+      ],
+      "description": "Public HTTP(S) page URLs, documentation roots, sitemap.xml URLs, or llms.txt URLs to crawl."
+    },
+    "discoverLlmsTxt": {
+      "type": "boolean",
+      "default": true,
+      "description": "Automatically probe /llms.txt on each seed origin and parse Markdown link indexes when a start URL points to llms.txt."
+    },
+    "discoverSitemap": {
+      "type": "boolean",
+      "default": true,
+      "description": "Automatically probe /sitemap.xml on each seed origin (and parse direct sitemap XML URLs) to enqueue same-origin pages."
+    },
+    "crawlLinks": {
+      "type": "boolean",
+      "default": true,
+      "description": "Recursively follow same-origin HTML hyperlinks up to maxDepth."
+    },
+    "samePathPrefixOnly": {
+      "type": "boolean",
+      "default": false,
+      "description": "When enabled, discovered links and sitemap URLs are restricted to the parent path prefix of each seed URL (ignored for root or llms.txt/sitemap.xml seeds)."
+    },
+    "includeUrlPatterns": {
+      "type": "array",
+      "default": [],
+      "description": "Optional substrings or simple * wildcard patterns that discovered URLs must match (e.g. \"/docs/*\", \"/guides/\")."
+    },
+    "excludeUrlPatterns": {
+      "type": "array",
+      "default": [],
+      "description": "Optional substrings or * wildcard patterns to skip during discovery (e.g. \"/changelog*\", \"/blog/*\")."
+    },
+    "maxPages": {
+      "type": "integer",
+      "default": 10,
+      "description": "Hard cap on successfully crawled pages pushed to the dataset (1-500)."
+    },
+    "maxDepth": {
+      "type": "integer",
+      "default": 1,
+      "description": "Maximum link traversal depth from seed URLs (0 = seeds only, up to 5)."
+    },
+    "mainContentOnly": {
+      "type": "boolean",
+      "default": true,
+      "description": "Prefer <main> or <article> containers and strip nav, header, footer, aside, script, and style boilerplate."
+    },
+    "includeChunks": {
+      "type": "boolean",
+      "default": true,
+      "description": "Split each page's clean Markdown into heading-aware overlapping chunks for vector databases and LLM retrieval."
+    },
+    "chunkMaxChars": {
+      "type": "integer",
+      "default": 1500,
+      "description": "Target maximum character length per RAG chunk when chunkMaxTokens is 0 (200-12000)."
+    },
+    "chunkMaxTokens": {
+      "type": "integer",
+      "default": 0,
+      "description": "Optional approximate token budget per RAG chunk (0 = use chunkMaxChars; when > 0 uses ~4 chars/token up to 4000 tokens)."
+    },
+    "chunkOverlapChars": {
+      "type": "integer",
+      "default": 200,
+      "description": "Character overlap preserved between adjacent RAG chunks (0-2000)."
+    },
+    "maxMarkdownChars": {
+      "type": "integer",
+      "default": 50000,
+      "description": "Truncate individual page Markdown above this character cap to keep dataset items compact (1000-200000)."
+    },
+    "concurrency": {
+      "type": "integer",
+      "default": 4,
+      "description": "Maximum concurrent pure-HTTP fetches (1-10)."
+    },
+    "requestTimeoutSecs": {
+      "type": "integer",
+      "default": 12,
+      "description": "Per-HTTP request timeout in seconds (3-30)."
+    },
+    "maxResponseSizeKb": {
+      "type": "integer",
+      "default": 1024,
+      "description": "Streaming per-response byte cap in kilobytes (64-4096)."
+    }
+  }
+}
+```
+
+### Quick REST Call (`curl`)
+
+```bash
+curl -sS -X POST "https://api.apify.com/v2/acts/salmon_chaparral~website-markdown-rag-crawler/run-sync-get-dataset-items" \
+  -H "Authorization: Bearer $APIFY_TOKEN" \
+  -H "Content-Type: application/json" \
+  -d '{"startUrls":["https://modelcontextprotocol.io/llms.txt"],"discoverLlmsTxt":true,"discoverSitemap":true,"maxPages":10,"mainContentOnly":true}'
+```
+
+### Public Apify Store Saved Tasks (3)
+
+- [Docs & llms.txt to Clean Markdown & LLM RAG Chunker API](https://apify.com/salmon_chaparral/website-markdown-rag-crawler/examples/docs-llms-txt-to-rag-markdown-chunks)
+- [Sitemap.xml Website to Clean GFM Markdown Crawler API](https://apify.com/salmon_chaparral/website-markdown-rag-crawler/examples/sitemap-xml-website-to-markdown-crawler)
+- [Bulk Webpage URLs to Clean LLM Markdown & Metadata API](https://apify.com/salmon_chaparral/website-markdown-rag-crawler/examples/bulk-webpages-to-llm-markdown-extractor)
+
+## R3. YouTube Channel Scraper: Videos, Playlists, Views & Stats (`youtube-channel-video-scraper`)
+
+- **Execution Mode:** Pure-HTTP Apify RUN Actor (`usesStandbyMode: false`, non-MCP)
+- **Actor ID:** `kzc9EpOcsagyOVL92`
+- **Category:** `BusinessApplication`
+- **Apify Store Categories:** `SOCIAL_MEDIA`, `VIDEOS`, `LEAD_GENERATION`
+- **Synchronous REST Endpoint:** `POST https://api.apify.com/v2/acts/salmon_chaparral~youtube-channel-video-scraper/run-sync-get-dataset-items`
+- **1-Click Console Run:** https://console.apify.com/actors/kzc9EpOcsagyOVL92/input
+- **Apify Store:** https://apify.com/salmon_chaparral/youtube-channel-video-scraper
+- **Docs Page:** https://craftcamp1.github.io/apify-mcp-servers/actors/youtube-channel-video-scraper.html
+- **Pay-Per-Event Pricing:** $0.0005 per YouTube video metadata record ($0.50/1K videos); $0 Actor start fee, $5/month free Apify credit; failed requests or empty runs are never charged.
+
+### Input Schema
+
+```json
+{
+  "type": "object",
+  "properties": {
+    "channelUrls": {
+      "type": "array",
+      "default": [
+        "https://www.youtube.com/@GoogleDevelopers"
+      ],
+      "description": "List of YouTube channels: @handle, /@handle URL, /channel/UC... URL, UC... channel ID, or feeds/videos.xml?channel_id=... RSS URL. Playlist or video URLs placed here are routed automatically."
+    },
+    "playlistUrls": {
+      "type": "array",
+      "description": "Optional list of YouTube playlist URLs (youtube.com/playlist?list=...), playlist IDs (PL..., UU..., OLAK...), or playlist RSS URLs (feeds/videos.xml?playlist_id=...)."
+    },
+    "videoUrls": {
+      "type": "array",
+      "description": "Optional list of direct YouTube watch, youtu.be, Shorts, live, or embed URLs, or bare 11-character video IDs."
+    },
+    "maxVideosPerSource": {
+      "type": "integer",
+      "default": 15,
+      "description": "Maximum number of videos to return per channel or playlist (1 to 50). Up to 15 latest videos come directly from YouTube Atom RSS with exact ISO timestamps, views, and likes; larger counts expand via ytInitialData/Innertube."
+    },
+    "enrichVideoDetails": {
+      "type": "boolean",
+      "default": false,
+      "description": "When enabled, performs an extra Innertube player lookup for videos missing duration or keywords so every row includes durationSec, keywords, and isLive."
+    },
+    "deduplicate": {
+      "type": "boolean",
+      "default": true,
+      "description": "Remove duplicate video IDs when overlapping channels, playlists, and video URLs are supplied in one run."
+    },
+    "concurrency": {
+      "type": "integer",
+      "default": 5,
+      "description": "Number of concurrent pure-HTTP workers for source fetches and optional video enrichment."
+    },
+    "requestTimeoutMs": {
+      "type": "integer",
+      "default": 15000,
+      "description": "HTTP timeout in milliseconds for each YouTube RSS, oEmbed, HTML, or Innertube request."
+    }
+  }
+}
+```
+
+### Quick REST Call (`curl`)
+
+```bash
+curl -sS -X POST "https://api.apify.com/v2/acts/salmon_chaparral~youtube-channel-video-scraper/run-sync-get-dataset-items" \
+  -H "Authorization: Bearer $APIFY_TOKEN" \
+  -H "Content-Type: application/json" \
+  -d '{"channelUrls":["https://www.youtube.com/@GoogleDevelopers"],"maxVideosPerSource":10,"deduplicate":true}'
+```
+
+### Public Apify Store Saved Tasks (3)
+
+- [YouTube Channel Latest Videos, Views & Likes Scraper API](https://apify.com/salmon_chaparral/youtube-channel-video-scraper/examples/youtube-channel-latest-videos-monitor)
+- [YouTube Playlist Video URLs, Views & Duration Scraper](https://apify.com/salmon_chaparral/youtube-channel-video-scraper/examples/youtube-playlist-videos-metadata-extractor)
+- [Bulk YouTube Video Metadata, Views & Duration Scraper](https://apify.com/salmon_chaparral/youtube-channel-video-scraper/examples/youtube-bulk-video-stats-metadata-api)
+
+## R4. Google Trends Scraper: Daily Trending Searches & Keywords (`google-trends-fast-scraper`)
+
+- **Execution Mode:** Pure-HTTP Apify RUN Actor (`usesStandbyMode: false`, non-MCP)
+- **Actor ID:** `6OEAOwIJVmIgVJnsk`
+- **Category:** `BusinessApplication`
+- **Apify Store Categories:** `SEO_TOOLS`, `NEWS`, `MARKETING`
+- **Synchronous REST Endpoint:** `POST https://api.apify.com/v2/acts/salmon_chaparral~google-trends-fast-scraper/run-sync-get-dataset-items`
+- **1-Click Console Run:** https://console.apify.com/actors/6OEAOwIJVmIgVJnsk/input
+- **Apify Store:** https://apify.com/salmon_chaparral/google-trends-fast-scraper
+- **Docs Page:** https://craftcamp1.github.io/apify-mcp-servers/actors/google-trends-fast-scraper.html
+- **Pay-Per-Event Pricing:** $0.001 per daily trend or keyword velocity record ($1.00/1K records); $0 Actor start fee, $5/month free Apify credit; empty results, invalid geo codes, and upstream errors are never charged.
+
+### Input Schema
+
+```json
+{
+  "type": "object",
+  "properties": {
+    "geo": {
+      "type": "string",
+      "default": "US",
+      "description": "Two-letter country code for Google Trends daily RSS feed (e.g. US, GB, DE, JP, IN, CA, AU)."
+    },
+    "geos": {
+      "type": "array",
+      "default": [],
+      "description": "Optional list of ISO-2 country codes to scrape in parallel (e.g. [\"US\", \"GB\", \"DE\"]). When provided, overrides single geo."
+    },
+    "keywords": {
+      "type": "array",
+      "default": [
+        "ai agents",
+        "apify"
+      ],
+      "description": "Keywords to enrich with Google Trends autocomplete entities, Hacker News Algolia discussion velocity, and Wikipedia 14-day pageview momentum."
+    },
+    "hl": {
+      "type": "string",
+      "default": "en-US",
+      "description": "Locale parameter for Google Trends autocomplete (e.g. en-US, en-GB, de-DE)."
+    },
+    "includeDailyTrends": {
+      "type": "boolean",
+      "default": true,
+      "description": "Fetch live Google Trends daily trending searches and linked news articles for each geo."
+    },
+    "includeAutocomplete": {
+      "type": "boolean",
+      "default": true,
+      "description": "Fetch Knowledge Graph topic entities from Google Trends autocomplete for each keyword."
+    },
+    "includeHnVelocity": {
+      "type": "boolean",
+      "default": true,
+      "description": "Enrich keywords with 30-day Hacker News story mentions, points, and top discussion link."
+    },
+    "includeWikiPageviews": {
+      "type": "boolean",
+      "default": true,
+      "description": "Enrich keywords with 14-day English Wikipedia pageviews and 7d-over-7d momentum percentage."
+    },
+    "maxTrendsPerGeo": {
+      "type": "integer",
+      "default": 20,
+      "description": "Maximum number of daily trend items to return per country (1-50)."
+    },
+    "requestTimeoutSecs": {
+      "type": "integer",
+      "default": 15,
+      "description": "Per-HTTP request timeout in seconds (5-30)."
+    }
+  }
+}
+```
+
+### Quick REST Call (`curl`)
+
+```bash
+curl -sS -X POST "https://api.apify.com/v2/acts/salmon_chaparral~google-trends-fast-scraper/run-sync-get-dataset-items" \
+  -H "Authorization: Bearer $APIFY_TOKEN" \
+  -H "Content-Type: application/json" \
+  -d '{"geo":"US","keywords":["ai agents","apify"],"includeDailyTrends":true,"includeAutocomplete":true,"includeHnVelocity":true,"includeWikiPageviews":true,"maxTrendsPerGeo":20}'
+```
+
+### Public Apify Store Saved Tasks (3)
+
+- [Google Trends US Daily Trending Searches & News JSON API](https://apify.com/salmon_chaparral/google-trends-fast-scraper/examples/google-trends-us-daily-trending-searches)
+- [Multi-Country Google Trends Daily Searches API (US/UK/DE)](https://apify.com/salmon_chaparral/google-trends-fast-scraper/examples/google-trends-multi-country-global-tracker)
+- [Keyword Velocity API: Google Autocomplete, HN & Wikipedia](https://apify.com/salmon_chaparral/google-trends-fast-scraper/examples/keyword-autocomplete-hn-wikipedia-velocity)
+
+## R5. Google Autocomplete Scraper: Keyword Suggestions & YouTube (`keyword-autocomplete-scraper`)
+
+- **Execution Mode:** Pure-HTTP Apify RUN Actor (`usesStandbyMode: false`, non-MCP)
+- **Actor ID:** `NINMXuG3irrGyiGyq`
+- **Category:** `BusinessApplication`
+- **Apify Store Categories:** `SEO_TOOLS`, `MARKETING`, `BUSINESS`
+- **Synchronous REST Endpoint:** `POST https://api.apify.com/v2/acts/salmon_chaparral~keyword-autocomplete-scraper/run-sync-get-dataset-items`
+- **1-Click Console Run:** https://console.apify.com/actors/NINMXuG3irrGyiGyq/input
+- **Apify Store:** https://apify.com/salmon_chaparral/keyword-autocomplete-scraper
+- **Docs Page:** https://craftcamp1.github.io/apify-mcp-servers/actors/keyword-autocomplete-scraper.html
+- **Pay-Per-Event Pricing:** $0.0005 per deduplicated keyword suggestion ($0.50/1K suggestions); $0 Actor start fee, $5/month free Apify credit; failed or empty engine requests are never charged.
+
+### Input Schema
+
+```json
+{
+  "type": "object",
+  "properties": {
+    "seedKeywords": {
+      "type": "array",
+      "default": [
+        "ai agent",
+        "web scraping"
+      ],
+      "description": "List of seed keywords or topics to expand via autocomplete (e.g. 'ai agent', 'web scraping')."
+    },
+    "engines": {
+      "type": "array",
+      "default": [
+        "google",
+        "youtube",
+        "bing",
+        "amazon",
+        "duckduckgo"
+      ],
+      "description": "Public autocomplete sources to query in parallel. Each engine falls back cleanly on errors without charging failed requests."
+    },
+    "hl": {
+      "type": "string",
+      "default": "en",
+      "description": "Two-letter ISO language code for autocomplete localization (e.g. en, de, es, fr, ja, pt)."
+    },
+    "gl": {
+      "type": "string",
+      "default": "us",
+      "description": "Two-letter ISO country code for geo-targeted suggestions and Amazon regional marketplace routing (e.g. us, gb, de, ca, au, fr, jp)."
+    },
+    "expandQuestions": {
+      "type": "boolean",
+      "default": false,
+      "description": "Query each seed with question/comparison prefixes (e.g. 'how <seed>', 'what <seed>', 'why <seed>', 'best <seed>', '<seed> vs')."
+    },
+    "questionPrefixes": {
+      "type": "array",
+      "default": [
+        "how",
+        "what",
+        "why",
+        "best",
+        "vs"
+      ],
+      "description": "Modifiers used when expandQuestions is enabled. Comparison terms like 'vs' or 'versus' append after the seed automatically."
+    },
+    "expandAlphabet": {
+      "type": "boolean",
+      "default": false,
+      "description": "Expand each seed keyword with letters a through z (e.g. '<seed> a' .. '<seed> z') to uncover hundreds of long-tail keywords."
+    },
+    "alphabetPosition": {
+      "type": "string",
+      "default": "suffix",
+      "description": "Where to place the a-z wildcard letter relative to each seed keyword when expandAlphabet is enabled."
+    },
+    "deduplicateMode": {
+      "type": "string",
+      "default": "cross-engine",
+      "description": "Choose whether to merge identical suggestions across engines into one enriched record with engineCount (cross-engine) or emit one row per engine (per-engine)."
+    },
+    "excludeExactSeed": {
+      "type": "boolean",
+      "default": true,
+      "description": "Skip suggestions that exactly match the input seed keyword (case-insensitive) so only expanded keyword ideas are returned."
+    },
+    "maxSuggestionsPerSeed": {
+      "type": "integer",
+      "default": 200,
+      "description": "Maximum number of deduplicated suggestions kept per seed keyword (1–5000)."
+    },
+    "maxTotalSuggestions": {
+      "type": "integer",
+      "default": 500,
+      "description": "Hard ceiling on total deduplicated keyword suggestions pushed and billed per run (1–20000)."
+    },
+    "concurrency": {
+      "type": "integer",
+      "default": 8,
+      "description": "Number of parallel pure-HTTP autocomplete requests (1–20)."
+    },
+    "requestTimeoutMs": {
+      "type": "integer",
+      "default": 8000,
+      "description": "HTTP timeout in milliseconds for each engine request (2000–30000)."
+    }
+  }
+}
+```
+
+### Quick REST Call (`curl`)
+
+```bash
+curl -sS -X POST "https://api.apify.com/v2/acts/salmon_chaparral~keyword-autocomplete-scraper/run-sync-get-dataset-items" \
+  -H "Authorization: Bearer $APIFY_TOKEN" \
+  -H "Content-Type: application/json" \
+  -d '{"seedKeywords":["ai agent","web scraping"],"engines":["google","youtube","bing","amazon","duckduckgo"],"hl":"en","gl":"us","maxTotalSuggestions":200}'
+```
+
+### Public Apify Store Saved Tasks (3)
+
+- [Multi-Engine SEO Keyword Autocomplete API (Google/Bing)](https://apify.com/salmon_chaparral/keyword-autocomplete-scraper/examples/multi-engine-seo-keyword-suggestions-api)
+- [Google & YouTube Question & Comparison Keywords Scraper](https://apify.com/salmon_chaparral/keyword-autocomplete-scraper/examples/google-youtube-questions-comparison-keywords)
+- [Amazon & Google A-Z Long-Tail Buyer Keywords Scraper API](https://apify.com/salmon_chaparral/keyword-autocomplete-scraper/examples/amazon-ecommerce-az-longtail-keywords-scraper)
