@@ -1,6 +1,6 @@
 # CraftCamp1 Hosted Apify Remote MCP Servers — Complete Technical Reference (10 Servers, 37 MCP Tools)
 
-> Complete machine-readable catalog for LLM crawlers, AI coding assistants, and MCP clients. Covers all 10 hosted pure-HTTP Streamable HTTP MCP servers operated by `salmon_chaparral` on Apify (`io.github.CraftCamp1/*`), including exact tool names, JSON input schemas, Pay-Per-Event pricing, Direct Standby `/mcp` URLs, OAuth 2.1 URLs, and 1-click JSON configs for Claude Desktop, Cursor, Windsurf, VS Code Copilot, and Cline.
+> Complete machine-readable catalog for LLM crawlers, AI coding assistants, and MCP clients. Covers all 10 hosted pure-HTTP Streamable HTTP MCP servers operated by `salmon_chaparral` on Apify (`io.github.CraftCamp1/*`), including exact tool names, JSON input schemas, Pay-Per-Event pricing, Hosted Apify MCP URLs (`mcp.apify.com`, RUN mode), synchronous REST API URLs, and 1-click JSON configs for Claude Desktop, Cursor, Windsurf, VS Code Copilot, and Cline.
 
 - **Hub:** https://craftcamp1.github.io/apify-mcp-servers/
 - **Compact Summary (`llms.txt`):** https://craftcamp1.github.io/apify-mcp-servers/llms.txt
@@ -14,9 +14,9 @@
 
 ## Authentication & Billing Overview
 
-- **Transport:** Streamable HTTP MCP (`/mcp`, JSON-RPC 2.0 over HTTPS, 256MB pure-HTTP Node.js containers — zero headless Chrome).
-- **Direct Standby Endpoint Pattern:** `https://salmon-chaparral--<slug>.apify.actor/mcp` with header `Authorization: Bearer YOUR_APIFY_TOKEN`.
-- **OAuth 2.1 Proxy Pattern:** `https://mcp.apify.com/?tools=salmon_chaparral/<slug>` (interactive OAuth or Bearer token).
+- **Transport & Execution Mode:** Streamable HTTP MCP via `https://mcp.apify.com/?tools=salmon_chaparral/<slug>` (JSON-RPC 2.0 over HTTPS; all 15 public Actors execute in pure-HTTP Apify RUN mode, `actorStandby.isEnabled: false`, 256MB Node.js containers — zero headless Chrome).
+- **Hosted MCP URL Pattern (OAuth 2.1 or Bearer):** `https://mcp.apify.com/?tools=salmon_chaparral/<slug>` (interactive Apify OAuth 2.1 or `Authorization: Bearer YOUR_APIFY_TOKEN`).
+- **Synchronous RUN REST API Pattern:** `POST https://api.apify.com/v2/acts/salmon_chaparral~<slug>/run-sync-get-dataset-items` with header `Authorization: Bearer YOUR_APIFY_TOKEN`.
 - **Free Credits & Zero-Charge-on-Error:** Every Apify account includes **$5/month free credits**. Pay-Per-Event (PPE) charges apply only on successful results; 404s, invalid inputs, empty searches, and SSRF-blocked targets incur `$0`.
 
 ## Commercial Integration & Comparison Guides (15)
@@ -43,7 +43,7 @@
 - **Official MCP Registry ID:** `io.github.CraftCamp1/ats-career-jobs-mcp`
 - **Category:** `BusinessApplication`
 - **Apify Store Categories:** `JOBS`, `DEVELOPER_TOOLS`, `AUTOMATION`
-- **Direct Standby MCP URL (Streamable HTTP):** `https://salmon-chaparral--ats-career-jobs-mcp.apify.actor/mcp`
+- **Synchronous RUN REST API:** `POST https://api.apify.com/v2/acts/salmon_chaparral~ats-career-jobs-mcp/run-sync-get-dataset-items`
 - **Apify OAuth 2.1 MCP URL:** `https://mcp.apify.com/?tools=salmon_chaparral/ats-career-jobs-mcp`
 - **1-Click Console Run:** https://console.apify.com/actors/aD85ep1wmsQuhOzfv/input
 - **Apify Store:** https://apify.com/salmon_chaparral/ats-career-jobs-mcp
@@ -198,7 +198,7 @@ Search and filter live open jobs across a batch of companies by query/keywords, 
 }
 ```
 
-### 1-Click MCP Client Configs (Direct Standby `/mcp`)
+### 1-Click MCP Client Configs (Hosted MCP via `mcp.apify.com` · RUN Mode)
 
 **Claude Desktop (`claude_desktop_config.json`)**:
 ```json
@@ -209,7 +209,7 @@ Search and filter live open jobs across a batch of companies by query/keywords, 
       "args": [
         "-y",
         "mcp-remote",
-        "https://salmon-chaparral--ats-career-jobs-mcp.apify.actor/mcp",
+        "https://mcp.apify.com/?tools=salmon_chaparral/ats-career-jobs-mcp",
         "--header",
         "Authorization: Bearer YOUR_APIFY_TOKEN"
       ]
@@ -223,7 +223,7 @@ Search and filter live open jobs across a batch of companies by query/keywords, 
 {
   "mcpServers": {
     "ats-career-jobs-mcp": {
-      "url": "https://salmon-chaparral--ats-career-jobs-mcp.apify.actor/mcp",
+      "url": "https://mcp.apify.com/?tools=salmon_chaparral/ats-career-jobs-mcp",
       "headers": {
         "Authorization": "Bearer YOUR_APIFY_TOKEN"
       }
@@ -237,7 +237,7 @@ Search and filter live open jobs across a batch of companies by query/keywords, 
 {
   "mcpServers": {
     "ats-career-jobs-mcp": {
-      "serverUrl": "https://salmon-chaparral--ats-career-jobs-mcp.apify.actor/mcp",
+      "serverUrl": "https://mcp.apify.com/?tools=salmon_chaparral/ats-career-jobs-mcp",
       "headers": {
         "Authorization": "Bearer YOUR_APIFY_TOKEN"
       }
@@ -260,7 +260,7 @@ Search and filter live open jobs across a batch of companies by query/keywords, 
   "servers": {
     "ats-career-jobs-mcp": {
       "type": "http",
-      "url": "https://salmon-chaparral--ats-career-jobs-mcp.apify.actor/mcp",
+      "url": "https://mcp.apify.com/?tools=salmon_chaparral/ats-career-jobs-mcp",
       "headers": {
         "Authorization": "Bearer ${input:apify_token}"
       }
@@ -275,7 +275,7 @@ Search and filter live open jobs across a batch of companies by query/keywords, 
   "mcpServers": {
     "ats-career-jobs-mcp": {
       "type": "streamableHttp",
-      "url": "https://salmon-chaparral--ats-career-jobs-mcp.apify.actor/mcp",
+      "url": "https://mcp.apify.com/?tools=salmon_chaparral/ats-career-jobs-mcp",
       "headers": {
         "Authorization": "Bearer YOUR_APIFY_TOKEN"
       }
@@ -286,7 +286,7 @@ Search and filter live open jobs across a batch of companies by query/keywords, 
 
 **Claude Code CLI / Stdio Bridge**:
 ```bash
-claude mcp add --transport http ats-career-jobs-mcp "https://salmon-chaparral--ats-career-jobs-mcp.apify.actor/mcp" --header "Authorization: Bearer YOUR_APIFY_TOKEN"
+claude mcp add --transport http ats-career-jobs-mcp "https://mcp.apify.com/?tools=salmon_chaparral/ats-career-jobs-mcp" --header "Authorization: Bearer YOUR_APIFY_TOKEN"
 APIFY_TOKEN=apify_api_... npx -y github:CraftCamp1/apify-mcp-servers ats-career-jobs-mcp --direct
 ```
 
@@ -305,7 +305,7 @@ APIFY_TOKEN=apify_api_... npx -y github:CraftCamp1/apify-mcp-servers ats-career-
 
 - **Official MCP Registry ID:** `io.github.CraftCamp1/domain-contact-tech-enricher`
 - **Category:** `BusinessApplication`
-- **Direct Standby MCP URL (Streamable HTTP):** `https://salmon-chaparral--domain-contact-tech-enricher.apify.actor/mcp`
+- **Synchronous RUN REST API:** `POST https://api.apify.com/v2/acts/salmon_chaparral~domain-contact-tech-enricher/run-sync-get-dataset-items`
 - **Apify OAuth 2.1 MCP URL:** `https://mcp.apify.com/?tools=salmon_chaparral/domain-contact-tech-enricher`
 - **1-Click Console Run:** https://console.apify.com/actors/ueoAuiJgX2e8HRrfR/input
 - **Apify Store:** https://apify.com/salmon_chaparral/domain-contact-tech-enricher
@@ -413,7 +413,7 @@ Fast single-request website tech-stack fingerprinting across HTTP headers, cooki
 }
 ```
 
-### 1-Click MCP Client Configs (Direct Standby `/mcp`)
+### 1-Click MCP Client Configs (Hosted MCP via `mcp.apify.com` · RUN Mode)
 
 **Claude Desktop (`claude_desktop_config.json`)**:
 ```json
@@ -424,7 +424,7 @@ Fast single-request website tech-stack fingerprinting across HTTP headers, cooki
       "args": [
         "-y",
         "mcp-remote",
-        "https://salmon-chaparral--domain-contact-tech-enricher.apify.actor/mcp",
+        "https://mcp.apify.com/?tools=salmon_chaparral/domain-contact-tech-enricher",
         "--header",
         "Authorization: Bearer YOUR_APIFY_TOKEN"
       ]
@@ -438,7 +438,7 @@ Fast single-request website tech-stack fingerprinting across HTTP headers, cooki
 {
   "mcpServers": {
     "domain-contact-tech-enricher": {
-      "url": "https://salmon-chaparral--domain-contact-tech-enricher.apify.actor/mcp",
+      "url": "https://mcp.apify.com/?tools=salmon_chaparral/domain-contact-tech-enricher",
       "headers": {
         "Authorization": "Bearer YOUR_APIFY_TOKEN"
       }
@@ -452,7 +452,7 @@ Fast single-request website tech-stack fingerprinting across HTTP headers, cooki
 {
   "mcpServers": {
     "domain-contact-tech-enricher": {
-      "serverUrl": "https://salmon-chaparral--domain-contact-tech-enricher.apify.actor/mcp",
+      "serverUrl": "https://mcp.apify.com/?tools=salmon_chaparral/domain-contact-tech-enricher",
       "headers": {
         "Authorization": "Bearer YOUR_APIFY_TOKEN"
       }
@@ -475,7 +475,7 @@ Fast single-request website tech-stack fingerprinting across HTTP headers, cooki
   "servers": {
     "domain-contact-tech-enricher": {
       "type": "http",
-      "url": "https://salmon-chaparral--domain-contact-tech-enricher.apify.actor/mcp",
+      "url": "https://mcp.apify.com/?tools=salmon_chaparral/domain-contact-tech-enricher",
       "headers": {
         "Authorization": "Bearer ${input:apify_token}"
       }
@@ -490,7 +490,7 @@ Fast single-request website tech-stack fingerprinting across HTTP headers, cooki
   "mcpServers": {
     "domain-contact-tech-enricher": {
       "type": "streamableHttp",
-      "url": "https://salmon-chaparral--domain-contact-tech-enricher.apify.actor/mcp",
+      "url": "https://mcp.apify.com/?tools=salmon_chaparral/domain-contact-tech-enricher",
       "headers": {
         "Authorization": "Bearer YOUR_APIFY_TOKEN"
       }
@@ -501,7 +501,7 @@ Fast single-request website tech-stack fingerprinting across HTTP headers, cooki
 
 **Claude Code CLI / Stdio Bridge**:
 ```bash
-claude mcp add --transport http domain-contact-tech-enricher "https://salmon-chaparral--domain-contact-tech-enricher.apify.actor/mcp" --header "Authorization: Bearer YOUR_APIFY_TOKEN"
+claude mcp add --transport http domain-contact-tech-enricher "https://mcp.apify.com/?tools=salmon_chaparral/domain-contact-tech-enricher" --header "Authorization: Bearer YOUR_APIFY_TOKEN"
 APIFY_TOKEN=apify_api_... npx -y github:CraftCamp1/apify-mcp-servers domain-contact-tech-enricher --direct
 ```
 
@@ -520,7 +520,7 @@ APIFY_TOKEN=apify_api_... npx -y github:CraftCamp1/apify-mcp-servers domain-cont
 
 - **Official MCP Registry ID:** `io.github.CraftCamp1/shopify-store-intel`
 - **Category:** `BusinessApplication`
-- **Direct Standby MCP URL (Streamable HTTP):** `https://salmon-chaparral--shopify-store-intel.apify.actor/mcp`
+- **Synchronous RUN REST API:** `POST https://api.apify.com/v2/acts/salmon_chaparral~shopify-store-intel/run-sync-get-dataset-items`
 - **Apify OAuth 2.1 MCP URL:** `https://mcp.apify.com/?tools=salmon_chaparral/shopify-store-intel`
 - **1-Click Console Run:** https://console.apify.com/actors/BQjxwAVGyzqRGfzzz/input
 - **Apify Store:** https://apify.com/salmon_chaparral/shopify-store-intel
@@ -621,7 +621,7 @@ Extracts a normalized Shopify product catalog from /products.json with paginatio
 }
 ```
 
-### 1-Click MCP Client Configs (Direct Standby `/mcp`)
+### 1-Click MCP Client Configs (Hosted MCP via `mcp.apify.com` · RUN Mode)
 
 **Claude Desktop (`claude_desktop_config.json`)**:
 ```json
@@ -632,7 +632,7 @@ Extracts a normalized Shopify product catalog from /products.json with paginatio
       "args": [
         "-y",
         "mcp-remote",
-        "https://salmon-chaparral--shopify-store-intel.apify.actor/mcp",
+        "https://mcp.apify.com/?tools=salmon_chaparral/shopify-store-intel",
         "--header",
         "Authorization: Bearer YOUR_APIFY_TOKEN"
       ]
@@ -646,7 +646,7 @@ Extracts a normalized Shopify product catalog from /products.json with paginatio
 {
   "mcpServers": {
     "shopify-store-intel": {
-      "url": "https://salmon-chaparral--shopify-store-intel.apify.actor/mcp",
+      "url": "https://mcp.apify.com/?tools=salmon_chaparral/shopify-store-intel",
       "headers": {
         "Authorization": "Bearer YOUR_APIFY_TOKEN"
       }
@@ -660,7 +660,7 @@ Extracts a normalized Shopify product catalog from /products.json with paginatio
 {
   "mcpServers": {
     "shopify-store-intel": {
-      "serverUrl": "https://salmon-chaparral--shopify-store-intel.apify.actor/mcp",
+      "serverUrl": "https://mcp.apify.com/?tools=salmon_chaparral/shopify-store-intel",
       "headers": {
         "Authorization": "Bearer YOUR_APIFY_TOKEN"
       }
@@ -683,7 +683,7 @@ Extracts a normalized Shopify product catalog from /products.json with paginatio
   "servers": {
     "shopify-store-intel": {
       "type": "http",
-      "url": "https://salmon-chaparral--shopify-store-intel.apify.actor/mcp",
+      "url": "https://mcp.apify.com/?tools=salmon_chaparral/shopify-store-intel",
       "headers": {
         "Authorization": "Bearer ${input:apify_token}"
       }
@@ -698,7 +698,7 @@ Extracts a normalized Shopify product catalog from /products.json with paginatio
   "mcpServers": {
     "shopify-store-intel": {
       "type": "streamableHttp",
-      "url": "https://salmon-chaparral--shopify-store-intel.apify.actor/mcp",
+      "url": "https://mcp.apify.com/?tools=salmon_chaparral/shopify-store-intel",
       "headers": {
         "Authorization": "Bearer YOUR_APIFY_TOKEN"
       }
@@ -709,7 +709,7 @@ Extracts a normalized Shopify product catalog from /products.json with paginatio
 
 **Claude Code CLI / Stdio Bridge**:
 ```bash
-claude mcp add --transport http shopify-store-intel "https://salmon-chaparral--shopify-store-intel.apify.actor/mcp" --header "Authorization: Bearer YOUR_APIFY_TOKEN"
+claude mcp add --transport http shopify-store-intel "https://mcp.apify.com/?tools=salmon_chaparral/shopify-store-intel" --header "Authorization: Bearer YOUR_APIFY_TOKEN"
 APIFY_TOKEN=apify_api_... npx -y github:CraftCamp1/apify-mcp-servers shopify-store-intel --direct
 ```
 
@@ -727,7 +727,7 @@ APIFY_TOKEN=apify_api_... npx -y github:CraftCamp1/apify-mcp-servers shopify-sto
 
 - **Official MCP Registry ID:** `io.github.CraftCamp1/seo-llms-auditor`
 - **Category:** `DeveloperApplication`
-- **Direct Standby MCP URL (Streamable HTTP):** `https://salmon-chaparral--seo-llms-auditor.apify.actor/mcp`
+- **Synchronous RUN REST API:** `POST https://api.apify.com/v2/acts/salmon_chaparral~seo-llms-auditor/run-sync-get-dataset-items`
 - **Apify OAuth 2.1 MCP URL:** `https://mcp.apify.com/?tools=salmon_chaparral/seo-llms-auditor`
 - **1-Click Console Run:** https://console.apify.com/actors/W564ZQxxanExzD14D/input
 - **Apify Store:** https://apify.com/salmon_chaparral/seo-llms-auditor
@@ -832,7 +832,7 @@ Discover and extract URLs from XML sitemaps, recursive sitemap indexes, gzipped 
 }
 ```
 
-### 1-Click MCP Client Configs (Direct Standby `/mcp`)
+### 1-Click MCP Client Configs (Hosted MCP via `mcp.apify.com` · RUN Mode)
 
 **Claude Desktop (`claude_desktop_config.json`)**:
 ```json
@@ -843,7 +843,7 @@ Discover and extract URLs from XML sitemaps, recursive sitemap indexes, gzipped 
       "args": [
         "-y",
         "mcp-remote",
-        "https://salmon-chaparral--seo-llms-auditor.apify.actor/mcp",
+        "https://mcp.apify.com/?tools=salmon_chaparral/seo-llms-auditor",
         "--header",
         "Authorization: Bearer YOUR_APIFY_TOKEN"
       ]
@@ -857,7 +857,7 @@ Discover and extract URLs from XML sitemaps, recursive sitemap indexes, gzipped 
 {
   "mcpServers": {
     "seo-llms-auditor": {
-      "url": "https://salmon-chaparral--seo-llms-auditor.apify.actor/mcp",
+      "url": "https://mcp.apify.com/?tools=salmon_chaparral/seo-llms-auditor",
       "headers": {
         "Authorization": "Bearer YOUR_APIFY_TOKEN"
       }
@@ -871,7 +871,7 @@ Discover and extract URLs from XML sitemaps, recursive sitemap indexes, gzipped 
 {
   "mcpServers": {
     "seo-llms-auditor": {
-      "serverUrl": "https://salmon-chaparral--seo-llms-auditor.apify.actor/mcp",
+      "serverUrl": "https://mcp.apify.com/?tools=salmon_chaparral/seo-llms-auditor",
       "headers": {
         "Authorization": "Bearer YOUR_APIFY_TOKEN"
       }
@@ -894,7 +894,7 @@ Discover and extract URLs from XML sitemaps, recursive sitemap indexes, gzipped 
   "servers": {
     "seo-llms-auditor": {
       "type": "http",
-      "url": "https://salmon-chaparral--seo-llms-auditor.apify.actor/mcp",
+      "url": "https://mcp.apify.com/?tools=salmon_chaparral/seo-llms-auditor",
       "headers": {
         "Authorization": "Bearer ${input:apify_token}"
       }
@@ -909,7 +909,7 @@ Discover and extract URLs from XML sitemaps, recursive sitemap indexes, gzipped 
   "mcpServers": {
     "seo-llms-auditor": {
       "type": "streamableHttp",
-      "url": "https://salmon-chaparral--seo-llms-auditor.apify.actor/mcp",
+      "url": "https://mcp.apify.com/?tools=salmon_chaparral/seo-llms-auditor",
       "headers": {
         "Authorization": "Bearer YOUR_APIFY_TOKEN"
       }
@@ -920,7 +920,7 @@ Discover and extract URLs from XML sitemaps, recursive sitemap indexes, gzipped 
 
 **Claude Code CLI / Stdio Bridge**:
 ```bash
-claude mcp add --transport http seo-llms-auditor "https://salmon-chaparral--seo-llms-auditor.apify.actor/mcp" --header "Authorization: Bearer YOUR_APIFY_TOKEN"
+claude mcp add --transport http seo-llms-auditor "https://mcp.apify.com/?tools=salmon_chaparral/seo-llms-auditor" --header "Authorization: Bearer YOUR_APIFY_TOKEN"
 APIFY_TOKEN=apify_api_... npx -y github:CraftCamp1/apify-mcp-servers seo-llms-auditor --direct
 ```
 
@@ -939,7 +939,7 @@ APIFY_TOKEN=apify_api_... npx -y github:CraftCamp1/apify-mcp-servers seo-llms-au
 - **Official MCP Registry ID:** `io.github.CraftCamp1/mobile-app-store-intel`
 - **Category:** `BusinessApplication`
 - **Apify Store Categories:** `DEVELOPER_TOOLS`, `ECOMMERCE`, `AUTOMATION`
-- **Direct Standby MCP URL (Streamable HTTP):** `https://salmon-chaparral--mobile-app-store-intel.apify.actor/mcp`
+- **Synchronous RUN REST API:** `POST https://api.apify.com/v2/acts/salmon_chaparral~mobile-app-store-intel/run-sync-get-dataset-items`
 - **Apify OAuth 2.1 MCP URL:** `https://mcp.apify.com/?tools=salmon_chaparral/mobile-app-store-intel`
 - **1-Click Console Run:** https://console.apify.com/actors/Btx9uMGL3PJlYNTKj/input
 - **Apify Store:** https://apify.com/salmon_chaparral/mobile-app-store-intel
@@ -1118,7 +1118,7 @@ Fetch live Apple App Store Top Free, Top Paid, or Top Grossing leaderboard chart
 }
 ```
 
-### 1-Click MCP Client Configs (Direct Standby `/mcp`)
+### 1-Click MCP Client Configs (Hosted MCP via `mcp.apify.com` · RUN Mode)
 
 **Claude Desktop (`claude_desktop_config.json`)**:
 ```json
@@ -1129,7 +1129,7 @@ Fetch live Apple App Store Top Free, Top Paid, or Top Grossing leaderboard chart
       "args": [
         "-y",
         "mcp-remote",
-        "https://salmon-chaparral--mobile-app-store-intel.apify.actor/mcp",
+        "https://mcp.apify.com/?tools=salmon_chaparral/mobile-app-store-intel",
         "--header",
         "Authorization: Bearer YOUR_APIFY_TOKEN"
       ]
@@ -1143,7 +1143,7 @@ Fetch live Apple App Store Top Free, Top Paid, or Top Grossing leaderboard chart
 {
   "mcpServers": {
     "mobile-app-store-intel": {
-      "url": "https://salmon-chaparral--mobile-app-store-intel.apify.actor/mcp",
+      "url": "https://mcp.apify.com/?tools=salmon_chaparral/mobile-app-store-intel",
       "headers": {
         "Authorization": "Bearer YOUR_APIFY_TOKEN"
       }
@@ -1157,7 +1157,7 @@ Fetch live Apple App Store Top Free, Top Paid, or Top Grossing leaderboard chart
 {
   "mcpServers": {
     "mobile-app-store-intel": {
-      "serverUrl": "https://salmon-chaparral--mobile-app-store-intel.apify.actor/mcp",
+      "serverUrl": "https://mcp.apify.com/?tools=salmon_chaparral/mobile-app-store-intel",
       "headers": {
         "Authorization": "Bearer YOUR_APIFY_TOKEN"
       }
@@ -1180,7 +1180,7 @@ Fetch live Apple App Store Top Free, Top Paid, or Top Grossing leaderboard chart
   "servers": {
     "mobile-app-store-intel": {
       "type": "http",
-      "url": "https://salmon-chaparral--mobile-app-store-intel.apify.actor/mcp",
+      "url": "https://mcp.apify.com/?tools=salmon_chaparral/mobile-app-store-intel",
       "headers": {
         "Authorization": "Bearer ${input:apify_token}"
       }
@@ -1195,7 +1195,7 @@ Fetch live Apple App Store Top Free, Top Paid, or Top Grossing leaderboard chart
   "mcpServers": {
     "mobile-app-store-intel": {
       "type": "streamableHttp",
-      "url": "https://salmon-chaparral--mobile-app-store-intel.apify.actor/mcp",
+      "url": "https://mcp.apify.com/?tools=salmon_chaparral/mobile-app-store-intel",
       "headers": {
         "Authorization": "Bearer YOUR_APIFY_TOKEN"
       }
@@ -1206,7 +1206,7 @@ Fetch live Apple App Store Top Free, Top Paid, or Top Grossing leaderboard chart
 
 **Claude Code CLI / Stdio Bridge**:
 ```bash
-claude mcp add --transport http mobile-app-store-intel "https://salmon-chaparral--mobile-app-store-intel.apify.actor/mcp" --header "Authorization: Bearer YOUR_APIFY_TOKEN"
+claude mcp add --transport http mobile-app-store-intel "https://mcp.apify.com/?tools=salmon_chaparral/mobile-app-store-intel" --header "Authorization: Bearer YOUR_APIFY_TOKEN"
 APIFY_TOKEN=apify_api_... npx -y github:CraftCamp1/apify-mcp-servers mobile-app-store-intel --direct
 ```
 
@@ -1223,7 +1223,7 @@ APIFY_TOKEN=apify_api_... npx -y github:CraftCamp1/apify-mcp-servers mobile-app-
 
 - **Official MCP Registry ID:** `io.github.CraftCamp1/news-rss-article-mcp`
 - **Category:** `DeveloperApplication`
-- **Direct Standby MCP URL (Streamable HTTP):** `https://salmon-chaparral--news-rss-article-mcp.apify.actor/mcp`
+- **Synchronous RUN REST API:** `POST https://api.apify.com/v2/acts/salmon_chaparral~news-rss-article-mcp/run-sync-get-dataset-items`
 - **Apify OAuth 2.1 MCP URL:** `https://mcp.apify.com/?tools=salmon_chaparral/news-rss-article-mcp`
 - **1-Click Console Run:** https://console.apify.com/actors/oBbjL4OeFidiDIYZQ/input
 - **Apify Store:** https://apify.com/salmon_chaparral/news-rss-article-mcp
@@ -1384,7 +1384,7 @@ Fetch a news or blog article URL over pure HTTP and return clean Markdown text, 
 }
 ```
 
-### 1-Click MCP Client Configs (Direct Standby `/mcp`)
+### 1-Click MCP Client Configs (Hosted MCP via `mcp.apify.com` · RUN Mode)
 
 **Claude Desktop (`claude_desktop_config.json`)**:
 ```json
@@ -1395,7 +1395,7 @@ Fetch a news or blog article URL over pure HTTP and return clean Markdown text, 
       "args": [
         "-y",
         "mcp-remote",
-        "https://salmon-chaparral--news-rss-article-mcp.apify.actor/mcp",
+        "https://mcp.apify.com/?tools=salmon_chaparral/news-rss-article-mcp",
         "--header",
         "Authorization: Bearer YOUR_APIFY_TOKEN"
       ]
@@ -1409,7 +1409,7 @@ Fetch a news or blog article URL over pure HTTP and return clean Markdown text, 
 {
   "mcpServers": {
     "news-rss-article-mcp": {
-      "url": "https://salmon-chaparral--news-rss-article-mcp.apify.actor/mcp",
+      "url": "https://mcp.apify.com/?tools=salmon_chaparral/news-rss-article-mcp",
       "headers": {
         "Authorization": "Bearer YOUR_APIFY_TOKEN"
       }
@@ -1423,7 +1423,7 @@ Fetch a news or blog article URL over pure HTTP and return clean Markdown text, 
 {
   "mcpServers": {
     "news-rss-article-mcp": {
-      "serverUrl": "https://salmon-chaparral--news-rss-article-mcp.apify.actor/mcp",
+      "serverUrl": "https://mcp.apify.com/?tools=salmon_chaparral/news-rss-article-mcp",
       "headers": {
         "Authorization": "Bearer YOUR_APIFY_TOKEN"
       }
@@ -1446,7 +1446,7 @@ Fetch a news or blog article URL over pure HTTP and return clean Markdown text, 
   "servers": {
     "news-rss-article-mcp": {
       "type": "http",
-      "url": "https://salmon-chaparral--news-rss-article-mcp.apify.actor/mcp",
+      "url": "https://mcp.apify.com/?tools=salmon_chaparral/news-rss-article-mcp",
       "headers": {
         "Authorization": "Bearer ${input:apify_token}"
       }
@@ -1461,7 +1461,7 @@ Fetch a news or blog article URL over pure HTTP and return clean Markdown text, 
   "mcpServers": {
     "news-rss-article-mcp": {
       "type": "streamableHttp",
-      "url": "https://salmon-chaparral--news-rss-article-mcp.apify.actor/mcp",
+      "url": "https://mcp.apify.com/?tools=salmon_chaparral/news-rss-article-mcp",
       "headers": {
         "Authorization": "Bearer YOUR_APIFY_TOKEN"
       }
@@ -1472,7 +1472,7 @@ Fetch a news or blog article URL over pure HTTP and return clean Markdown text, 
 
 **Claude Code CLI / Stdio Bridge**:
 ```bash
-claude mcp add --transport http news-rss-article-mcp "https://salmon-chaparral--news-rss-article-mcp.apify.actor/mcp" --header "Authorization: Bearer YOUR_APIFY_TOKEN"
+claude mcp add --transport http news-rss-article-mcp "https://mcp.apify.com/?tools=salmon_chaparral/news-rss-article-mcp" --header "Authorization: Bearer YOUR_APIFY_TOKEN"
 APIFY_TOKEN=apify_api_... npx -y github:CraftCamp1/apify-mcp-servers news-rss-article-mcp --direct
 ```
 
@@ -1488,7 +1488,7 @@ APIFY_TOKEN=apify_api_... npx -y github:CraftCamp1/apify-mcp-servers news-rss-ar
 
 - **Official MCP Registry ID:** `io.github.CraftCamp1/prediction-markets-mcp`
 - **Category:** `FinanceApplication`
-- **Direct Standby MCP URL (Streamable HTTP):** `https://salmon-chaparral--prediction-markets-mcp.apify.actor/mcp`
+- **Synchronous RUN REST API:** `POST https://api.apify.com/v2/acts/salmon_chaparral~prediction-markets-mcp/run-sync-get-dataset-items`
 - **Apify OAuth 2.1 MCP URL:** `https://mcp.apify.com/?tools=salmon_chaparral/prediction-markets-mcp`
 - **1-Click Console Run:** https://console.apify.com/actors/SrOg1wbukRC3KGGaz/input
 - **Apify Store:** https://apify.com/salmon_chaparral/prediction-markets-mcp
@@ -1633,7 +1633,7 @@ Return the highest-volume active prediction markets across Polymarket and Kalshi
 }
 ```
 
-### 1-Click MCP Client Configs (Direct Standby `/mcp`)
+### 1-Click MCP Client Configs (Hosted MCP via `mcp.apify.com` · RUN Mode)
 
 **Claude Desktop (`claude_desktop_config.json`)**:
 ```json
@@ -1644,7 +1644,7 @@ Return the highest-volume active prediction markets across Polymarket and Kalshi
       "args": [
         "-y",
         "mcp-remote",
-        "https://salmon-chaparral--prediction-markets-mcp.apify.actor/mcp",
+        "https://mcp.apify.com/?tools=salmon_chaparral/prediction-markets-mcp",
         "--header",
         "Authorization: Bearer YOUR_APIFY_TOKEN"
       ]
@@ -1658,7 +1658,7 @@ Return the highest-volume active prediction markets across Polymarket and Kalshi
 {
   "mcpServers": {
     "prediction-markets-mcp": {
-      "url": "https://salmon-chaparral--prediction-markets-mcp.apify.actor/mcp",
+      "url": "https://mcp.apify.com/?tools=salmon_chaparral/prediction-markets-mcp",
       "headers": {
         "Authorization": "Bearer YOUR_APIFY_TOKEN"
       }
@@ -1672,7 +1672,7 @@ Return the highest-volume active prediction markets across Polymarket and Kalshi
 {
   "mcpServers": {
     "prediction-markets-mcp": {
-      "serverUrl": "https://salmon-chaparral--prediction-markets-mcp.apify.actor/mcp",
+      "serverUrl": "https://mcp.apify.com/?tools=salmon_chaparral/prediction-markets-mcp",
       "headers": {
         "Authorization": "Bearer YOUR_APIFY_TOKEN"
       }
@@ -1695,7 +1695,7 @@ Return the highest-volume active prediction markets across Polymarket and Kalshi
   "servers": {
     "prediction-markets-mcp": {
       "type": "http",
-      "url": "https://salmon-chaparral--prediction-markets-mcp.apify.actor/mcp",
+      "url": "https://mcp.apify.com/?tools=salmon_chaparral/prediction-markets-mcp",
       "headers": {
         "Authorization": "Bearer ${input:apify_token}"
       }
@@ -1710,7 +1710,7 @@ Return the highest-volume active prediction markets across Polymarket and Kalshi
   "mcpServers": {
     "prediction-markets-mcp": {
       "type": "streamableHttp",
-      "url": "https://salmon-chaparral--prediction-markets-mcp.apify.actor/mcp",
+      "url": "https://mcp.apify.com/?tools=salmon_chaparral/prediction-markets-mcp",
       "headers": {
         "Authorization": "Bearer YOUR_APIFY_TOKEN"
       }
@@ -1721,7 +1721,7 @@ Return the highest-volume active prediction markets across Polymarket and Kalshi
 
 **Claude Code CLI / Stdio Bridge**:
 ```bash
-claude mcp add --transport http prediction-markets-mcp "https://salmon-chaparral--prediction-markets-mcp.apify.actor/mcp" --header "Authorization: Bearer YOUR_APIFY_TOKEN"
+claude mcp add --transport http prediction-markets-mcp "https://mcp.apify.com/?tools=salmon_chaparral/prediction-markets-mcp" --header "Authorization: Bearer YOUR_APIFY_TOKEN"
 APIFY_TOKEN=apify_api_... npx -y github:CraftCamp1/apify-mcp-servers prediction-markets-mcp --direct
 ```
 
@@ -1737,7 +1737,7 @@ APIFY_TOKEN=apify_api_... npx -y github:CraftCamp1/apify-mcp-servers prediction-
 
 - **Official MCP Registry ID:** `io.github.CraftCamp1/sec-edgar-filings-mcp`
 - **Category:** `FinanceApplication`
-- **Direct Standby MCP URL (Streamable HTTP):** `https://salmon-chaparral--sec-edgar-filings-mcp.apify.actor/mcp`
+- **Synchronous RUN REST API:** `POST https://api.apify.com/v2/acts/salmon_chaparral~sec-edgar-filings-mcp/run-sync-get-dataset-items`
 - **Apify OAuth 2.1 MCP URL:** `https://mcp.apify.com/?tools=salmon_chaparral/sec-edgar-filings-mcp`
 - **1-Click Console Run:** https://console.apify.com/actors/MUnpYGUk252SXAgrV/input
 - **Apify Store:** https://apify.com/salmon_chaparral/sec-edgar-filings-mcp
@@ -1918,7 +1918,7 @@ Full-text search across SEC EDGAR filings via EFTS (e.g., risk factors, AI capex
 }
 ```
 
-### 1-Click MCP Client Configs (Direct Standby `/mcp`)
+### 1-Click MCP Client Configs (Hosted MCP via `mcp.apify.com` · RUN Mode)
 
 **Claude Desktop (`claude_desktop_config.json`)**:
 ```json
@@ -1929,7 +1929,7 @@ Full-text search across SEC EDGAR filings via EFTS (e.g., risk factors, AI capex
       "args": [
         "-y",
         "mcp-remote",
-        "https://salmon-chaparral--sec-edgar-filings-mcp.apify.actor/mcp",
+        "https://mcp.apify.com/?tools=salmon_chaparral/sec-edgar-filings-mcp",
         "--header",
         "Authorization: Bearer YOUR_APIFY_TOKEN"
       ]
@@ -1943,7 +1943,7 @@ Full-text search across SEC EDGAR filings via EFTS (e.g., risk factors, AI capex
 {
   "mcpServers": {
     "sec-edgar-filings-mcp": {
-      "url": "https://salmon-chaparral--sec-edgar-filings-mcp.apify.actor/mcp",
+      "url": "https://mcp.apify.com/?tools=salmon_chaparral/sec-edgar-filings-mcp",
       "headers": {
         "Authorization": "Bearer YOUR_APIFY_TOKEN"
       }
@@ -1957,7 +1957,7 @@ Full-text search across SEC EDGAR filings via EFTS (e.g., risk factors, AI capex
 {
   "mcpServers": {
     "sec-edgar-filings-mcp": {
-      "serverUrl": "https://salmon-chaparral--sec-edgar-filings-mcp.apify.actor/mcp",
+      "serverUrl": "https://mcp.apify.com/?tools=salmon_chaparral/sec-edgar-filings-mcp",
       "headers": {
         "Authorization": "Bearer YOUR_APIFY_TOKEN"
       }
@@ -1980,7 +1980,7 @@ Full-text search across SEC EDGAR filings via EFTS (e.g., risk factors, AI capex
   "servers": {
     "sec-edgar-filings-mcp": {
       "type": "http",
-      "url": "https://salmon-chaparral--sec-edgar-filings-mcp.apify.actor/mcp",
+      "url": "https://mcp.apify.com/?tools=salmon_chaparral/sec-edgar-filings-mcp",
       "headers": {
         "Authorization": "Bearer ${input:apify_token}"
       }
@@ -1995,7 +1995,7 @@ Full-text search across SEC EDGAR filings via EFTS (e.g., risk factors, AI capex
   "mcpServers": {
     "sec-edgar-filings-mcp": {
       "type": "streamableHttp",
-      "url": "https://salmon-chaparral--sec-edgar-filings-mcp.apify.actor/mcp",
+      "url": "https://mcp.apify.com/?tools=salmon_chaparral/sec-edgar-filings-mcp",
       "headers": {
         "Authorization": "Bearer YOUR_APIFY_TOKEN"
       }
@@ -2006,7 +2006,7 @@ Full-text search across SEC EDGAR filings via EFTS (e.g., risk factors, AI capex
 
 **Claude Code CLI / Stdio Bridge**:
 ```bash
-claude mcp add --transport http sec-edgar-filings-mcp "https://salmon-chaparral--sec-edgar-filings-mcp.apify.actor/mcp" --header "Authorization: Bearer YOUR_APIFY_TOKEN"
+claude mcp add --transport http sec-edgar-filings-mcp "https://mcp.apify.com/?tools=salmon_chaparral/sec-edgar-filings-mcp" --header "Authorization: Bearer YOUR_APIFY_TOKEN"
 APIFY_TOKEN=apify_api_... npx -y github:CraftCamp1/apify-mcp-servers sec-edgar-filings-mcp --direct
 ```
 
@@ -2022,7 +2022,7 @@ APIFY_TOKEN=apify_api_... npx -y github:CraftCamp1/apify-mcp-servers sec-edgar-f
 
 - **Official MCP Registry ID:** `io.github.CraftCamp1/substack-podcast-intel`
 - **Category:** `BusinessApplication`
-- **Direct Standby MCP URL (Streamable HTTP):** `https://salmon-chaparral--substack-podcast-intel.apify.actor/mcp`
+- **Synchronous RUN REST API:** `POST https://api.apify.com/v2/acts/salmon_chaparral~substack-podcast-intel/run-sync-get-dataset-items`
 - **Apify OAuth 2.1 MCP URL:** `https://mcp.apify.com/?tools=salmon_chaparral/substack-podcast-intel`
 - **1-Click Console Run:** https://console.apify.com/actors/RbxjFNTfSaP4g1bPA/input
 - **Apify Store:** https://apify.com/salmon_chaparral/substack-podcast-intel
@@ -2163,7 +2163,7 @@ Fetch Apple Podcasts Top Charts by country or extract recent listener reviews fo
 }
 ```
 
-### 1-Click MCP Client Configs (Direct Standby `/mcp`)
+### 1-Click MCP Client Configs (Hosted MCP via `mcp.apify.com` · RUN Mode)
 
 **Claude Desktop (`claude_desktop_config.json`)**:
 ```json
@@ -2174,7 +2174,7 @@ Fetch Apple Podcasts Top Charts by country or extract recent listener reviews fo
       "args": [
         "-y",
         "mcp-remote",
-        "https://salmon-chaparral--substack-podcast-intel.apify.actor/mcp",
+        "https://mcp.apify.com/?tools=salmon_chaparral/substack-podcast-intel",
         "--header",
         "Authorization: Bearer YOUR_APIFY_TOKEN"
       ]
@@ -2188,7 +2188,7 @@ Fetch Apple Podcasts Top Charts by country or extract recent listener reviews fo
 {
   "mcpServers": {
     "substack-podcast-intel": {
-      "url": "https://salmon-chaparral--substack-podcast-intel.apify.actor/mcp",
+      "url": "https://mcp.apify.com/?tools=salmon_chaparral/substack-podcast-intel",
       "headers": {
         "Authorization": "Bearer YOUR_APIFY_TOKEN"
       }
@@ -2202,7 +2202,7 @@ Fetch Apple Podcasts Top Charts by country or extract recent listener reviews fo
 {
   "mcpServers": {
     "substack-podcast-intel": {
-      "serverUrl": "https://salmon-chaparral--substack-podcast-intel.apify.actor/mcp",
+      "serverUrl": "https://mcp.apify.com/?tools=salmon_chaparral/substack-podcast-intel",
       "headers": {
         "Authorization": "Bearer YOUR_APIFY_TOKEN"
       }
@@ -2225,7 +2225,7 @@ Fetch Apple Podcasts Top Charts by country or extract recent listener reviews fo
   "servers": {
     "substack-podcast-intel": {
       "type": "http",
-      "url": "https://salmon-chaparral--substack-podcast-intel.apify.actor/mcp",
+      "url": "https://mcp.apify.com/?tools=salmon_chaparral/substack-podcast-intel",
       "headers": {
         "Authorization": "Bearer ${input:apify_token}"
       }
@@ -2240,7 +2240,7 @@ Fetch Apple Podcasts Top Charts by country or extract recent listener reviews fo
   "mcpServers": {
     "substack-podcast-intel": {
       "type": "streamableHttp",
-      "url": "https://salmon-chaparral--substack-podcast-intel.apify.actor/mcp",
+      "url": "https://mcp.apify.com/?tools=salmon_chaparral/substack-podcast-intel",
       "headers": {
         "Authorization": "Bearer YOUR_APIFY_TOKEN"
       }
@@ -2251,7 +2251,7 @@ Fetch Apple Podcasts Top Charts by country or extract recent listener reviews fo
 
 **Claude Code CLI / Stdio Bridge**:
 ```bash
-claude mcp add --transport http substack-podcast-intel "https://salmon-chaparral--substack-podcast-intel.apify.actor/mcp" --header "Authorization: Bearer YOUR_APIFY_TOKEN"
+claude mcp add --transport http substack-podcast-intel "https://mcp.apify.com/?tools=salmon_chaparral/substack-podcast-intel" --header "Authorization: Bearer YOUR_APIFY_TOKEN"
 APIFY_TOKEN=apify_api_... npx -y github:CraftCamp1/apify-mcp-servers substack-podcast-intel --direct
 ```
 
@@ -2267,7 +2267,7 @@ APIFY_TOKEN=apify_api_... npx -y github:CraftCamp1/apify-mcp-servers substack-po
 
 - **Official MCP Registry ID:** `io.github.CraftCamp1/extension-plugin-intel`
 - **Category:** `DeveloperApplication`
-- **Direct Standby MCP URL (Streamable HTTP):** `https://salmon-chaparral--extension-plugin-intel.apify.actor/mcp`
+- **Synchronous RUN REST API:** `POST https://api.apify.com/v2/acts/salmon_chaparral~extension-plugin-intel/run-sync-get-dataset-items`
 - **Apify OAuth 2.1 MCP URL:** `https://mcp.apify.com/?tools=salmon_chaparral/extension-plugin-intel`
 - **1-Click Console Run:** https://console.apify.com/actors/lqy7ad8dPDMPsAHWm/input
 - **Apify Store:** https://apify.com/salmon_chaparral/extension-plugin-intel
@@ -2408,7 +2408,7 @@ Score extension and plugin market opportunities for a keyword across marketplace
 }
 ```
 
-### 1-Click MCP Client Configs (Direct Standby `/mcp`)
+### 1-Click MCP Client Configs (Hosted MCP via `mcp.apify.com` · RUN Mode)
 
 **Claude Desktop (`claude_desktop_config.json`)**:
 ```json
@@ -2419,7 +2419,7 @@ Score extension and plugin market opportunities for a keyword across marketplace
       "args": [
         "-y",
         "mcp-remote",
-        "https://salmon-chaparral--extension-plugin-intel.apify.actor/mcp",
+        "https://mcp.apify.com/?tools=salmon_chaparral/extension-plugin-intel",
         "--header",
         "Authorization: Bearer YOUR_APIFY_TOKEN"
       ]
@@ -2433,7 +2433,7 @@ Score extension and plugin market opportunities for a keyword across marketplace
 {
   "mcpServers": {
     "extension-plugin-intel": {
-      "url": "https://salmon-chaparral--extension-plugin-intel.apify.actor/mcp",
+      "url": "https://mcp.apify.com/?tools=salmon_chaparral/extension-plugin-intel",
       "headers": {
         "Authorization": "Bearer YOUR_APIFY_TOKEN"
       }
@@ -2447,7 +2447,7 @@ Score extension and plugin market opportunities for a keyword across marketplace
 {
   "mcpServers": {
     "extension-plugin-intel": {
-      "serverUrl": "https://salmon-chaparral--extension-plugin-intel.apify.actor/mcp",
+      "serverUrl": "https://mcp.apify.com/?tools=salmon_chaparral/extension-plugin-intel",
       "headers": {
         "Authorization": "Bearer YOUR_APIFY_TOKEN"
       }
@@ -2470,7 +2470,7 @@ Score extension and plugin market opportunities for a keyword across marketplace
   "servers": {
     "extension-plugin-intel": {
       "type": "http",
-      "url": "https://salmon-chaparral--extension-plugin-intel.apify.actor/mcp",
+      "url": "https://mcp.apify.com/?tools=salmon_chaparral/extension-plugin-intel",
       "headers": {
         "Authorization": "Bearer ${input:apify_token}"
       }
@@ -2485,7 +2485,7 @@ Score extension and plugin market opportunities for a keyword across marketplace
   "mcpServers": {
     "extension-plugin-intel": {
       "type": "streamableHttp",
-      "url": "https://salmon-chaparral--extension-plugin-intel.apify.actor/mcp",
+      "url": "https://mcp.apify.com/?tools=salmon_chaparral/extension-plugin-intel",
       "headers": {
         "Authorization": "Bearer YOUR_APIFY_TOKEN"
       }
@@ -2496,7 +2496,7 @@ Score extension and plugin market opportunities for a keyword across marketplace
 
 **Claude Code CLI / Stdio Bridge**:
 ```bash
-claude mcp add --transport http extension-plugin-intel "https://salmon-chaparral--extension-plugin-intel.apify.actor/mcp" --header "Authorization: Bearer YOUR_APIFY_TOKEN"
+claude mcp add --transport http extension-plugin-intel "https://mcp.apify.com/?tools=salmon_chaparral/extension-plugin-intel" --header "Authorization: Bearer YOUR_APIFY_TOKEN"
 APIFY_TOKEN=apify_api_... npx -y github:CraftCamp1/apify-mcp-servers extension-plugin-intel --direct
 ```
 

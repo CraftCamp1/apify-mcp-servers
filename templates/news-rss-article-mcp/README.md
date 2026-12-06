@@ -15,7 +15,7 @@ node templates/news-rss-article-mcp/demo.mjs --query "Model Context Protocol" --
 
 - **Apify Store:** https://apify.com/salmon_chaparral/news-rss-article-mcp
 - **Remote Streamable HTTP Endpoint:** `https://mcp.apify.com/?tools=salmon_chaparral/news-rss-article-mcp`
-- **Direct Standby Endpoint:** `https://salmon-chaparral--news-rss-article-mcp.apify.actor/mcp`
+- **Synchronous RUN REST API:** `https://api.apify.com/v2/acts/salmon_chaparral~news-rss-article-mcp/run-sync-get-dataset-items`
 - **Glama Connector:** https://glama.ai/mcp/connectors/io.github.CraftCamp1/news-rss-article-mcp
 - **Official MCP Registry:** `io.github.CraftCamp1/news-rss-article-mcp`
 - **1-Click Client Config Generator:** https://craftcamp1.github.io/apify-mcp-servers/templates/news-rss-article-mcp-starter.html#config-generator
@@ -36,7 +36,7 @@ bash templates/news-rss-article-mcp/claude-code.sh
       "args": [
         "-y",
         "mcp-remote",
-        "https://salmon-chaparral--news-rss-article-mcp.apify.actor/mcp",
+        "https://mcp.apify.com/?tools=salmon_chaparral/news-rss-article-mcp",
         "--header",
         "Authorization: Bearer YOUR_APIFY_TOKEN"
       ]
@@ -55,7 +55,7 @@ Copy [`cursor-mcp.json`](./cursor-mcp.json) into `.cursor/mcp.json` (or `~/.curs
 {
   "mcpServers": {
     "news-rss-article-mcp": {
-      "serverUrl": "https://salmon-chaparral--news-rss-article-mcp.apify.actor/mcp",
+      "serverUrl": "https://mcp.apify.com/?tools=salmon_chaparral/news-rss-article-mcp",
       "headers": {
         "Authorization": "Bearer YOUR_APIFY_TOKEN"
       }
@@ -79,7 +79,7 @@ Copy [`cursor-mcp.json`](./cursor-mcp.json) into `.cursor/mcp.json` (or `~/.curs
   "servers": {
     "news-rss-article-mcp": {
       "type": "http",
-      "url": "https://salmon-chaparral--news-rss-article-mcp.apify.actor/mcp",
+      "url": "https://mcp.apify.com/?tools=salmon_chaparral/news-rss-article-mcp",
       "headers": {
         "Authorization": "Bearer ${input:apify_token}"
       }
@@ -95,7 +95,7 @@ Copy [`cursor-mcp.json`](./cursor-mcp.json) into `.cursor/mcp.json` (or `~/.curs
   "mcpServers": {
     "news-rss-article-mcp": {
       "type": "streamableHttp",
-      "url": "https://salmon-chaparral--news-rss-article-mcp.apify.actor/mcp",
+      "url": "https://mcp.apify.com/?tools=salmon_chaparral/news-rss-article-mcp",
       "headers": {
         "Authorization": "Bearer YOUR_APIFY_TOKEN"
       }

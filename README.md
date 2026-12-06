@@ -237,7 +237,7 @@ Run live against public APIs with zero dependencies (`Node.js >= 20`), then copy
 
 All endpoints use **Streamable HTTP** (`https://mcp.apify.com/?tools=salmon_chaparral/<slug>`) with native **Apify OAuth** (interactive sign-in in Claude Code / Cursor / VS Code) or a Bearer token (`Authorization: Bearer <APIFY_TOKEN>` from [Apify Integrations](https://console.apify.com/settings/integrations)).
 
-Direct Standby MCP URLs (`https://salmon-chaparral--<slug>.apify.actor/mcp`) are also available for Bearer-token clients.
+All 15 public Actors execute in pure-HTTP Apify RUN mode (`actorStandby.isEnabled: false`); connect the 10 MCP Actors via `https://mcp.apify.com/?tools=salmon_chaparral/<slug>` (OAuth 2.1 or Bearer token) or invoke any Actor over REST via `POST https://api.apify.com/v2/acts/salmon_chaparral~<slug>/run-sync-get-dataset-items`.
 
 ### Claude Desktop (`claude_desktop_config.json` or Native OAuth Connector)
 
@@ -251,7 +251,7 @@ In Claude Desktop **Settings -> Connectors -> Add custom connector**, paste `htt
       "args": [
         "-y",
         "mcp-remote",
-        "https://salmon-chaparral--ats-career-jobs-mcp.apify.actor/mcp",
+        "https://mcp.apify.com/?tools=salmon_chaparral/ats-career-jobs-mcp",
         "--header",
         "Authorization: Bearer YOUR_APIFY_TOKEN"
       ]
@@ -408,12 +408,12 @@ APIFY_TOKEN=apify_api_... npx -y github:CraftCamp1/apify-mcp-servers all
 
 ### 1. ATS Jobs Scraper & API — Greenhouse, Lever, Ashby & Workable
 
-Scrape live open jobs from company career sites across Greenhouse, Lever, Ashby, Workable, SmartRecruiters, Recruitee, Teamtailor & JSON-LD — auto-detects ATS provider with no API key. Export normalized JSON/CSV or connect via Standby MCP server. $0 start, $1.50/1K jobs.
+Scrape live open jobs from company career sites across Greenhouse, Lever, Ashby, Workable, SmartRecruiters, Recruitee, Teamtailor & JSON-LD — auto-detects ATS provider with no API key. Export normalized JSON/CSV or connect via Hosted Apify MCP (RUN mode). $0 start, $1.50/1K jobs.
 
 - **1-Click Apify Console Run:** https://console.apify.com/actors/aD85ep1wmsQuhOzfv/input
 - **Apify Store:** https://apify.com/salmon_chaparral/ats-career-jobs-mcp
 - **Remote Endpoint:** `https://mcp.apify.com/?tools=salmon_chaparral/ats-career-jobs-mcp`
-- **Direct Standby Endpoint:** `https://salmon-chaparral--ats-career-jobs-mcp.apify.actor/mcp`
+- **Synchronous RUN REST API:** `https://api.apify.com/v2/acts/salmon_chaparral~ats-career-jobs-mcp/run-sync-get-dataset-items`
 - **Official Registry:** `io.github.CraftCamp1/ats-career-jobs-mcp`
 - **Glama Connector:** [![ATS Jobs Scraper & API — Greenhouse, Lever, Ashby & Workable connector](https://glama.ai/mcp/connectors/io.github.CraftCamp1/ats-career-jobs-mcp/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.CraftCamp1/ats-career-jobs-mcp)
 - **Pricing (Pay-Per-Event):** `$0.0015`–`$0.0008` per job extracted, `$0.001` per ATS detected (free Apify tier includes $5/mo credit).
@@ -431,12 +431,12 @@ Scrape live open jobs from company career sites across Greenhouse, Lever, Ashby,
 
 ### 2. Domain & Company Enricher: Emails, Phones, DNS & Tech
 
-Bulk domain & lead enrichment from any website or URL list: extract B2B emails, phone numbers, social profiles, DNS MX/SPF/DMARC deliverability hygiene & 70+ tech stack signals — no API key needed. Export JSON/CSV or connect via Standby MCP server. $0 start, $2.50/1K domains.
+Bulk domain & lead enrichment from any website or URL list: extract B2B emails, phone numbers, social profiles, DNS MX/SPF/DMARC deliverability hygiene & 70+ tech stack signals — no API key needed. Export JSON/CSV or connect via Hosted Apify MCP (RUN mode). $0 start, $2.50/1K domains.
 
 - **1-Click Apify Console Run:** https://console.apify.com/actors/ueoAuiJgX2e8HRrfR/input
 - **Apify Store:** https://apify.com/salmon_chaparral/domain-contact-tech-enricher
 - **Remote Endpoint:** `https://mcp.apify.com/?tools=salmon_chaparral/domain-contact-tech-enricher`
-- **Direct Standby Endpoint:** `https://salmon-chaparral--domain-contact-tech-enricher.apify.actor/mcp`
+- **Synchronous RUN REST API:** `https://api.apify.com/v2/acts/salmon_chaparral~domain-contact-tech-enricher/run-sync-get-dataset-items`
 - **Official Registry:** `io.github.CraftCamp1/domain-contact-tech-enricher`
 - **Glama Connector:** [![Domain & Company Enricher: Emails, Phones, DNS & Tech MCP connector](https://glama.ai/mcp/connectors/io.github.CraftCamp1/domain-contact-tech-enricher/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.CraftCamp1/domain-contact-tech-enricher)
 - **Pricing (Pay-Per-Event):** `$0.0025`–`$0.0012` per domain enriched (only charged on successful lookups).
@@ -454,12 +454,12 @@ Bulk domain & lead enrichment from any website or URL list: extract B2B emails, 
 
 ### 3. Shopify Store Leads Scraper: Products, Apps, Emails & API
 
-Scrape any Shopify store for B2B leads, catalogs & competitive intel: extract products, variant prices, inventory, store emails & social links, plus detect 130+ installed Shopify apps & pixels — no API key. Export JSON/CSV or connect via Standby MCP. $0 start, $0.50/1K products.
+Scrape any Shopify store for B2B leads, catalogs & competitive intel: extract products, variant prices, inventory, store emails & social links, plus detect 130+ installed Shopify apps & pixels — no API key. Export JSON/CSV or connect via Hosted Apify MCP (RUN mode). $0 start, $0.50/1K products.
 
 - **1-Click Apify Console Run:** https://console.apify.com/actors/BQjxwAVGyzqRGfzzz/input
 - **Apify Store:** https://apify.com/salmon_chaparral/shopify-store-intel
 - **Remote Endpoint:** `https://mcp.apify.com/?tools=salmon_chaparral/shopify-store-intel`
-- **Direct Standby Endpoint:** `https://salmon-chaparral--shopify-store-intel.apify.actor/mcp`
+- **Synchronous RUN REST API:** `https://api.apify.com/v2/acts/salmon_chaparral~shopify-store-intel/run-sync-get-dataset-items`
 - **Official Registry:** `io.github.CraftCamp1/shopify-store-intel`
 - **Glama Connector:** [![Shopify Store Intel MCP connector](https://glama.ai/mcp/connectors/io.github.CraftCamp1/shopify-store-intel/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.CraftCamp1/shopify-store-intel)
 - **Pricing (Pay-Per-Event):** `$0.003`–`$0.0015` per store profiled, `$0.0005`–`$0.0002` per product row extracted.
@@ -477,12 +477,12 @@ Scrape any Shopify store for B2B leads, catalogs & competitive intel: extract pr
 
 ### 4. llms.txt & AI Crawler Checker: GPTBot, ClaudeBot, Readiness
 
-Check if GPTBot, ClaudeBot, PerplexityBot & OAI-SearchBot can access your sites. Bulk-audit `llms.txt`, `llms-full.txt`, `robots.txt`, XML sitemaps, meta tags, canonicals & JSON-LD for technical SEO, GEO & AEO readiness — no API key. JSON/CSV or Standby MCP. $0 start, $4/1K pages.
+Check if GPTBot, ClaudeBot, PerplexityBot & OAI-SearchBot can access your sites. Bulk-audit `llms.txt`, `llms-full.txt`, `robots.txt`, XML sitemaps, meta tags, canonicals & JSON-LD for technical SEO, GEO & AEO readiness — no API key. JSON/CSV or Hosted Apify MCP (RUN mode). $0 start, $4/1K pages.
 
 - **1-Click Apify Console Run:** https://console.apify.com/actors/W564ZQxxanExzD14D/input
 - **Apify Store:** https://apify.com/salmon_chaparral/seo-llms-auditor
 - **Remote Endpoint:** `https://mcp.apify.com/?tools=salmon_chaparral/seo-llms-auditor`
-- **Direct Standby Endpoint:** `https://salmon-chaparral--seo-llms-auditor.apify.actor/mcp`
+- **Synchronous RUN REST API:** `https://api.apify.com/v2/acts/salmon_chaparral~seo-llms-auditor/run-sync-get-dataset-items`
 - **Official Registry:** `io.github.CraftCamp1/seo-llms-auditor`
 - **Glama Connector:** [![llms.txt & AI Crawler Checker: GPTBot, ClaudeBot, Readiness MCP connector](https://glama.ai/mcp/connectors/io.github.CraftCamp1/seo-llms-auditor/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.CraftCamp1/seo-llms-auditor)
 - **Pricing (Pay-Per-Event):** `$0.004`–`$0.0018` per page audited, `$0.005` per site AI-readiness audit.
@@ -500,12 +500,12 @@ Check if GPTBot, ClaudeBot, PerplexityBot & OAI-SearchBot can access your sites.
 
 ### 5. App Store & Google Play Scraper: Reviews, Charts, iOS & ASO
 
-Scrape Apple App Store & Google Play iOS and Android apps: keyword search rankings, ASO signals, top free/paid/grossing charts, app metadata, ratings & user reviews — no API key. Export JSON/CSV or connect via Standby MCP server at 256MB RAM. $0 start, $0.20/1K reviews.
+Scrape Apple App Store & Google Play iOS and Android apps: keyword search rankings, ASO signals, top free/paid/grossing charts, app metadata, ratings & user reviews — no API key. Export JSON/CSV or connect via Hosted Apify MCP (RUN mode) at 256MB RAM. $0 start, $0.20/1K reviews.
 
 - **1-Click Apify Console Run:** https://console.apify.com/actors/Btx9uMGL3PJlYNTKj/input
 - **Apify Store:** https://apify.com/salmon_chaparral/mobile-app-store-intel
 - **Remote Endpoint:** `https://mcp.apify.com/?tools=salmon_chaparral/mobile-app-store-intel`
-- **Direct Standby Endpoint:** `https://salmon-chaparral--mobile-app-store-intel.apify.actor/mcp`
+- **Synchronous RUN REST API:** `https://api.apify.com/v2/acts/salmon_chaparral~mobile-app-store-intel/run-sync-get-dataset-items`
 - **Official Registry:** `io.github.CraftCamp1/mobile-app-store-intel`
 - **Glama Connector:** [![Mobile App Store Intel MCP connector](https://glama.ai/mcp/connectors/io.github.CraftCamp1/mobile-app-store-intel/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.CraftCamp1/mobile-app-store-intel)
 - **Pricing (Pay-Per-Event):** `$0.0015`–`$0.0006` per app profile/chart row, `$0.0002`–`$0.00008` per review extracted.
@@ -524,12 +524,12 @@ Scrape Apple App Store & Google Play iOS and Android apps: keyword search rankin
 
 ### 6. Google News & RSS News Scraper: Feeds & Articles to Markdown
 
-Scrape Google News by keyword, aggregate RSS/Atom/JSON feeds, search Hacker News & extract clean full-text Markdown article bodies — no API key, blocked or failed feeds never charged. Export JSON/CSV or connect via Standby MCP server. $0 start, $0.50/1K news items.
+Scrape Google News by keyword, aggregate RSS/Atom/JSON feeds, search Hacker News & extract clean full-text Markdown article bodies — no API key, blocked or failed feeds never charged. Export JSON/CSV or connect via Hosted Apify MCP (RUN mode). $0 start, $0.50/1K news items.
 
 - **1-Click Apify Console Run:** https://console.apify.com/actors/oBbjL4OeFidiDIYZQ/input
 - **Apify Store:** https://apify.com/salmon_chaparral/news-rss-article-mcp
 - **Remote Endpoint:** `https://mcp.apify.com/?tools=salmon_chaparral/news-rss-article-mcp`
-- **Direct Standby Endpoint:** `https://salmon-chaparral--news-rss-article-mcp.apify.actor/mcp`
+- **Synchronous RUN REST API:** `https://api.apify.com/v2/acts/salmon_chaparral~news-rss-article-mcp/run-sync-get-dataset-items`
 - **Official Registry:** `io.github.CraftCamp1/news-rss-article-mcp`
 - **Glama Connector:** [![Google News, RSS/Atom Feeds & Article Extractor MCP connector](https://glama.ai/mcp/connectors/io.github.CraftCamp1/news-rss-article-mcp/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.CraftCamp1/news-rss-article-mcp)
 - **Pricing (Pay-Per-Event):** `$0.0005`–`$0.0002` per news/feed item extracted, `$0.002`–`$0.0008` per full article Markdown extracted.
@@ -548,12 +548,12 @@ Scrape Google News by keyword, aggregate RSS/Atom/JSON feeds, search Hacker News
 
 ### 7. Polymarket & Kalshi Scraper: Prediction Markets Odds & API
 
-Get live prediction market odds from Polymarket, Kalshi, Manifold & Metaculus — no login or API key. Extract YES/NO prices, implied probability, L2 orderbooks, volume & cross-venue arbitrage spreads. Export JSON/CSV or connect via Standby MCP. $0 start, $1.00/1K markets.
+Get live prediction market odds from Polymarket, Kalshi, Manifold & Metaculus — no login or API key. Extract YES/NO prices, implied probability, L2 orderbooks, volume & cross-venue arbitrage spreads. Export JSON/CSV or connect via Hosted Apify MCP (RUN mode). $0 start, $1.00/1K markets.
 
 - **1-Click Apify Console Run:** https://console.apify.com/actors/SrOg1wbukRC3KGGaz/input
 - **Apify Store:** https://apify.com/salmon_chaparral/prediction-markets-mcp
 - **Remote Endpoint:** `https://mcp.apify.com/?tools=salmon_chaparral/prediction-markets-mcp`
-- **Direct Standby Endpoint:** `https://salmon-chaparral--prediction-markets-mcp.apify.actor/mcp`
+- **Synchronous RUN REST API:** `https://api.apify.com/v2/acts/salmon_chaparral~prediction-markets-mcp/run-sync-get-dataset-items`
 - **Official Registry:** `io.github.CraftCamp1/prediction-markets-mcp`
 - **Glama Connector:** [![Polymarket & Kalshi Scraper: Prediction Markets Odds & API connector](https://glama.ai/mcp/connectors/io.github.CraftCamp1/prediction-markets-mcp/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.CraftCamp1/prediction-markets-mcp)
 - **Pricing (Pay-Per-Event):** `$0.001`–`$0.0004` per normalized market, `$0.002`–`$0.0008` per L2 orderbook snapshot.
@@ -572,12 +572,12 @@ Get live prediction market odds from Polymarket, Kalshi, Manifold & Metaculus �
 
 ### 8. SEC EDGAR Filings Scraper: 10-K, 8-K, XBRL, Form 4 & Form D
 
-Scrape official SEC EDGAR 10-K, 10-Q & 8-K filings, normalized XBRL financial statements, Form 4 insider trades & Form D startup funding leads — no API key, unmatched tickers free. Export JSON/CSV or connect via Standby MCP server. $0 start, $2.00/1K filings.
+Scrape official SEC EDGAR 10-K, 10-Q & 8-K filings, normalized XBRL financial statements, Form 4 insider trades & Form D startup funding leads — no API key, unmatched tickers free. Export JSON/CSV or connect via Hosted Apify MCP (RUN mode). $0 start, $2.00/1K filings.
 
 - **1-Click Apify Console Run:** https://console.apify.com/actors/MUnpYGUk252SXAgrV/input
 - **Apify Store:** https://apify.com/salmon_chaparral/sec-edgar-filings-mcp
 - **Remote Endpoint:** `https://mcp.apify.com/?tools=salmon_chaparral/sec-edgar-filings-mcp`
-- **Direct Standby Endpoint:** `https://salmon-chaparral--sec-edgar-filings-mcp.apify.actor/mcp`
+- **Synchronous RUN REST API:** `https://api.apify.com/v2/acts/salmon_chaparral~sec-edgar-filings-mcp/run-sync-get-dataset-items`
 - **Official Registry:** `io.github.CraftCamp1/sec-edgar-filings-mcp`
 - **Glama Connector:** [![SEC EDGAR Filings, XBRL, Form 4 & Form D Intel MCP connector](https://glama.ai/mcp/connectors/io.github.CraftCamp1/sec-edgar-filings-mcp/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.CraftCamp1/sec-edgar-filings-mcp)
 - **Pricing (Pay-Per-Event):** `$0.002`–`$0.0008` per SEC filing / Form 4 / Form D record, `$0.005`–`$0.002` per XBRL company financial statement bundle.
@@ -597,12 +597,12 @@ Scrape official SEC EDGAR 10-K, 10-Q & 8-K filings, normalized XBRL financial st
 
 ### 9. Substack Scraper & Podcast Scraper: Posts, RSS & Host Emails
 
-Scrape Substack newsletters, publications & full Markdown posts plus Apple Podcasts top charts, listener reviews, RSS episodes & verified podcast host contact emails — no API key. Export JSON/CSV or connect via Standby MCP server. $0 start, $0.80/1K posts.
+Scrape Substack newsletters, publications & full Markdown posts plus Apple Podcasts top charts, listener reviews, RSS episodes & verified podcast host contact emails — no API key. Export JSON/CSV or connect via Hosted Apify MCP (RUN mode). $0 start, $0.80/1K posts.
 
 - **1-Click Apify Console Run:** https://console.apify.com/actors/RbxjFNTfSaP4g1bPA/input
 - **Apify Store:** https://apify.com/salmon_chaparral/substack-podcast-intel
 - **Remote Endpoint:** `https://mcp.apify.com/?tools=salmon_chaparral/substack-podcast-intel`
-- **Direct Standby Endpoint:** `https://salmon-chaparral--substack-podcast-intel.apify.actor/mcp`
+- **Synchronous RUN REST API:** `https://api.apify.com/v2/acts/salmon_chaparral~substack-podcast-intel/run-sync-get-dataset-items`
 - **Official Registry:** `io.github.CraftCamp1/substack-podcast-intel`
 - **Glama Connector:** [![Substack Newsletters & Podcast Creator Intel MCP connector](https://glama.ai/mcp/connectors/io.github.CraftCamp1/substack-podcast-intel/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.CraftCamp1/substack-podcast-intel)
 - **Pricing (Pay-Per-Event):** `$0.0025`–`$0.001` per creator publication/podcast enriched, `$0.0008`–`$0.0003` per post/episode/review item.
@@ -621,12 +621,12 @@ Scrape Substack newsletters, publications & full Markdown posts plus Apple Podca
 
 ### 10. Chrome Web Store Scraper: Extensions, Firefox, VS Code & WP
 
-Scrape Chrome Web Store extensions, Firefox Add-ons (AMO), VS Code Marketplace & WordPress.org plugins: user counts, ratings, versions, metadata & user reviews — no API key. Export JSON/CSV or connect via Standby MCP server. $0 start, $0.30/1K reviews.
+Scrape Chrome Web Store extensions, Firefox Add-ons (AMO), VS Code Marketplace & WordPress.org plugins: user counts, ratings, versions, metadata & user reviews — no API key. Export JSON/CSV or connect via Hosted Apify MCP (RUN mode). $0 start, $0.30/1K reviews.
 
 - **1-Click Apify Console Run:** https://console.apify.com/actors/lqy7ad8dPDMPsAHWm/input
 - **Apify Store:** https://apify.com/salmon_chaparral/extension-plugin-intel
 - **Remote Endpoint:** `https://mcp.apify.com/?tools=salmon_chaparral/extension-plugin-intel`
-- **Direct Standby Endpoint:** `https://salmon-chaparral--extension-plugin-intel.apify.actor/mcp`
+- **Synchronous RUN REST API:** `https://api.apify.com/v2/acts/salmon_chaparral~extension-plugin-intel/run-sync-get-dataset-items`
 - **Official Registry:** `io.github.CraftCamp1/extension-plugin-intel`
 - **Glama Connector:** [![Chrome, Firefox, VS Code & WordPress Plugin Intel MCP connector](https://glama.ai/mcp/connectors/io.github.CraftCamp1/extension-plugin-intel/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.CraftCamp1/extension-plugin-intel)
 - **Pricing (Pay-Per-Event):** `$0.0015`–`$0.0006` per extension/plugin profiled, `$0.0003`–`$0.00012` per review extracted.

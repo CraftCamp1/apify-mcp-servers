@@ -15,7 +15,7 @@ node templates/polymarket-kalshi-prediction-markets-mcp/demo.mjs --query bitcoin
 
 - **Apify Store:** https://apify.com/salmon_chaparral/prediction-markets-mcp
 - **Remote Streamable HTTP Endpoint:** `https://mcp.apify.com/?tools=salmon_chaparral/prediction-markets-mcp`
-- **Direct Standby Endpoint:** `https://salmon-chaparral--prediction-markets-mcp.apify.actor/mcp`
+- **Synchronous RUN REST API:** `https://api.apify.com/v2/acts/salmon_chaparral~prediction-markets-mcp/run-sync-get-dataset-items`
 - **Glama Connector:** https://glama.ai/mcp/connectors/io.github.CraftCamp1/prediction-markets-mcp
 - **Official MCP Registry:** `io.github.CraftCamp1/prediction-markets-mcp`
 - **1-Click Client Config Generator:** https://craftcamp1.github.io/apify-mcp-servers/templates/polymarket-kalshi-prediction-markets-mcp-starter.html#config-generator
@@ -36,7 +36,7 @@ bash templates/polymarket-kalshi-prediction-markets-mcp/claude-code.sh
       "args": [
         "-y",
         "mcp-remote",
-        "https://salmon-chaparral--prediction-markets-mcp.apify.actor/mcp",
+        "https://mcp.apify.com/?tools=salmon_chaparral/prediction-markets-mcp",
         "--header",
         "Authorization: Bearer YOUR_APIFY_TOKEN"
       ]
@@ -55,7 +55,7 @@ Copy [`cursor-mcp.json`](./cursor-mcp.json) into `.cursor/mcp.json` (or `~/.curs
 {
   "mcpServers": {
     "prediction-markets-mcp": {
-      "serverUrl": "https://salmon-chaparral--prediction-markets-mcp.apify.actor/mcp",
+      "serverUrl": "https://mcp.apify.com/?tools=salmon_chaparral/prediction-markets-mcp",
       "headers": {
         "Authorization": "Bearer YOUR_APIFY_TOKEN"
       }
@@ -79,7 +79,7 @@ Copy [`cursor-mcp.json`](./cursor-mcp.json) into `.cursor/mcp.json` (or `~/.curs
   "servers": {
     "prediction-markets-mcp": {
       "type": "http",
-      "url": "https://salmon-chaparral--prediction-markets-mcp.apify.actor/mcp",
+      "url": "https://mcp.apify.com/?tools=salmon_chaparral/prediction-markets-mcp",
       "headers": {
         "Authorization": "Bearer ${input:apify_token}"
       }
@@ -95,7 +95,7 @@ Copy [`cursor-mcp.json`](./cursor-mcp.json) into `.cursor/mcp.json` (or `~/.curs
   "mcpServers": {
     "prediction-markets-mcp": {
       "type": "streamableHttp",
-      "url": "https://salmon-chaparral--prediction-markets-mcp.apify.actor/mcp",
+      "url": "https://mcp.apify.com/?tools=salmon_chaparral/prediction-markets-mcp",
       "headers": {
         "Authorization": "Bearer YOUR_APIFY_TOKEN"
       }

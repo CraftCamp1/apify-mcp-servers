@@ -47,7 +47,7 @@
 - 1-Click Console Run: https://console.apify.com/actors/aD85ep1wmsQuhOzfv/input
 - Apify Store: https://apify.com/salmon_chaparral/ats-career-jobs-mcp
 - OAuth MCP Endpoint: `https://mcp.apify.com/?tools=salmon_chaparral/ats-career-jobs-mcp`
-- Direct Standby MCP Endpoint: `https://salmon-chaparral--ats-career-jobs-mcp.apify.actor/mcp`
+- Sync REST API (RUN mode): `https://api.apify.com/v2/acts/salmon_chaparral~ats-career-jobs-mcp/run-sync-get-dataset-items`
 - Glama Connector: https://glama.ai/mcp/connectors/io.github.CraftCamp1/ats-career-jobs-mcp
 - Official Registry ID: `io.github.CraftCamp1/ats-career-jobs-mcp`
 - Tools: `extract_company_jobs`, `detect_company_ats`, `search_jobs_across_companies`
@@ -65,7 +65,7 @@
 - 1-Click Console Run: https://console.apify.com/actors/ueoAuiJgX2e8HRrfR/input
 - Apify Store: https://apify.com/salmon_chaparral/domain-contact-tech-enricher
 - OAuth MCP Endpoint: `https://mcp.apify.com/?tools=salmon_chaparral/domain-contact-tech-enricher`
-- Direct Standby MCP Endpoint: `https://salmon-chaparral--domain-contact-tech-enricher.apify.actor/mcp`
+- Sync REST API (RUN mode): `https://api.apify.com/v2/acts/salmon_chaparral~domain-contact-tech-enricher/run-sync-get-dataset-items`
 - Glama Connector: https://glama.ai/mcp/connectors/io.github.CraftCamp1/domain-contact-tech-enricher
 - Official Registry ID: `io.github.CraftCamp1/domain-contact-tech-enricher`
 - Tools: `enrich_domain`, `verify_email_hygiene`, `detect_tech_stack`
@@ -83,7 +83,7 @@
 - 1-Click Console Run: https://console.apify.com/actors/BQjxwAVGyzqRGfzzz/input
 - Apify Store: https://apify.com/salmon_chaparral/shopify-store-intel
 - OAuth MCP Endpoint: `https://mcp.apify.com/?tools=salmon_chaparral/shopify-store-intel`
-- Direct Standby MCP Endpoint: `https://salmon-chaparral--shopify-store-intel.apify.actor/mcp`
+- Sync REST API (RUN mode): `https://api.apify.com/v2/acts/salmon_chaparral~shopify-store-intel/run-sync-get-dataset-items`
 - Glama Connector: https://glama.ai/mcp/connectors/io.github.CraftCamp1/shopify-store-intel
 - Official Registry ID: `io.github.CraftCamp1/shopify-store-intel`
 - Tools: `profile_shopify_store`, `detect_shopify_apps`, `extract_shopify_products`
@@ -100,7 +100,7 @@
 - 1-Click Console Run: https://console.apify.com/actors/W564ZQxxanExzD14D/input
 - Apify Store: https://apify.com/salmon_chaparral/seo-llms-auditor
 - OAuth MCP Endpoint: `https://mcp.apify.com/?tools=salmon_chaparral/seo-llms-auditor`
-- Direct Standby MCP Endpoint: `https://salmon-chaparral--seo-llms-auditor.apify.actor/mcp`
+- Sync REST API (RUN mode): `https://api.apify.com/v2/acts/salmon_chaparral~seo-llms-auditor/run-sync-get-dataset-items`
 - Glama Connector: https://glama.ai/mcp/connectors/io.github.CraftCamp1/seo-llms-auditor
 - Official Registry ID: `io.github.CraftCamp1/seo-llms-auditor`
 - Tools: `audit_page_seo`, `audit_ai_readiness`, `extract_sitemap_urls`
@@ -117,7 +117,7 @@
 - 1-Click Console Run: https://console.apify.com/actors/Btx9uMGL3PJlYNTKj/input
 - Apify Store: https://apify.com/salmon_chaparral/mobile-app-store-intel
 - OAuth MCP Endpoint: `https://mcp.apify.com/?tools=salmon_chaparral/mobile-app-store-intel`
-- Direct Standby MCP Endpoint: `https://salmon-chaparral--mobile-app-store-intel.apify.actor/mcp`
+- Sync REST API (RUN mode): `https://api.apify.com/v2/acts/salmon_chaparral~mobile-app-store-intel/run-sync-get-dataset-items`
 - Glama Connector: https://glama.ai/mcp/connectors/io.github.CraftCamp1/mobile-app-store-intel
 - Official Registry ID: `io.github.CraftCamp1/mobile-app-store-intel`
 - Tools: `search_mobile_apps`, `get_app_profile`, `get_app_reviews`, `get_app_store_charts`
@@ -133,7 +133,7 @@
 - 1-Click Console Run: https://console.apify.com/actors/oBbjL4OeFidiDIYZQ/input
 - Apify Store: https://apify.com/salmon_chaparral/news-rss-article-mcp
 - OAuth MCP Endpoint: `https://mcp.apify.com/?tools=salmon_chaparral/news-rss-article-mcp`
-- Direct Standby MCP Endpoint: `https://salmon-chaparral--news-rss-article-mcp.apify.actor/mcp`
+- Sync REST API (RUN mode): `https://api.apify.com/v2/acts/salmon_chaparral~news-rss-article-mcp/run-sync-get-dataset-items`
 - Glama Connector: https://glama.ai/mcp/connectors/io.github.CraftCamp1/news-rss-article-mcp
 - Official Registry ID: `io.github.CraftCamp1/news-rss-article-mcp`
 - Tools: `search_google_news`, `read_rss_feeds`, `search_hacker_news`, `extract_article_markdown`
@@ -148,7 +148,7 @@
 - 1-Click Console Run: https://console.apify.com/actors/SrOg1wbukRC3KGGaz/input
 - Apify Store: https://apify.com/salmon_chaparral/prediction-markets-mcp
 - OAuth MCP Endpoint: `https://mcp.apify.com/?tools=salmon_chaparral/prediction-markets-mcp`
-- Direct Standby MCP Endpoint: `https://salmon-chaparral--prediction-markets-mcp.apify.actor/mcp`
+- Sync REST API (RUN mode): `https://api.apify.com/v2/acts/salmon_chaparral~prediction-markets-mcp/run-sync-get-dataset-items`
 - Glama Connector: https://glama.ai/mcp/connectors/io.github.CraftCamp1/prediction-markets-mcp
 - Official Registry ID: `io.github.CraftCamp1/prediction-markets-mcp`
 - Tools: `search_prediction_markets`, `get_market_orderbook`, `compare_cross_venue_odds`, `get_top_movers_and_volume`
@@ -163,7 +163,7 @@
 - 1-Click Console Run: https://console.apify.com/actors/MUnpYGUk252SXAgrV/input
 - Apify Store: https://apify.com/salmon_chaparral/sec-edgar-filings-mcp
 - OAuth MCP Endpoint: `https://mcp.apify.com/?tools=salmon_chaparral/sec-edgar-filings-mcp`
-- Direct Standby MCP Endpoint: `https://salmon-chaparral--sec-edgar-filings-mcp.apify.actor/mcp`
+- Sync REST API (RUN mode): `https://api.apify.com/v2/acts/salmon_chaparral~sec-edgar-filings-mcp/run-sync-get-dataset-items`
 - Glama Connector: https://glama.ai/mcp/connectors/io.github.CraftCamp1/sec-edgar-filings-mcp
 - Official Registry ID: `io.github.CraftCamp1/sec-edgar-filings-mcp`
 - Tools: `get_company_filings`, `get_xbrl_financials`, `get_insider_form4_trades`, `search_formd_funding`, `search_sec_filings_fulltext`
@@ -178,7 +178,7 @@
 - 1-Click Console Run: https://console.apify.com/actors/RbxjFNTfSaP4g1bPA/input
 - Apify Store: https://apify.com/salmon_chaparral/substack-podcast-intel
 - OAuth MCP Endpoint: `https://mcp.apify.com/?tools=salmon_chaparral/substack-podcast-intel`
-- Direct Standby MCP Endpoint: `https://salmon-chaparral--substack-podcast-intel.apify.actor/mcp`
+- Sync REST API (RUN mode): `https://api.apify.com/v2/acts/salmon_chaparral~substack-podcast-intel/run-sync-get-dataset-items`
 - Glama Connector: https://glama.ai/mcp/connectors/io.github.CraftCamp1/substack-podcast-intel
 - Official Registry ID: `io.github.CraftCamp1/substack-podcast-intel`
 - Tools: `search_substack_publications`, `get_substack_posts`, `search_podcasts_with_contacts`, `get_podcast_reviews_and_charts`
@@ -193,7 +193,7 @@
 - 1-Click Console Run: https://console.apify.com/actors/lqy7ad8dPDMPsAHWm/input
 - Apify Store: https://apify.com/salmon_chaparral/extension-plugin-intel
 - OAuth MCP Endpoint: `https://mcp.apify.com/?tools=salmon_chaparral/extension-plugin-intel`
-- Direct Standby MCP Endpoint: `https://salmon-chaparral--extension-plugin-intel.apify.actor/mcp`
+- Sync REST API (RUN mode): `https://api.apify.com/v2/acts/salmon_chaparral~extension-plugin-intel/run-sync-get-dataset-items`
 - Glama Connector: https://glama.ai/mcp/connectors/io.github.CraftCamp1/extension-plugin-intel
 - Official Registry ID: `io.github.CraftCamp1/extension-plugin-intel`
 - Tools: `search_extensions_plugins`, `get_extension_details`, `get_extension_reviews`, `compare_niche_opportunities`

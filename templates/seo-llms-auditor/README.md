@@ -15,7 +15,7 @@ node templates/seo-llms-auditor/demo.mjs --url https://docs.stripe.com
 
 - **Apify Store:** https://apify.com/salmon_chaparral/seo-llms-auditor
 - **Remote Streamable HTTP Endpoint:** `https://mcp.apify.com/?tools=salmon_chaparral/seo-llms-auditor`
-- **Direct Standby Endpoint:** `https://salmon-chaparral--seo-llms-auditor.apify.actor/mcp`
+- **Synchronous RUN REST API:** `https://api.apify.com/v2/acts/salmon_chaparral~seo-llms-auditor/run-sync-get-dataset-items`
 - **Glama Connector:** https://glama.ai/mcp/connectors/io.github.CraftCamp1/seo-llms-auditor
 - **Official MCP Registry:** `io.github.CraftCamp1/seo-llms-auditor`
 - **1-Click Client Config Generator:** https://craftcamp1.github.io/apify-mcp-servers/templates/seo-llms-auditor-starter.html#config-generator
@@ -36,7 +36,7 @@ bash templates/seo-llms-auditor/claude-code.sh
       "args": [
         "-y",
         "mcp-remote",
-        "https://salmon-chaparral--seo-llms-auditor.apify.actor/mcp",
+        "https://mcp.apify.com/?tools=salmon_chaparral/seo-llms-auditor",
         "--header",
         "Authorization: Bearer YOUR_APIFY_TOKEN"
       ]
@@ -55,7 +55,7 @@ Copy [`cursor-mcp.json`](./cursor-mcp.json) into `.cursor/mcp.json` (or `~/.curs
 {
   "mcpServers": {
     "seo-llms-auditor": {
-      "serverUrl": "https://salmon-chaparral--seo-llms-auditor.apify.actor/mcp",
+      "serverUrl": "https://mcp.apify.com/?tools=salmon_chaparral/seo-llms-auditor",
       "headers": {
         "Authorization": "Bearer YOUR_APIFY_TOKEN"
       }
@@ -79,7 +79,7 @@ Copy [`cursor-mcp.json`](./cursor-mcp.json) into `.cursor/mcp.json` (or `~/.curs
   "servers": {
     "seo-llms-auditor": {
       "type": "http",
-      "url": "https://salmon-chaparral--seo-llms-auditor.apify.actor/mcp",
+      "url": "https://mcp.apify.com/?tools=salmon_chaparral/seo-llms-auditor",
       "headers": {
         "Authorization": "Bearer ${input:apify_token}"
       }
@@ -95,7 +95,7 @@ Copy [`cursor-mcp.json`](./cursor-mcp.json) into `.cursor/mcp.json` (or `~/.curs
   "mcpServers": {
     "seo-llms-auditor": {
       "type": "streamableHttp",
-      "url": "https://salmon-chaparral--seo-llms-auditor.apify.actor/mcp",
+      "url": "https://mcp.apify.com/?tools=salmon_chaparral/seo-llms-auditor",
       "headers": {
         "Authorization": "Bearer YOUR_APIFY_TOKEN"
       }

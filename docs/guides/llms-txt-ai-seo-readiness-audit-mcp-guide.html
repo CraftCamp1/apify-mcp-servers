@@ -47,7 +47,7 @@
           "@type": "HowToStep",
           "position": 1,
           "name": "Connect via Apify OAuth 2.1 or Bearer token",
-          "text": "Use https://mcp.apify.com/?tools=salmon_chaparral/seo-llms-auditor for interactive Apify OAuth 2.1 login, or use the direct Standby URL with an Apify API token ($5/month free tier)."
+          "text": "Use https://mcp.apify.com/?tools=salmon_chaparral/seo-llms-auditor for interactive Apify OAuth 2.1 login or Authorization: Bearer YOUR_APIFY_TOKEN ($5/month free tier, runs in pure-HTTP RUN mode)."
         },
         {
           "@type": "HowToStep",
@@ -191,7 +191,7 @@
 
     <section class="panel">
       <h2>Copy-Paste MCP Client Configurations</h2>
-      <p class="note" style="margin-bottom:12px;"><strong>Apify OAuth 2.1 URL:</strong> <code>https://mcp.apify.com/?tools=salmon_chaparral/seo-llms-auditor</code><br /><strong>Direct Standby URL:</strong> <code>https://salmon-chaparral--seo-llms-auditor.apify.actor/mcp</code></p>
+      <p class="note" style="margin-bottom:12px;"><strong>Apify OAuth 2.1 URL:</strong> <code>https://mcp.apify.com/?tools=salmon_chaparral/seo-llms-auditor</code><br /><strong>Synchronous RUN REST API:</strong> <code>https://api.apify.com/v2/acts/salmon_chaparral~seo-llms-auditor/run-sync-get-dataset-items</code></p>
 
       <h3>1. Claude Desktop (<code>claude_desktop_config.json</code>)</h3>
       <p class="note" style="margin-bottom:8px;">Native OAuth: open <strong>Settings &rarr; Connectors &rarr; Add custom connector</strong> with <code>https://mcp.apify.com/?tools=salmon_chaparral/seo-llms-auditor</code>. Or use Bearer token auth:</p>
@@ -202,7 +202,7 @@
       &quot;args&quot;: [
         &quot;-y&quot;,
         &quot;mcp-remote&quot;,
-        &quot;https://salmon-chaparral--seo-llms-auditor.apify.actor/mcp&quot;,
+        &quot;https://mcp.apify.com/?tools=salmon_chaparral/seo-llms-auditor&quot;,
         &quot;--header&quot;,
         &quot;Authorization: Bearer YOUR_APIFY_TOKEN&quot;
       ]

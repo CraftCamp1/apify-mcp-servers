@@ -371,3 +371,28 @@ test('5 pure-HTTP Apify Store RUN scrapers and 14 public Saved Tasks are synced 
   assert.ok(htmlChecked >= 40, `Expected >=40 HTML pages checked, got ${htmlChecked}`);
   assert.ok(jsonLdBlocksChecked >= 40, `Expected >=40 JSON-LD blocks validated, got ${jsonLdBlocksChecked}`);
 });
+
+test('hub docs, config generator, and starters use active mcp.apify.com RUN-mode endpoints (no broken Standby /mcp URLs)', () => {
+  const mcpConfigJs = readFileSync(join('docs', 'mcp-config.js'), 'utf8');
+  assert.match(mcpConfigJs, /https:\/\/mcp\.apify\.com\/\?tools=salmon_chaparral\//);
+  assert.doesNotMatch(mcpConfigJs, /\.apify\.actor\/mcp/);
+
+  function walkFiles(dir) {
+    const out = [];
+    for (const entry of readdirSync(dir)) {
+      const full = join(dir, entry);
+      if (statSync(full).isDirectory()) out.push(...walkFiles(full));
+      else if (!entry.endsWith('.png')) out.push(full);
+    }
+    return out;
+  }
+
+  for (const file of ['README.md', ...walkFiles('docs'), ...walkFiles('templates')]) {
+    const content = readFileSync(file, 'utf8');
+    assert.doesNotMatch(content, /\.apify\.actor\/mcp/, `${file} must not point users to disabled Standby .apify.actor/mcp URL`);
+  }
+
+  assert.doesNotMatch(RUN_ACTORS['youtube-transcript-scraper'].description, /channel RSS/i);
+  const ytHtml = readFileSync(join('docs', 'actors', 'youtube-transcript-scraper.html'), 'utf8');
+  assert.doesNotMatch(ytHtml, /Shorts, and channel RSS feeds/i);
+});

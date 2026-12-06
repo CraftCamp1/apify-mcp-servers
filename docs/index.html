@@ -402,7 +402,7 @@
           "name": "How do I connect these Apify Remote MCP servers to Claude Desktop, Cursor, Windsurf, VS Code, or Cline?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Pick any of the 10 hosted servers in the 1-Click MCP Client Config Generator above and paste the generated JSON into your client config using the direct Standby endpoint https://salmon-chaparral--<slug>.apify.actor/mcp with Authorization: Bearer YOUR_APIFY_TOKEN, or connect via Apify OAuth 2.1 at https://mcp.apify.com/?tools=salmon_chaparral/<slug>."
+            "text": "Pick any of the 10 hosted servers in the 1-Click MCP Client Config Generator above and paste the generated JSON into your client config pointing to Apify Hosted MCP at https://mcp.apify.com/?tools=salmon_chaparral/<slug> with interactive Apify OAuth 2.1 or Authorization: Bearer YOUR_APIFY_TOKEN (executes in pure-HTTP RUN mode)."
           }
         },
         {
@@ -415,10 +415,10 @@
         },
         {
           "@type": "Question",
-          "name": "What is the difference between the Direct Standby /mcp URL and the OAuth Proxy URL?",
+          "name": "How do Hosted MCP connections and the REST API execute these Actors?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "The Direct Standby endpoint (https://salmon-chaparral--<slug>.apify.actor/mcp) connects straight to the warm 256MB Actor container over Streamable HTTP using an Apify Bearer token, while https://mcp.apify.com/?tools=salmon_chaparral/<slug> supports interactive OAuth 2.1 login and multi-server tool bundling."
+            "text": "All 15 public Actors execute in pure-HTTP Apify RUN mode (actorStandby.isEnabled: false, 256 MB RAM). Connect the 10 MCP Actors via https://mcp.apify.com/?tools=salmon_chaparral/<slug> (OAuth 2.1 or Bearer token, including multi-server bundling), or call any of the 15 Actors directly over REST via POST https://api.apify.com/v2/acts/salmon_chaparral~<slug>/run-sync-get-dataset-items."
           }
         },
         {
@@ -426,7 +426,7 @@
           "name": "Can AI crawlers and agents read complete tool schemas programmatically?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Yes. Fetch https://craftcamp1.github.io/apify-mcp-servers/llms.txt for a compact overview or https://craftcamp1.github.io/apify-mcp-servers/llms-full.txt for complete MCP tool names, JSON input schemas, PPE pricing, Standby /mcp URLs, and 1-click client configs."
+            "text": "Yes. Fetch https://craftcamp1.github.io/apify-mcp-servers/llms.txt for a compact overview or https://craftcamp1.github.io/apify-mcp-servers/llms-full.txt for complete MCP tool names, JSON input schemas, PPE pricing, Hosted MCP & REST API URLs, and 1-click client configs."
           }
         }
       ]
@@ -695,7 +695,7 @@
           <h2>YouTube Transcript Scraper API: Subtitles, SRT &amp; AI Markdown</h2>
           <span class="wf-badge">RUN Actor &middot; REST API</span>
         </div>
-        <p>Extract clean YouTube transcripts, timestamped segments, SRT subtitles &amp; RAG-ready Markdown chunks from bulk video URLs, IDs, Shorts, and channel RSS feeds — no browser or API key needed. $0 start, $2/1K transcripts.</p>
+        <p>YouTube transcript scraper for manual or auto-generated captions, timestamped segments, SRT subtitles &amp; RAG Markdown chunks from video URLs, Shorts &amp; IDs — no YouTube API key or browser. Export JSON, CSV or SRT. $0 start, $2/1K transcripts ($0.002 each); failed videos never charged.</p>
         <div class="endpoint"><code>POST https://api.apify.com/v2/acts/salmon_chaparral~youtube-transcript-scraper/run-sync-get-dataset-items</code></div>
         <div class="tools"><strong>Public Saved Tasks (2):</strong>
           <ul class="task-list" style="margin-top:6px;">
@@ -715,7 +715,7 @@
           <h2>Website Content Crawler to Markdown: Docs, Sitemaps &amp; RAG</h2>
           <span class="wf-badge">RUN Actor &middot; REST API</span>
         </div>
-        <p>Crawl websites, documentation hubs, llms.txt &amp; sitemap.xml into clean GitHub-Flavored Markdown, heading outlines, metadata &amp; token-sized LLM RAG chunks over pure HTTP — no browser or API key needed. $0 start, $1/1K pages.</p>
+        <p>Website to Markdown crawler &amp; Website Content Crawler: crawl websites, docs, llms.txt &amp; sitemap.xml into clean text, GitHub-Flavored Markdown, metadata &amp; RAG chunks for LLMs and vector databases — no browser or API key. Export JSON/CSV. $0 start, $1/1K pages; failed pages free.</p>
         <div class="endpoint"><code>POST https://api.apify.com/v2/acts/salmon_chaparral~website-markdown-rag-crawler/run-sync-get-dataset-items</code></div>
         <div class="tools"><strong>Public Saved Tasks (3):</strong>
           <ul class="task-list" style="margin-top:6px;">
@@ -736,7 +736,7 @@
           <h2>YouTube Channel Scraper: Videos, Playlists, Views &amp; Stats</h2>
           <span class="wf-badge">RUN Actor &middot; REST API</span>
         </div>
-        <p>Extract YouTube channel profiles, playlist video listings, publish dates, view/like counts, durations, descriptions &amp; thumbnails over pure HTTP at 256 MB RAM — no browser or API key needed. $0 start, $0.50/1K videos.</p>
+        <p>YouTube Channel Scraper for channels, @handles, playlists &amp; videos — no YouTube API key, login or browser. Extract subscriber counts, channel profiles, video titles, views, likes, durations, publish dates &amp; thumbnails. Export JSON/CSV via API. $0 start, $0.50/1K videos.</p>
         <div class="endpoint"><code>POST https://api.apify.com/v2/acts/salmon_chaparral~youtube-channel-video-scraper/run-sync-get-dataset-items</code></div>
         <div class="tools"><strong>Public Saved Tasks (3):</strong>
           <ul class="task-list" style="margin-top:6px;">
@@ -757,7 +757,7 @@
           <h2>Google Trends Scraper: Daily Trending Searches &amp; Keywords</h2>
           <span class="wf-badge">RUN Actor &middot; REST API</span>
         </div>
-        <p>Scrape real-time Google Trends daily trending searches across any country, Knowledge Graph autocomplete topics, plus Hacker News &amp; Wikipedia 14-day pageview velocity — no browser or API key needed. $0 start, $1/1K records.</p>
+        <p>Google Trends scraper for daily trending searches, search traffic volumes &amp; linked news across any country, plus Knowledge Graph autocomplete topics, Hacker News &amp; Wikipedia velocity — no browser or API key. Export JSON/CSV via API. $0 start, $1/1K records ($0.001); errors free.</p>
         <div class="endpoint"><code>POST https://api.apify.com/v2/acts/salmon_chaparral~google-trends-fast-scraper/run-sync-get-dataset-items</code></div>
         <div class="tools"><strong>Public Saved Tasks (3):</strong>
           <ul class="task-list" style="margin-top:6px;">
@@ -778,7 +778,7 @@
           <h2>Google Autocomplete Scraper: Keyword Suggestions &amp; YouTube</h2>
           <span class="wf-badge">RUN Actor &middot; REST API</span>
         </div>
-        <p>Scrape Google, YouTube, Bing, Amazon &amp; DuckDuckGo autocomplete suggestions in any country/language with cross-engine consensus, buyer questions &amp; A-Z long-tail expansion — no browser or API key needed. $0 start, $0.50/1K.</p>
+        <p>Keyword autocomplete scraper (Google Suggest) for SEO keyword research across Google, YouTube, Bing, Amazon &amp; DuckDuckGo in any country/language — no API key or browser. Deduplicated long-tail, A-Z &amp; question keywords with intent tags. Export JSON/CSV. $0 start, $0.50/1K.</p>
         <div class="endpoint"><code>POST https://api.apify.com/v2/acts/salmon_chaparral~keyword-autocomplete-scraper/run-sync-get-dataset-items</code></div>
         <div class="tools"><strong>Public Saved Tasks (3):</strong>
           <ul class="task-list" style="margin-top:6px;">
@@ -854,10 +854,10 @@
     <!-- HUB-FAQ-SECTION -->
     <section class="connect-box" id="faq" aria-label="Frequently Asked Questions">
       <h2>Frequently Asked Questions</h2>
-      <details class="faq-item"><summary>How do I connect these Apify Remote MCP servers to Claude Desktop, Cursor, Windsurf, VS Code, or Cline?</summary><p>Pick any of the 10 hosted servers in the 1-Click MCP Client Config Generator above and paste the generated JSON into your client config using the direct Standby endpoint https://salmon-chaparral--&lt;slug&gt;.apify.actor/mcp with Authorization: Bearer YOUR_APIFY_TOKEN, or connect via Apify OAuth 2.1 at https://mcp.apify.com/?tools=salmon_chaparral/&lt;slug&gt;.</p></details>
+      <details class="faq-item"><summary>How do I connect these Apify Remote MCP servers to Claude Desktop, Cursor, Windsurf, VS Code, or Cline?</summary><p>Pick any of the 10 hosted servers in the 1-Click MCP Client Config Generator above and paste the generated JSON into your client config pointing to Apify Hosted MCP at https://mcp.apify.com/?tools=salmon_chaparral/&lt;slug&gt; with interactive Apify OAuth 2.1 or Authorization: Bearer YOUR_APIFY_TOKEN (executes in pure-HTTP RUN mode).</p></details>
       <details class="faq-item"><summary>How does pricing work and is there a free tier?</summary><p>Every Apify account includes $5/month in free platform credits with no credit card required to test. All servers use transparent Pay-Per-Event (PPE) billing with automatic discounts on paid Apify tiers, and empty searches, 404s, invalid inputs, or SSRF-blocked URLs are never billed.</p></details>
-      <details class="faq-item"><summary>What is the difference between the Direct Standby /mcp URL and the OAuth Proxy URL?</summary><p>The Direct Standby endpoint (https://salmon-chaparral--&lt;slug&gt;.apify.actor/mcp) connects straight to the warm 256MB Actor container over Streamable HTTP using an Apify Bearer token, while https://mcp.apify.com/?tools=salmon_chaparral/&lt;slug&gt; supports interactive OAuth 2.1 login and multi-server tool bundling.</p></details>
-      <details class="faq-item"><summary>Can AI crawlers and agents read complete tool schemas programmatically?</summary><p>Yes. Fetch https://craftcamp1.github.io/apify-mcp-servers/llms.txt for a compact overview or https://craftcamp1.github.io/apify-mcp-servers/llms-full.txt for complete MCP tool names, JSON input schemas, PPE pricing, Standby /mcp URLs, and 1-click client configs.</p></details>
+      <details class="faq-item"><summary>How do Hosted MCP connections and the REST API execute these Actors?</summary><p>All 15 public Actors execute in pure-HTTP Apify RUN mode (<code>actorStandby.isEnabled: false</code>, 256 MB RAM). Connect the 10 MCP Actors via <code>https://mcp.apify.com/?tools=salmon_chaparral/&lt;slug&gt;</code> (OAuth 2.1 or Bearer token, including multi-server bundling), or call any of the 15 Actors directly over REST via <code>POST https://api.apify.com/v2/acts/salmon_chaparral~&lt;slug&gt;/run-sync-get-dataset-items</code>.</p></details>
+      <details class="faq-item"><summary>Can AI crawlers and agents read complete tool schemas programmatically?</summary><p>Yes. Fetch https://craftcamp1.github.io/apify-mcp-servers/llms.txt for a compact overview or https://craftcamp1.github.io/apify-mcp-servers/llms-full.txt for complete MCP tool names, JSON input schemas, PPE pricing, Hosted MCP & REST API URLs, and 1-click client configs.</p></details>
     </section>
     <!-- GEMININEON-CROSS-LINK -->
     <section class="cross-promo" aria-label="GeminiNeon JetBrains Marketplace Plugins">

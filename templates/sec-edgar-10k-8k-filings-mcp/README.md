@@ -15,7 +15,7 @@ node templates/sec-edgar-10k-8k-filings-mcp/demo.mjs --ticker MSFT --forms 10-K,
 
 - **Apify Store:** https://apify.com/salmon_chaparral/sec-edgar-filings-mcp
 - **Remote Streamable HTTP Endpoint:** `https://mcp.apify.com/?tools=salmon_chaparral/sec-edgar-filings-mcp`
-- **Direct Standby Endpoint:** `https://salmon-chaparral--sec-edgar-filings-mcp.apify.actor/mcp`
+- **Synchronous RUN REST API:** `https://api.apify.com/v2/acts/salmon_chaparral~sec-edgar-filings-mcp/run-sync-get-dataset-items`
 - **Glama Connector:** https://glama.ai/mcp/connectors/io.github.CraftCamp1/sec-edgar-filings-mcp
 - **Official MCP Registry:** `io.github.CraftCamp1/sec-edgar-filings-mcp`
 - **1-Click Client Config Generator:** https://craftcamp1.github.io/apify-mcp-servers/templates/sec-edgar-10k-8k-filings-mcp-starter.html#config-generator
@@ -36,7 +36,7 @@ bash templates/sec-edgar-10k-8k-filings-mcp/claude-code.sh
       "args": [
         "-y",
         "mcp-remote",
-        "https://salmon-chaparral--sec-edgar-filings-mcp.apify.actor/mcp",
+        "https://mcp.apify.com/?tools=salmon_chaparral/sec-edgar-filings-mcp",
         "--header",
         "Authorization: Bearer YOUR_APIFY_TOKEN"
       ]
@@ -55,7 +55,7 @@ Copy [`cursor-mcp.json`](./cursor-mcp.json) into `.cursor/mcp.json` (or `~/.curs
 {
   "mcpServers": {
     "sec-edgar-filings-mcp": {
-      "serverUrl": "https://salmon-chaparral--sec-edgar-filings-mcp.apify.actor/mcp",
+      "serverUrl": "https://mcp.apify.com/?tools=salmon_chaparral/sec-edgar-filings-mcp",
       "headers": {
         "Authorization": "Bearer YOUR_APIFY_TOKEN"
       }
@@ -79,7 +79,7 @@ Copy [`cursor-mcp.json`](./cursor-mcp.json) into `.cursor/mcp.json` (or `~/.curs
   "servers": {
     "sec-edgar-filings-mcp": {
       "type": "http",
-      "url": "https://salmon-chaparral--sec-edgar-filings-mcp.apify.actor/mcp",
+      "url": "https://mcp.apify.com/?tools=salmon_chaparral/sec-edgar-filings-mcp",
       "headers": {
         "Authorization": "Bearer ${input:apify_token}"
       }
@@ -95,7 +95,7 @@ Copy [`cursor-mcp.json`](./cursor-mcp.json) into `.cursor/mcp.json` (or `~/.curs
   "mcpServers": {
     "sec-edgar-filings-mcp": {
       "type": "streamableHttp",
-      "url": "https://salmon-chaparral--sec-edgar-filings-mcp.apify.actor/mcp",
+      "url": "https://mcp.apify.com/?tools=salmon_chaparral/sec-edgar-filings-mcp",
       "headers": {
         "Authorization": "Bearer YOUR_APIFY_TOKEN"
       }

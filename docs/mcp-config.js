@@ -142,8 +142,8 @@
     },
   ];
 
-  function standbyUrl(slug) {
-    return "https://salmon-chaparral--" + slug + ".apify.actor/mcp";
+  function hostedMcpUrl(slug) {
+    return "https://mcp.apify.com/?tools=salmon_chaparral/" + slug;
   }
 
   function cursorDeepLink(slug) {
@@ -300,9 +300,9 @@
     });
 
     function render() {
-      var url = standbyUrl(activeSlug);
+      var url = hostedMcpUrl(activeSlug);
       endpointBar.innerHTML =
-        '<span>Direct Standby URL:</span> <code>' + url + "</code>";
+        '<span>Hosted MCP Endpoint (RUN mode &middot; OAuth 2.1 / Bearer):</span> <code>' + url + "</code>";
       pathBadge.innerHTML = "Config file: <code>" + activeClient.path + "</code>";
       code.textContent = activeClient.build(activeSlug, url);
       if (activeClient.id === "cursor") {

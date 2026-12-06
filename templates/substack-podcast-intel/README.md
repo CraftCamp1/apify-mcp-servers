@@ -15,7 +15,7 @@ node templates/substack-podcast-intel/demo.mjs --query "saas marketing" --limit 
 
 - **Apify Store:** https://apify.com/salmon_chaparral/substack-podcast-intel
 - **Remote Streamable HTTP Endpoint:** `https://mcp.apify.com/?tools=salmon_chaparral/substack-podcast-intel`
-- **Direct Standby Endpoint:** `https://salmon-chaparral--substack-podcast-intel.apify.actor/mcp`
+- **Synchronous RUN REST API:** `https://api.apify.com/v2/acts/salmon_chaparral~substack-podcast-intel/run-sync-get-dataset-items`
 - **Glama Connector:** https://glama.ai/mcp/connectors/io.github.CraftCamp1/substack-podcast-intel
 - **Official MCP Registry:** `io.github.CraftCamp1/substack-podcast-intel`
 - **1-Click Client Config Generator:** https://craftcamp1.github.io/apify-mcp-servers/templates/substack-podcast-intel-starter.html#config-generator
@@ -36,7 +36,7 @@ bash templates/substack-podcast-intel/claude-code.sh
       "args": [
         "-y",
         "mcp-remote",
-        "https://salmon-chaparral--substack-podcast-intel.apify.actor/mcp",
+        "https://mcp.apify.com/?tools=salmon_chaparral/substack-podcast-intel",
         "--header",
         "Authorization: Bearer YOUR_APIFY_TOKEN"
       ]
@@ -55,7 +55,7 @@ Copy [`cursor-mcp.json`](./cursor-mcp.json) into `.cursor/mcp.json` (or `~/.curs
 {
   "mcpServers": {
     "substack-podcast-intel": {
-      "serverUrl": "https://salmon-chaparral--substack-podcast-intel.apify.actor/mcp",
+      "serverUrl": "https://mcp.apify.com/?tools=salmon_chaparral/substack-podcast-intel",
       "headers": {
         "Authorization": "Bearer YOUR_APIFY_TOKEN"
       }
@@ -79,7 +79,7 @@ Copy [`cursor-mcp.json`](./cursor-mcp.json) into `.cursor/mcp.json` (or `~/.curs
   "servers": {
     "substack-podcast-intel": {
       "type": "http",
-      "url": "https://salmon-chaparral--substack-podcast-intel.apify.actor/mcp",
+      "url": "https://mcp.apify.com/?tools=salmon_chaparral/substack-podcast-intel",
       "headers": {
         "Authorization": "Bearer ${input:apify_token}"
       }
@@ -95,7 +95,7 @@ Copy [`cursor-mcp.json`](./cursor-mcp.json) into `.cursor/mcp.json` (or `~/.curs
   "mcpServers": {
     "substack-podcast-intel": {
       "type": "streamableHttp",
-      "url": "https://salmon-chaparral--substack-podcast-intel.apify.actor/mcp",
+      "url": "https://mcp.apify.com/?tools=salmon_chaparral/substack-podcast-intel",
       "headers": {
         "Authorization": "Bearer YOUR_APIFY_TOKEN"
       }

@@ -15,7 +15,7 @@ node templates/mobile-app-store-intel/demo.mjs --query "habit tracker" --country
 
 - **Apify Store:** https://apify.com/salmon_chaparral/mobile-app-store-intel
 - **Remote Streamable HTTP Endpoint:** `https://mcp.apify.com/?tools=salmon_chaparral/mobile-app-store-intel`
-- **Direct Standby Endpoint:** `https://salmon-chaparral--mobile-app-store-intel.apify.actor/mcp`
+- **Synchronous RUN REST API:** `https://api.apify.com/v2/acts/salmon_chaparral~mobile-app-store-intel/run-sync-get-dataset-items`
 - **Glama Connector:** https://glama.ai/mcp/connectors/io.github.CraftCamp1/mobile-app-store-intel
 - **Official MCP Registry:** `io.github.CraftCamp1/mobile-app-store-intel`
 - **1-Click Client Config Generator:** https://craftcamp1.github.io/apify-mcp-servers/templates/mobile-app-store-intel-starter.html#config-generator
@@ -36,7 +36,7 @@ bash templates/mobile-app-store-intel/claude-code.sh
       "args": [
         "-y",
         "mcp-remote",
-        "https://salmon-chaparral--mobile-app-store-intel.apify.actor/mcp",
+        "https://mcp.apify.com/?tools=salmon_chaparral/mobile-app-store-intel",
         "--header",
         "Authorization: Bearer YOUR_APIFY_TOKEN"
       ]
@@ -55,7 +55,7 @@ Copy [`cursor-mcp.json`](./cursor-mcp.json) into `.cursor/mcp.json` (or `~/.curs
 {
   "mcpServers": {
     "mobile-app-store-intel": {
-      "serverUrl": "https://salmon-chaparral--mobile-app-store-intel.apify.actor/mcp",
+      "serverUrl": "https://mcp.apify.com/?tools=salmon_chaparral/mobile-app-store-intel",
       "headers": {
         "Authorization": "Bearer YOUR_APIFY_TOKEN"
       }
@@ -79,7 +79,7 @@ Copy [`cursor-mcp.json`](./cursor-mcp.json) into `.cursor/mcp.json` (or `~/.curs
   "servers": {
     "mobile-app-store-intel": {
       "type": "http",
-      "url": "https://salmon-chaparral--mobile-app-store-intel.apify.actor/mcp",
+      "url": "https://mcp.apify.com/?tools=salmon_chaparral/mobile-app-store-intel",
       "headers": {
         "Authorization": "Bearer ${input:apify_token}"
       }
@@ -95,7 +95,7 @@ Copy [`cursor-mcp.json`](./cursor-mcp.json) into `.cursor/mcp.json` (or `~/.curs
   "mcpServers": {
     "mobile-app-store-intel": {
       "type": "streamableHttp",
-      "url": "https://salmon-chaparral--mobile-app-store-intel.apify.actor/mcp",
+      "url": "https://mcp.apify.com/?tools=salmon_chaparral/mobile-app-store-intel",
       "headers": {
         "Authorization": "Bearer YOUR_APIFY_TOKEN"
       }

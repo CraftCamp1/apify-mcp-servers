@@ -15,7 +15,7 @@ node templates/extension-plugin-intel/demo.mjs --query seo --limit 5
 
 - **Apify Store:** https://apify.com/salmon_chaparral/extension-plugin-intel
 - **Remote Streamable HTTP Endpoint:** `https://mcp.apify.com/?tools=salmon_chaparral/extension-plugin-intel`
-- **Direct Standby Endpoint:** `https://salmon-chaparral--extension-plugin-intel.apify.actor/mcp`
+- **Synchronous RUN REST API:** `https://api.apify.com/v2/acts/salmon_chaparral~extension-plugin-intel/run-sync-get-dataset-items`
 - **Glama Connector:** https://glama.ai/mcp/connectors/io.github.CraftCamp1/extension-plugin-intel
 - **Official MCP Registry:** `io.github.CraftCamp1/extension-plugin-intel`
 - **1-Click Client Config Generator:** https://craftcamp1.github.io/apify-mcp-servers/templates/extension-plugin-intel-starter.html#config-generator
@@ -36,7 +36,7 @@ bash templates/extension-plugin-intel/claude-code.sh
       "args": [
         "-y",
         "mcp-remote",
-        "https://salmon-chaparral--extension-plugin-intel.apify.actor/mcp",
+        "https://mcp.apify.com/?tools=salmon_chaparral/extension-plugin-intel",
         "--header",
         "Authorization: Bearer YOUR_APIFY_TOKEN"
       ]
@@ -55,7 +55,7 @@ Copy [`cursor-mcp.json`](./cursor-mcp.json) into `.cursor/mcp.json` (or `~/.curs
 {
   "mcpServers": {
     "extension-plugin-intel": {
-      "serverUrl": "https://salmon-chaparral--extension-plugin-intel.apify.actor/mcp",
+      "serverUrl": "https://mcp.apify.com/?tools=salmon_chaparral/extension-plugin-intel",
       "headers": {
         "Authorization": "Bearer YOUR_APIFY_TOKEN"
       }
@@ -79,7 +79,7 @@ Copy [`cursor-mcp.json`](./cursor-mcp.json) into `.cursor/mcp.json` (or `~/.curs
   "servers": {
     "extension-plugin-intel": {
       "type": "http",
-      "url": "https://salmon-chaparral--extension-plugin-intel.apify.actor/mcp",
+      "url": "https://mcp.apify.com/?tools=salmon_chaparral/extension-plugin-intel",
       "headers": {
         "Authorization": "Bearer ${input:apify_token}"
       }
@@ -95,7 +95,7 @@ Copy [`cursor-mcp.json`](./cursor-mcp.json) into `.cursor/mcp.json` (or `~/.curs
   "mcpServers": {
     "extension-plugin-intel": {
       "type": "streamableHttp",
-      "url": "https://salmon-chaparral--extension-plugin-intel.apify.actor/mcp",
+      "url": "https://mcp.apify.com/?tools=salmon_chaparral/extension-plugin-intel",
       "headers": {
         "Authorization": "Bearer YOUR_APIFY_TOKEN"
       }

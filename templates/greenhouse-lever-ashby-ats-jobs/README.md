@@ -15,7 +15,7 @@ node templates/greenhouse-lever-ashby-ats-jobs/demo.mjs --greenhouse airbnb --as
 
 - **Apify Store:** https://apify.com/salmon_chaparral/ats-career-jobs-mcp
 - **Remote Streamable HTTP Endpoint:** `https://mcp.apify.com/?tools=salmon_chaparral/ats-career-jobs-mcp`
-- **Direct Standby Endpoint:** `https://salmon-chaparral--ats-career-jobs-mcp.apify.actor/mcp`
+- **Synchronous RUN REST API:** `https://api.apify.com/v2/acts/salmon_chaparral~ats-career-jobs-mcp/run-sync-get-dataset-items`
 - **Glama Connector:** https://glama.ai/mcp/connectors/io.github.CraftCamp1/ats-career-jobs-mcp
 - **Official MCP Registry:** `io.github.CraftCamp1/ats-career-jobs-mcp`
 - **1-Click Client Config Generator:** https://craftcamp1.github.io/apify-mcp-servers/templates/greenhouse-lever-ashby-ats-jobs-starter.html#config-generator
@@ -36,7 +36,7 @@ bash templates/greenhouse-lever-ashby-ats-jobs/claude-code.sh
       "args": [
         "-y",
         "mcp-remote",
-        "https://salmon-chaparral--ats-career-jobs-mcp.apify.actor/mcp",
+        "https://mcp.apify.com/?tools=salmon_chaparral/ats-career-jobs-mcp",
         "--header",
         "Authorization: Bearer YOUR_APIFY_TOKEN"
       ]
@@ -55,7 +55,7 @@ Copy [`cursor-mcp.json`](./cursor-mcp.json) into `.cursor/mcp.json` (or `~/.curs
 {
   "mcpServers": {
     "ats-career-jobs-mcp": {
-      "serverUrl": "https://salmon-chaparral--ats-career-jobs-mcp.apify.actor/mcp",
+      "serverUrl": "https://mcp.apify.com/?tools=salmon_chaparral/ats-career-jobs-mcp",
       "headers": {
         "Authorization": "Bearer YOUR_APIFY_TOKEN"
       }
@@ -79,7 +79,7 @@ Copy [`cursor-mcp.json`](./cursor-mcp.json) into `.cursor/mcp.json` (or `~/.curs
   "servers": {
     "ats-career-jobs-mcp": {
       "type": "http",
-      "url": "https://salmon-chaparral--ats-career-jobs-mcp.apify.actor/mcp",
+      "url": "https://mcp.apify.com/?tools=salmon_chaparral/ats-career-jobs-mcp",
       "headers": {
         "Authorization": "Bearer ${input:apify_token}"
       }
@@ -95,7 +95,7 @@ Copy [`cursor-mcp.json`](./cursor-mcp.json) into `.cursor/mcp.json` (or `~/.curs
   "mcpServers": {
     "ats-career-jobs-mcp": {
       "type": "streamableHttp",
-      "url": "https://salmon-chaparral--ats-career-jobs-mcp.apify.actor/mcp",
+      "url": "https://mcp.apify.com/?tools=salmon_chaparral/ats-career-jobs-mcp",
       "headers": {
         "Authorization": "Bearer YOUR_APIFY_TOKEN"
       }

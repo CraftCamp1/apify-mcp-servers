@@ -32,7 +32,7 @@
       "operatingSystem": "Web, Cloud (Streamable HTTP MCP)",
       "url": "https://craftcamp1.github.io/apify-mcp-servers/servers/sec-edgar-filings-mcp.html",
       "downloadUrl": "https://apify.com/salmon_chaparral/sec-edgar-filings-mcp",
-      "installUrl": "https://salmon-chaparral--sec-edgar-filings-mcp.apify.actor/mcp",
+      "installUrl": "https://mcp.apify.com/?tools=salmon_chaparral/sec-edgar-filings-mcp",
       "softwareVersion": "1.0.1",
       "description": "Official pure-HTTP SEC EDGAR MCP server for 10-K/10-Q/8-K filings, normalized US-GAAP XBRL financials, parsed Form 4 insider trades, Form D startup raises, and EFTS search.",
       "author": {
@@ -185,8 +185,8 @@
       <h2>Endpoints &amp; Pricing</h2>
       <p><strong>OAuth / Bearer Endpoint (Recommended):</strong></p>
       <div class="endpoint"><code>https://mcp.apify.com/?tools=salmon_chaparral/sec-edgar-filings-mcp</code></div>
-      <p style="margin-top:12px;"><strong>Direct Standby Endpoint (Bearer Token):</strong></p>
-      <div class="endpoint"><code>https://salmon-chaparral--sec-edgar-filings-mcp.apify.actor/mcp</code></div>
+      <p style="margin-top:12px;"><strong>Synchronous RUN REST API (Bearer Token):</strong></p>
+      <div class="endpoint"><code>https://api.apify.com/v2/acts/salmon_chaparral~sec-edgar-filings-mcp/run-sync-get-dataset-items</code></div>
       <p class="note" style="margin-top:12px;"><strong>Pay-Per-Event Pricing:</strong> $0.002-$0.0008 per SEC filing / Form 4 / Form D record, $0.005-$0.002 per XBRL company financial statement bundle.</p>
     </section>
 
@@ -211,7 +211,7 @@
 <!-- MCP-CONFIG-GENERATOR -->
     <section class="panel" id="config-generator" aria-label="Interactive MCP Client Config Generator">
       <h2>1-Click MCP Client Config Generator</h2>
-      <p class="note" style="margin-bottom:14px;">Select your AI client and click <strong>Copy Config</strong> to connect directly to <code>https://salmon-chaparral--sec-edgar-filings-mcp.apify.actor/mcp</code>.</p>
+      <p class="note" style="margin-bottom:14px;">Select your AI client and click <strong>Copy Config</strong> to connect via Apify Hosted MCP (RUN mode, OAuth 2.1 or Bearer token) at <code>https://mcp.apify.com/?tools=salmon_chaparral/sec-edgar-filings-mcp</code>.</p>
       <div class="cfg-widget" data-mcp-config-generator data-slug="sec-edgar-filings-mcp" data-title="SEC EDGAR Filings Scraper: 10-K, 8-K, XBRL, Form 4 &amp; Form D"></div>
     </section>
 
