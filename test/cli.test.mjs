@@ -218,4 +218,33 @@ test('buyer scraper workflow funnel leads README and GitHub Pages with 1-click C
   assert.match(indexHtml, /data-buyer-workflows/);
   assert.match(indexHtml, /<script src="\.\/workflows\.js"><\/script>/);
   assert.match(workflowsJs, /run-sync-get-dataset-items/);
+
+  // Verify all 10 live public Actors have 1-click Apify Console Run CTAs across Hub, README, CLI metadata, docs, and starters
+  const llmsTxt = readFileSync(join('docs', 'llms.txt'), 'utf8');
+  const llmsFullTxt = readFileSync(join('docs', 'llms-full.txt'), 'utf8');
+  const starterMap = {
+    'ats-career-jobs-mcp': ['greenhouse-lever-ashby-ats-jobs-starter.html', 'ats-career-jobs-mcp-starter.html'],
+    'domain-contact-tech-enricher': ['domain-contact-tech-enricher-starter.html'],
+    'shopify-store-intel': ['shopify-store-intel-starter.html'],
+    'seo-llms-auditor': ['seo-llms-auditor-starter.html'],
+    'mobile-app-store-intel': ['mobile-app-store-intel-starter.html'],
+    'news-rss-article-mcp': ['news-rss-article-mcp-starter.html'],
+    'prediction-markets-mcp': ['polymarket-kalshi-prediction-markets-mcp-starter.html', 'prediction-markets-mcp-starter.html'],
+    'sec-edgar-filings-mcp': ['sec-edgar-10k-8k-filings-mcp-starter.html', 'sec-edgar-filings-mcp-starter.html'],
+    'substack-podcast-intel': ['substack-podcast-intel-starter.html'],
+    'extension-plugin-intel': ['extension-plugin-intel-starter.html'],
+  };
+  for (const [slug, info] of Object.entries(SERVERS)) {
+    assert.match(info.consoleUrl, /^https:\/\/console\.apify\.com\/actors\/[A-Za-z0-9]+\/input$/);
+    assert.ok(readme.includes(info.consoleUrl), `README.md missing consoleUrl for ${slug}`);
+    assert.ok(indexHtml.includes(info.consoleUrl), `docs/index.html missing consoleUrl for ${slug}`);
+    assert.ok(llmsTxt.includes(info.consoleUrl), `docs/llms.txt missing consoleUrl for ${slug}`);
+    assert.ok(llmsFullTxt.includes(info.consoleUrl), `docs/llms-full.txt missing consoleUrl for ${slug}`);
+    const serverHtml = readFileSync(join('docs', 'servers', `${slug}.html`), 'utf8');
+    assert.ok(serverHtml.includes(info.consoleUrl), `docs/servers/${slug}.html missing consoleUrl`);
+    for (const tplFile of starterMap[slug]) {
+      const tplHtml = readFileSync(join('docs', 'templates', tplFile), 'utf8');
+      assert.ok(tplHtml.includes(info.consoleUrl), `docs/templates/${tplFile} missing consoleUrl`);
+    }
+  }
 });

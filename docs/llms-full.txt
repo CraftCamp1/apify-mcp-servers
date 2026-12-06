@@ -44,6 +44,7 @@
 - **Category:** `BusinessApplication`
 - **Direct Standby MCP URL (Streamable HTTP):** `https://salmon-chaparral--ats-career-jobs-mcp.apify.actor/mcp`
 - **Apify OAuth 2.1 MCP URL:** `https://mcp.apify.com/?tools=salmon_chaparral/ats-career-jobs-mcp`
+- **1-Click Console Run:** https://console.apify.com/actors/aD85ep1wmsQuhOzfv/input
 - **Apify Store:** https://apify.com/salmon_chaparral/ats-career-jobs-mcp
 - **Docs Page:** https://craftcamp1.github.io/apify-mcp-servers/servers/ats-career-jobs-mcp.html
 - **Glama Connector:** https://glama.ai/mcp/connectors/io.github.CraftCamp1/ats-career-jobs-mcp
@@ -305,6 +306,7 @@ APIFY_TOKEN=apify_api_... npx -y github:CraftCamp1/apify-mcp-servers ats-career-
 - **Category:** `BusinessApplication`
 - **Direct Standby MCP URL (Streamable HTTP):** `https://salmon-chaparral--domain-contact-tech-enricher.apify.actor/mcp`
 - **Apify OAuth 2.1 MCP URL:** `https://mcp.apify.com/?tools=salmon_chaparral/domain-contact-tech-enricher`
+- **1-Click Console Run:** https://console.apify.com/actors/ueoAuiJgX2e8HRrfR/input
 - **Apify Store:** https://apify.com/salmon_chaparral/domain-contact-tech-enricher
 - **Docs Page:** https://craftcamp1.github.io/apify-mcp-servers/servers/domain-contact-tech-enricher.html
 - **Glama Connector:** https://glama.ai/mcp/connectors/io.github.CraftCamp1/domain-contact-tech-enricher
@@ -519,6 +521,7 @@ APIFY_TOKEN=apify_api_... npx -y github:CraftCamp1/apify-mcp-servers domain-cont
 - **Category:** `BusinessApplication`
 - **Direct Standby MCP URL (Streamable HTTP):** `https://salmon-chaparral--shopify-store-intel.apify.actor/mcp`
 - **Apify OAuth 2.1 MCP URL:** `https://mcp.apify.com/?tools=salmon_chaparral/shopify-store-intel`
+- **1-Click Console Run:** https://console.apify.com/actors/BQjxwAVGyzqRGfzzz/input
 - **Apify Store:** https://apify.com/salmon_chaparral/shopify-store-intel
 - **Docs Page:** https://craftcamp1.github.io/apify-mcp-servers/servers/shopify-store-intel.html
 - **Glama Connector:** https://glama.ai/mcp/connectors/io.github.CraftCamp1/shopify-store-intel
@@ -725,6 +728,7 @@ APIFY_TOKEN=apify_api_... npx -y github:CraftCamp1/apify-mcp-servers shopify-sto
 - **Category:** `DeveloperApplication`
 - **Direct Standby MCP URL (Streamable HTTP):** `https://salmon-chaparral--seo-llms-auditor.apify.actor/mcp`
 - **Apify OAuth 2.1 MCP URL:** `https://mcp.apify.com/?tools=salmon_chaparral/seo-llms-auditor`
+- **1-Click Console Run:** https://console.apify.com/actors/W564ZQxxanExzD14D/input
 - **Apify Store:** https://apify.com/salmon_chaparral/seo-llms-auditor
 - **Docs Page:** https://craftcamp1.github.io/apify-mcp-servers/servers/seo-llms-auditor.html
 - **Glama Connector:** https://glama.ai/mcp/connectors/io.github.CraftCamp1/seo-llms-auditor
@@ -935,6 +939,7 @@ APIFY_TOKEN=apify_api_... npx -y github:CraftCamp1/apify-mcp-servers seo-llms-au
 - **Category:** `BusinessApplication`
 - **Direct Standby MCP URL (Streamable HTTP):** `https://salmon-chaparral--mobile-app-store-intel.apify.actor/mcp`
 - **Apify OAuth 2.1 MCP URL:** `https://mcp.apify.com/?tools=salmon_chaparral/mobile-app-store-intel`
+- **1-Click Console Run:** https://console.apify.com/actors/Btx9uMGL3PJlYNTKj/input
 - **Apify Store:** https://apify.com/salmon_chaparral/mobile-app-store-intel
 - **Docs Page:** https://craftcamp1.github.io/apify-mcp-servers/servers/mobile-app-store-intel.html
 - **Glama Connector:** https://glama.ai/mcp/connectors/io.github.CraftCamp1/mobile-app-store-intel
@@ -1218,6 +1223,7 @@ APIFY_TOKEN=apify_api_... npx -y github:CraftCamp1/apify-mcp-servers mobile-app-
 - **Category:** `DeveloperApplication`
 - **Direct Standby MCP URL (Streamable HTTP):** `https://salmon-chaparral--news-rss-article-mcp.apify.actor/mcp`
 - **Apify OAuth 2.1 MCP URL:** `https://mcp.apify.com/?tools=salmon_chaparral/news-rss-article-mcp`
+- **1-Click Console Run:** https://console.apify.com/actors/oBbjL4OeFidiDIYZQ/input
 - **Apify Store:** https://apify.com/salmon_chaparral/news-rss-article-mcp
 - **Docs Page:** https://craftcamp1.github.io/apify-mcp-servers/servers/news-rss-article-mcp.html
 - **Glama Connector:** https://glama.ai/mcp/connectors/io.github.CraftCamp1/news-rss-article-mcp
@@ -1482,6 +1488,7 @@ APIFY_TOKEN=apify_api_... npx -y github:CraftCamp1/apify-mcp-servers news-rss-ar
 - **Category:** `FinanceApplication`
 - **Direct Standby MCP URL (Streamable HTTP):** `https://salmon-chaparral--prediction-markets-mcp.apify.actor/mcp`
 - **Apify OAuth 2.1 MCP URL:** `https://mcp.apify.com/?tools=salmon_chaparral/prediction-markets-mcp`
+- **1-Click Console Run:** https://console.apify.com/actors/SrOg1wbukRC3KGGaz/input
 - **Apify Store:** https://apify.com/salmon_chaparral/prediction-markets-mcp
 - **Docs Page:** https://craftcamp1.github.io/apify-mcp-servers/servers/prediction-markets-mcp.html
 - **Glama Connector:** https://glama.ai/mcp/connectors/io.github.CraftCamp1/prediction-markets-mcp
@@ -1730,6 +1737,7 @@ APIFY_TOKEN=apify_api_... npx -y github:CraftCamp1/apify-mcp-servers prediction-
 - **Category:** `FinanceApplication`
 - **Direct Standby MCP URL (Streamable HTTP):** `https://salmon-chaparral--sec-edgar-filings-mcp.apify.actor/mcp`
 - **Apify OAuth 2.1 MCP URL:** `https://mcp.apify.com/?tools=salmon_chaparral/sec-edgar-filings-mcp`
+- **1-Click Console Run:** https://console.apify.com/actors/MUnpYGUk252SXAgrV/input
 - **Apify Store:** https://apify.com/salmon_chaparral/sec-edgar-filings-mcp
 - **Docs Page:** https://craftcamp1.github.io/apify-mcp-servers/servers/sec-edgar-filings-mcp.html
 - **Glama Connector:** https://glama.ai/mcp/connectors/io.github.CraftCamp1/sec-edgar-filings-mcp
@@ -2014,6 +2022,7 @@ APIFY_TOKEN=apify_api_... npx -y github:CraftCamp1/apify-mcp-servers sec-edgar-f
 - **Category:** `BusinessApplication`
 - **Direct Standby MCP URL (Streamable HTTP):** `https://salmon-chaparral--substack-podcast-intel.apify.actor/mcp`
 - **Apify OAuth 2.1 MCP URL:** `https://mcp.apify.com/?tools=salmon_chaparral/substack-podcast-intel`
+- **1-Click Console Run:** https://console.apify.com/actors/RbxjFNTfSaP4g1bPA/input
 - **Apify Store:** https://apify.com/salmon_chaparral/substack-podcast-intel
 - **Docs Page:** https://craftcamp1.github.io/apify-mcp-servers/servers/substack-podcast-intel.html
 - **Glama Connector:** https://glama.ai/mcp/connectors/io.github.CraftCamp1/substack-podcast-intel
@@ -2258,6 +2267,7 @@ APIFY_TOKEN=apify_api_... npx -y github:CraftCamp1/apify-mcp-servers substack-po
 - **Category:** `DeveloperApplication`
 - **Direct Standby MCP URL (Streamable HTTP):** `https://salmon-chaparral--extension-plugin-intel.apify.actor/mcp`
 - **Apify OAuth 2.1 MCP URL:** `https://mcp.apify.com/?tools=salmon_chaparral/extension-plugin-intel`
+- **1-Click Console Run:** https://console.apify.com/actors/lqy7ad8dPDMPsAHWm/input
 - **Apify Store:** https://apify.com/salmon_chaparral/extension-plugin-intel
 - **Docs Page:** https://craftcamp1.github.io/apify-mcp-servers/servers/extension-plugin-intel.html
 - **Glama Connector:** https://glama.ai/mcp/connectors/io.github.CraftCamp1/extension-plugin-intel

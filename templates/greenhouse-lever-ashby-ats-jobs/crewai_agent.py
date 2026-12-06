@@ -1,5 +1,5 @@
 """
-Connect CrewAI to Career Site ATS Jobs Scraper MCP ($0 start, Pay-Per-Event).
+Connect CrewAI to ATS Jobs Scraper & API — Greenhouse, Lever, Ashby & Workable MCP ($0 start, Pay-Per-Event).
 
 Install:
     pip install crewai "crewai-tools[mcp]"

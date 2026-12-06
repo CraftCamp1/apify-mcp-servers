@@ -1,5 +1,5 @@
 """
-Connect OpenAI Agents SDK to Career Site ATS Jobs Scraper MCP ($0 start, Pay-Per-Event).
+Connect OpenAI Agents SDK to ATS Jobs Scraper & API — Greenhouse, Lever, Ashby & Workable MCP ($0 start, Pay-Per-Event).
 
 Install:
     pip install openai-agents

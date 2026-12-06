@@ -44,6 +44,7 @@
 
 ### 1. ATS Jobs Scraper & API — Greenhouse, Lever, Ashby & Workable
 - Docs Page: https://craftcamp1.github.io/apify-mcp-servers/servers/ats-career-jobs-mcp.html
+- 1-Click Console Run: https://console.apify.com/actors/aD85ep1wmsQuhOzfv/input
 - Apify Store: https://apify.com/salmon_chaparral/ats-career-jobs-mcp
 - OAuth MCP Endpoint: `https://mcp.apify.com/?tools=salmon_chaparral/ats-career-jobs-mcp`
 - Direct Standby MCP Endpoint: `https://salmon-chaparral--ats-career-jobs-mcp.apify.actor/mcp`
@@ -61,6 +62,7 @@
 
 ### 2. Domain Enricher & Email Finder: Contacts, DNS & Tech Stack
 - Docs Page: https://craftcamp1.github.io/apify-mcp-servers/servers/domain-contact-tech-enricher.html
+- 1-Click Console Run: https://console.apify.com/actors/ueoAuiJgX2e8HRrfR/input
 - Apify Store: https://apify.com/salmon_chaparral/domain-contact-tech-enricher
 - OAuth MCP Endpoint: `https://mcp.apify.com/?tools=salmon_chaparral/domain-contact-tech-enricher`
 - Direct Standby MCP Endpoint: `https://salmon-chaparral--domain-contact-tech-enricher.apify.actor/mcp`
@@ -78,6 +80,7 @@
 
 ### 3. Shopify Store Scraper: Products, Apps, Leads & Emails API
 - Docs Page: https://craftcamp1.github.io/apify-mcp-servers/servers/shopify-store-intel.html
+- 1-Click Console Run: https://console.apify.com/actors/BQjxwAVGyzqRGfzzz/input
 - Apify Store: https://apify.com/salmon_chaparral/shopify-store-intel
 - OAuth MCP Endpoint: `https://mcp.apify.com/?tools=salmon_chaparral/shopify-store-intel`
 - Direct Standby MCP Endpoint: `https://salmon-chaparral--shopify-store-intel.apify.actor/mcp`
@@ -94,6 +97,7 @@
 
 ### 4. llms.txt & AI Crawler Checker: Technical SEO & GEO Auditor
 - Docs Page: https://craftcamp1.github.io/apify-mcp-servers/servers/seo-llms-auditor.html
+- 1-Click Console Run: https://console.apify.com/actors/W564ZQxxanExzD14D/input
 - Apify Store: https://apify.com/salmon_chaparral/seo-llms-auditor
 - OAuth MCP Endpoint: `https://mcp.apify.com/?tools=salmon_chaparral/seo-llms-auditor`
 - Direct Standby MCP Endpoint: `https://salmon-chaparral--seo-llms-auditor.apify.actor/mcp`
@@ -110,6 +114,7 @@
 
 ### 5. App Store Reviews & Google Play Scraper: iOS/Android & ASO
 - Docs Page: https://craftcamp1.github.io/apify-mcp-servers/servers/mobile-app-store-intel.html
+- 1-Click Console Run: https://console.apify.com/actors/Btx9uMGL3PJlYNTKj/input
 - Apify Store: https://apify.com/salmon_chaparral/mobile-app-store-intel
 - OAuth MCP Endpoint: `https://mcp.apify.com/?tools=salmon_chaparral/mobile-app-store-intel`
 - Direct Standby MCP Endpoint: `https://salmon-chaparral--mobile-app-store-intel.apify.actor/mcp`
@@ -125,6 +130,7 @@
 
 ### 6. Google News & RSS News Scraper: Feeds & Articles to Markdown
 - Docs Page: https://craftcamp1.github.io/apify-mcp-servers/servers/news-rss-article-mcp.html
+- 1-Click Console Run: https://console.apify.com/actors/oBbjL4OeFidiDIYZQ/input
 - Apify Store: https://apify.com/salmon_chaparral/news-rss-article-mcp
 - OAuth MCP Endpoint: `https://mcp.apify.com/?tools=salmon_chaparral/news-rss-article-mcp`
 - Direct Standby MCP Endpoint: `https://salmon-chaparral--news-rss-article-mcp.apify.actor/mcp`
@@ -139,6 +145,7 @@
 
 ### 7. Polymarket & Kalshi Scraper: Prediction Markets Odds & API
 - Docs Page: https://craftcamp1.github.io/apify-mcp-servers/servers/prediction-markets-mcp.html
+- 1-Click Console Run: https://console.apify.com/actors/SrOg1wbukRC3KGGaz/input
 - Apify Store: https://apify.com/salmon_chaparral/prediction-markets-mcp
 - OAuth MCP Endpoint: `https://mcp.apify.com/?tools=salmon_chaparral/prediction-markets-mcp`
 - Direct Standby MCP Endpoint: `https://salmon-chaparral--prediction-markets-mcp.apify.actor/mcp`
@@ -153,6 +160,7 @@
 
 ### 8. SEC EDGAR Filings Scraper: 10-K, 8-K, XBRL, Form 4 & Form D
 - Docs Page: https://craftcamp1.github.io/apify-mcp-servers/servers/sec-edgar-filings-mcp.html
+- 1-Click Console Run: https://console.apify.com/actors/MUnpYGUk252SXAgrV/input
 - Apify Store: https://apify.com/salmon_chaparral/sec-edgar-filings-mcp
 - OAuth MCP Endpoint: `https://mcp.apify.com/?tools=salmon_chaparral/sec-edgar-filings-mcp`
 - Direct Standby MCP Endpoint: `https://salmon-chaparral--sec-edgar-filings-mcp.apify.actor/mcp`
@@ -167,6 +175,7 @@
 
 ### 9. Substack Scraper & Podcast Scraper: Posts, RSS & Host Emails
 - Docs Page: https://craftcamp1.github.io/apify-mcp-servers/servers/substack-podcast-intel.html
+- 1-Click Console Run: https://console.apify.com/actors/RbxjFNTfSaP4g1bPA/input
 - Apify Store: https://apify.com/salmon_chaparral/substack-podcast-intel
 - OAuth MCP Endpoint: `https://mcp.apify.com/?tools=salmon_chaparral/substack-podcast-intel`
 - Direct Standby MCP Endpoint: `https://salmon-chaparral--substack-podcast-intel.apify.actor/mcp`
@@ -181,6 +190,7 @@
 
 ### 10. Chrome Extension Scraper: Web Store, Firefox, VS Code & WP
 - Docs Page: https://craftcamp1.github.io/apify-mcp-servers/servers/extension-plugin-intel.html
+- 1-Click Console Run: https://console.apify.com/actors/lqy7ad8dPDMPsAHWm/input
 - Apify Store: https://apify.com/salmon_chaparral/extension-plugin-intel
 - OAuth MCP Endpoint: `https://mcp.apify.com/?tools=salmon_chaparral/extension-plugin-intel`
 - Direct Standby MCP Endpoint: `https://salmon-chaparral--extension-plugin-intel.apify.actor/mcp`

@@ -1,5 +1,5 @@
 """
-Connect CrewAI to Domain Enricher & Contact Scraper MCP ($0 start, Pay-Per-Event).
+Connect CrewAI to Domain Enricher & Email Finder: Contacts, DNS & Tech Stack MCP ($0 start, Pay-Per-Event).
 
 Install:
     pip install crewai "crewai-tools[mcp]"
