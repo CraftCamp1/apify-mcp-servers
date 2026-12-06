@@ -1,5 +1,5 @@
 """
-Connect OpenAI Agents SDK to Domain & Company Enricher: Emails, Phones, DNS & Tech MCP ($0 start, Pay-Per-Event).
+Connect OpenAI Agents SDK to Domain Enricher & Email Finder: Leads, DNS & Tech Stack MCP ($0 start, Pay-Per-Event).
 
 Install:
     pip install openai-agents

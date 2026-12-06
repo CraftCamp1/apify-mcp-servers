@@ -42,7 +42,7 @@
 
 - **Official MCP Registry ID:** `io.github.CraftCamp1/ats-career-jobs-mcp`
 - **Category:** `BusinessApplication`
-- **Apify Store Categories:** `JOBS`, `DEVELOPER_TOOLS`, `AUTOMATION`
+- **Apify Store Categories:** `JOBS`, `LEAD_GENERATION`, `DEVELOPER_TOOLS`
 - **Synchronous RUN REST API:** `POST https://api.apify.com/v2/acts/salmon_chaparral~ats-career-jobs-mcp/run-sync-get-dataset-items`
 - **Apify OAuth 2.1 MCP URL:** `https://mcp.apify.com/?tools=salmon_chaparral/ats-career-jobs-mcp`
 - **1-Click Console Run:** https://console.apify.com/actors/aD85ep1wmsQuhOzfv/input
@@ -301,7 +301,7 @@ APIFY_TOKEN=apify_api_... npx -y github:CraftCamp1/apify-mcp-servers ats-career-
 
 ---
 
-## 2. Domain & Company Enricher: Emails, Phones, DNS & Tech (`domain-contact-tech-enricher`)
+## 2. Domain Enricher & Email Finder: Leads, DNS & Tech Stack (`domain-contact-tech-enricher`)
 
 - **Official MCP Registry ID:** `io.github.CraftCamp1/domain-contact-tech-enricher`
 - **Category:** `BusinessApplication`
@@ -723,7 +723,7 @@ APIFY_TOKEN=apify_api_... npx -y github:CraftCamp1/apify-mcp-servers shopify-sto
 
 ---
 
-## 4. llms.txt & AI Crawler Checker: GPTBot, ClaudeBot, Readiness (`seo-llms-auditor`)
+## 4. llms.txt & AI Crawler Checker: GPTBot, ClaudeBot & SEO Audit (`seo-llms-auditor`)
 
 - **Official MCP Registry ID:** `io.github.CraftCamp1/seo-llms-auditor`
 - **Category:** `DeveloperApplication`
@@ -934,11 +934,11 @@ APIFY_TOKEN=apify_api_... npx -y github:CraftCamp1/apify-mcp-servers seo-llms-au
 
 ---
 
-## 5. App Store & Google Play Scraper: Reviews, Charts, iOS & ASO (`mobile-app-store-intel`)
+## 5. App Store Scraper & Google Play API: Reviews, Charts & ASO (`mobile-app-store-intel`)
 
 - **Official MCP Registry ID:** `io.github.CraftCamp1/mobile-app-store-intel`
 - **Category:** `BusinessApplication`
-- **Apify Store Categories:** `DEVELOPER_TOOLS`, `ECOMMERCE`, `AUTOMATION`
+- **Apify Store Categories:** `ECOMMERCE`, `DEVELOPER_TOOLS`, `SEO_TOOLS`
 - **Synchronous RUN REST API:** `POST https://api.apify.com/v2/acts/salmon_chaparral~mobile-app-store-intel/run-sync-get-dataset-items`
 - **Apify OAuth 2.1 MCP URL:** `https://mcp.apify.com/?tools=salmon_chaparral/mobile-app-store-intel`
 - **1-Click Console Run:** https://console.apify.com/actors/Btx9uMGL3PJlYNTKj/input
@@ -1219,7 +1219,7 @@ APIFY_TOKEN=apify_api_... npx -y github:CraftCamp1/apify-mcp-servers mobile-app-
 
 ---
 
-## 6. Google News & RSS News Scraper: Feeds & Articles to Markdown (`news-rss-article-mcp`)
+## 6. Google News Scraper & RSS API: Feeds & Articles to Markdown (`news-rss-article-mcp`)
 
 - **Official MCP Registry ID:** `io.github.CraftCamp1/news-rss-article-mcp`
 - **Category:** `DeveloperApplication`

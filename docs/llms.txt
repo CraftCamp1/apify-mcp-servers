@@ -15,10 +15,10 @@
 - [Polymarket & Kalshi Scraper: Prediction Markets Odds & API + MCP Starter](https://craftcamp1.github.io/apify-mcp-servers/templates/polymarket-kalshi-prediction-markets-mcp-starter.html) (`templates/polymarket-kalshi-prediction-markets-mcp/`: zero-auth Node.js demo + 1-click Claude Desktop, Cursor, Windsurf, VS Code, Cline, Claude Code, n8n, LangChain, CrewAI, OpenAI Agents SDK setups)
 - [SEC EDGAR Filings Scraper: 10-K, 8-K, XBRL, Form 4 & Form D + MCP Starter](https://craftcamp1.github.io/apify-mcp-servers/templates/sec-edgar-10k-8k-filings-mcp-starter.html) (`templates/sec-edgar-10k-8k-filings-mcp/`: zero-auth Node.js demo + 1-click Claude Desktop, Cursor, Windsurf, VS Code, Cline, Claude Code, n8n, LangChain, CrewAI, OpenAI Agents SDK setups)
 - [Shopify Store Leads Scraper: Products, Apps, Emails & API + MCP Starter](https://craftcamp1.github.io/apify-mcp-servers/templates/shopify-store-intel-starter.html) (`templates/shopify-store-intel/`: zero-auth Node.js demo + 1-click Claude Desktop, Cursor, Windsurf, VS Code, Cline, Claude Code, n8n, LangChain, CrewAI, OpenAI Agents SDK setups)
-- [llms.txt & AI Crawler Checker: GPTBot, ClaudeBot, Readiness + MCP Starter](https://craftcamp1.github.io/apify-mcp-servers/templates/seo-llms-auditor-starter.html) (`templates/seo-llms-auditor/`: zero-auth Node.js demo + 1-click Claude Desktop, Cursor, Windsurf, VS Code, Cline, Claude Code, n8n, LangChain, CrewAI, OpenAI Agents SDK setups)
-- [Domain & Company Enricher: Emails, Phones, DNS & Tech + MCP Starter](https://craftcamp1.github.io/apify-mcp-servers/templates/domain-contact-tech-enricher-starter.html) (`templates/domain-contact-tech-enricher/`: zero-auth Node.js demo + 1-click Claude Desktop, Cursor, Windsurf, VS Code, Cline, Claude Code, n8n, LangChain, CrewAI, OpenAI Agents SDK setups)
-- [App Store & Google Play Scraper: Reviews, Charts, iOS & ASO + MCP Starter](https://craftcamp1.github.io/apify-mcp-servers/templates/mobile-app-store-intel-starter.html) (`templates/mobile-app-store-intel/`: zero-auth Node.js demo + 1-click Claude Desktop, Cursor, Windsurf, VS Code, Cline, Claude Code, n8n, LangChain, CrewAI, OpenAI Agents SDK setups)
-- [Google News & RSS News Scraper: Feeds & Articles to Markdown + MCP Starter](https://craftcamp1.github.io/apify-mcp-servers/templates/news-rss-article-mcp-starter.html) (`templates/news-rss-article-mcp/`: zero-auth Node.js demo + 1-click Claude Desktop, Cursor, Windsurf, VS Code, Cline, Claude Code, n8n, LangChain, CrewAI, OpenAI Agents SDK setups)
+- [llms.txt & AI Crawler Checker: GPTBot, ClaudeBot & SEO Audit + MCP Starter](https://craftcamp1.github.io/apify-mcp-servers/templates/seo-llms-auditor-starter.html) (`templates/seo-llms-auditor/`: zero-auth Node.js demo + 1-click Claude Desktop, Cursor, Windsurf, VS Code, Cline, Claude Code, n8n, LangChain, CrewAI, OpenAI Agents SDK setups)
+- [Domain Enricher & Email Finder: Leads, DNS & Tech Stack + MCP Starter](https://craftcamp1.github.io/apify-mcp-servers/templates/domain-contact-tech-enricher-starter.html) (`templates/domain-contact-tech-enricher/`: zero-auth Node.js demo + 1-click Claude Desktop, Cursor, Windsurf, VS Code, Cline, Claude Code, n8n, LangChain, CrewAI, OpenAI Agents SDK setups)
+- [App Store Scraper & Google Play API: Reviews, Charts & ASO + MCP Starter](https://craftcamp1.github.io/apify-mcp-servers/templates/mobile-app-store-intel-starter.html) (`templates/mobile-app-store-intel/`: zero-auth Node.js demo + 1-click Claude Desktop, Cursor, Windsurf, VS Code, Cline, Claude Code, n8n, LangChain, CrewAI, OpenAI Agents SDK setups)
+- [Google News Scraper & RSS API: Feeds & Articles to Markdown + MCP Starter](https://craftcamp1.github.io/apify-mcp-servers/templates/news-rss-article-mcp-starter.html) (`templates/news-rss-article-mcp/`: zero-auth Node.js demo + 1-click Claude Desktop, Cursor, Windsurf, VS Code, Cline, Claude Code, n8n, LangChain, CrewAI, OpenAI Agents SDK setups)
 - [Substack Scraper & Podcast Scraper: Posts, RSS & Host Emails + MCP Starter](https://craftcamp1.github.io/apify-mcp-servers/templates/substack-podcast-intel-starter.html) (`templates/substack-podcast-intel/`: zero-auth Node.js demo + 1-click Claude Desktop, Cursor, Windsurf, VS Code, Cline, Claude Code, n8n, LangChain, CrewAI, OpenAI Agents SDK setups)
 - [Chrome Web Store Scraper: Extensions, Firefox, VS Code & WP + MCP Starter](https://craftcamp1.github.io/apify-mcp-servers/templates/extension-plugin-intel-starter.html) (`templates/extension-plugin-intel/`: zero-auth Node.js demo + 1-click Claude Desktop, Cursor, Windsurf, VS Code, Cline, Claude Code, n8n, LangChain, CrewAI, OpenAI Agents SDK setups)
 
@@ -60,7 +60,7 @@
   - [Lever Job Board Scraper & Career Postings JSON API](https://apify.com/salmon_chaparral/ats-career-jobs-mcp/examples/lever-career-jobs-scraper)
   - [Remote Tech Jobs Multi-ATS Aggregator & JSON API](https://apify.com/salmon_chaparral/ats-career-jobs-mcp/examples/remote-tech-jobs-ats-aggregator)
 
-### 2. Domain & Company Enricher: Emails, Phones, DNS & Tech
+### 2. Domain Enricher & Email Finder: Leads, DNS & Tech Stack
 - Docs Page: https://craftcamp1.github.io/apify-mcp-servers/servers/domain-contact-tech-enricher.html
 - 1-Click Console Run: https://console.apify.com/actors/ueoAuiJgX2e8HRrfR/input
 - Apify Store: https://apify.com/salmon_chaparral/domain-contact-tech-enricher
@@ -95,7 +95,7 @@
   - [Shopify Theme Detector, Currency & Store Checker API](https://apify.com/salmon_chaparral/shopify-store-intel/examples/shopify-theme-currency-detector)
   - [Shopify Marketing Pixels, Meta, GA4 & Klaviyo Detector](https://apify.com/salmon_chaparral/shopify-store-intel/examples/shopify-marketing-pixels-tracker)
 
-### 4. llms.txt & AI Crawler Checker: GPTBot, ClaudeBot, Readiness
+### 4. llms.txt & AI Crawler Checker: GPTBot, ClaudeBot & SEO Audit
 - Docs Page: https://craftcamp1.github.io/apify-mcp-servers/servers/seo-llms-auditor.html
 - 1-Click Console Run: https://console.apify.com/actors/W564ZQxxanExzD14D/input
 - Apify Store: https://apify.com/salmon_chaparral/seo-llms-auditor
@@ -112,7 +112,7 @@
   - [robots.txt AI Bot Policy Checker (GPTBot & ClaudeBot)](https://apify.com/salmon_chaparral/seo-llms-auditor/examples/robots-txt-ai-bot-policy-checker)
   - [Meta Tags, Canonical URL & OpenGraph SEO Checker API](https://apify.com/salmon_chaparral/seo-llms-auditor/examples/meta-tags-canonical-opengraph-checker)
 
-### 5. App Store & Google Play Scraper: Reviews, Charts, iOS & ASO
+### 5. App Store Scraper & Google Play API: Reviews, Charts & ASO
 - Docs Page: https://craftcamp1.github.io/apify-mcp-servers/servers/mobile-app-store-intel.html
 - 1-Click Console Run: https://console.apify.com/actors/Btx9uMGL3PJlYNTKj/input
 - Apify Store: https://apify.com/salmon_chaparral/mobile-app-store-intel
@@ -128,7 +128,7 @@
   - [iOS App Store Metadata, ASO & Pricing Extractor API](https://apify.com/salmon_chaparral/mobile-app-store-intel/examples/ios-app-store-metadata-aso-extractor)
   - [Google Play Low-Star Reviews & Churn Monitor API](https://apify.com/salmon_chaparral/mobile-app-store-intel/examples/google-play-app-rating-sentiment-monitor)
 
-### 6. Google News & RSS News Scraper: Feeds & Articles to Markdown
+### 6. Google News Scraper & RSS API: Feeds & Articles to Markdown
 - Docs Page: https://craftcamp1.github.io/apify-mcp-servers/servers/news-rss-article-mcp.html
 - 1-Click Console Run: https://console.apify.com/actors/oBbjL4OeFidiDIYZQ/input
 - Apify Store: https://apify.com/salmon_chaparral/news-rss-article-mcp

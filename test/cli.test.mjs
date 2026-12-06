@@ -42,13 +42,15 @@ test('resolveEndpoint returns OAuth proxy and direct Standby URLs', () => {
     resolveEndpoint('keyword-autocomplete-scraper', { direct: true }),
     'https://mcp.apify.com/?tools=salmon_chaparral/keyword-autocomplete-scraper',
   );
-  assert.equal(SERVERS['domain-contact-tech-enricher'].title, 'Domain & Company Enricher: Emails, Phones, DNS & Tech');
+  assert.equal(SERVERS['domain-contact-tech-enricher'].title, 'Domain Enricher & Email Finder: Leads, DNS & Tech Stack');
+  assert.deepEqual(SERVERS['domain-contact-tech-enricher'].categories, ['LEAD_GENERATION', 'SEO_TOOLS', 'MARKETING']);
   assert.equal(SERVERS['shopify-store-intel'].title, 'Shopify Store Leads Scraper: Products, Apps, Emails & API');
-  assert.equal(SERVERS['seo-llms-auditor'].title, 'llms.txt & AI Crawler Checker: GPTBot, ClaudeBot, Readiness');
-  assert.equal(SERVERS['mobile-app-store-intel'].title, 'App Store & Google Play Scraper: Reviews, Charts, iOS & ASO');
-  assert.deepEqual(SERVERS['mobile-app-store-intel'].categories, ['DEVELOPER_TOOLS', 'ECOMMERCE', 'AUTOMATION']);
+  assert.equal(SERVERS['seo-llms-auditor'].title, 'llms.txt & AI Crawler Checker: GPTBot, ClaudeBot & SEO Audit');
+  assert.equal(SERVERS['mobile-app-store-intel'].title, 'App Store Scraper & Google Play API: Reviews, Charts & ASO');
+  assert.deepEqual(SERVERS['mobile-app-store-intel'].categories, ['ECOMMERCE', 'DEVELOPER_TOOLS', 'SEO_TOOLS']);
+  assert.equal(SERVERS['news-rss-article-mcp'].title, 'Google News Scraper & RSS API: Feeds & Articles to Markdown');
   assert.equal(SERVERS['extension-plugin-intel'].title, 'Chrome Web Store Scraper: Extensions, Firefox, VS Code & WP');
-  assert.deepEqual(SERVERS['ats-career-jobs-mcp'].categories, ['JOBS', 'DEVELOPER_TOOLS', 'AUTOMATION']);
+  assert.deepEqual(SERVERS['ats-career-jobs-mcp'].categories, ['JOBS', 'LEAD_GENERATION', 'DEVELOPER_TOOLS']);
   assert.throws(() => resolveEndpoint('does-not-exist'), /Unknown server/);
 });
 

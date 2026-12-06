@@ -27,7 +27,7 @@ export const REGISTRY_SERVERS = [
     slug: 'domain-contact-tech-enricher',
     wave: 'w1',
     version: '1.0.4',
-    title: 'Domain Contact Scraper, Email Hygiene & Tech Stack (MCP)',
+    title: 'Domain Enricher & Email Finder: Leads, DNS & Tech Stack',
     description: 'Scrape domain emails, phones, socials, DNS MX/SPF/DMARC hygiene & 70+ tech stacks. $0 start fee.',
   },
   {
@@ -41,14 +41,14 @@ export const REGISTRY_SERVERS = [
     slug: 'seo-llms-auditor',
     wave: 'w1',
     version: '1.0.4',
-    title: 'llms.txt & AI Crawler Checker: Technical SEO & GEO (MCP)',
+    title: 'llms.txt & AI Crawler Checker: GPTBot, ClaudeBot & SEO Audit',
     description: 'Check GPTBot/ClaudeBot robots.txt, llms.txt soft-404s, sitemaps, JSON-LD & SEO. $0 start fee.',
   },
   {
     slug: 'mobile-app-store-intel',
     wave: 'w1',
     version: '1.0.4',
-    title: 'App Store & Google Play Scraper: Reviews, Charts & ASO (MCP)',
+    title: 'App Store Scraper & Google Play API: Reviews, Charts & ASO',
     description: 'Scrape iOS App Store & Google Play apps, top charts, ratings, ASO & reviews via MCP. $0 start.',
   },
   // Live-10 Wave 2 (1.0.3: drop dead *.apify.actor/mcp remote, RUN-mode mcp.apify.com only)
@@ -56,7 +56,7 @@ export const REGISTRY_SERVERS = [
     slug: 'news-rss-article-mcp',
     wave: 'w2',
     version: '1.0.3',
-    title: 'Google News, RSS Feed & Article Markdown Scraper (MCP)',
+    title: 'Google News Scraper & RSS API: Feeds & Articles to Markdown',
     description: 'Search Google News & Hacker News, parse RSS/Atom feeds & extract Markdown articles. $0 start fee.',
   },
   {

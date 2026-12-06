@@ -9,7 +9,7 @@ import { fileURLToPath } from 'node:url';
 export const SERVERS = {
   'ats-career-jobs-mcp': {
     title: 'ATS Jobs Scraper & API — Greenhouse, Lever, Ashby & Workable',
-    categories: ['JOBS', 'DEVELOPER_TOOLS', 'AUTOMATION'],
+    categories: ['JOBS', 'LEAD_GENERATION', 'DEVELOPER_TOOLS'],
     description: 'Auto-detect ATS platforms and extract live open jobs across Greenhouse, Lever, Ashby, Workable, SmartRecruiters, Recruitee, and Teamtailor.',
     oauthUrl: 'https://mcp.apify.com/?tools=salmon_chaparral/ats-career-jobs-mcp',
     standbyUrl: 'https://salmon-chaparral--ats-career-jobs-mcp.apify.actor/mcp',
@@ -20,8 +20,8 @@ export const SERVERS = {
     tools: ['extract_company_jobs', 'detect_company_ats', 'search_jobs_across_companies'],
   },
   'domain-contact-tech-enricher': {
-    title: 'Domain & Company Enricher: Emails, Phones, DNS & Tech',
-    categories: ['LEAD_GENERATION', 'BUSINESS', 'SEO_TOOLS'],
+    title: 'Domain Enricher & Email Finder: Leads, DNS & Tech Stack',
+    categories: ['LEAD_GENERATION', 'SEO_TOOLS', 'MARKETING'],
     description: 'Extract emails, phones, social links, DNS/MX/SPF/DMARC email hygiene, and 70+ website tech-stack signatures.',
     oauthUrl: 'https://mcp.apify.com/?tools=salmon_chaparral/domain-contact-tech-enricher',
     standbyUrl: 'https://salmon-chaparral--domain-contact-tech-enricher.apify.actor/mcp',
@@ -44,7 +44,7 @@ export const SERVERS = {
     tools: ['profile_shopify_store', 'detect_shopify_apps', 'extract_shopify_products'],
   },
   'seo-llms-auditor': {
-    title: 'llms.txt & AI Crawler Checker: GPTBot, ClaudeBot, Readiness',
+    title: 'llms.txt & AI Crawler Checker: GPTBot, ClaudeBot & SEO Audit',
     categories: ['SEO_TOOLS', 'AI', 'DEVELOPER_TOOLS'],
     description: 'Audit page technical SEO, XML/gzip sitemaps, robots.txt AI crawler rules, and llms.txt / llms-full.txt readiness.',
     oauthUrl: 'https://mcp.apify.com/?tools=salmon_chaparral/seo-llms-auditor',
@@ -56,8 +56,8 @@ export const SERVERS = {
     tools: ['audit_page_seo', 'audit_ai_readiness', 'extract_sitemap_urls'],
   },
   'mobile-app-store-intel': {
-    title: 'App Store & Google Play Scraper: Reviews, Charts, iOS & ASO',
-    categories: ['DEVELOPER_TOOLS', 'ECOMMERCE', 'AUTOMATION'],
+    title: 'App Store Scraper & Google Play API: Reviews, Charts & ASO',
+    categories: ['ECOMMERCE', 'DEVELOPER_TOOLS', 'SEO_TOOLS'],
     description: 'Search Apple App Store and Google Play, fetch app profiles, extract filtered reviews, and pull top country charts.',
     oauthUrl: 'https://mcp.apify.com/?tools=salmon_chaparral/mobile-app-store-intel',
     standbyUrl: 'https://salmon-chaparral--mobile-app-store-intel.apify.actor/mcp',
@@ -68,7 +68,7 @@ export const SERVERS = {
     tools: ['search_mobile_apps', 'get_app_profile', 'get_app_reviews', 'get_app_store_charts'],
   },
   'news-rss-article-mcp': {
-    title: 'Google News & RSS News Scraper: Feeds & Articles to Markdown',
+    title: 'Google News Scraper & RSS API: Feeds & Articles to Markdown',
     categories: ['NEWS', 'SEO_TOOLS', 'AUTOMATION'],
     description: 'Search Google News RSS and Hacker News, aggregate RSS/Atom/JSON feeds, and extract clean Markdown articles.',
     oauthUrl: 'https://mcp.apify.com/?tools=salmon_chaparral/news-rss-article-mcp',
