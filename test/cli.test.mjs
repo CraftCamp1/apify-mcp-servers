@@ -168,6 +168,10 @@ test('all 10 live public Actors include LangChain, CrewAI, n8n, and OpenAI Agent
     assert.match(html, /n8n, LangChain, CrewAI, OpenAI Agents SDK/, `${htmlFile} JSON-LD runtimePlatform should list all 4 frameworks`);
     const serverHtml = readFileSync(join('docs', 'servers', `${slug}.html`), 'utf8');
     assert.match(serverHtml, new RegExp(`\.\./templates/${htmlFile}`), `servers/${slug}.html should link to its starter page`);
+    const titleMatch = serverHtml.match(/<title>(.*?)<\/title>/);
+    assert.ok(titleMatch, `servers/${slug}.html should have a <title> tag`);
+    const decodedTitle = titleMatch[1].replaceAll('&amp;', '&');
+    assert.equal(decodedTitle, SERVERS[slug].title, `servers/${slug}.html <title> must match SERVERS title`);
   }
   const recipesReadme = readFileSync(join('recipes', 'README.md'), 'utf8');
   assert.match(recipesReadme, /All 10 Live Public Actors/);
@@ -181,6 +185,13 @@ test('all 10 live public Actors include LangChain, CrewAI, n8n, and OpenAI Agent
   for (const [, , htmlFile] of all10) {
     assert.match(sitemapXml, new RegExp(`templates/${htmlFile}`), `sitemap.xml should include ${htmlFile}`);
   }
+  for (const aliasFile of [
+    'ats-career-jobs-mcp-starter.html',
+    'prediction-markets-mcp-starter.html',
+    'sec-edgar-filings-mcp-starter.html',
+  ]) {
+    assert.match(sitemapXml, new RegExp(`templates/${aliasFile}`), `sitemap.xml should include alias ${aliasFile}`);
+  }
 });
 
 test('buyer scraper workflow funnel leads README and GitHub Pages with 1-click Console CTAs and curl/Node/Python snippets', () => {
@@ -191,12 +202,15 @@ test('buyer scraper workflow funnel leads README and GitHub Pages with 1-click C
     'aD85ep1wmsQuhOzfv',
     'BQjxwAVGyzqRGfzzz',
     'ueoAuiJgX2e8HRrfR',
-    'opwF0UqWA5tLX55el',
+    'W564ZQxxanExzD14D',
   ];
   for (const id of actorIds) {
     assert.match(readme, new RegExp(`https://console\\.apify\\.com/actors/${id}/input`));
     assert.match(indexHtml, new RegExp(`https://console\\.apify\\.com/actors/${id}/input`));
     assert.match(workflowsJs, new RegExp(`https://console\\.apify\\.com/actors/${id}/input`));
+  }
+  for (const [name, txt] of [['README.md', readme], ['docs/index.html', indexHtml], ['docs/workflows.js', workflowsJs]]) {
+    assert.doesNotMatch(txt, /pdf-document-markdown-mcp|opwF0UqWA5tLX55el|Wave 3/, `${name} must not link private Wave-7 actor or stale Wave 3 label`);
   }
   assert.match(readme, /run-sync-get-dataset-items/);
   assert.match(readme, /import os, requests/);

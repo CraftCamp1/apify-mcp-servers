@@ -11,7 +11,7 @@ Pick a workflow below to launch in **Apify Console** (zero-config defaults retur
 | **ATS Career Jobs** (Greenhouse, Lever, Ashby, Workable) | Normalized open roles & ATS detection · `$1.50/1K jobs` | [**Run in Console →**](https://console.apify.com/actors/aD85ep1wmsQuhOzfv/input) | [Store](https://apify.com/salmon_chaparral/ats-career-jobs-mcp) |
 | **Shopify Store Leads & Apps** (Contacts, Catalog, 130+ Apps) | Store emails, socials, prices & app stack · `$0.50/1K products` | [**Run in Console →**](https://console.apify.com/actors/BQjxwAVGyzqRGfzzz/input) | [Store](https://apify.com/salmon_chaparral/shopify-store-intel) |
 | **B2B Domain Contacts & Tech** (Emails, MX/SPF/DMARC, 70+ Tech) | Verified contacts, DNS hygiene & tech stack · `$2.50/1K domains` | [**Run in Console →**](https://console.apify.com/actors/ueoAuiJgX2e8HRrfR/input) | [Store](https://apify.com/salmon_chaparral/domain-contact-tech-enricher) |
-| **PDF, DOCX & Webpage to Markdown + RAG Chunks** *(Wave 3 · 2026-12-06T15:55Z)* | Clean LLM Markdown + overlapping RAG chunks · `$0.20/1K PDF pages` | [**Run in Console →**](https://console.apify.com/actors/opwF0UqWA5tLX55el/input) | [Store](https://apify.com/salmon_chaparral/pdf-document-markdown-mcp) |
+| **Technical SEO & `llms.txt` Auditor** (GPTBot, ClaudeBot, Sitemaps) | Page SEO score, AI crawler rules & `llms.txt` · `$4.00/1K pages` | [**Run in Console →**](https://console.apify.com/actors/W564ZQxxanExzD14D/input) | [Store](https://apify.com/salmon_chaparral/seo-llms-auditor) |
 
 ### 1. Scrape Live ATS Jobs (`curl` · Node.js · Python)
 
@@ -130,44 +130,44 @@ leads = requests.post(
 print(len(leads), leads[0].get("domain"))
 ```
 
-### 4. Convert PDF, DOCX & Webpages to Clean Markdown + RAG Chunks (`curl` · Node.js · Python)
+### 4. Audit Technical SEO, `llms.txt` & AI Crawler Access (`curl` · Node.js · Python)
 
 ```bash
 curl -sS -X POST \
-  "https://api.apify.com/v2/acts/salmon_chaparral~pdf-document-markdown-mcp/run-sync-get-dataset-items" \
+  "https://api.apify.com/v2/acts/salmon_chaparral~seo-llms-auditor/run-sync-get-dataset-items" \
   -H "Authorization: Bearer $APIFY_TOKEN" \
   -H "Content-Type: application/json" \
-  -d '{"mode":"extract_documents","urls":["https://mozilla.github.io/pdf.js/web/compressed.tracemonkey-pldi-09.pdf","https://example.com/"],"maxPages":3,"includeChunks":true}'
+  -d '{"startUrls":["https://docs.apify.com"],"maxPages":5,"includeAiReadiness":true,"discoverFromSitemap":true}'
 ```
 
 ```javascript
 const res = await fetch(
-  "https://api.apify.com/v2/acts/salmon_chaparral~pdf-document-markdown-mcp/run-sync-get-dataset-items",
+  "https://api.apify.com/v2/acts/salmon_chaparral~seo-llms-auditor/run-sync-get-dataset-items",
   {
     method: "POST",
     headers: { Authorization: `Bearer ${process.env.APIFY_TOKEN}`, "Content-Type": "application/json" },
     body: JSON.stringify({
-      mode: "extract_documents",
-      urls: ["https://mozilla.github.io/pdf.js/web/compressed.tracemonkey-pldi-09.pdf", "https://example.com/"],
-      maxPages: 3,
-      includeChunks: true,
+      startUrls: ["https://docs.apify.com"],
+      maxPages: 5,
+      includeAiReadiness: true,
+      discoverFromSitemap: true,
     }),
   },
 );
-const docs = await res.json();
-console.log(docs[0]?.title, docs[0]?.chunkCount, docs[0]?.markdown?.slice(0, 160));
+const pages = await res.json();
+console.log(pages.length, pages[0]);
 ```
 
 ```python
 import os, requests
 
-docs = requests.post(
-    "https://api.apify.com/v2/acts/salmon_chaparral~pdf-document-markdown-mcp/run-sync-get-dataset-items",
+pages = requests.post(
+    "https://api.apify.com/v2/acts/salmon_chaparral~seo-llms-auditor/run-sync-get-dataset-items",
     headers={"Authorization": f"Bearer {os.environ['APIFY_TOKEN']}"},
-    json={"mode": "extract_documents", "urls": ["https://mozilla.github.io/pdf.js/web/compressed.tracemonkey-pldi-09.pdf", "https://example.com/"], "maxPages": 3, "includeChunks": True},
+    json={"startUrls": ["https://docs.apify.com"], "maxPages": 5, "includeAiReadiness": True, "discoverFromSitemap": True},
     timeout=120,
 ).json()
-print(docs[0].get("title"), docs[0].get("chunkCount"))
+print(len(pages), pages[0])
 ```
 
 ---
@@ -184,7 +184,7 @@ claude mcp add --transport http shopify-store-intel \
 - **All-in-One 10-Server Bundle:** `claude mcp add --transport http craftcamp1-all "https://mcp.apify.com/?tools=salmon_chaparral/ats-career-jobs-mcp,salmon_chaparral/domain-contact-tech-enricher,salmon_chaparral/shopify-store-intel,salmon_chaparral/seo-llms-auditor,salmon_chaparral/mobile-app-store-intel,salmon_chaparral/news-rss-article-mcp,salmon_chaparral/prediction-markets-mcp,salmon_chaparral/sec-edgar-filings-mcp,salmon_chaparral/substack-podcast-intel,salmon_chaparral/extension-plugin-intel"`
 - **Try Live on Apify Store ($5 Free Monthly Credits):** [apify.com/salmon_chaparral](https://apify.com/salmon_chaparral)
 
-**Docs & Directory Hub:** [craftcamp1.github.io/apify-mcp-servers](https://craftcamp1.github.io/apify-mcp-servers/) · **Runnable Starters:** [Greenhouse/Lever/Ashby ATS Jobs](https://craftcamp1.github.io/apify-mcp-servers/templates/greenhouse-lever-ashby-ats-jobs-starter.html) · [Polymarket + Kalshi Prediction Markets](https://craftcamp1.github.io/apify-mcp-servers/templates/polymarket-kalshi-prediction-markets-mcp-starter.html) · [SEC EDGAR 10-K/8-K Filings](https://craftcamp1.github.io/apify-mcp-servers/templates/sec-edgar-10k-8k-filings-mcp-starter.html) · [Shopify Store Intel](https://craftcamp1.github.io/apify-mcp-servers/templates/shopify-store-intel-starter.html) · [Technical SEO & llms.txt Auditor](https://craftcamp1.github.io/apify-mcp-servers/templates/seo-llms-auditor-starter.html) · [B2B Domain Contact & Tech Enricher](https://craftcamp1.github.io/apify-mcp-servers/templates/domain-contact-tech-enricher-starter.html) · [App Store & Google Play Scraper: Reviews, Charts & ASO API](https://craftcamp1.github.io/apify-mcp-servers/templates/mobile-app-store-intel-starter.html) · [Google News & RSS Markdown Extractor](https://craftcamp1.github.io/apify-mcp-servers/templates/news-rss-article-mcp-starter.html) · [Substack & Podcast Host Email Finder](https://craftcamp1.github.io/apify-mcp-servers/templates/substack-podcast-intel-starter.html) · [Extension & Plugin Intel](https://craftcamp1.github.io/apify-mcp-servers/templates/extension-plugin-intel-starter.html) · **Cookbook Recipes:** [`recipes/`](./recipes/) · **Guides:** [ATS Jobs API MCP](https://craftcamp1.github.io/apify-mcp-servers/guides/ats-jobs-api-claude-cursor-mcp-comparison.html) · [Shopify Catalog & App Intel MCP](https://craftcamp1.github.io/apify-mcp-servers/guides/shopify-catalog-pricing-intelligence-mcp-guide.html) · [B2B Domain Enrichment MCP](https://craftcamp1.github.io/apify-mcp-servers/guides/b2b-domain-enrichment-tech-stack-mcp-guide.html) · [Technical SEO & llms.txt MCP](https://craftcamp1.github.io/apify-mcp-servers/guides/llms-txt-ai-seo-readiness-audit-mcp-guide.html) · [App Store & Google Play ASO MCP](https://craftcamp1.github.io/apify-mcp-servers/guides/app-store-google-play-aso-intel-mcp-guide.html)
+**Docs & Directory Hub:** [craftcamp1.github.io/apify-mcp-servers](https://craftcamp1.github.io/apify-mcp-servers/) · **Runnable Starters:** [Greenhouse/Lever/Ashby ATS Jobs](https://craftcamp1.github.io/apify-mcp-servers/templates/greenhouse-lever-ashby-ats-jobs-starter.html) · [Polymarket + Kalshi Prediction Markets](https://craftcamp1.github.io/apify-mcp-servers/templates/polymarket-kalshi-prediction-markets-mcp-starter.html) · [SEC EDGAR 10-K/8-K Filings](https://craftcamp1.github.io/apify-mcp-servers/templates/sec-edgar-10k-8k-filings-mcp-starter.html) · [Shopify Store Intel](https://craftcamp1.github.io/apify-mcp-servers/templates/shopify-store-intel-starter.html) · [Technical SEO & llms.txt Auditor](https://craftcamp1.github.io/apify-mcp-servers/templates/seo-llms-auditor-starter.html) · [B2B Domain Contact & Tech Enricher](https://craftcamp1.github.io/apify-mcp-servers/templates/domain-contact-tech-enricher-starter.html) · [App Store Reviews & Google Play Scraper: iOS/Android & ASO](https://craftcamp1.github.io/apify-mcp-servers/templates/mobile-app-store-intel-starter.html) · [Google News & RSS Markdown Extractor](https://craftcamp1.github.io/apify-mcp-servers/templates/news-rss-article-mcp-starter.html) · [Substack & Podcast Host Email Finder](https://craftcamp1.github.io/apify-mcp-servers/templates/substack-podcast-intel-starter.html) · [Extension & Plugin Intel](https://craftcamp1.github.io/apify-mcp-servers/templates/extension-plugin-intel-starter.html) · **Cookbook Recipes:** [`recipes/`](./recipes/) · **Guides:** [ATS Jobs API MCP](https://craftcamp1.github.io/apify-mcp-servers/guides/ats-jobs-api-claude-cursor-mcp-comparison.html) · [Shopify Catalog & App Intel MCP](https://craftcamp1.github.io/apify-mcp-servers/guides/shopify-catalog-pricing-intelligence-mcp-guide.html) · [B2B Domain Enrichment MCP](https://craftcamp1.github.io/apify-mcp-servers/guides/b2b-domain-enrichment-tech-stack-mcp-guide.html) · [Technical SEO & llms.txt MCP](https://craftcamp1.github.io/apify-mcp-servers/guides/llms-txt-ai-seo-readiness-audit-mcp-guide.html) · [App Store & Google Play ASO MCP](https://craftcamp1.github.io/apify-mcp-servers/guides/app-store-google-play-aso-intel-mcp-guide.html)
 
 ## Runnable Buyer Cookbook Recipes (Zero-Auth Local + Hosted MCP)
 
@@ -221,9 +221,9 @@ Run live against public APIs with zero dependencies (`Node.js >= 20`), then copy
 | **Domain Enricher & Email Finder: Contacts, DNS & Tech Stack** | `enrich_domain`, `verify_email_hygiene`, `detect_tech_stack` | `https://mcp.apify.com/?tools=salmon_chaparral/domain-contact-tech-enricher` | [Glama](https://glama.ai/mcp/connectors/io.github.CraftCamp1/domain-contact-tech-enricher) | [Store](https://apify.com/salmon_chaparral/domain-contact-tech-enricher) |
 | **Shopify Store Scraper: Products, Apps, Leads & Emails API** | `profile_shopify_store`, `detect_shopify_apps`, `extract_shopify_products` | `https://mcp.apify.com/?tools=salmon_chaparral/shopify-store-intel` | [Glama](https://glama.ai/mcp/connectors/io.github.CraftCamp1/shopify-store-intel) | [Store](https://apify.com/salmon_chaparral/shopify-store-intel) |
 | **llms.txt & AI Crawler Checker: Technical SEO & GEO Auditor** | `audit_page_seo`, `audit_ai_readiness`, `extract_sitemap_urls` | `https://mcp.apify.com/?tools=salmon_chaparral/seo-llms-auditor` | [Glama](https://glama.ai/mcp/connectors/io.github.CraftCamp1/seo-llms-auditor) | [Store](https://apify.com/salmon_chaparral/seo-llms-auditor) |
-| **App Store & Google Play Scraper: Reviews, Charts & ASO API** | `search_mobile_apps`, `get_app_profile`, `get_app_reviews`, `get_app_store_charts` | `https://mcp.apify.com/?tools=salmon_chaparral/mobile-app-store-intel` | [Glama](https://glama.ai/mcp/connectors/io.github.CraftCamp1/mobile-app-store-intel) | [Store](https://apify.com/salmon_chaparral/mobile-app-store-intel) |
+| **App Store Reviews & Google Play Scraper: iOS/Android & ASO** | `search_mobile_apps`, `get_app_profile`, `get_app_reviews`, `get_app_store_charts` | `https://mcp.apify.com/?tools=salmon_chaparral/mobile-app-store-intel` | [Glama](https://glama.ai/mcp/connectors/io.github.CraftCamp1/mobile-app-store-intel) | [Store](https://apify.com/salmon_chaparral/mobile-app-store-intel) |
 | **Google News & RSS News Scraper: Feeds & Articles to Markdown** | `search_google_news`, `read_rss_feeds`, `search_hacker_news`, `extract_article_markdown` | `https://mcp.apify.com/?tools=salmon_chaparral/news-rss-article-mcp` | [Glama](https://glama.ai/mcp/connectors/io.github.CraftCamp1/news-rss-article-mcp) | [Store](https://apify.com/salmon_chaparral/news-rss-article-mcp) |
-| **Polymarket & Kalshi Scraper: Prediction Market Odds & L2 API** | `search_prediction_markets`, `get_market_orderbook`, `compare_cross_venue_odds`, `get_top_movers_and_volume` | `https://mcp.apify.com/?tools=salmon_chaparral/prediction-markets-mcp` | [Glama](https://glama.ai/mcp/connectors/io.github.CraftCamp1/prediction-markets-mcp) | [Store](https://apify.com/salmon_chaparral/prediction-markets-mcp) |
+| **Polymarket & Kalshi Scraper: Prediction Markets Odds & API** | `search_prediction_markets`, `get_market_orderbook`, `compare_cross_venue_odds`, `get_top_movers_and_volume` | `https://mcp.apify.com/?tools=salmon_chaparral/prediction-markets-mcp` | [Glama](https://glama.ai/mcp/connectors/io.github.CraftCamp1/prediction-markets-mcp) | [Store](https://apify.com/salmon_chaparral/prediction-markets-mcp) |
 | **SEC EDGAR Filings Scraper: 10-K, 8-K, XBRL, Form 4 & Form D** | `get_company_filings`, `get_xbrl_financials`, `get_insider_form4_trades`, `search_formd_funding`, `search_sec_filings_fulltext` | `https://mcp.apify.com/?tools=salmon_chaparral/sec-edgar-filings-mcp` | [Glama](https://glama.ai/mcp/connectors/io.github.CraftCamp1/sec-edgar-filings-mcp) | [Store](https://apify.com/salmon_chaparral/sec-edgar-filings-mcp) |
 | **Substack Scraper & Podcast Scraper: Posts, RSS & Host Emails** | `search_substack_publications`, `get_substack_posts`, `search_podcasts_with_contacts`, `get_podcast_reviews_and_charts` | `https://mcp.apify.com/?tools=salmon_chaparral/substack-podcast-intel` | [Glama](https://glama.ai/mcp/connectors/io.github.CraftCamp1/substack-podcast-intel) | [Store](https://apify.com/salmon_chaparral/substack-podcast-intel) |
 | **Chrome Extension Scraper: Web Store, Firefox, VS Code & WP** | `search_extensions_plugins`, `get_extension_details`, `get_extension_reviews`, `compare_niche_opportunities` | `https://mcp.apify.com/?tools=salmon_chaparral/extension-plugin-intel` | [Glama](https://glama.ai/mcp/connectors/io.github.CraftCamp1/extension-plugin-intel) | [Store](https://apify.com/salmon_chaparral/extension-plugin-intel) |
@@ -494,7 +494,7 @@ Check if GPTBot, ClaudeBot, PerplexityBot & OAI-SearchBot can access your sites.
 
 ---
 
-### 5. App Store & Google Play Scraper: Reviews, Charts & ASO API
+### 5. App Store Reviews & Google Play Scraper: iOS/Android & ASO
 
 Scrape Apple App Store & Google Play iOS and Android apps: keyword search rankings, ASO signals, top free/paid/grossing charts, app metadata, ratings & user reviews — no API key. Export JSON/CSV or connect via Standby MCP server at 256MB RAM. $0 start, $0.20/1K reviews.
 
@@ -540,7 +540,7 @@ Scrape Google News by keyword, aggregate RSS/Atom/JSON feeds, search Hacker News
 
 ---
 
-### 7. Polymarket & Kalshi Scraper: Prediction Market Odds & L2 API
+### 7. Polymarket & Kalshi Scraper: Prediction Markets Odds & API
 
 Get live prediction market odds from Polymarket, Kalshi, Manifold & Metaculus — no login or API key. Extract YES/NO prices, implied probability, L2 orderbooks, volume & cross-venue arbitrage spreads. Export JSON/CSV or connect via Standby MCP. $0 start, $1.00/1K markets.
 
@@ -548,7 +548,7 @@ Get live prediction market odds from Polymarket, Kalshi, Manifold & Metaculus �
 - **Remote Endpoint:** `https://mcp.apify.com/?tools=salmon_chaparral/prediction-markets-mcp`
 - **Direct Standby Endpoint:** `https://salmon-chaparral--prediction-markets-mcp.apify.actor/mcp`
 - **Official Registry:** `io.github.CraftCamp1/prediction-markets-mcp`
-- **Glama Connector:** [![Polymarket & Kalshi Scraper: Prediction Market Odds & L2 API connector](https://glama.ai/mcp/connectors/io.github.CraftCamp1/prediction-markets-mcp/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.CraftCamp1/prediction-markets-mcp)
+- **Glama Connector:** [![Polymarket & Kalshi Scraper: Prediction Markets Odds & API connector](https://glama.ai/mcp/connectors/io.github.CraftCamp1/prediction-markets-mcp/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.CraftCamp1/prediction-markets-mcp)
 - **Pricing (Pay-Per-Event):** `$0.001`–`$0.0004` per normalized market, `$0.002`–`$0.0008` per L2 orderbook snapshot.
 
 **Tools:**

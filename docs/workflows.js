@@ -52,23 +52,20 @@
       }
     },
     {
-      id: "pdf-markdown",
-      label: "PDF to Markdown",
-      title: "Convert PDF, DOCX & Webpages to Clean Markdown + RAG Chunks",
-      subtitle: "Pure-Node PDF/DOCX/HTML/CSV to Markdown with overlapping RAG chunks and PDF page citations. $0 start, $0.20/1K PDF pages.",
-      slug: "pdf-document-markdown-mcp",
-      actorId: "opwF0UqWA5tLX55el",
-      consoleUrl: "https://console.apify.com/actors/opwF0UqWA5tLX55el/input",
-      storeUrl: "https://apify.com/salmon_chaparral/pdf-document-markdown-mcp",
-      badge: "Wave 3 · Scheduled 2026-12-06T15:55Z",
+      id: "seo-llms-audit",
+      label: "SEO & llms.txt",
+      title: "Audit Technical SEO, llms.txt & AI Crawler Access (GPTBot, ClaudeBot)",
+      subtitle: "Audit page SEO scores, XML sitemaps, robots.txt AI crawler policies, and llms.txt readiness. $0 start, $4.00/1K pages.",
+      slug: "seo-llms-auditor",
+      actorId: "W564ZQxxanExzD14D",
+      consoleUrl: "https://console.apify.com/actors/W564ZQxxanExzD14D/input",
+      storeUrl: "https://apify.com/salmon_chaparral/seo-llms-auditor",
+      badge: "Live on Apify Store",
       payload: {
-        mode: "extract_documents",
-        urls: [
-          "https://mozilla.github.io/pdf.js/web/compressed.tracemonkey-pldi-09.pdf",
-          "https://example.com/"
-        ],
-        maxPages: 3,
-        includeChunks: true
+        startUrls: ["https://docs.apify.com"],
+        maxPages: 5,
+        includeAiReadiness: true,
+        discoverFromSitemap: true
       }
     }
   ];

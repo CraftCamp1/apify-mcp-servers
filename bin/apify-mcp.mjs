@@ -44,7 +44,7 @@ export const SERVERS = {
     tools: ['audit_page_seo', 'audit_ai_readiness', 'extract_sitemap_urls'],
   },
   'mobile-app-store-intel': {
-    title: 'App Store & Google Play Scraper: Reviews, Charts & ASO API',
+    title: 'App Store Reviews & Google Play Scraper: iOS/Android & ASO',
     description: 'Search Apple App Store and Google Play, fetch app profiles, extract filtered reviews, and pull top country charts.',
     oauthUrl: 'https://mcp.apify.com/?tools=salmon_chaparral/mobile-app-store-intel',
     standbyUrl: 'https://salmon-chaparral--mobile-app-store-intel.apify.actor/mcp',
@@ -62,7 +62,7 @@ export const SERVERS = {
     tools: ['search_google_news', 'read_rss_feeds', 'search_hacker_news', 'extract_article_markdown'],
   },
   'prediction-markets-mcp': {
-    title: 'Polymarket & Kalshi Scraper: Prediction Market Odds & L2 API',
+    title: 'Polymarket & Kalshi Scraper: Prediction Markets Odds & API',
     description: 'Fetch live prediction market odds, L2 orderbooks, volume leaders, and cross-venue spreads across Polymarket, Kalshi, Manifold, and Metaculus.',
     oauthUrl: 'https://mcp.apify.com/?tools=salmon_chaparral/prediction-markets-mcp',
     standbyUrl: 'https://salmon-chaparral--prediction-markets-mcp.apify.actor/mcp',

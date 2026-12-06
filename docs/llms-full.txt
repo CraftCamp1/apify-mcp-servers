@@ -929,7 +929,7 @@ APIFY_TOKEN=apify_api_... npx -y github:CraftCamp1/apify-mcp-servers seo-llms-au
 
 ---
 
-## 5. App Store & Google Play Scraper: Reviews, Charts & ASO API (`mobile-app-store-intel`)
+## 5. App Store Reviews & Google Play Scraper: iOS/Android & ASO (`mobile-app-store-intel`)
 
 - **Official MCP Registry ID:** `io.github.CraftCamp1/mobile-app-store-intel`
 - **Category:** `BusinessApplication`
@@ -1476,7 +1476,7 @@ APIFY_TOKEN=apify_api_... npx -y github:CraftCamp1/apify-mcp-servers news-rss-ar
 
 ---
 
-## 7. Polymarket & Kalshi Scraper: Prediction Market Odds & L2 API (`prediction-markets-mcp`)
+## 7. Polymarket & Kalshi Scraper: Prediction Markets Odds & API (`prediction-markets-mcp`)
 
 - **Official MCP Registry ID:** `io.github.CraftCamp1/prediction-markets-mcp`
 - **Category:** `FinanceApplication`
