@@ -1,0 +1,164 @@
+name: Publish to Official MCP Registry
+
+on:
+  workflow_dispatch:
+    inputs:
+      slugs:
+        description: 'Optional comma/space-separated actor slugs (leave blank for all 15)'
+        required: false
+        default: ''
+        type: string
+      dry_run:
+        description: 'Generate and validate manifests without publishing'
+        required: false
+        default: false
+        type: boolean
+
+concurrency:
+  group: publish-mcp-registry
+  cancel-in-progress: false
+
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    permissions:
+      id-token: write
+      contents: read
+    env:
+      MCP_PUBLISHER_VERSION: v1.8.23
+      MANIFEST_DIR: dist/mcp-registry
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Install cosign
+        uses: sigstore/cosign-installer@6f9f17788090df1f26f669e9d70d6ae9567deba6 # v4.1.2
+
+      - name: Download and verify mcp-publisher
+        run: |
+          set -euo pipefail
+          os="$(uname -s | tr '[:upper:]' '[:lower:]')"
+          arch="$(uname -m | sed 's/x86_64/amd64/;s/aarch64/arm64/')"
+          archive="mcp-publisher_${os}_${arch}.tar.gz"
+          base_url="https://github.com/modelcontextprotocol/registry/releases/download/${MCP_PUBLISHER_VERSION}"
+
+          curl --fail --location --silent --show-error --output "$archive" "$base_url/$archive"
+          curl --fail --location --silent --show-error --output "$archive.sigstore.json" "$base_url/$archive.sigstore.json"
+          cosign verify-blob \
+            --bundle "$archive.sigstore.json" \
+            --certificate-identity "https://github.com/modelcontextprotocol/registry/.github/workflows/release.yml@refs/tags/${MCP_PUBLISHER_VERSION}" \
+            --certificate-oidc-issuer "https://token.actions.githubusercontent.com" \
+            "$archive"
+          tar xzf "$archive" mcp-publisher
+          chmod +x ./mcp-publisher
+          rm -f "$archive" "$archive.sigstore.json"
+          ./mcp-publisher --version
+
+      - name: Generate and validate all server.json manifests
+        env:
+          INPUT_SLUGS: ${{ inputs.slugs }}
+        run: |
+          set -euo pipefail
+          if [ -n "$INPUT_SLUGS" ]; then
+            node scripts/generate_mcp_manifests.mjs --out-dir "$MANIFEST_DIR" --only "$INPUT_SLUGS"
+          else
+            node scripts/generate_mcp_manifests.mjs --out-dir "$MANIFEST_DIR"
+          fi
+
+          count=0
+          for manifest in "$MANIFEST_DIR"/*/server.json; do
+            echo "Validating $manifest ..."
+            ./mcp-publisher validate "$manifest"
+            count=$((count + 1))
+          done
+          echo "Validated $count manifest(s) cleanly."
+
+      - name: Authenticate to Official MCP Registry via GitHub OIDC
+        if: ${{ !inputs.dry_run }}
+        run: |
+          set -euo pipefail
+          ./mcp-publisher login github-oidc
+
+      - name: Publish validated manifests to Official MCP Registry
+        if: ${{ !inputs.dry_run }}
+        run: |
+          set -euo pipefail
+          published=0
+          existing=0
+          for manifest in "$MANIFEST_DIR"/*/server.json; do
+            echo "Publishing $manifest ..."
+            set +e
+            out="$(./mcp-publisher publish "$manifest" 2>&1)"
+            rc=$?
+            set -e
+            echo "$out"
+            if [ "$rc" -eq 0 ]; then
+              published=$((published + 1))
+            elif echo "$out" | grep -qi "already exists"; then
+              echo "Skipping already-published version for $manifest"
+              existing=$((existing + 1))
+            else
+              echo "::error::Failed to publish $manifest (rc=$rc)"
+              exit "$rc"
+            fi
+          done
+          echo "Publish summary: published=$published already_exists=$existing"
+
+      - name: Verify live Official MCP Registry state
+        if: ${{ !inputs.dry_run }}
+        run: |
+          set -euo pipefail
+          node --input-type=module - <<'EOF'
+          import { readFileSync } from 'node:fs';
+
+          const expected = JSON.parse(readFileSync('dist/mcp-registry/manifest-index.json', 'utf8'));
+          const latestByName = new Map();
+          let cursor = null;
+
+          for (let page = 0; page < 20; page += 1) {
+            const url = new URL('https://registry.modelcontextprotocol.io/v0/servers');
+            url.searchParams.set('search', 'CraftCamp1');
+            url.searchParams.set('limit', '100');
+            if (cursor) url.searchParams.set('cursor', cursor);
+
+            const res = await fetch(url, { headers: { 'User-Agent': 'apify-mcp-servers-oidc-verify/1.0' } });
+            if (!res.ok) throw new Error(`Registry GET failed: HTTP ${res.status}`);
+            const data = await res.json();
+
+            for (const item of data.servers || []) {
+              const meta = item?._meta?.['io.modelcontextprotocol.registry/official'];
+              if (meta?.isLatest) {
+                const srv = item.server || item;
+                latestByName.set(srv.name, srv);
+              }
+            }
+            cursor = data?.metadata?.nextCursor || null;
+            if (!cursor) break;
+          }
+
+          const errors = [];
+          for (const row of expected) {
+            const live = latestByName.get(row.name);
+            if (!live) {
+              errors.push(`MISSING isLatest: ${row.name}`);
+              continue;
+            }
+            const remotes = (live.remotes || []).map((r) => r.url);
+            if (live.version !== row.version) {
+              errors.push(`${row.name}: version=${live.version} != expected ${row.version}`);
+            }
+            if (remotes.length !== 1 || remotes[0] !== row.remote) {
+              errors.push(`${row.name}: remotes=${JSON.stringify(remotes)} != [${row.remote}]`);
+            }
+            if (remotes.some((u) => u.includes('.apify.actor/mcp'))) {
+              errors.push(`${row.name}: dead .apify.actor/mcp remote still present`);
+            }
+          }
+
+          if (errors.length > 0) {
+            for (const e of errors) console.error(`VERIFY FAIL: ${e}`);
+            process.exit(1);
+          }
+          console.log(`VERIFY PASS: ${expected.length}/${expected.length} isLatest servers verified with RUN-mode mcp.apify.com remote only.`);
+          EOF
