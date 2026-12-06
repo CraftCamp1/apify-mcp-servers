@@ -8,7 +8,7 @@ import { fileURLToPath } from 'node:url';
 
 export const SERVERS = {
   'ats-career-jobs-mcp': {
-    title: 'Multi-ATS Career Jobs MCP',
+    title: 'ATS Jobs Scraper & API — Greenhouse, Lever, Ashby & Workable',
     description: 'Auto-detect ATS platforms and extract live open jobs across Greenhouse, Lever, Ashby, Workable, SmartRecruiters, Recruitee, and Teamtailor.',
     oauthUrl: 'https://mcp.apify.com/?tools=salmon_chaparral/ats-career-jobs-mcp',
     standbyUrl: 'https://salmon-chaparral--ats-career-jobs-mcp.apify.actor/mcp',
@@ -17,7 +17,7 @@ export const SERVERS = {
     tools: ['extract_company_jobs', 'detect_company_ats', 'search_jobs_across_companies'],
   },
   'domain-contact-tech-enricher': {
-    title: 'Domain Contact & Tech Stack Enricher',
+    title: 'Domain Enricher & Email Finder: Contacts, DNS & Tech Stack',
     description: 'Extract emails, phones, social links, DNS/MX/SPF/DMARC email hygiene, and 70+ website tech-stack signatures.',
     oauthUrl: 'https://mcp.apify.com/?tools=salmon_chaparral/domain-contact-tech-enricher',
     standbyUrl: 'https://salmon-chaparral--domain-contact-tech-enricher.apify.actor/mcp',
@@ -26,7 +26,7 @@ export const SERVERS = {
     tools: ['enrich_domain', 'verify_email_hygiene', 'detect_tech_stack'],
   },
   'shopify-store-intel': {
-    title: 'Shopify Store Intel',
+    title: 'Shopify Store Scraper: Products, Apps, Leads & Emails API',
     description: 'Verify Shopify storefronts, detect 120+ installed apps & pixels, analyze catalog pricing/inventory, and export products.',
     oauthUrl: 'https://mcp.apify.com/?tools=salmon_chaparral/shopify-store-intel',
     standbyUrl: 'https://salmon-chaparral--shopify-store-intel.apify.actor/mcp',
@@ -35,7 +35,7 @@ export const SERVERS = {
     tools: ['profile_shopify_store', 'detect_shopify_apps', 'extract_shopify_products'],
   },
   'seo-llms-auditor': {
-    title: 'Technical SEO & llms.txt AI Auditor',
+    title: 'llms.txt & AI Crawler Checker: Technical SEO & GEO Auditor',
     description: 'Audit page technical SEO, XML/gzip sitemaps, robots.txt AI crawler rules, and llms.txt / llms-full.txt readiness.',
     oauthUrl: 'https://mcp.apify.com/?tools=salmon_chaparral/seo-llms-auditor',
     standbyUrl: 'https://salmon-chaparral--seo-llms-auditor.apify.actor/mcp',
@@ -44,7 +44,7 @@ export const SERVERS = {
     tools: ['audit_page_seo', 'audit_ai_readiness', 'extract_sitemap_urls'],
   },
   'mobile-app-store-intel': {
-    title: 'Mobile App Store Intel (iOS & Google Play)',
+    title: 'App Store & Google Play Scraper: Reviews, Charts & ASO API',
     description: 'Search Apple App Store and Google Play, fetch app profiles, extract filtered reviews, and pull top country charts.',
     oauthUrl: 'https://mcp.apify.com/?tools=salmon_chaparral/mobile-app-store-intel',
     standbyUrl: 'https://salmon-chaparral--mobile-app-store-intel.apify.actor/mcp',
@@ -53,7 +53,7 @@ export const SERVERS = {
     tools: ['search_mobile_apps', 'get_app_profile', 'get_app_reviews', 'get_app_store_charts'],
   },
   'news-rss-article-mcp': {
-    title: 'Google News, RSS/Atom Feeds & Article Extractor (MCP)',
+    title: 'Google News & RSS News Scraper: Feeds & Articles to Markdown',
     description: 'Search Google News RSS and Hacker News, aggregate RSS/Atom/JSON feeds, and extract clean Markdown articles.',
     oauthUrl: 'https://mcp.apify.com/?tools=salmon_chaparral/news-rss-article-mcp',
     standbyUrl: 'https://salmon-chaparral--news-rss-article-mcp.apify.actor/mcp',
@@ -62,7 +62,7 @@ export const SERVERS = {
     tools: ['search_google_news', 'read_rss_feeds', 'search_hacker_news', 'extract_article_markdown'],
   },
   'prediction-markets-mcp': {
-    title: 'Polymarket, Kalshi & Prediction Markets Odds MCP',
+    title: 'Polymarket & Kalshi Scraper: Prediction Market Odds & L2 API',
     description: 'Fetch live prediction market odds, L2 orderbooks, volume leaders, and cross-venue spreads across Polymarket, Kalshi, Manifold, and Metaculus.',
     oauthUrl: 'https://mcp.apify.com/?tools=salmon_chaparral/prediction-markets-mcp',
     standbyUrl: 'https://salmon-chaparral--prediction-markets-mcp.apify.actor/mcp',
@@ -71,7 +71,7 @@ export const SERVERS = {
     tools: ['search_prediction_markets', 'get_market_orderbook', 'compare_cross_venue_odds', 'get_top_movers_and_volume'],
   },
   'sec-edgar-filings-mcp': {
-    title: 'SEC EDGAR Filings, XBRL, Form 4 & Form D Intel (MCP)',
+    title: 'SEC EDGAR Filings Scraper: 10-K, 8-K, XBRL, Form 4 & Form D',
     description: 'Query SEC 10-K/10-Q/8-K filings, normalized XBRL financial statements, Form 4 insider trades, Form D startup raises, and EFTS full-text search.',
     oauthUrl: 'https://mcp.apify.com/?tools=salmon_chaparral/sec-edgar-filings-mcp',
     standbyUrl: 'https://salmon-chaparral--sec-edgar-filings-mcp.apify.actor/mcp',
@@ -80,7 +80,7 @@ export const SERVERS = {
     tools: ['get_company_filings', 'get_xbrl_financials', 'get_insider_form4_trades', 'search_formd_funding', 'search_sec_filings_fulltext'],
   },
   'substack-podcast-intel': {
-    title: 'Substack Newsletters & Podcast Creator Intel (MCP)',
+    title: 'Substack Scraper & Podcast Scraper: Posts, RSS & Host Emails',
     description: 'Search Substack publications and full Markdown posts, plus Apple Podcasts charts, reviews, RSS episodes, and host contact emails.',
     oauthUrl: 'https://mcp.apify.com/?tools=salmon_chaparral/substack-podcast-intel',
     standbyUrl: 'https://salmon-chaparral--substack-podcast-intel.apify.actor/mcp',
@@ -89,7 +89,7 @@ export const SERVERS = {
     tools: ['search_substack_publications', 'get_substack_posts', 'search_podcasts_with_contacts', 'get_podcast_reviews_and_charts'],
   },
   'extension-plugin-intel': {
-    title: 'Chrome, Firefox, VS Code & WordPress Plugin Intel (MCP)',
+    title: 'Chrome Extension Scraper: Web Store, Firefox, VS Code & WP',
     description: 'Search and profile extensions/plugins across Chrome Web Store, Firefox AMO, VS Code Marketplace, and WordPress.org with reviews and niche scores.',
     oauthUrl: 'https://mcp.apify.com/?tools=salmon_chaparral/extension-plugin-intel',
     standbyUrl: 'https://salmon-chaparral--extension-plugin-intel.apify.actor/mcp',
