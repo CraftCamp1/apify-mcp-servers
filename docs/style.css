@@ -517,6 +517,77 @@ a:hover {
   color: var(--muted);
 }
 
+/* Buyer Scraper Workflows Funnel */
+.wf-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 12px;
+  margin-bottom: 18px;
+}
+
+.wf-card {
+  background: var(--code-bg);
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  padding: 14px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.wf-card-title {
+  font-weight: 700;
+  font-size: 0.95rem;
+  color: var(--text);
+}
+
+.wf-run-btn {
+  margin-top: auto;
+  padding: 7px 12px;
+  font-size: 0.83rem;
+  text-align: center;
+}
+
+.wf-tabs {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.wf-header {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 12px 14px;
+  background: var(--code-bg);
+  border: 1px solid var(--border);
+  border-radius: 8px;
+}
+
+.wf-title {
+  margin: 0 0 4px;
+  font-size: 0.98rem;
+  color: var(--text);
+}
+
+.wf-cta-group {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  align-items: center;
+}
+
+.wf-badge {
+  font-size: 0.78rem;
+  color: var(--muted);
+  background: var(--code-bg);
+  border: 1px solid var(--border);
+  border-radius: 999px;
+  padding: 4px 10px;
+}
+
 @media (max-width: 640px) {
   .site-header {
     padding: 30px 0 24px;

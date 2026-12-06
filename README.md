@@ -1,8 +1,178 @@
-# Remote MCP Servers for Web Intelligence (Apify)
+# Production Web Scrapers & Remote MCP Servers (Apify)
 
-Hosted, stateless **Streamable HTTP MCP servers** powered by [Apify](https://apify.com/salmon_chaparral) and listed on the [Official MCP Registry](https://registry.modelcontextprotocol.io/v0/servers?search=CraftCamp1). Connect from **Claude Desktop**, **Cursor**, **Windsurf**, **VS Code**, **Cline**, **Claude Code**, or **n8n** via native Apify OAuth or Bearer token — **$0 start / $5/mo free Apify credits** (no credit card required), Pay-Per-Event on returned results only.
+Direct, zero-browser **Web Scrapers + Streamable HTTP MCP Servers** on [Apify](https://apify.com/salmon_chaparral) and the [Official MCP Registry](https://registry.modelcontextprotocol.io/v0/servers?search=CraftCamp1). Run any workflow in **1 click on Apify Console**, call it synchronously via **`curl` / Node.js / Python**, or attach it to **Claude Desktop, Cursor, Windsurf, VS Code, Cline, Claude Code, or n8n** — **$0 start / $5/mo free Apify credits** (no credit card required), Pay-Per-Event on returned results only.
 
-### Install in 10 Seconds (`$0` Start · `$5/mo` Free Apify Credits)
+## Ready-to-Run Buyer Scraper Workflows (1-Click Console + API)
+
+Pick a workflow below to launch in **Apify Console** (zero-config defaults return structured JSON/CSV in <5s) or copy-paste directly into your script:
+
+| Workflow | Output & Price | 1-Click Apify Console Run | Store Page |
+| :--- | :--- | :--- | :--- |
+| **ATS Career Jobs** (Greenhouse, Lever, Ashby, Workable) | Normalized open roles & ATS detection · `$1.50/1K jobs` | [**Run in Console →**](https://console.apify.com/actors/aD85ep1wmsQuhOzfv/input) | [Store](https://apify.com/salmon_chaparral/ats-career-jobs-mcp) |
+| **Shopify Store Leads & Apps** (Contacts, Catalog, 130+ Apps) | Store emails, socials, prices & app stack · `$0.50/1K products` | [**Run in Console →**](https://console.apify.com/actors/BQjxwAVGyzqRGfzzz/input) | [Store](https://apify.com/salmon_chaparral/shopify-store-intel) |
+| **B2B Domain Contacts & Tech** (Emails, MX/SPF/DMARC, 70+ Tech) | Verified contacts, DNS hygiene & tech stack · `$2.50/1K domains` | [**Run in Console →**](https://console.apify.com/actors/ueoAuiJgX2e8HRrfR/input) | [Store](https://apify.com/salmon_chaparral/domain-contact-tech-enricher) |
+| **PDF, DOCX & Webpage to Markdown + RAG Chunks** *(Wave 3 · 2026-12-06T15:55Z)* | Clean LLM Markdown + overlapping RAG chunks · `$0.20/1K PDF pages` | [**Run in Console →**](https://console.apify.com/actors/opwF0UqWA5tLX55el/input) | [Store](https://apify.com/salmon_chaparral/pdf-document-markdown-mcp) |
+
+### 1. Scrape Live ATS Jobs (`curl` · Node.js · Python)
+
+```bash
+# curl — returns JSON array of normalized open roles
+curl -sS -X POST \
+  "https://api.apify.com/v2/acts/salmon_chaparral~ats-career-jobs-mcp/run-sync-get-dataset-items" \
+  -H "Authorization: Bearer $APIFY_TOKEN" \
+  -H "Content-Type: application/json" \
+  -d '{"targets":["https://jobs.ashbyhq.com/linear","https://boards.greenhouse.io/figma"],"maxJobsPerCompany":10,"maxTotalJobs":25}'
+```
+
+```javascript
+// Node.js (>=20, zero dependencies)
+const res = await fetch(
+  "https://api.apify.com/v2/acts/salmon_chaparral~ats-career-jobs-mcp/run-sync-get-dataset-items",
+  {
+    method: "POST",
+    headers: { Authorization: `Bearer ${process.env.APIFY_TOKEN}`, "Content-Type": "application/json" },
+    body: JSON.stringify({
+      targets: ["https://jobs.ashbyhq.com/linear", "https://boards.greenhouse.io/figma"],
+      maxJobsPerCompany: 10,
+      maxTotalJobs: 25,
+    }),
+  },
+);
+const jobs = await res.json();
+console.log(jobs.length, jobs[0]);
+```
+
+```python
+# Python (requests)
+import os, requests
+
+jobs = requests.post(
+    "https://api.apify.com/v2/acts/salmon_chaparral~ats-career-jobs-mcp/run-sync-get-dataset-items",
+    headers={"Authorization": f"Bearer {os.environ['APIFY_TOKEN']}"},
+    json={"targets": ["https://jobs.ashbyhq.com/linear", "https://boards.greenhouse.io/figma"], "maxJobsPerCompany": 10, "maxTotalJobs": 25},
+    timeout=120,
+).json()
+print(len(jobs), jobs[0])
+```
+
+### 2. Extract Shopify Store Leads, Contacts & Installed Apps (`curl` · Node.js · Python)
+
+```bash
+curl -sS -X POST \
+  "https://api.apify.com/v2/acts/salmon_chaparral~shopify-store-intel/run-sync-get-dataset-items" \
+  -H "Authorization: Bearer $APIFY_TOKEN" \
+  -H "Content-Type: application/json" \
+  -d '{"storeUrls":["https://www.allbirds.com","https://www.deathwishcoffee.com"],"outputMode":"store_profiles","includeContacts":true,"includeCatalogAnalytics":true}'
+```
+
+```javascript
+const res = await fetch(
+  "https://api.apify.com/v2/acts/salmon_chaparral~shopify-store-intel/run-sync-get-dataset-items",
+  {
+    method: "POST",
+    headers: { Authorization: `Bearer ${process.env.APIFY_TOKEN}`, "Content-Type": "application/json" },
+    body: JSON.stringify({
+      storeUrls: ["https://www.allbirds.com", "https://www.deathwishcoffee.com"],
+      outputMode: "store_profiles",
+      includeContacts: true,
+      includeCatalogAnalytics: true,
+    }),
+  },
+);
+const stores = await res.json();
+console.log(stores[0]?.contacts, stores[0]?.detectedApps?.slice(0, 5));
+```
+
+```python
+import os, requests
+
+stores = requests.post(
+    "https://api.apify.com/v2/acts/salmon_chaparral~shopify-store-intel/run-sync-get-dataset-items",
+    headers={"Authorization": f"Bearer {os.environ['APIFY_TOKEN']}"},
+    json={"storeUrls": ["https://www.allbirds.com", "https://www.deathwishcoffee.com"], "outputMode": "store_profiles", "includeContacts": True, "includeCatalogAnalytics": True},
+    timeout=120,
+).json()
+print(len(stores), stores[0].get("domain"))
+```
+
+### 3. Enrich B2B Domain Contacts, DNS Hygiene & Tech Stack (`curl` · Node.js · Python)
+
+```bash
+curl -sS -X POST \
+  "https://api.apify.com/v2/acts/salmon_chaparral~domain-contact-tech-enricher/run-sync-get-dataset-items" \
+  -H "Authorization: Bearer $APIFY_TOKEN" \
+  -H "Content-Type: application/json" \
+  -d '{"domains":["stripe.com","linear.app"],"maxPagesPerDomain":4,"includeDns":true,"includeTechStack":true}'
+```
+
+```javascript
+const res = await fetch(
+  "https://api.apify.com/v2/acts/salmon_chaparral~domain-contact-tech-enricher/run-sync-get-dataset-items",
+  {
+    method: "POST",
+    headers: { Authorization: `Bearer ${process.env.APIFY_TOKEN}`, "Content-Type": "application/json" },
+    body: JSON.stringify({ domains: ["stripe.com", "linear.app"], maxPagesPerDomain: 4, includeDns: true, includeTechStack: true }),
+  },
+);
+const leads = await res.json();
+console.log(leads[0]?.domain, leads[0]?.emails, leads[0]?.technologies?.slice(0, 5));
+```
+
+```python
+import os, requests
+
+leads = requests.post(
+    "https://api.apify.com/v2/acts/salmon_chaparral~domain-contact-tech-enricher/run-sync-get-dataset-items",
+    headers={"Authorization": f"Bearer {os.environ['APIFY_TOKEN']}"},
+    json={"domains": ["stripe.com", "linear.app"], "maxPagesPerDomain": 4, "includeDns": True, "includeTechStack": True},
+    timeout=120,
+).json()
+print(len(leads), leads[0].get("domain"))
+```
+
+### 4. Convert PDF, DOCX & Webpages to Clean Markdown + RAG Chunks (`curl` · Node.js · Python)
+
+```bash
+curl -sS -X POST \
+  "https://api.apify.com/v2/acts/salmon_chaparral~pdf-document-markdown-mcp/run-sync-get-dataset-items" \
+  -H "Authorization: Bearer $APIFY_TOKEN" \
+  -H "Content-Type: application/json" \
+  -d '{"mode":"extract_documents","urls":["https://mozilla.github.io/pdf.js/web/compressed.tracemonkey-pldi-09.pdf","https://example.com/"],"maxPages":3,"includeChunks":true}'
+```
+
+```javascript
+const res = await fetch(
+  "https://api.apify.com/v2/acts/salmon_chaparral~pdf-document-markdown-mcp/run-sync-get-dataset-items",
+  {
+    method: "POST",
+    headers: { Authorization: `Bearer ${process.env.APIFY_TOKEN}`, "Content-Type": "application/json" },
+    body: JSON.stringify({
+      mode: "extract_documents",
+      urls: ["https://mozilla.github.io/pdf.js/web/compressed.tracemonkey-pldi-09.pdf", "https://example.com/"],
+      maxPages: 3,
+      includeChunks: true,
+    }),
+  },
+);
+const docs = await res.json();
+console.log(docs[0]?.title, docs[0]?.chunkCount, docs[0]?.markdown?.slice(0, 160));
+```
+
+```python
+import os, requests
+
+docs = requests.post(
+    "https://api.apify.com/v2/acts/salmon_chaparral~pdf-document-markdown-mcp/run-sync-get-dataset-items",
+    headers={"Authorization": f"Bearer {os.environ['APIFY_TOKEN']}"},
+    json={"mode": "extract_documents", "urls": ["https://mozilla.github.io/pdf.js/web/compressed.tracemonkey-pldi-09.pdf", "https://example.com/"], "maxPages": 3, "includeChunks": True},
+    timeout=120,
+).json()
+print(docs[0].get("title"), docs[0].get("chunkCount"))
+```
+
+---
+
+### Install MCP in 10 Seconds (`$0` Start · `$5/mo` Free Apify Credits)
 
 ```bash
 # Claude Code — install any server (or replace slug with any of the 10 below)

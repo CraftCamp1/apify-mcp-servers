@@ -182,3 +182,26 @@ test('all 10 live public Actors include LangChain, CrewAI, n8n, and OpenAI Agent
     assert.match(sitemapXml, new RegExp(`templates/${htmlFile}`), `sitemap.xml should include ${htmlFile}`);
   }
 });
+
+test('buyer scraper workflow funnel leads README and GitHub Pages with 1-click Console CTAs and curl/Node/Python snippets', () => {
+  const readme = readFileSync('README.md', 'utf8');
+  const indexHtml = readFileSync(join('docs', 'index.html'), 'utf8');
+  const workflowsJs = readFileSync(join('docs', 'workflows.js'), 'utf8');
+  const actorIds = [
+    'aD85ep1wmsQuhOzfv',
+    'BQjxwAVGyzqRGfzzz',
+    'ueoAuiJgX2e8HRrfR',
+    'opwF0UqWA5tLX55el',
+  ];
+  for (const id of actorIds) {
+    assert.match(readme, new RegExp(`https://console\\.apify\\.com/actors/${id}/input`));
+    assert.match(indexHtml, new RegExp(`https://console\\.apify\\.com/actors/${id}/input`));
+    assert.match(workflowsJs, new RegExp(`https://console\\.apify\\.com/actors/${id}/input`));
+  }
+  assert.match(readme, /run-sync-get-dataset-items/);
+  assert.match(readme, /import os, requests/);
+  assert.match(readme, /await fetch\(/);
+  assert.match(indexHtml, /data-buyer-workflows/);
+  assert.match(indexHtml, /<script src="\.\/workflows\.js"><\/script>/);
+  assert.match(workflowsJs, /run-sync-get-dataset-items/);
+});

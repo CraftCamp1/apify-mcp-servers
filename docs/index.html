@@ -337,18 +337,51 @@
 <body>
   <header class="site-header">
     <div class="wrap">
-      <div class="eyebrow">$0 Start &middot; $5/mo Free Apify Credits &middot; Official MCP Registry &middot; Streamable HTTP</div>
-      <h1>Remote MCP Servers for Web Intelligence</h1>
-      <p class="lead">Ten hosted MCP servers for Claude Desktop, Cursor, Windsurf, VS Code, Cline, Claude Code, and n8n. Start free with $5/mo Apify credits (no credit card) and connect in one click.</p>
+      <div class="eyebrow">$0 Start &middot; $5/mo Free Apify Credits &middot; 1-Click Console Run &middot; REST API &amp; Streamable HTTP MCP</div>
+      <h1>Web Scrapers &amp; Remote MCP Servers for AI Workflows</h1>
+      <p class="lead">Extract ATS jobs, Shopify store leads, B2B domain contacts, and PDF-to-Markdown RAG chunks in one click on Apify Console, via copy-paste curl/Node/Python API calls, or connected to Claude, Cursor, Windsurf, VS Code, Cline, and n8n.</p>
       <div class="header-actions">
-        <a class="btn btn-primary" href="#config-generator">1-Click Install (6 Clients)</a>
-        <a class="btn btn-secondary" href="https://apify.com/salmon_chaparral" target="_blank" rel="noopener">Run Free on Apify Store</a>
-        <a class="btn btn-secondary" href="https://github.com/CraftCamp1/apify-mcp-servers" target="_blank" rel="noopener">GitHub &amp; Cookbook Recipes</a>
+        <a class="btn btn-primary" href="#buyer-workflows">Run Scraper Workflows (curl / Node / Python)</a>
+        <a class="btn btn-secondary" href="#config-generator">1-Click MCP Install (6 Clients)</a>
+        <a class="btn btn-secondary" href="https://apify.com/salmon_chaparral" target="_blank" rel="noopener">Browse Apify Store</a>
+        <a class="btn btn-secondary" href="https://github.com/CraftCamp1/apify-mcp-servers" target="_blank" rel="noopener">GitHub Repo</a>
       </div>
     </div>
   </header>
 
   <main class="wrap">
+    <section class="connect-box" id="buyer-workflows" style="margin-top:24px;margin-bottom:20px;" aria-label="Buyer Scraper Workflows">
+      <h2>Copy-Paste Buyer Scraper Workflows &amp; 1-Click Apify Console Runs</h2>
+      <p class="note" style="margin-bottom:14px;">Launch any workflow directly in Apify Console with prefilled zero-config defaults, or paste the synchronous dataset API call into your pipeline &mdash; <strong>$0 start with $5/mo free Apify credits</strong>:</p>
+      <div class="wf-grid">
+        <div class="wf-card">
+          <div class="wf-card-title">ATS Career Jobs</div>
+          <p class="note">Greenhouse, Lever, Ashby &amp; Workable open roles &middot; $1.50/1K jobs</p>
+          <a class="btn btn-primary wf-run-btn" href="https://console.apify.com/actors/aD85ep1wmsQuhOzfv/input" target="_blank" rel="noopener">Run in Console &rarr;</a>
+        </div>
+        <div class="wf-card">
+          <div class="wf-card-title">Shopify Store Leads</div>
+          <p class="note">Store emails, socials, catalog prices &amp; 130+ apps &middot; $0.50/1K products</p>
+          <a class="btn btn-primary wf-run-btn" href="https://console.apify.com/actors/BQjxwAVGyzqRGfzzz/input" target="_blank" rel="noopener">Run in Console &rarr;</a>
+        </div>
+        <div class="wf-card">
+          <div class="wf-card-title">B2B Domain Contacts</div>
+          <p class="note">Emails, phones, DNS MX/SPF/DMARC &amp; 70+ tech &middot; $2.50/1K domains</p>
+          <a class="btn btn-primary wf-run-btn" href="https://console.apify.com/actors/ueoAuiJgX2e8HRrfR/input" target="_blank" rel="noopener">Run in Console &rarr;</a>
+        </div>
+        <div class="wf-card">
+          <div class="wf-card-title">PDF to Markdown &amp; RAG</div>
+          <p class="note">PDF, DOCX &amp; HTML to clean Markdown + chunks &middot; $0.20/1K pages</p>
+          <a class="btn btn-primary wf-run-btn" href="https://console.apify.com/actors/opwF0UqWA5tLX55el/input" target="_blank" rel="noopener">Run in Console &rarr;</a>
+        </div>
+      </div>
+      <div class="cfg-widget" data-buyer-workflows>
+        <pre class="cfg-pre"><code>curl -sS -X POST "https://api.apify.com/v2/acts/salmon_chaparral~ats-career-jobs-mcp/run-sync-get-dataset-items" \
+  -H "Authorization: Bearer $APIFY_TOKEN" -H "Content-Type: application/json" \
+  -d '{"targets":["https://jobs.ashbyhq.com/linear","https://boards.greenhouse.io/figma"],"maxJobsPerCompany":10,"maxTotalJobs":25}'</code></pre>
+      </div>
+    </section>
+
 <!-- MCP-CONFIG-GENERATOR -->
     <section class="connect-box" id="config-generator" style="margin-top:24px;margin-bottom:8px;" aria-label="Interactive MCP Client Config Generator">
       <h2>1-Click MCP Client Config Generator (6 Clients + Cursor Deep-Link)</h2>
@@ -368,6 +401,7 @@
         <div class="endpoint"><code>https://mcp.apify.com/?tools=salmon_chaparral/ats-career-jobs-mcp</code></div>
         <div class="tools"><strong>Tools:</strong> <code>extract_company_jobs</code>, <code>detect_company_ats</code>, <code>search_jobs_across_companies</code></div>
         <div class="card-links">
+          <a href="https://console.apify.com/actors/aD85ep1wmsQuhOzfv/input" target="_blank" rel="noopener">Run in Console</a>
           <a href="./servers/ats-career-jobs-mcp.html">Full Guide &amp; Configs</a>
           <a href="https://apify.com/salmon_chaparral/ats-career-jobs-mcp">Apify Store</a>
           <a href="https://glama.ai/mcp/connectors/io.github.CraftCamp1/ats-career-jobs-mcp">Glama Connector</a>
@@ -385,6 +419,7 @@
         <div class="endpoint"><code>https://mcp.apify.com/?tools=salmon_chaparral/domain-contact-tech-enricher</code></div>
         <div class="tools"><strong>Tools:</strong> <code>enrich_domain</code>, <code>verify_email_hygiene</code>, <code>detect_tech_stack</code></div>
         <div class="card-links">
+          <a href="https://console.apify.com/actors/ueoAuiJgX2e8HRrfR/input" target="_blank" rel="noopener">Run in Console</a>
           <a href="./servers/domain-contact-tech-enricher.html">Full Guide &amp; Configs</a>
           <a href="https://apify.com/salmon_chaparral/domain-contact-tech-enricher">Apify Store</a>
           <a href="https://glama.ai/mcp/connectors/io.github.CraftCamp1/domain-contact-tech-enricher">Glama Connector</a>
@@ -402,6 +437,7 @@
         <div class="endpoint"><code>https://mcp.apify.com/?tools=salmon_chaparral/shopify-store-intel</code></div>
         <div class="tools"><strong>Tools:</strong> <code>profile_shopify_store</code>, <code>detect_shopify_apps</code>, <code>extract_shopify_products</code></div>
         <div class="card-links">
+          <a href="https://console.apify.com/actors/BQjxwAVGyzqRGfzzz/input" target="_blank" rel="noopener">Run in Console</a>
           <a href="./servers/shopify-store-intel.html">Full Guide &amp; Configs</a>
           <a href="https://apify.com/salmon_chaparral/shopify-store-intel">Apify Store</a>
           <a href="https://glama.ai/mcp/connectors/io.github.CraftCamp1/shopify-store-intel">Glama Connector</a>
@@ -610,6 +646,7 @@
   <footer class="site-footer wrap">
     <span>Published by <a href="https://github.com/CraftCamp1">CraftCamp1</a> &middot; Hosted on <a href="https://apify.com/salmon_chaparral">Apify</a> &middot; Verified on <a href="https://registry.modelcontextprotocol.io/v0/servers?search=CraftCamp1">Official MCP Registry</a> &middot; <a href="./llms.txt">llms.txt</a> &middot; <a href="./llms-full.txt">llms-full.txt</a> &middot; <a href="./sitemap.xml">sitemap.xml</a> &middot; <a href="https://craftcamp1.github.io/geminineon-jetbrains-plugins/" target="_blank" rel="noopener">GeminiNeon JetBrains Plugins (41)</a></span>
   </footer>
+  <script src="./workflows.js"></script>
   <script src="./mcp-config.js"></script>
 </body>
 </html>
