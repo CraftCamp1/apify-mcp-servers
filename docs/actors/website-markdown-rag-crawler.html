@@ -146,7 +146,7 @@
       <h1>Website to Markdown Crawler: Docs, Sitemaps &amp; LLM RAG</h1>
       <p class="lead">Website to Markdown crawler &amp; Website Content Crawler: crawl websites, docs, llms.txt &amp; sitemap.xml into clean text, GitHub-Flavored Markdown, metadata &amp; RAG chunks for LLMs and vector databases — no browser or API key. Export JSON/CSV. $0 start, from $0.50/1K pages ($1 &rarr; $0.50/1K tiered PPE); failed pages free.</p>
       <div class="header-actions">
-        <a class="btn btn-primary" href="https://console.apify.com/actors/7IAeONVOMutndReP6/input" target="_blank" rel="noopener">Run in Console &rarr;</a>
+        <a class="btn btn-primary" href="https://console.apify.com/actors/7IAeONVOMutndReP6/input" target="_blank" rel="noopener">Try free on Apify ($5/mo credit) &rarr;</a>
         <a class="btn btn-secondary" href="https://apify.com/salmon_chaparral/website-markdown-rag-crawler" target="_blank" rel="noopener">Open on Apify Store</a>
         <a class="btn btn-secondary" href="#saved-tasks">Public Saved Tasks (3)</a>
         <a class="btn btn-secondary" href="https://github.com/CraftCamp1/apify-mcp-servers" target="_blank" rel="noopener">GitHub Repo</a>
@@ -163,6 +163,73 @@
       <div class="endpoint"><code>https://api.apify.com/v2/acts/salmon_chaparral~website-markdown-rag-crawler/run-sync-get-dataset-items</code></div>
       <p class="note" style="margin-top:12px;"><strong>Execution Mode:</strong> Pure-HTTP Apify RUN Actor (<code>usesStandbyMode: false</code>, 256 MB RAM, zero headless browser). Run directly in <a href="https://console.apify.com/actors/7IAeONVOMutndReP6/input" target="_blank" rel="noopener">Apify Console</a>, via Saved Tasks below, or via the Apify REST API.</p>
       <p class="note" style="margin-top:8px;"><strong>Tiered Pay-Per-Event Pricing:</strong> from $0.50/1K pages ($1.00/1K Free &rarr; $0.50/1K Gold+; $0.001&ndash;$0.0005 per crawled webpage); $0 Actor start fee, $5/month free Apify credit; failed fetches, HTTP errors, empty pages, and SSRF-blocked URLs are never charged.</p>
+    </section>
+
+    <section class="panel" id="api-examples">
+      <h2>Quick Run: Copyable <code>curl</code>, <code>apify call</code>, Node.js &amp; Python</h2>
+      <div class="cfg-meta-row snippet-bar">
+        <h3>curl (Synchronous Dataset Run)</h3>
+        <button type="button" class="cfg-copy-btn" data-copy-target="snippet-curl">Copy curl</button>
+      </div>
+      <pre class="cfg-pre"><code id="snippet-curl">curl -sS -X POST \
+  "https://api.apify.com/v2/acts/salmon_chaparral~website-markdown-rag-crawler/run-sync-get-dataset-items" \
+  -H "Authorization: Bearer $APIFY_TOKEN" \
+  -H "Content-Type: application/json" \
+  -d '{&quot;startUrls&quot;:[&quot;https://modelcontextprotocol.io/llms.txt&quot;],&quot;discoverLlmsTxt&quot;:true,&quot;discoverSitemap&quot;:true,&quot;maxPages&quot;:10,&quot;mainContentOnly&quot;:true}'</code></pre>
+
+      <div class="cfg-meta-row snippet-bar">
+        <h3>Apify CLI (<code>apify call</code>)</h3>
+        <button type="button" class="cfg-copy-btn" data-copy-target="snippet-apify">Copy apify call</button>
+      </div>
+      <pre class="cfg-pre"><code id="snippet-apify">apify call salmon_chaparral/website-markdown-rag-crawler --silent --output-dataset \
+  --input='{&quot;startUrls&quot;:[&quot;https://modelcontextprotocol.io/llms.txt&quot;],&quot;discoverLlmsTxt&quot;:true,&quot;discoverSitemap&quot;:true,&quot;maxPages&quot;:10,&quot;mainContentOnly&quot;:true}'</code></pre>
+
+      <div class="cfg-meta-row snippet-bar">
+        <h3>Node.js (&gt;= 20, zero dependencies)</h3>
+        <button type="button" class="cfg-copy-btn" data-copy-target="snippet-node">Copy Node.js</button>
+      </div>
+      <pre class="cfg-pre"><code id="snippet-node">const res = await fetch("https://api.apify.com/v2/acts/salmon_chaparral~website-markdown-rag-crawler/run-sync-get-dataset-items", {
+  method: "POST",
+  headers: {
+    Authorization: `Bearer ${process.env.APIFY_TOKEN}`,
+    "Content-Type": "application/json",
+  },
+  body: JSON.stringify({
+    &quot;startUrls&quot;: [
+      &quot;https://modelcontextprotocol.io/llms.txt&quot;
+    ],
+    &quot;discoverLlmsTxt&quot;: true,
+    &quot;discoverSitemap&quot;: true,
+    &quot;maxPages&quot;: 10,
+    &quot;mainContentOnly&quot;: true
+  }),
+});
+const items = await res.json();
+console.log(items.length, items[0]);</code></pre>
+
+      <div class="cfg-meta-row snippet-bar">
+        <h3>Python (<code>requests</code>)</h3>
+        <button type="button" class="cfg-copy-btn" data-copy-target="snippet-python">Copy Python</button>
+      </div>
+      <pre class="cfg-pre"><code id="snippet-python">import os, requests
+
+resp = requests.post(
+    "https://api.apify.com/v2/acts/salmon_chaparral~website-markdown-rag-crawler/run-sync-get-dataset-items",
+    headers={"Authorization": f"Bearer {os.environ['APIFY_TOKEN']}"},
+    json={
+      &quot;startUrls&quot;: [
+        &quot;https://modelcontextprotocol.io/llms.txt&quot;
+      ],
+      &quot;discoverLlmsTxt&quot;: True,
+      &quot;discoverSitemap&quot;: True,
+      &quot;maxPages&quot;: 10,
+      &quot;mainContentOnly&quot;: True
+    },
+    timeout=120,
+)
+resp.raise_for_status()
+items = resp.json()
+print(len(items), items[0])</code></pre>
     </section>
 
     <section class="panel" id="input-schema">
@@ -186,57 +253,6 @@
           </tbody>
         </table>
       </div>
-    </section>
-
-    <section class="panel" id="api-examples">
-      <h2>Copy-Paste REST API Examples</h2>
-      <h3>curl</h3>
-      <pre><code>curl -sS -X POST \
-  "https://api.apify.com/v2/acts/salmon_chaparral~website-markdown-rag-crawler/run-sync-get-dataset-items" \
-  -H "Authorization: Bearer $APIFY_TOKEN" \
-  -H "Content-Type: application/json" \
-  -d '{&quot;startUrls&quot;:[&quot;https://modelcontextprotocol.io/llms.txt&quot;],&quot;discoverLlmsTxt&quot;:true,&quot;discoverSitemap&quot;:true,&quot;maxPages&quot;:10,&quot;mainContentOnly&quot;:true}'</code></pre>
-
-      <h3>Node.js (&gt;= 20, zero dependencies)</h3>
-      <pre><code>const res = await fetch("https://api.apify.com/v2/acts/salmon_chaparral~website-markdown-rag-crawler/run-sync-get-dataset-items", {
-  method: "POST",
-  headers: {
-    Authorization: `Bearer ${process.env.APIFY_TOKEN}`,
-    "Content-Type": "application/json",
-  },
-  body: JSON.stringify({
-    &quot;startUrls&quot;: [
-      &quot;https://modelcontextprotocol.io/llms.txt&quot;
-    ],
-    &quot;discoverLlmsTxt&quot;: true,
-    &quot;discoverSitemap&quot;: true,
-    &quot;maxPages&quot;: 10,
-    &quot;mainContentOnly&quot;: true
-  }),
-});
-const items = await res.json();
-console.log(items.length, items[0]);</code></pre>
-
-      <h3>Python (<code>requests</code>)</h3>
-      <pre><code>import os, requests
-
-resp = requests.post(
-    "https://api.apify.com/v2/acts/salmon_chaparral~website-markdown-rag-crawler/run-sync-get-dataset-items",
-    headers={"Authorization": f"Bearer {os.environ['APIFY_TOKEN']}"},
-    json={
-      &quot;startUrls&quot;: [
-        &quot;https://modelcontextprotocol.io/llms.txt&quot;
-      ],
-      &quot;discoverLlmsTxt&quot;: True,
-      &quot;discoverSitemap&quot;: True,
-      &quot;maxPages&quot;: 10,
-      &quot;mainContentOnly&quot;: True
-    },
-    timeout=120,
-)
-resp.raise_for_status()
-items = resp.json()
-print(len(items), items[0])</code></pre>
     </section>
 
     <section class="panel" id="saved-tasks">
@@ -280,5 +296,6 @@ print(len(items), items[0])</code></pre>
   <footer class="site-footer wrap">
     <span>Published by <a href="https://github.com/CraftCamp1">CraftCamp1</a> &middot; <a href="../">Hub</a> &middot; <a href="../llms.txt">llms.txt</a> &middot; <a href="../llms-full.txt">llms-full.txt</a> &middot; <a href="../sitemap.xml">sitemap.xml</a> &middot; <a href="https://craftcamp1.github.io/geminineon-jetbrains-plugins/" target="_blank" rel="noopener">GeminiNeon JetBrains Plugins (41)</a></span>
   </footer>
+  <script src="../workflows.js"></script>
 </body>
 </html>

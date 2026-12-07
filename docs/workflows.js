@@ -328,11 +328,59 @@
     render();
   }
 
+  function fallbackCopy(text, done) {
+    var ta = document.createElement("textarea");
+    ta.value = text;
+    ta.setAttribute("readonly", "");
+    ta.style.position = "fixed";
+    ta.style.opacity = "0";
+    document.body.appendChild(ta);
+    ta.select();
+    try {
+      document.execCommand("copy");
+    } catch (_) {}
+    document.body.removeChild(ta);
+    done();
+  }
+
+  function initCopyButtons() {
+    var buttons = document.querySelectorAll("[data-copy-target]");
+    for (var i = 0; i < buttons.length; i++) {
+      (function (btn) {
+        var targetId = btn.getAttribute("data-copy-target");
+        var defaultLabel = btn.textContent || "Copy";
+        var resetTimer = null;
+        btn.addEventListener("click", function () {
+          var el = targetId ? document.getElementById(targetId) : null;
+          var text = el ? (el.textContent || "") : "";
+          if (!text) return;
+          function onDone() {
+            btn.textContent = "Copied!";
+            btn.classList.add("is-copied");
+            if (resetTimer) clearTimeout(resetTimer);
+            resetTimer = setTimeout(function () {
+              btn.textContent = defaultLabel;
+              btn.classList.remove("is-copied");
+            }, 1800);
+          }
+          if (navigator.clipboard && navigator.clipboard.writeText) {
+            navigator.clipboard.writeText(text).then(onDone, function () {
+              fallbackCopy(text, onDone);
+            });
+          } else {
+            fallbackCopy(text, onDone);
+          }
+        });
+      })(buttons[i]);
+    }
+  }
+
   function boot() {
     var nodes = document.querySelectorAll("[data-buyer-workflows]");
     for (var i = 0; i < nodes.length; i++) {
       initWorkflowWidget(nodes[i]);
     }
+    initCopyButtons();
   }
 
   if (document.readyState === "loading") {

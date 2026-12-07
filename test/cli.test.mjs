@@ -343,6 +343,13 @@ test('5 pure-HTTP Apify Store RUN scrapers and 14 public Saved Tasks are synced 
     assert.ok(actorHtml.includes(expectedOauthUrl), `docs/actors/${slug}.html missing Hosted MCP URL`);
     assert.ok(actorHtml.includes(expectedRegistryId), `docs/actors/${slug}.html missing Official Registry ID`);
     assert.ok(actorHtml.includes(expectedTieredCopy[slug]), `docs/actors/${slug}.html missing tiered PPE copy`);
+    assert.ok(actorHtml.includes(actor.consoleUrl), `docs/actors/${slug}.html missing consoleUrl`);
+    assert.match(actorHtml, /Try free on Apify \(\$5\/mo credit\)/, `docs/actors/${slug}.html missing Try free on Apify ($5/mo credit) CTA`);
+    assert.ok(actorHtml.includes('curl -sS -X POST'), `docs/actors/${slug}.html missing copyable curl snippet`);
+    assert.ok(actorHtml.includes(`apify call salmon_chaparral/${slug}`), `docs/actors/${slug}.html missing copyable apify call snippet`);
+    assert.ok(actorHtml.includes('data-copy-target="snippet-curl"'), `docs/actors/${slug}.html missing curl copy button`);
+    assert.ok(actorHtml.includes('data-copy-target="snippet-apify"'), `docs/actors/${slug}.html missing apify call copy button`);
+    assert.ok(actorHtml.includes('<script src="../workflows.js"></script>'), `docs/actors/${slug}.html missing workflows.js script`);
     assert.doesNotMatch(
       actorHtml,
       new RegExp(`salmon-chaparral--${slug}\\.apify\\.actor/mcp`),

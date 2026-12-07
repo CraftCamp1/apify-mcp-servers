@@ -146,7 +146,7 @@
       <h1>Keyword Autocomplete Scraper: Google, YouTube &amp; Amazon SEO</h1>
       <p class="lead">Keyword autocomplete scraper (Google Suggest) for SEO keyword research across Google, YouTube, Bing, Amazon &amp; DuckDuckGo in any country/language — no API key or browser. Deduplicated long-tail, A-Z &amp; question keywords with intent tags. Export JSON/CSV. $0 start, from $0.30/1K suggestions ($0.50 &rarr; $0.30/1K tiered PPE).</p>
       <div class="header-actions">
-        <a class="btn btn-primary" href="https://console.apify.com/actors/NINMXuG3irrGyiGyq/input" target="_blank" rel="noopener">Run in Console &rarr;</a>
+        <a class="btn btn-primary" href="https://console.apify.com/actors/NINMXuG3irrGyiGyq/input" target="_blank" rel="noopener">Try free on Apify ($5/mo credit) &rarr;</a>
         <a class="btn btn-secondary" href="https://apify.com/salmon_chaparral/keyword-autocomplete-scraper" target="_blank" rel="noopener">Open on Apify Store</a>
         <a class="btn btn-secondary" href="#saved-tasks">Public Saved Tasks (3)</a>
         <a class="btn btn-secondary" href="https://github.com/CraftCamp1/apify-mcp-servers" target="_blank" rel="noopener">GitHub Repo</a>
@@ -165,40 +165,30 @@
       <p class="note" style="margin-top:8px;"><strong>Tiered Pay-Per-Event Pricing:</strong> from $0.30/1K suggestions ($0.50/1K Free &rarr; $0.30/1K Gold+; $0.0005&ndash;$0.0003 per suggestion); $0 Actor start fee, $5/month free Apify credit; failed or empty engine requests are never charged.</p>
     </section>
 
-    <section class="panel" id="input-schema">
-      <h2>Key Input Parameters</h2>
-      <div class="table-wrap">
-        <table class="tool-table">
-          <thead>
-            <tr><th>Field</th><th>Type &amp; Default</th><th>Description</th></tr>
-          </thead>
-          <tbody>
-          <tr><td><code>seedKeywords</code></td><td><code>array</code> (default: <code>[&quot;ai agent&quot;,&quot;web scraping&quot;]</code>)</td><td>List of seed keywords or topics to expand via autocomplete (e.g. 'ai agent', 'web scraping').</td></tr>
-          <tr><td><code>engines</code></td><td><code>array</code> (default: <code>[&quot;google&quot;,&quot;youtube&quot;,&quot;bing&quot;,&quot;amazon&quot;,&quot;duckduckgo&quot;]</code>)</td><td>Public autocomplete sources to query in parallel. Each engine falls back cleanly on errors without charging failed requests.</td></tr>
-          <tr><td><code>hl</code></td><td><code>string</code> (default: <code>&quot;en&quot;</code>)</td><td>Two-letter ISO language code for autocomplete localization (e.g. en, de, es, fr, ja, pt).</td></tr>
-          <tr><td><code>gl</code></td><td><code>string</code> (default: <code>&quot;us&quot;</code>)</td><td>Two-letter ISO country code for geo-targeted suggestions and Amazon regional marketplace routing (e.g. us, gb, de, ca, au, fr, jp).</td></tr>
-          <tr><td><code>expandQuestions</code></td><td><code>boolean</code> (default: <code>false</code>)</td><td>Query each seed with question/comparison prefixes (e.g. 'how &lt;seed&gt;', 'what &lt;seed&gt;', 'why &lt;seed&gt;', 'best &lt;seed&gt;', '&lt;seed&gt; vs').</td></tr>
-          <tr><td><code>questionPrefixes</code></td><td><code>array</code> (default: <code>[&quot;how&quot;,&quot;what&quot;,&quot;why&quot;,&quot;best&quot;,&quot;vs&quot;]</code>)</td><td>Modifiers used when expandQuestions is enabled. Comparison terms like 'vs' or 'versus' append after the seed automatically.</td></tr>
-          <tr><td><code>expandAlphabet</code></td><td><code>boolean</code> (default: <code>false</code>)</td><td>Expand each seed keyword with letters a through z (e.g. '&lt;seed&gt; a' .. '&lt;seed&gt; z') to uncover hundreds of long-tail keywords.</td></tr>
-          <tr><td><code>alphabetPosition</code></td><td><code>string</code> (default: <code>&quot;suffix&quot;</code>)</td><td>Where to place the a-z wildcard letter relative to each seed keyword when expandAlphabet is enabled.</td></tr>
-          <tr><td><code>deduplicateMode</code></td><td><code>string</code> (default: <code>&quot;cross-engine&quot;</code>)</td><td>Choose whether to merge identical suggestions across engines into one enriched record with engineCount (cross-engine) or emit one row per engine (per-engine).</td></tr>
-          <tr><td><code>excludeExactSeed</code></td><td><code>boolean</code> (default: <code>true</code>)</td><td>Skip suggestions that exactly match the input seed keyword (case-insensitive) so only expanded keyword ideas are returned.</td></tr>
-          </tbody>
-        </table>
-      </div>
-    </section>
-
     <section class="panel" id="api-examples">
-      <h2>Copy-Paste REST API Examples</h2>
-      <h3>curl</h3>
-      <pre><code>curl -sS -X POST \
+      <h2>Quick Run: Copyable <code>curl</code>, <code>apify call</code>, Node.js &amp; Python</h2>
+      <div class="cfg-meta-row snippet-bar">
+        <h3>curl (Synchronous Dataset Run)</h3>
+        <button type="button" class="cfg-copy-btn" data-copy-target="snippet-curl">Copy curl</button>
+      </div>
+      <pre class="cfg-pre"><code id="snippet-curl">curl -sS -X POST \
   "https://api.apify.com/v2/acts/salmon_chaparral~keyword-autocomplete-scraper/run-sync-get-dataset-items" \
   -H "Authorization: Bearer $APIFY_TOKEN" \
   -H "Content-Type: application/json" \
   -d '{&quot;seedKeywords&quot;:[&quot;ai agent&quot;,&quot;web scraping&quot;],&quot;engines&quot;:[&quot;google&quot;,&quot;youtube&quot;,&quot;bing&quot;,&quot;amazon&quot;,&quot;duckduckgo&quot;],&quot;hl&quot;:&quot;en&quot;,&quot;gl&quot;:&quot;us&quot;,&quot;maxTotalSuggestions&quot;:200}'</code></pre>
 
-      <h3>Node.js (&gt;= 20, zero dependencies)</h3>
-      <pre><code>const res = await fetch("https://api.apify.com/v2/acts/salmon_chaparral~keyword-autocomplete-scraper/run-sync-get-dataset-items", {
+      <div class="cfg-meta-row snippet-bar">
+        <h3>Apify CLI (<code>apify call</code>)</h3>
+        <button type="button" class="cfg-copy-btn" data-copy-target="snippet-apify">Copy apify call</button>
+      </div>
+      <pre class="cfg-pre"><code id="snippet-apify">apify call salmon_chaparral/keyword-autocomplete-scraper --silent --output-dataset \
+  --input='{&quot;seedKeywords&quot;:[&quot;ai agent&quot;,&quot;web scraping&quot;],&quot;engines&quot;:[&quot;google&quot;,&quot;youtube&quot;,&quot;bing&quot;,&quot;amazon&quot;,&quot;duckduckgo&quot;],&quot;hl&quot;:&quot;en&quot;,&quot;gl&quot;:&quot;us&quot;,&quot;maxTotalSuggestions&quot;:200}'</code></pre>
+
+      <div class="cfg-meta-row snippet-bar">
+        <h3>Node.js (&gt;= 20, zero dependencies)</h3>
+        <button type="button" class="cfg-copy-btn" data-copy-target="snippet-node">Copy Node.js</button>
+      </div>
+      <pre class="cfg-pre"><code id="snippet-node">const res = await fetch("https://api.apify.com/v2/acts/salmon_chaparral~keyword-autocomplete-scraper/run-sync-get-dataset-items", {
   method: "POST",
   headers: {
     Authorization: `Bearer ${process.env.APIFY_TOKEN}`,
@@ -224,8 +214,11 @@
 const items = await res.json();
 console.log(items.length, items[0]);</code></pre>
 
-      <h3>Python (<code>requests</code>)</h3>
-      <pre><code>import os, requests
+      <div class="cfg-meta-row snippet-bar">
+        <h3>Python (<code>requests</code>)</h3>
+        <button type="button" class="cfg-copy-btn" data-copy-target="snippet-python">Copy Python</button>
+      </div>
+      <pre class="cfg-pre"><code id="snippet-python">import os, requests
 
 resp = requests.post(
     "https://api.apify.com/v2/acts/salmon_chaparral~keyword-autocomplete-scraper/run-sync-get-dataset-items",
@@ -251,6 +244,29 @@ resp = requests.post(
 resp.raise_for_status()
 items = resp.json()
 print(len(items), items[0])</code></pre>
+    </section>
+
+    <section class="panel" id="input-schema">
+      <h2>Key Input Parameters</h2>
+      <div class="table-wrap">
+        <table class="tool-table">
+          <thead>
+            <tr><th>Field</th><th>Type &amp; Default</th><th>Description</th></tr>
+          </thead>
+          <tbody>
+          <tr><td><code>seedKeywords</code></td><td><code>array</code> (default: <code>[&quot;ai agent&quot;,&quot;web scraping&quot;]</code>)</td><td>List of seed keywords or topics to expand via autocomplete (e.g. 'ai agent', 'web scraping').</td></tr>
+          <tr><td><code>engines</code></td><td><code>array</code> (default: <code>[&quot;google&quot;,&quot;youtube&quot;,&quot;bing&quot;,&quot;amazon&quot;,&quot;duckduckgo&quot;]</code>)</td><td>Public autocomplete sources to query in parallel. Each engine falls back cleanly on errors without charging failed requests.</td></tr>
+          <tr><td><code>hl</code></td><td><code>string</code> (default: <code>&quot;en&quot;</code>)</td><td>Two-letter ISO language code for autocomplete localization (e.g. en, de, es, fr, ja, pt).</td></tr>
+          <tr><td><code>gl</code></td><td><code>string</code> (default: <code>&quot;us&quot;</code>)</td><td>Two-letter ISO country code for geo-targeted suggestions and Amazon regional marketplace routing (e.g. us, gb, de, ca, au, fr, jp).</td></tr>
+          <tr><td><code>expandQuestions</code></td><td><code>boolean</code> (default: <code>false</code>)</td><td>Query each seed with question/comparison prefixes (e.g. 'how &lt;seed&gt;', 'what &lt;seed&gt;', 'why &lt;seed&gt;', 'best &lt;seed&gt;', '&lt;seed&gt; vs').</td></tr>
+          <tr><td><code>questionPrefixes</code></td><td><code>array</code> (default: <code>[&quot;how&quot;,&quot;what&quot;,&quot;why&quot;,&quot;best&quot;,&quot;vs&quot;]</code>)</td><td>Modifiers used when expandQuestions is enabled. Comparison terms like 'vs' or 'versus' append after the seed automatically.</td></tr>
+          <tr><td><code>expandAlphabet</code></td><td><code>boolean</code> (default: <code>false</code>)</td><td>Expand each seed keyword with letters a through z (e.g. '&lt;seed&gt; a' .. '&lt;seed&gt; z') to uncover hundreds of long-tail keywords.</td></tr>
+          <tr><td><code>alphabetPosition</code></td><td><code>string</code> (default: <code>&quot;suffix&quot;</code>)</td><td>Where to place the a-z wildcard letter relative to each seed keyword when expandAlphabet is enabled.</td></tr>
+          <tr><td><code>deduplicateMode</code></td><td><code>string</code> (default: <code>&quot;cross-engine&quot;</code>)</td><td>Choose whether to merge identical suggestions across engines into one enriched record with engineCount (cross-engine) or emit one row per engine (per-engine).</td></tr>
+          <tr><td><code>excludeExactSeed</code></td><td><code>boolean</code> (default: <code>true</code>)</td><td>Skip suggestions that exactly match the input seed keyword (case-insensitive) so only expanded keyword ideas are returned.</td></tr>
+          </tbody>
+        </table>
+      </div>
     </section>
 
     <section class="panel" id="saved-tasks">
@@ -294,5 +310,6 @@ print(len(items), items[0])</code></pre>
   <footer class="site-footer wrap">
     <span>Published by <a href="https://github.com/CraftCamp1">CraftCamp1</a> &middot; <a href="../">Hub</a> &middot; <a href="../llms.txt">llms.txt</a> &middot; <a href="../llms-full.txt">llms-full.txt</a> &middot; <a href="../sitemap.xml">sitemap.xml</a> &middot; <a href="https://craftcamp1.github.io/geminineon-jetbrains-plugins/" target="_blank" rel="noopener">GeminiNeon JetBrains Plugins (41)</a></span>
   </footer>
+  <script src="../workflows.js"></script>
 </body>
 </html>
