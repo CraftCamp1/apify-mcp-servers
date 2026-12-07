@@ -25,7 +25,7 @@ curl -sS -X POST \
 curl -sS -X POST \
   "https://api.apify.com/v2/acts/salmon_chaparral~prediction-markets-mcp/run-sync-get-dataset-items" \
   -H "Authorization: Bearer $APIFY_TOKEN" -H "Content-Type: application/json" \
-  -d '{"action":"search_prediction_markets","query":"fed","venues":["polymarket","kalshi"],"limitPerVenue":15}'
+  -d '{"mode":"markets","venues":["polymarket","kalshi"],"query":"Fed","maxMarketsPerVenue":15}'
 
 # 3. B2B Domain Contacts, DNS & Tech Enricher — sync REST run
 curl -sS -X POST \
@@ -62,8 +62,8 @@ Pick a workflow below to launch in **Apify Console** (zero-config defaults retur
 | **Technical SEO & `llms.txt` Auditor** (GPTBot, ClaudeBot, Sitemaps) | Page SEO score, AI crawler rules & `llms.txt` · `$4.00/1K pages` | [**Try free on Apify ($5/mo credit) →**](https://console.apify.com/actors/W564ZQxxanExzD14D/input) | [Store](https://apify.com/salmon_chaparral/seo-llms-auditor) |
 | **Polymarket & Kalshi Prediction Markets** (Odds, Volume, L2 Books) | Live YES/NO probs, spreads & L2 orderbooks · `$1.00/1K markets` | [**Try free on Apify ($5/mo credit) →**](https://console.apify.com/actors/SrOg1wbukRC3KGGaz/input) | [Store](https://apify.com/salmon_chaparral/prediction-markets-mcp) |
 | **B2B Domain Contacts & Tech** (Emails, MX/SPF/DMARC, 70+ Tech) | Verified contacts, DNS hygiene & tech stack · `$2.50/1K domains` | [**Try free on Apify ($5/mo credit) →**](https://console.apify.com/actors/ueoAuiJgX2e8HRrfR/input) | [Store](https://apify.com/salmon_chaparral/domain-contact-tech-enricher) |
-| **ATS Career Jobs** (Greenhouse, Lever, Ashby, Workable) | Normalized open roles & ATS detection · `$1.50/1K jobs` | [**Run in Console →**](https://console.apify.com/actors/aD85ep1wmsQuhOzfv/input) | [Store](https://apify.com/salmon_chaparral/ats-career-jobs-mcp) |
-| **Shopify Store Leads & Apps** (Contacts, Catalog, 130+ Apps) | Store emails, socials, prices & app stack · `$0.50/1K products` | [**Run in Console →**](https://console.apify.com/actors/BQjxwAVGyzqRGfzzz/input) | [Store](https://apify.com/salmon_chaparral/shopify-store-intel) |
+| **ATS Career Jobs** (Greenhouse, Lever, Ashby, Workable) | Normalized open roles & ATS detection · `$1.50/1K jobs` | [**Try free on Apify ($5/mo credit) →**](https://console.apify.com/actors/aD85ep1wmsQuhOzfv/input) | [Store](https://apify.com/salmon_chaparral/ats-career-jobs-mcp) |
+| **Shopify Store Leads & Apps** (Contacts, Catalog, 130+ Apps) | Store emails, socials, prices & app stack · `$0.50/1K products` | [**Try free on Apify ($5/mo credit) →**](https://console.apify.com/actors/BQjxwAVGyzqRGfzzz/input) | [Store](https://apify.com/salmon_chaparral/shopify-store-intel) |
 
 ### 1. Scrape Live ATS Jobs (`curl` · Node.js · Python)
 

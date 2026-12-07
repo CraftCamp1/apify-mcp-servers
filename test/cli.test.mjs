@@ -239,7 +239,12 @@ test('buyer scraper workflow funnel leads README and GitHub Pages with 1-click C
     assert.match(txt, /Try free on Apify \(\$5\/mo credit\)/, `${name} must include Try free on Apify ($5/mo credit) CTA`);
     assert.doesNotMatch(txt, /pdf-document-markdown-mcp|opwF0UqWA5tLX55el|Wave 3/, `${name} must not link private Wave-7 actor or stale Wave 3 label`);
   }
+  assert.match(workflowsJs, /id:\s*"apify"/, 'workflows.js should include copyable apify call tab');
   assert.match(workflowsJs, /id:\s*"mcp"/, 'workflows.js should include copyable MCP Config tab');
+  assert.match(workflowsJs, /maxMarketsPerVenue:\s*15/, 'workflows.js prediction-markets payload must match input_schema.json');
+  assert.doesNotMatch(workflowsJs, /limitPerVenue/, 'workflows.js must not use stale limitPerVenue key');
+  assert.doesNotMatch(readme, /"action":"search_prediction_markets"/, 'README.md REST payload must not use stale MCP action key');
+  assert.doesNotMatch(indexHtml, />Run in Console(?: &rarr;)?<\/a>/, 'docs/index.html cards should use consistent Try free on Apify ($5/mo credit) CTA');
   assert.match(readme, /run-sync-get-dataset-items/);
   assert.match(readme, /import os, requests/);
   assert.match(readme, /await fetch\(/);
@@ -262,15 +267,6 @@ test('buyer scraper workflow funnel leads README and GitHub Pages with 1-click C
     'substack-podcast-intel': ['substack-podcast-intel-starter.html'],
     'extension-plugin-intel': ['extension-plugin-intel-starter.html'],
   };
-  const upgradedLive7 = new Set([
-    'ats-career-jobs-mcp',
-    'shopify-store-intel',
-    'mobile-app-store-intel',
-    'news-rss-article-mcp',
-    'sec-edgar-filings-mcp',
-    'substack-podcast-intel',
-    'extension-plugin-intel',
-  ]);
   for (const [slug, info] of Object.entries(SERVERS)) {
     assert.match(info.consoleUrl, /^https:\/\/console\.apify\.com\/actors\/[A-Za-z0-9]+\/input$/);
     assert.ok(readme.includes(info.consoleUrl), `README.md missing consoleUrl for ${slug}`);
@@ -280,14 +276,16 @@ test('buyer scraper workflow funnel leads README and GitHub Pages with 1-click C
     const serverHtml = readFileSync(join('docs', 'servers', `${slug}.html`), 'utf8');
     assert.ok(serverHtml.includes(info.consoleUrl), `docs/servers/${slug}.html missing consoleUrl`);
     assert.match(serverHtml, /Try free on Apify \(\$5\/mo credit\)/, `docs/servers/${slug}.html missing Try free on Apify ($5/mo credit) CTA`);
-    if (upgradedLive7.has(slug)) {
-      assert.ok(serverHtml.includes('curl -sS -X POST'), `docs/servers/${slug}.html missing copyable curl snippet`);
-      assert.ok(serverHtml.includes(`apify call salmon_chaparral/${slug}`), `docs/servers/${slug}.html missing copyable apify call snippet`);
-      assert.ok(serverHtml.includes('data-copy-target="snippet-curl"'), `docs/servers/${slug}.html missing curl copy button`);
-      assert.ok(serverHtml.includes('data-copy-target="snippet-apify"'), `docs/servers/${slug}.html missing apify call copy button`);
-      assert.ok(serverHtml.includes('data-copy-target="snippet-node"'), `docs/servers/${slug}.html missing Node.js copy button`);
-      assert.ok(serverHtml.includes('data-copy-target="snippet-python"'), `docs/servers/${slug}.html missing Python copy button`);
-      assert.ok(serverHtml.includes('<script src="../workflows.js"></script>'), `docs/servers/${slug}.html missing workflows.js script`);
+    assert.ok(serverHtml.includes('curl -sS -X POST'), `docs/servers/${slug}.html missing copyable curl snippet`);
+    assert.ok(serverHtml.includes(`apify call salmon_chaparral/${slug}`), `docs/servers/${slug}.html missing copyable apify call snippet`);
+    assert.ok(serverHtml.includes('data-copy-target="snippet-curl"'), `docs/servers/${slug}.html missing curl copy button`);
+    assert.ok(serverHtml.includes('data-copy-target="snippet-apify"'), `docs/servers/${slug}.html missing apify call copy button`);
+    assert.ok(serverHtml.includes('data-copy-target="snippet-node"'), `docs/servers/${slug}.html missing Node.js copy button`);
+    assert.ok(serverHtml.includes('data-copy-target="snippet-python"'), `docs/servers/${slug}.html missing Python copy button`);
+    assert.ok(serverHtml.includes('<script src="../workflows.js"></script>'), `docs/servers/${slug}.html missing workflows.js script`);
+    if (slug === 'prediction-markets-mcp') {
+      assert.ok(serverHtml.includes('maxMarketsPerVenue'), 'prediction-markets-mcp.html must use schema-matched maxMarketsPerVenue');
+      assert.doesNotMatch(serverHtml, /&quot;action&quot;:&quot;search_prediction_markets&quot;|&quot;limitPerVenue&quot;|"action":"search_prediction_markets"|"limitPerVenue"/, 'prediction-markets-mcp.html REST payload must not use stale MCP action/limitPerVenue');
     }
     for (const tplFile of starterMap[slug]) {
       const tplHtml = readFileSync(join('docs', 'templates', tplFile), 'utf8');
@@ -368,6 +366,8 @@ test('5 pure-HTTP Apify Store RUN scrapers and 14 public Saved Tasks are synced 
     assert.ok(actorHtml.includes(`apify call salmon_chaparral/${slug}`), `docs/actors/${slug}.html missing copyable apify call snippet`);
     assert.ok(actorHtml.includes('data-copy-target="snippet-curl"'), `docs/actors/${slug}.html missing curl copy button`);
     assert.ok(actorHtml.includes('data-copy-target="snippet-apify"'), `docs/actors/${slug}.html missing apify call copy button`);
+    assert.ok(actorHtml.includes('data-copy-target="snippet-node"'), `docs/actors/${slug}.html missing Node.js copy button`);
+    assert.ok(actorHtml.includes('data-copy-target="snippet-python"'), `docs/actors/${slug}.html missing Python copy button`);
     assert.ok(actorHtml.includes('<script src="../workflows.js"></script>'), `docs/actors/${slug}.html missing workflows.js script`);
     assert.doesNotMatch(
       actorHtml,

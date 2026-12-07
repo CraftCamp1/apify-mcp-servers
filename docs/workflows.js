@@ -30,10 +30,10 @@
       storeUrl: "https://apify.com/salmon_chaparral/prediction-markets-mcp",
       badge: "Verified Benchmark · 2.0s / 120 markets",
       payload: {
-        action: "search_prediction_markets",
-        query: "fed",
+        mode: "markets",
         venues: ["polymarket", "kalshi"],
-        limitPerVenue: 15
+        query: "Fed",
+        maxMarketsPerVenue: 15
       }
     },
     {
@@ -94,6 +94,7 @@
 
   var LANGS = [
     { id: "curl", label: "curl" },
+    { id: "apify", label: "apify call" },
     { id: "mcp", label: "MCP Config" },
     { id: "node", label: "Node.js" },
     { id: "python", label: "Python" }
@@ -112,6 +113,13 @@
         '  -H "Authorization: Bearer $APIFY_TOKEN" \\',
         '  -H "Content-Type: application/json" \\',
         "  -d '" + jsonCompact + "'"
+      ].join("\n");
+    }
+
+    if (lang === "apify") {
+      return [
+        "apify call salmon_chaparral/" + wf.slug + " --silent --output-dataset \\",
+        "  --input='" + jsonCompact + "'"
       ].join("\n");
     }
 
