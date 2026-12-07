@@ -1,10 +1,65 @@
 (function () {
   var WORKFLOWS = [
     {
+      id: "seo-llms-audit",
+      label: "SEO & llms.txt",
+      title: "Audit Technical SEO, llms.txt & AI Crawler Access (GPTBot, ClaudeBot)",
+      subtitle: "Audit page SEO scores, XML sitemaps, robots.txt AI crawler policies, and llms.txt readiness. $0 start, $4.00/1K pages.",
+      benchmark: "Verified 2026-12-07 (25 AI/dev domains, 8.3s): 20/25 valid /llms.txt, 10/25 valid /llms-full.txt, 2/25 HTML soft-404 on /llms-full.txt, 1/25 blocks GPTBot/ClaudeBot (figma.com).",
+      slug: "seo-llms-auditor",
+      actorId: "W564ZQxxanExzD14D",
+      consoleUrl: "https://console.apify.com/actors/W564ZQxxanExzD14D/input",
+      storeUrl: "https://apify.com/salmon_chaparral/seo-llms-auditor",
+      badge: "Verified Benchmark · 8.3s / 25 sites",
+      payload: {
+        startUrls: ["https://supabase.com", "https://stripe.com", "https://figma.com"],
+        maxPages: 5,
+        includeAiReadiness: true,
+        discoverFromSitemap: true
+      }
+    },
+    {
+      id: "prediction-markets",
+      label: "Polymarket & Kalshi",
+      title: "Live Polymarket & Kalshi Odds, Volume Leaders & L2 Orderbooks",
+      subtitle: "Normalized YES/NO probabilities, 24h volume, bid/ask spreads, and L2 depth with zero exchange API keys. $0 start, $1.00/1K markets.",
+      benchmark: "Verified 2026-12-07 (120 live markets, 2.0s): Polymarket top 24h $5.06M (Satoshi BTC 2026, 4.45% YES, 20 bps L2); Kalshi Speaker HJEF 99.55% YES ($1.71M total, 10 bps L2).",
+      slug: "prediction-markets-mcp",
+      actorId: "SrOg1wbukRC3KGGaz",
+      consoleUrl: "https://console.apify.com/actors/SrOg1wbukRC3KGGaz/input",
+      storeUrl: "https://apify.com/salmon_chaparral/prediction-markets-mcp",
+      badge: "Verified Benchmark · 2.0s / 120 markets",
+      payload: {
+        action: "search_prediction_markets",
+        query: "fed",
+        venues: ["polymarket", "kalshi"],
+        limitPerVenue: 15
+      }
+    },
+    {
+      id: "domain-contacts",
+      label: "Domain Contacts",
+      title: "Enrich B2B Domains with Emails, DNS Hygiene & 70+ Tech Signals",
+      subtitle: "Extract company emails, phone numbers, socials, MX/SPF/DMARC scores, and tech stack. $0 start, $2.50/1K domains.",
+      benchmark: "Verified 2026-12-07 (10 dev-tool domains, 4.0s): 10/10 HTTP 200, 10/10 SPF+DMARC (7 reject, 3 quarantine, avg 97.7/100), 34 tech detections, 96 social links.",
+      slug: "domain-contact-tech-enricher",
+      actorId: "ueoAuiJgX2e8HRrfR",
+      consoleUrl: "https://console.apify.com/actors/ueoAuiJgX2e8HRrfR/input",
+      storeUrl: "https://apify.com/salmon_chaparral/domain-contact-tech-enricher",
+      badge: "Verified Benchmark · 4.0s / 10 domains",
+      payload: {
+        domains: ["stripe.com", "linear.app", "supabase.com"],
+        maxPagesPerDomain: 3,
+        includeDns: true,
+        includeTechStack: true
+      }
+    },
+    {
       id: "ats-jobs",
       label: "ATS Jobs",
       title: "Scrape Live ATS Jobs (Greenhouse, Lever, Ashby, Workable)",
       subtitle: "Auto-detects company ATS boards and exports normalized open roles in JSON/CSV. $0 start, $1.50/1K jobs.",
+      benchmark: "",
       slug: "ats-career-jobs-mcp",
       actorId: "aD85ep1wmsQuhOzfv",
       consoleUrl: "https://console.apify.com/actors/aD85ep1wmsQuhOzfv/input",
@@ -22,6 +77,7 @@
       label: "Shopify Leads",
       title: "Extract Shopify Store Leads, Contacts, Products & 130+ Apps",
       subtitle: "Pull store emails, social links, installed apps/pixels, and catalog pricing in one run. $0 start, $0.50/1K products.",
+      benchmark: "",
       slug: "shopify-store-intel",
       actorId: "BQjxwAVGyzqRGfzzz",
       consoleUrl: "https://console.apify.com/actors/BQjxwAVGyzqRGfzzz/input",
@@ -33,51 +89,19 @@
         includeContacts: true,
         includeCatalogAnalytics: true
       }
-    },
-    {
-      id: "domain-contacts",
-      label: "Domain Contacts",
-      title: "Enrich B2B Domains with Emails, DNS Hygiene & 70+ Tech Signals",
-      subtitle: "Extract company emails, phone numbers, socials, MX/SPF/DMARC scores, and tech stack. $0 start, $2.50/1K domains.",
-      slug: "domain-contact-tech-enricher",
-      actorId: "ueoAuiJgX2e8HRrfR",
-      consoleUrl: "https://console.apify.com/actors/ueoAuiJgX2e8HRrfR/input",
-      storeUrl: "https://apify.com/salmon_chaparral/domain-contact-tech-enricher",
-      badge: "Live on Apify Store",
-      payload: {
-        domains: ["stripe.com", "linear.app"],
-        maxPagesPerDomain: 4,
-        includeDns: true,
-        includeTechStack: true
-      }
-    },
-    {
-      id: "seo-llms-audit",
-      label: "SEO & llms.txt",
-      title: "Audit Technical SEO, llms.txt & AI Crawler Access (GPTBot, ClaudeBot)",
-      subtitle: "Audit page SEO scores, XML sitemaps, robots.txt AI crawler policies, and llms.txt readiness. $0 start, $4.00/1K pages.",
-      slug: "seo-llms-auditor",
-      actorId: "W564ZQxxanExzD14D",
-      consoleUrl: "https://console.apify.com/actors/W564ZQxxanExzD14D/input",
-      storeUrl: "https://apify.com/salmon_chaparral/seo-llms-auditor",
-      badge: "Live on Apify Store",
-      payload: {
-        startUrls: ["https://docs.apify.com"],
-        maxPages: 5,
-        includeAiReadiness: true,
-        discoverFromSitemap: true
-      }
     }
   ];
 
   var LANGS = [
     { id: "curl", label: "curl" },
+    { id: "mcp", label: "MCP Config" },
     { id: "node", label: "Node.js" },
     { id: "python", label: "Python" }
   ];
 
   function buildSnippet(wf, lang) {
     var apiUrl = "https://api.apify.com/v2/acts/salmon_chaparral~" + wf.slug + "/run-sync-get-dataset-items";
+    var mcpUrl = "https://mcp.apify.com/?tools=salmon_chaparral/" + wf.slug;
     var jsonPretty = JSON.stringify(wf.payload, null, 2);
     var jsonCompact = JSON.stringify(wf.payload);
 
@@ -88,6 +112,21 @@
         '  -H "Authorization: Bearer $APIFY_TOKEN" \\',
         '  -H "Content-Type: application/json" \\',
         "  -d '" + jsonCompact + "'"
+      ].join("\n");
+    }
+
+    if (lang === "mcp") {
+      var cfg = {};
+      cfg[wf.slug] = {
+        url: mcpUrl,
+        headers: { Authorization: "Bearer YOUR_APIFY_TOKEN" }
+      };
+      return [
+        "# Claude Code (OAuth 2.1)",
+        'claude mcp add --transport http ' + wf.slug + ' "' + mcpUrl + '"',
+        "",
+        "# Cursor / Windsurf / Cline JSON (.cursor/mcp.json)",
+        JSON.stringify({ mcpServers: cfg }, null, 2)
       ].join("\n");
     }
 
@@ -159,8 +198,11 @@
     titleEl.className = "wf-title";
     var subEl = document.createElement("p");
     subEl.className = "note";
+    var benchEl = document.createElement("p");
+    benchEl.className = "wf-bench-line";
     infoCol.appendChild(titleEl);
     infoCol.appendChild(subEl);
+    infoCol.appendChild(benchEl);
 
     var ctaGroup = document.createElement("div");
     ctaGroup.className = "wf-cta-group";
@@ -169,7 +211,7 @@
     runLink.className = "btn btn-primary";
     runLink.target = "_blank";
     runLink.rel = "noopener";
-    runLink.textContent = "Run in Apify Console \u2192";
+    runLink.textContent = "Try free on Apify ($5/mo credit) \u2192";
 
     var storeLink = document.createElement("a");
     storeLink.className = "btn btn-secondary";
@@ -266,12 +308,19 @@
       });
       titleEl.textContent = activeWf.title;
       subEl.textContent = activeWf.subtitle;
+      if (activeWf.benchmark) {
+        benchEl.textContent = activeWf.benchmark;
+        benchEl.style.display = "block";
+      } else {
+        benchEl.textContent = "";
+        benchEl.style.display = "none";
+      }
       runLink.href = activeWf.consoleUrl;
       storeLink.href = activeWf.storeUrl;
       badgeEl.textContent = activeWf.badge;
       code.textContent = buildSnippet(activeWf, activeLang);
       mcpNote.innerHTML =
-        'Prefer AI agents? Connect via Streamable HTTP MCP: <code>https://mcp.apify.com/?tools=salmon_chaparral/' +
+        'Streamable HTTP MCP endpoint: <code>https://mcp.apify.com/?tools=salmon_chaparral/' +
         activeWf.slug +
         "</code>";
     }

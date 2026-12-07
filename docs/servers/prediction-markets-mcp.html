@@ -163,7 +163,7 @@
       </div>
       <p class="lead">Fetch normalized YES/NO implied probabilities, live L2 orderbook depth, 24h volume leaders, and cross-venue arbitrage spreads across Polymarket, Kalshi, Manifold, and Metaculus.</p>
       <div class="header-actions">
-        <a class="btn btn-primary" href="https://console.apify.com/actors/SrOg1wbukRC3KGGaz/input" target="_blank" rel="noopener">Run in Console &rarr;</a>
+        <a class="btn btn-primary" href="https://console.apify.com/actors/SrOg1wbukRC3KGGaz/input" target="_blank" rel="noopener">Try free on Apify ($5/mo credit) &rarr;</a>
         <a class="btn btn-secondary" href="https://apify.com/salmon_chaparral/prediction-markets-mcp" target="_blank" rel="noopener">Open on Apify Store</a>
         <a class="btn btn-secondary" href="https://glama.ai/mcp/connectors/io.github.CraftCamp1/prediction-markets-mcp" target="_blank" rel="noopener">Glama Connector</a>
         <a class="btn btn-secondary" href="../templates/polymarket-kalshi-prediction-markets-mcp-starter.html">4-Framework Starter</a>
@@ -180,6 +180,33 @@
       <p style="margin-top:12px;"><strong>Synchronous RUN REST API (Bearer Token):</strong></p>
       <div class="endpoint"><code>https://api.apify.com/v2/acts/salmon_chaparral~prediction-markets-mcp/run-sync-get-dataset-items</code></div>
       <p class="note" style="margin-top:12px;"><strong>Pay-Per-Event Pricing:</strong> $0.001-$0.0004 per normalized market, $0.002-$0.0008 per L2 orderbook snapshot (empty searches and errors are never charged).</p>
+    </section>
+
+    <section class="panel" id="verified-benchmark">
+      <h2>Verified Live Snapshot (Polymarket vs Kalshi &middot; 2026-12-07 UTC)</h2>
+      <p class="note" style="margin-bottom:12px;">Pure-HTTP snapshot of <strong>120 live open markets</strong> (60 Polymarket + 60 Kalshi) + L2 orderbooks in <strong>2.04s</strong> with zero exchange API keys.</p>
+      <div class="table-wrap">
+        <table class="tool-table">
+          <thead>
+            <tr><th>Venue</th><th>Market</th><th>YES Prob</th><th>24h / Total Vol</th><th>L2 Spread</th></tr>
+          </thead>
+          <tbody>
+            <tr><td>Polymarket</td><td>Will Satoshi move any Bitcoin in 2026? (<code>1144471</code>)</td><td>4.45%</td><td>$5.06M / $20.31M</td><td>20 bps (42/121 lvls)</td></tr>
+            <tr><td>Polymarket</td><td>Fed Dec 2026: +25 bps hike (<code>3215008</code>)</td><td>96.95%</td><td>$401.7K</td><td>&mdash;</td></tr>
+            <tr><td>Polymarket</td><td>Fed Dec 2026: No change (<code>3215007</code>)</td><td>1.55%</td><td>$1.19M / $29.32M</td><td>&mdash;</td></tr>
+            <tr><td>Polymarket</td><td>Will Bitcoin dip to $40K by Dec 31, 2026? (<code>1339768</code>)</td><td>49.95%</td><td>$247.1K</td><td>&mdash;</td></tr>
+            <tr><td>Kalshi</td><td>Hakeem Jeffries next House Speaker (<code>KXNEXTSPEAKER-31-HJEF</code>)</td><td>99.55%</td><td>$5.5K / $1.71M</td><td>10 bps ($33.0K top)</td></tr>
+            <tr><td>Kalshi</td><td>P vs NP resolved before 2028 (<code>KXPNP-32-28JAN01</code>)</td><td>37.50%</td><td>$3.6K / $100.4K</td><td>&mdash;</td></tr>
+            <tr><td>Kalshi</td><td>Any company announces AGI before 2027 (<code>KXAGICO-COMP-26Q4</code>)</td><td>2.50%</td><td>$2.2K / $80.5K</td><td>&mdash;</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <h3>Copyable curl (Synchronous Dataset Run)</h3>
+      <pre><code>curl -sS -X POST \
+  "https://api.apify.com/v2/acts/salmon_chaparral~prediction-markets-mcp/run-sync-get-dataset-items" \
+  -H "Authorization: Bearer $APIFY_TOKEN" \
+  -H "Content-Type: application/json" \
+  -d '{"action":"search_prediction_markets","query":"fed","venues":["polymarket","kalshi"],"limitPerVenue":15}'</code></pre>
     </section>
 
     <section class="panel" id="tools">

@@ -588,6 +588,64 @@ a:hover {
   padding: 4px 10px;
 }
 
+.wedge-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 14px;
+  margin-bottom: 18px;
+}
+
+.wedge-card {
+  background: var(--code-bg);
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  padding: 16px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.wedge-kicker {
+  font-size: 0.74rem;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  color: var(--accent);
+  font-weight: 700;
+}
+
+.wedge-bench {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 6px;
+  padding: 10px 12px;
+  font-size: 0.83rem;
+  color: var(--text);
+  line-height: 1.45;
+}
+
+.wedge-bench strong {
+  color: var(--accent);
+}
+
+.wedge-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  font-size: 0.82rem;
+}
+
+.wf-bench-line {
+  margin: 6px 0 0;
+  font-size: 0.83rem;
+  color: var(--text);
+}
+
+@media (max-width: 820px) {
+  .wedge-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
 @media (max-width: 640px) {
   .site-header {
     padding: 30px 0 24px;

@@ -228,6 +228,7 @@ test('buyer scraper workflow funnel leads README and GitHub Pages with 1-click C
     'BQjxwAVGyzqRGfzzz',
     'ueoAuiJgX2e8HRrfR',
     'W564ZQxxanExzD14D',
+    'SrOg1wbukRC3KGGaz',
   ];
   for (const id of actorIds) {
     assert.match(readme, new RegExp(`https://console\\.apify\\.com/actors/${id}/input`));
@@ -235,8 +236,10 @@ test('buyer scraper workflow funnel leads README and GitHub Pages with 1-click C
     assert.match(workflowsJs, new RegExp(`https://console\\.apify\\.com/actors/${id}/input`));
   }
   for (const [name, txt] of [['README.md', readme], ['docs/index.html', indexHtml], ['docs/workflows.js', workflowsJs]]) {
+    assert.match(txt, /Try free on Apify \(\$5\/mo credit\)/, `${name} must include Try free on Apify ($5/mo credit) CTA`);
     assert.doesNotMatch(txt, /pdf-document-markdown-mcp|opwF0UqWA5tLX55el|Wave 3/, `${name} must not link private Wave-7 actor or stale Wave 3 label`);
   }
+  assert.match(workflowsJs, /id:\s*"mcp"/, 'workflows.js should include copyable MCP Config tab');
   assert.match(readme, /run-sync-get-dataset-items/);
   assert.match(readme, /import os, requests/);
   assert.match(readme, /await fetch\(/);

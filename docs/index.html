@@ -451,9 +451,9 @@
     <div class="wrap">
       <div class="eyebrow">$0 Start &middot; $5/mo Free Apify Credits &middot; 1-Click Console Run &middot; REST API &amp; Streamable HTTP MCP</div>
       <h1>Web Scrapers &amp; Remote MCP Servers for AI Workflows</h1>
-      <p class="lead">Extract ATS jobs, Shopify store leads, B2B domain contacts, and technical SEO / llms.txt audits in one click on Apify Console, via copy-paste curl/Node/Python API calls, or connected to Claude, Cursor, Windsurf, VS Code, Cline, and n8n.</p>
+      <p class="lead">Run pure-HTTP <code>llms.txt</code> &amp; AI crawler audits, live Polymarket/Kalshi odds &amp; orderbooks, and B2B domain contact/DNS/tech enrichment in one click on Apify Console, via copy-paste curl/Node/Python, or connected to Claude, Cursor, Windsurf, VS Code, Cline, and n8n.</p>
       <div class="header-actions">
-        <a class="btn btn-primary" href="#buyer-workflows">Run Scraper Workflows (curl / Node / Python)</a>
+        <a class="btn btn-primary" href="#wedge-benchmarks">Try Free on Apify ($5/mo credit)</a>
         <a class="btn btn-secondary" href="#config-generator">1-Click MCP Install (6 Clients)</a>
         <a class="btn btn-secondary" href="https://apify.com/salmon_chaparral" target="_blank" rel="noopener">Browse Apify Store</a>
         <a class="btn btn-secondary" href="https://github.com/CraftCamp1/apify-mcp-servers" target="_blank" rel="noopener">GitHub Repo</a>
@@ -462,35 +462,80 @@
   </header>
 
   <main class="wrap">
-    <section class="connect-box" id="buyer-workflows" style="margin-top:24px;margin-bottom:20px;" aria-label="Buyer Scraper Workflows">
-      <h2>Copy-Paste Buyer Scraper Workflows &amp; 1-Click Apify Console Runs</h2>
-      <p class="note" style="margin-bottom:14px;">Launch any workflow directly in Apify Console with prefilled zero-config defaults, or paste the synchronous dataset API call into your pipeline &mdash; <strong>$0 start with $5/mo free Apify credits</strong>:</p>
+    <section class="connect-box" id="wedge-benchmarks" style="margin-top:24px;margin-bottom:20px;" aria-label="Featured Pure-HTTP Actors and Verified Benchmarks">
+      <h2>3 Fastest-Start Actors &mdash; Verified Live Benchmarks (2026-12-07 UTC)</h2>
+      <p class="note" style="margin-bottom:14px;">Launch directly in Apify Console with prefilled defaults &mdash; no credit card required, <strong>$5/mo free Apify credits</strong>, pure HTTP at 256 MB RAM:</p>
+      <div class="wedge-grid">
+        <div class="wedge-card">
+          <div class="wedge-kicker">Technical SEO &amp; GEO/AEO</div>
+          <div class="wf-card-title">llms.txt &amp; AI Crawler Checker</div>
+          <div class="wedge-bench"><strong>25 AI/dev root domains in 8.3s:</strong> 20/25 valid <code>/llms.txt</code>, 10/25 valid <code>/llms-full.txt</code>, 2/25 HTML soft-404s (<code>linear.app</code>, <code>cursor.com</code>), 1/25 blocks GPTBot/ClaudeBot (<code>figma.com</code>). Avg score 87/100.</div>
+          <p class="note">$4.00/1K pages &middot; <code>salmon_chaparral/seo-llms-auditor</code></p>
+          <a class="btn btn-primary wf-run-btn" href="https://console.apify.com/actors/W564ZQxxanExzD14D/input" target="_blank" rel="noopener">Try free on Apify ($5/mo credit) &rarr;</a>
+          <div class="wedge-links">
+            <a href="./servers/seo-llms-auditor.html">Benchmarks &amp; MCP Config</a>
+            <a href="https://apify.com/salmon_chaparral/seo-llms-auditor" target="_blank" rel="noopener">Store</a>
+          </div>
+        </div>
+        <div class="wedge-card">
+          <div class="wedge-kicker">Prediction Markets &amp; L2 Books</div>
+          <div class="wf-card-title">Polymarket &amp; Kalshi Odds API</div>
+          <div class="wedge-bench"><strong>120 live markets in 2.0s (no API key):</strong> Polymarket top 24h $5.06M (Satoshi BTC 2026 at 4.45% YES, 20 bps L2); Kalshi Speaker HJEF 99.55% YES ($1.71M total, 10 bps L2, $33.0K top book).</div>
+          <p class="note">$1.00/1K markets &middot; <code>salmon_chaparral/prediction-markets-mcp</code></p>
+          <a class="btn btn-primary wf-run-btn" href="https://console.apify.com/actors/SrOg1wbukRC3KGGaz/input" target="_blank" rel="noopener">Try free on Apify ($5/mo credit) &rarr;</a>
+          <div class="wedge-links">
+            <a href="./servers/prediction-markets-mcp.html">Benchmarks &amp; MCP Config</a>
+            <a href="https://apify.com/salmon_chaparral/prediction-markets-mcp" target="_blank" rel="noopener">Store</a>
+          </div>
+        </div>
+        <div class="wedge-card">
+          <div class="wedge-kicker">B2B Lead &amp; DNS Enrichment</div>
+          <div class="wf-card-title">Domain Contacts, DNS &amp; Tech</div>
+          <div class="wedge-bench"><strong>10 dev-tool domains in 4.0s (30 pages):</strong> 10/10 HTTP 200, 10/10 SPF+DMARC (7 <code>reject</code>, 3 <code>quarantine</code>; avg 97.7/100), 34 tech detections (7/10 Next.js, 5/10 Vercel, 2/10 Astro), 96 social links.</div>
+          <p class="note">$2.50/1K domains &middot; <code>salmon_chaparral/domain-contact-tech-enricher</code></p>
+          <a class="btn btn-primary wf-run-btn" href="https://console.apify.com/actors/ueoAuiJgX2e8HRrfR/input" target="_blank" rel="noopener">Try free on Apify ($5/mo credit) &rarr;</a>
+          <div class="wedge-links">
+            <a href="./servers/domain-contact-tech-enricher.html">Benchmarks &amp; MCP Config</a>
+            <a href="https://apify.com/salmon_chaparral/domain-contact-tech-enricher" target="_blank" rel="noopener">Store</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="connect-box" id="buyer-workflows" style="margin-top:0;margin-bottom:20px;" aria-label="Buyer Scraper Workflows">
+      <h2>Copy-Paste curl / MCP / Node / Python Workflows &amp; 1-Click Console Runs</h2>
+      <p class="note" style="margin-bottom:14px;">Switch between workflows and copy ready-to-run <code>curl</code>, MCP JSON, Node.js, or Python snippets &mdash; or launch in Apify Console with <strong>$5/mo free credits</strong>:</p>
       <div class="wf-grid">
         <div class="wf-card">
-          <div class="wf-card-title">ATS Career Jobs</div>
-          <p class="note">Greenhouse, Lever, Ashby &amp; Workable open roles &middot; $1.50/1K jobs</p>
-          <a class="btn btn-primary wf-run-btn" href="https://console.apify.com/actors/aD85ep1wmsQuhOzfv/input" target="_blank" rel="noopener">Run in Console &rarr;</a>
+          <div class="wf-card-title">SEO &amp; llms.txt Audit</div>
+          <p class="note">GPTBot/ClaudeBot rules, sitemaps &amp; page SEO &middot; $4/1K pages</p>
+          <a class="btn btn-primary wf-run-btn" href="https://console.apify.com/actors/W564ZQxxanExzD14D/input" target="_blank" rel="noopener">Try free on Apify ($5/mo credit) &rarr;</a>
         </div>
         <div class="wf-card">
-          <div class="wf-card-title">Shopify Store Leads</div>
-          <p class="note">Store emails, socials, catalog prices &amp; 130+ apps &middot; $0.50/1K products</p>
-          <a class="btn btn-primary wf-run-btn" href="https://console.apify.com/actors/BQjxwAVGyzqRGfzzz/input" target="_blank" rel="noopener">Run in Console &rarr;</a>
+          <div class="wf-card-title">Polymarket &amp; Kalshi Odds</div>
+          <p class="note">Live YES/NO probs, volume &amp; L2 orderbooks &middot; $1/1K markets</p>
+          <a class="btn btn-primary wf-run-btn" href="https://console.apify.com/actors/SrOg1wbukRC3KGGaz/input" target="_blank" rel="noopener">Try free on Apify ($5/mo credit) &rarr;</a>
         </div>
         <div class="wf-card">
           <div class="wf-card-title">B2B Domain Contacts</div>
           <p class="note">Emails, phones, DNS MX/SPF/DMARC &amp; 70+ tech &middot; $2.50/1K domains</p>
-          <a class="btn btn-primary wf-run-btn" href="https://console.apify.com/actors/ueoAuiJgX2e8HRrfR/input" target="_blank" rel="noopener">Run in Console &rarr;</a>
+          <a class="btn btn-primary wf-run-btn" href="https://console.apify.com/actors/ueoAuiJgX2e8HRrfR/input" target="_blank" rel="noopener">Try free on Apify ($5/mo credit) &rarr;</a>
         </div>
         <div class="wf-card">
-          <div class="wf-card-title">SEO &amp; llms.txt Audit</div>
-          <p class="note">GPTBot/ClaudeBot rules, sitemaps &amp; page SEO &middot; $4/1K pages</p>
-          <a class="btn btn-primary wf-run-btn" href="https://console.apify.com/actors/W564ZQxxanExzD14D/input" target="_blank" rel="noopener">Run in Console &rarr;</a>
+          <div class="wf-card-title">ATS Career Jobs</div>
+          <p class="note">Greenhouse, Lever, Ashby &amp; Workable open roles &middot; $1.50/1K jobs</p>
+          <a class="btn btn-secondary wf-run-btn" href="https://console.apify.com/actors/aD85ep1wmsQuhOzfv/input" target="_blank" rel="noopener">Run in Console &rarr;</a>
+        </div>
+        <div class="wf-card">
+          <div class="wf-card-title">Shopify Store Leads</div>
+          <p class="note">Store emails, socials, catalog prices &amp; 130+ apps &middot; $0.50/1K products</p>
+          <a class="btn btn-secondary wf-run-btn" href="https://console.apify.com/actors/BQjxwAVGyzqRGfzzz/input" target="_blank" rel="noopener">Run in Console &rarr;</a>
         </div>
       </div>
       <div class="cfg-widget" data-buyer-workflows>
-        <pre class="cfg-pre"><code>curl -sS -X POST "https://api.apify.com/v2/acts/salmon_chaparral~ats-career-jobs-mcp/run-sync-get-dataset-items" \
+        <pre class="cfg-pre"><code>curl -sS -X POST "https://api.apify.com/v2/acts/salmon_chaparral~seo-llms-auditor/run-sync-get-dataset-items" \
   -H "Authorization: Bearer $APIFY_TOKEN" -H "Content-Type: application/json" \
-  -d '{"targets":["https://jobs.ashbyhq.com/linear","https://boards.greenhouse.io/figma"],"maxJobsPerCompany":10,"maxTotalJobs":25}'</code></pre>
+  -d '{"startUrls":["https://supabase.com","https://stripe.com","https://figma.com"],"maxPages":5,"includeAiReadiness":true,"discoverFromSitemap":true}'</code></pre>
       </div>
     </section>
 
