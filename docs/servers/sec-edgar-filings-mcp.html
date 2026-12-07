@@ -171,7 +171,7 @@
       </div>
       <p class="lead">Query official SEC EDGAR filings, normalized XBRL financial statements, parsed Form 4 executive insider trades, Form D startup funding rounds, and EFTS full-text search under compliant SEC rate pacing.</p>
       <div class="header-actions">
-        <a class="btn btn-primary" href="https://console.apify.com/actors/MUnpYGUk252SXAgrV/input" target="_blank" rel="noopener">Run in Console &rarr;</a>
+        <a class="btn btn-primary" href="https://console.apify.com/actors/MUnpYGUk252SXAgrV/input" target="_blank" rel="noopener">Try free on Apify ($5/mo credit) &rarr;</a>
         <a class="btn btn-secondary" href="https://apify.com/salmon_chaparral/sec-edgar-filings-mcp" target="_blank" rel="noopener">Open on Apify Store</a>
         <a class="btn btn-secondary" href="https://glama.ai/mcp/connectors/io.github.CraftCamp1/sec-edgar-filings-mcp" target="_blank" rel="noopener">Glama Connector</a>
         <a class="btn btn-secondary" href="../templates/sec-edgar-10k-8k-filings-mcp-starter.html">4-Framework Starter</a>
@@ -188,6 +188,81 @@
       <p style="margin-top:12px;"><strong>Synchronous RUN REST API (Bearer Token):</strong></p>
       <div class="endpoint"><code>https://api.apify.com/v2/acts/salmon_chaparral~sec-edgar-filings-mcp/run-sync-get-dataset-items</code></div>
       <p class="note" style="margin-top:12px;"><strong>Pay-Per-Event Pricing:</strong> $0.002-$0.0008 per SEC filing / Form 4 / Form D record, $0.005-$0.002 per XBRL company financial statement bundle.</p>
+    </section>
+
+    <section class="panel" id="api-examples">
+      <h2>Quick Run: Copyable <code>curl</code>, <code>apify call</code>, Node.js &amp; Python</h2>
+      <div class="cfg-meta-row snippet-bar">
+        <h3>curl (Synchronous Dataset Run)</h3>
+        <button type="button" class="cfg-copy-btn" data-copy-target="snippet-curl">Copy curl</button>
+      </div>
+      <pre class="cfg-pre"><code id="snippet-curl">curl -sS -X POST \
+  "https://api.apify.com/v2/acts/salmon_chaparral~sec-edgar-filings-mcp/run-sync-get-dataset-items" \
+  -H "Authorization: Bearer $APIFY_TOKEN" \
+  -H "Content-Type: application/json" \
+  -d '{&quot;mode&quot;:&quot;company_filings&quot;,&quot;tickersOrCiks&quot;:[&quot;AAPL&quot;,&quot;NVDA&quot;],&quot;forms&quot;:[&quot;10-K&quot;,&quot;10-Q&quot;,&quot;8-K&quot;],&quot;maxItems&quot;:15}'</code></pre>
+
+      <div class="cfg-meta-row snippet-bar">
+        <h3>Apify CLI (<code>apify call</code>)</h3>
+        <button type="button" class="cfg-copy-btn" data-copy-target="snippet-apify">Copy apify call</button>
+      </div>
+      <pre class="cfg-pre"><code id="snippet-apify">apify call salmon_chaparral/sec-edgar-filings-mcp --silent --output-dataset \
+  --input='{&quot;mode&quot;:&quot;company_filings&quot;,&quot;tickersOrCiks&quot;:[&quot;AAPL&quot;,&quot;NVDA&quot;],&quot;forms&quot;:[&quot;10-K&quot;,&quot;10-Q&quot;,&quot;8-K&quot;],&quot;maxItems&quot;:15}'</code></pre>
+
+      <div class="cfg-meta-row snippet-bar">
+        <h3>Node.js (&gt;= 20, zero dependencies)</h3>
+        <button type="button" class="cfg-copy-btn" data-copy-target="snippet-node">Copy Node.js</button>
+      </div>
+      <pre class="cfg-pre"><code id="snippet-node">const res = await fetch("https://api.apify.com/v2/acts/salmon_chaparral~sec-edgar-filings-mcp/run-sync-get-dataset-items", {
+  method: "POST",
+  headers: {
+    Authorization: `Bearer ${process.env.APIFY_TOKEN}`,
+    "Content-Type": "application/json",
+  },
+  body: JSON.stringify({
+    &quot;mode&quot;: &quot;company_filings&quot;,
+    &quot;tickersOrCiks&quot;: [
+      &quot;AAPL&quot;,
+      &quot;NVDA&quot;
+    ],
+    &quot;forms&quot;: [
+      &quot;10-K&quot;,
+      &quot;10-Q&quot;,
+      &quot;8-K&quot;
+    ],
+    &quot;maxItems&quot;: 15
+  }),
+});
+const items = await res.json();
+console.log(items.length, items[0]);</code></pre>
+
+      <div class="cfg-meta-row snippet-bar">
+        <h3>Python (<code>requests</code>)</h3>
+        <button type="button" class="cfg-copy-btn" data-copy-target="snippet-python">Copy Python</button>
+      </div>
+      <pre class="cfg-pre"><code id="snippet-python">import os, requests
+
+resp = requests.post(
+    "https://api.apify.com/v2/acts/salmon_chaparral~sec-edgar-filings-mcp/run-sync-get-dataset-items",
+    headers={"Authorization": f"Bearer {os.environ['APIFY_TOKEN']}"},
+    json={
+      &quot;mode&quot;: &quot;company_filings&quot;,
+      &quot;tickersOrCiks&quot;: [
+        &quot;AAPL&quot;,
+        &quot;NVDA&quot;
+      ],
+      &quot;forms&quot;: [
+        &quot;10-K&quot;,
+        &quot;10-Q&quot;,
+        &quot;8-K&quot;
+      ],
+      &quot;maxItems&quot;: 15
+    },
+    timeout=120,
+)
+resp.raise_for_status()
+items = resp.json()
+print(len(items), items[0])</code></pre>
     </section>
 
     <section class="panel" id="tools">
@@ -319,5 +394,6 @@
     <span>Published by <a href="https://github.com/CraftCamp1">CraftCamp1</a> &middot; <a href="../">Hub</a> &middot; <a href="../llms.txt">llms.txt</a> &middot; <a href="../llms-full.txt">llms-full.txt</a> &middot; <a href="../sitemap.xml">sitemap.xml</a> &middot; <a href="https://craftcamp1.github.io/geminineon-jetbrains-plugins/" target="_blank" rel="noopener">GeminiNeon JetBrains Plugins (41)</a></span>
   </footer>
   <script src="../mcp-config.js"></script>
+  <script src="../workflows.js"></script>
 </body>
 </html>

@@ -262,6 +262,15 @@ test('buyer scraper workflow funnel leads README and GitHub Pages with 1-click C
     'substack-podcast-intel': ['substack-podcast-intel-starter.html'],
     'extension-plugin-intel': ['extension-plugin-intel-starter.html'],
   };
+  const upgradedLive7 = new Set([
+    'ats-career-jobs-mcp',
+    'shopify-store-intel',
+    'mobile-app-store-intel',
+    'news-rss-article-mcp',
+    'sec-edgar-filings-mcp',
+    'substack-podcast-intel',
+    'extension-plugin-intel',
+  ]);
   for (const [slug, info] of Object.entries(SERVERS)) {
     assert.match(info.consoleUrl, /^https:\/\/console\.apify\.com\/actors\/[A-Za-z0-9]+\/input$/);
     assert.ok(readme.includes(info.consoleUrl), `README.md missing consoleUrl for ${slug}`);
@@ -270,6 +279,16 @@ test('buyer scraper workflow funnel leads README and GitHub Pages with 1-click C
     assert.ok(llmsFullTxt.includes(info.consoleUrl), `docs/llms-full.txt missing consoleUrl for ${slug}`);
     const serverHtml = readFileSync(join('docs', 'servers', `${slug}.html`), 'utf8');
     assert.ok(serverHtml.includes(info.consoleUrl), `docs/servers/${slug}.html missing consoleUrl`);
+    assert.match(serverHtml, /Try free on Apify \(\$5\/mo credit\)/, `docs/servers/${slug}.html missing Try free on Apify ($5/mo credit) CTA`);
+    if (upgradedLive7.has(slug)) {
+      assert.ok(serverHtml.includes('curl -sS -X POST'), `docs/servers/${slug}.html missing copyable curl snippet`);
+      assert.ok(serverHtml.includes(`apify call salmon_chaparral/${slug}`), `docs/servers/${slug}.html missing copyable apify call snippet`);
+      assert.ok(serverHtml.includes('data-copy-target="snippet-curl"'), `docs/servers/${slug}.html missing curl copy button`);
+      assert.ok(serverHtml.includes('data-copy-target="snippet-apify"'), `docs/servers/${slug}.html missing apify call copy button`);
+      assert.ok(serverHtml.includes('data-copy-target="snippet-node"'), `docs/servers/${slug}.html missing Node.js copy button`);
+      assert.ok(serverHtml.includes('data-copy-target="snippet-python"'), `docs/servers/${slug}.html missing Python copy button`);
+      assert.ok(serverHtml.includes('<script src="../workflows.js"></script>'), `docs/servers/${slug}.html missing workflows.js script`);
+    }
     for (const tplFile of starterMap[slug]) {
       const tplHtml = readFileSync(join('docs', 'templates', tplFile), 'utf8');
       assert.ok(tplHtml.includes(info.consoleUrl), `docs/templates/${tplFile} missing consoleUrl`);
