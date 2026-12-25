@@ -20,6 +20,9 @@
   <meta name="twitter:title" content="Apify Remote MCP Servers (15 Hosted Tools) — Web Intelligence for AI Agents" />
   <meta name="twitter:description" content="15 Official MCP Registry hosted Streamable HTTP MCP servers &amp; pure-HTTP scrapers on Apify for Claude, Cursor, Windsurf, VS Code, Cline, and n8n: ATS Jobs, Domain Enricher, Shopify Store Leads, llms.txt &amp; AI Crawler Checker, YouTube Transcripts, Website to Markdown Crawler, Keyword Autocomplete, and 8 more RUN-mode web-intelligence tools." />
   <meta name="twitter:image" content="https://craftcamp1.github.io/apify-mcp-servers/og-card.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=Instrument+Sans:wght@400;500;600;700&display=swap" />
   <link rel="stylesheet" href="./style.css" />
   <script type="application/ld+json">
 {
@@ -447,91 +450,110 @@
   </script>
 </head>
 <body>
+  <nav class="site-nav" aria-label="Primary">
+    <div class="wrap site-nav-inner">
+      <a class="site-brand" href="./">CraftCamp1 / Apify MCP</a>
+      <div class="nav-links">
+        <a href="#wedge-benchmarks">Benchmarks</a>
+        <a href="#buyer-workflows">Workflows</a>
+        <a href="#config-generator">MCP Config</a>
+        <a href="#servers">Servers</a>
+        <a href="#scraper-actors">Scrapers</a>
+        <a href="#resources">Guides</a>
+        <a href="#faq">FAQ</a>
+        <a href="https://github.com/CraftCamp1/apify-mcp-servers" target="_blank" rel="noopener">GitHub</a>
+      </div>
+    </div>
+  </nav>
+
   <header class="site-header">
     <div class="wrap">
-      <div class="eyebrow">$0 Start &middot; $5/mo Free Apify Credits &middot; 1-Click Console Run &middot; REST API &amp; Streamable HTTP MCP</div>
-      <h1>Web Scrapers &amp; Remote MCP Servers for AI Workflows</h1>
-      <p class="lead">Run pure-HTTP <code>llms.txt</code> &amp; AI crawler audits, live Polymarket/Kalshi odds &amp; orderbooks, and B2B domain contact/DNS/tech enrichment in one click on Apify Console, via copy-paste curl/Node/Python, or connected to Claude, Cursor, Windsurf, VS Code, Cline, and n8n.</p>
+      <h1>Remote MCP Servers &amp; Web Scrapers for AI Agents</h1>
+      <p class="lead">15 pure-HTTP Apify Actors on the Official MCP Registry. Run <code>llms.txt</code> audits, live Polymarket and Kalshi orderbooks, and B2B domain enrichment from Apify Console, REST API, or Claude, Cursor, Windsurf, VS Code, Cline, and n8n.</p>
       <div class="header-actions">
-        <a class="btn btn-primary" href="#wedge-benchmarks">Try free on Apify ($5/mo credit)</a>
-        <a class="btn btn-secondary" href="#config-generator">1-Click MCP Install (6 Clients)</a>
-        <a class="btn btn-secondary" href="https://apify.com/salmon_chaparral" target="_blank" rel="noopener">Browse Apify Store</a>
-        <a class="btn btn-secondary" href="https://github.com/CraftCamp1/apify-mcp-servers" target="_blank" rel="noopener">GitHub Repo</a>
+        <a class="btn btn-primary" href="#config-generator">Configure MCP client</a>
+        <a class="btn btn-secondary" href="#wedge-benchmarks">Try free on Apify ($5/mo credit)</a>
+        <a class="btn btn-ghost" href="https://apify.com/salmon_chaparral" target="_blank" rel="noopener">Apify Store</a>
+        <a class="btn btn-ghost" href="https://github.com/CraftCamp1/apify-mcp-servers" target="_blank" rel="noopener">GitHub repository</a>
+      </div>
+      <div class="hero-facts" aria-label="Platform summary">
+        <div class="hero-fact">
+          <div class="hero-fact-value">15 hosted Actors</div>
+          <div class="hero-fact-label">10 MCP servers and 5 RUN scrapers on <code>mcp.apify.com</code></div>
+        </div>
+        <div class="hero-fact">
+          <div class="hero-fact-value">Pure HTTP, 256 MB RAM</div>
+          <div class="hero-fact-label">No headless browser, no upstream API keys required</div>
+        </div>
+        <div class="hero-fact">
+          <div class="hero-fact-value">$0 start fee</div>
+          <div class="hero-fact-label">Pay-Per-Event on returned results; $5/mo free Apify credits</div>
+        </div>
       </div>
     </div>
   </header>
 
   <main class="wrap">
-    <section class="connect-box" id="wedge-benchmarks" style="margin-top:24px;margin-bottom:20px;" aria-label="Featured Pure-HTTP Actors and Verified Benchmarks">
-      <h2>3 Fastest-Start Actors &mdash; Verified Live Benchmarks (2026-12-07 UTC)</h2>
-      <p class="note" style="margin-bottom:14px;">Launch directly in Apify Console with prefilled defaults &mdash; no credit card required, <strong>$5/mo free Apify credits</strong>, pure HTTP at 256 MB RAM:</p>
+    <section class="section" id="wedge-benchmarks" aria-label="Verified live benchmarks">
+      <div class="section-head">
+        <h2>Verified Live Benchmarks</h2>
+        <span class="note">Measured 2026-12-07 UTC, pure HTTP at 256 MB RAM</span>
+      </div>
+      <p class="section-intro">Launch directly in Apify Console with prefilled defaults. No credit card required for the $5/mo free Apify credit tier.</p>
       <div class="wedge-grid">
-        <div class="wedge-card">
-          <div class="wedge-kicker">Technical SEO &amp; GEO/AEO</div>
-          <div class="wf-card-title">llms.txt &amp; AI Crawler Checker</div>
-          <div class="wedge-bench"><strong>25 AI/dev root domains in 8.3s:</strong> 20/25 valid <code>/llms.txt</code>, 10/25 valid <code>/llms-full.txt</code>, 2/25 HTML soft-404s (<code>linear.app</code>, <code>cursor.com</code>), 1/25 blocks GPTBot/ClaudeBot (<code>figma.com</code>). Avg score 87/100.</div>
-          <p class="note">$4.00/1K pages &middot; <code>salmon_chaparral/seo-llms-auditor</code></p>
-          <a class="btn btn-primary wf-run-btn" href="https://console.apify.com/actors/W564ZQxxanExzD14D/input" target="_blank" rel="noopener">Try free on Apify ($5/mo credit) &rarr;</a>
+        <article class="wedge-card">
+          <div class="wedge-kicker">Technical SEO and AI readiness</div>
+          <h3 class="wf-card-title">llms.txt &amp; AI Crawler Checker</h3>
+          <div class="wedge-bench"><strong>25 AI/dev domains in 8.3s:</strong> 20/25 valid <code>/llms.txt</code>, 10/25 valid <code>/llms-full.txt</code>, 2/25 HTML soft-404s (<code>linear.app</code>, <code>cursor.com</code>), 1/25 blocks GPTBot/ClaudeBot (<code>figma.com</code>). Average score 87/100.</div>
+          <div class="wedge-meta">
+            <span>$4.00 / 1K pages</span>
+            <code>salmon_chaparral/seo-llms-auditor</code>
+          </div>
           <div class="wedge-links">
-            <a href="./servers/seo-llms-auditor.html">Benchmarks &amp; MCP Config</a>
+            <a class="link-primary" href="https://console.apify.com/actors/W564ZQxxanExzD14D/input" target="_blank" rel="noopener">Open in Apify Console</a>
+            <a href="./servers/seo-llms-auditor.html">Docs &amp; MCP</a>
             <a href="https://apify.com/salmon_chaparral/seo-llms-auditor" target="_blank" rel="noopener">Store</a>
           </div>
-        </div>
-        <div class="wedge-card">
-          <div class="wedge-kicker">Prediction Markets &amp; L2 Books</div>
-          <div class="wf-card-title">Polymarket &amp; Kalshi Odds API</div>
-          <div class="wedge-bench"><strong>120 live markets in 2.0s (no API key):</strong> Polymarket top 24h $5.06M (Satoshi BTC 2026 at 4.45% YES, 20 bps L2); Kalshi Speaker HJEF 99.55% YES ($1.71M total, 10 bps L2, $33.0K top book).</div>
-          <p class="note">$1.00/1K markets &middot; <code>salmon_chaparral/prediction-markets-mcp</code></p>
-          <a class="btn btn-primary wf-run-btn" href="https://console.apify.com/actors/SrOg1wbukRC3KGGaz/input" target="_blank" rel="noopener">Try free on Apify ($5/mo credit) &rarr;</a>
+        </article>
+
+        <article class="wedge-card">
+          <div class="wedge-kicker">Prediction markets and orderbooks</div>
+          <h3 class="wf-card-title">Polymarket &amp; Kalshi Odds API</h3>
+          <div class="wedge-bench"><strong>120 live markets in 2.0s:</strong> Polymarket top 24h $5.06M (Satoshi BTC 2026 at 4.45% YES, 20 bps L2); Kalshi Speaker HJEF 99.55% YES ($1.71M total, 10 bps L2, $33.0K top book).</div>
+          <div class="wedge-meta">
+            <span>$1.00 / 1K markets</span>
+            <code>salmon_chaparral/prediction-markets-mcp</code>
+          </div>
           <div class="wedge-links">
-            <a href="./servers/prediction-markets-mcp.html">Benchmarks &amp; MCP Config</a>
+            <a class="link-primary" href="https://console.apify.com/actors/SrOg1wbukRC3KGGaz/input" target="_blank" rel="noopener">Open in Apify Console</a>
+            <a href="./servers/prediction-markets-mcp.html">Docs &amp; MCP</a>
             <a href="https://apify.com/salmon_chaparral/prediction-markets-mcp" target="_blank" rel="noopener">Store</a>
           </div>
-        </div>
-        <div class="wedge-card">
-          <div class="wedge-kicker">B2B Lead &amp; DNS Enrichment</div>
-          <div class="wf-card-title">Domain Contacts, DNS &amp; Tech</div>
-          <div class="wedge-bench"><strong>10 dev-tool domains in 4.0s (30 pages):</strong> 10/10 HTTP 200, 10/10 SPF+DMARC (7 <code>reject</code>, 3 <code>quarantine</code>; avg 97.7/100), 34 tech detections (7/10 Next.js, 5/10 Vercel, 2/10 Astro), 96 social links.</div>
-          <p class="note">$2.50/1K domains &middot; <code>salmon_chaparral/domain-contact-tech-enricher</code></p>
-          <a class="btn btn-primary wf-run-btn" href="https://console.apify.com/actors/ueoAuiJgX2e8HRrfR/input" target="_blank" rel="noopener">Try free on Apify ($5/mo credit) &rarr;</a>
+        </article>
+
+        <article class="wedge-card">
+          <div class="wedge-kicker">B2B domain and DNS enrichment</div>
+          <h3 class="wf-card-title">Domain Contacts, DNS &amp; Tech</h3>
+          <div class="wedge-bench"><strong>10 dev-tool domains in 4.0s (30 pages):</strong> 10/10 HTTP 200, 10/10 SPF+DMARC (7 <code>reject</code>, 3 <code>quarantine</code>, avg 97.7/100), 34 tech detections (7/10 Next.js, 5/10 Vercel, 2/10 Astro), 96 social links.</div>
+          <div class="wedge-meta">
+            <span>$2.50 / 1K domains</span>
+            <code>salmon_chaparral/domain-contact-tech-enricher</code>
+          </div>
           <div class="wedge-links">
-            <a href="./servers/domain-contact-tech-enricher.html">Benchmarks &amp; MCP Config</a>
+            <a class="link-primary" href="https://console.apify.com/actors/ueoAuiJgX2e8HRrfR/input" target="_blank" rel="noopener">Open in Apify Console</a>
+            <a href="./servers/domain-contact-tech-enricher.html">Docs &amp; MCP</a>
             <a href="https://apify.com/salmon_chaparral/domain-contact-tech-enricher" target="_blank" rel="noopener">Store</a>
           </div>
-        </div>
+        </article>
       </div>
     </section>
 
-    <section class="connect-box" id="buyer-workflows" style="margin-top:0;margin-bottom:20px;" aria-label="Buyer Scraper Workflows">
-      <h2>Copy-Paste curl / apify call / MCP / Node / Python Workflows &amp; 1-Click Console Runs</h2>
-      <p class="note" style="margin-bottom:14px;">Switch between workflows and copy ready-to-run <code>curl</code>, <code>apify call</code>, MCP JSON, Node.js, or Python snippets &mdash; or launch in Apify Console with <strong>$5/mo free credits</strong>:</p>
-      <div class="wf-grid">
-        <div class="wf-card">
-          <div class="wf-card-title">SEO &amp; llms.txt Audit</div>
-          <p class="note">GPTBot/ClaudeBot rules, sitemaps &amp; page SEO &middot; $4/1K pages</p>
-          <a class="btn btn-primary wf-run-btn" href="https://console.apify.com/actors/W564ZQxxanExzD14D/input" target="_blank" rel="noopener">Try free on Apify ($5/mo credit) &rarr;</a>
-        </div>
-        <div class="wf-card">
-          <div class="wf-card-title">Polymarket &amp; Kalshi Odds</div>
-          <p class="note">Live YES/NO probs, volume &amp; L2 orderbooks &middot; $1/1K markets</p>
-          <a class="btn btn-primary wf-run-btn" href="https://console.apify.com/actors/SrOg1wbukRC3KGGaz/input" target="_blank" rel="noopener">Try free on Apify ($5/mo credit) &rarr;</a>
-        </div>
-        <div class="wf-card">
-          <div class="wf-card-title">B2B Domain Contacts</div>
-          <p class="note">Emails, phones, DNS MX/SPF/DMARC &amp; 70+ tech &middot; $2.50/1K domains</p>
-          <a class="btn btn-primary wf-run-btn" href="https://console.apify.com/actors/ueoAuiJgX2e8HRrfR/input" target="_blank" rel="noopener">Try free on Apify ($5/mo credit) &rarr;</a>
-        </div>
-        <div class="wf-card">
-          <div class="wf-card-title">ATS Career Jobs</div>
-          <p class="note">Greenhouse, Lever, Ashby &amp; Workable open roles &middot; $1.50/1K jobs</p>
-          <a class="btn btn-primary wf-run-btn" href="https://console.apify.com/actors/aD85ep1wmsQuhOzfv/input" target="_blank" rel="noopener">Try free on Apify ($5/mo credit) &rarr;</a>
-        </div>
-        <div class="wf-card">
-          <div class="wf-card-title">Shopify Store Leads</div>
-          <p class="note">Store emails, socials, catalog prices &amp; 130+ apps &middot; $0.50/1K products</p>
-          <a class="btn btn-primary wf-run-btn" href="https://console.apify.com/actors/BQjxwAVGyzqRGfzzz/input" target="_blank" rel="noopener">Try free on Apify ($5/mo credit) &rarr;</a>
-        </div>
+    <section class="section" id="buyer-workflows" aria-label="Runnable workflow snippets">
+      <div class="section-head">
+        <h2>Copy-Paste Workflows</h2>
+        <span class="note">curl, apify call, MCP config, Node.js, and Python</span>
       </div>
+      <p class="section-intro">Select a workflow and target language to copy a synchronous REST call or MCP client snippet.</p>
       <div class="cfg-widget" data-buyer-workflows>
         <pre class="cfg-pre"><code>curl -sS -X POST "https://api.apify.com/v2/acts/salmon_chaparral~seo-llms-auditor/run-sync-get-dataset-items" \
   -H "Authorization: Bearer $APIFY_TOKEN" -H "Content-Type: application/json" \
@@ -539,395 +561,437 @@
       </div>
     </section>
 
-<!-- MCP-CONFIG-GENERATOR -->
-    <section class="connect-box" id="config-generator" style="margin-top:24px;margin-bottom:8px;" aria-label="Interactive MCP Client Config Generator">
-      <h2>1-Click MCP Client Config Generator (6 Clients + Cursor Deep-Link)</h2>
-      <p class="note" style="margin-bottom:14px;">Pick any hosted server and your AI client below to copy ready-to-paste config or launch 1-click Cursor install — <strong>$0 start with $5/mo free Apify credits</strong>:</p>
+    <!-- MCP-CONFIG-GENERATOR -->
+    <section class="section" id="config-generator" aria-label="MCP client config generator">
+      <div class="section-head">
+        <h2>MCP Client Config Generator</h2>
+        <span class="note">6 clients plus Cursor deep-link</span>
+      </div>
+      <p class="section-intro">Pick any of the 15 Official MCP Registry actors and your client to generate a ready-to-paste Streamable HTTP configuration.</p>
       <div class="cfg-widget" data-mcp-config-generator data-servers="[{&quot;slug&quot;: &quot;ats-career-jobs-mcp&quot;, &quot;title&quot;: &quot;ATS Jobs Scraper &amp; API — Greenhouse, Lever, Ashby &amp; Workable&quot;}, {&quot;slug&quot;: &quot;domain-contact-tech-enricher&quot;, &quot;title&quot;: &quot;Domain Enricher &amp; Email Finder: Leads, DNS &amp; Tech Stack&quot;}, {&quot;slug&quot;: &quot;shopify-store-intel&quot;, &quot;title&quot;: &quot;Shopify Store Leads Scraper: Products, Apps, Emails &amp; API&quot;}, {&quot;slug&quot;: &quot;seo-llms-auditor&quot;, &quot;title&quot;: &quot;llms.txt &amp; AI Crawler Checker: GPTBot, ClaudeBot &amp; SEO Audit&quot;}, {&quot;slug&quot;: &quot;mobile-app-store-intel&quot;, &quot;title&quot;: &quot;App Store Scraper &amp; Google Play API: Reviews, Charts &amp; ASO&quot;}, {&quot;slug&quot;: &quot;news-rss-article-mcp&quot;, &quot;title&quot;: &quot;Google News Scraper &amp; RSS API: Feeds &amp; Articles to Markdown&quot;}, {&quot;slug&quot;: &quot;prediction-markets-mcp&quot;, &quot;title&quot;: &quot;Polymarket &amp; Kalshi Scraper: Prediction Markets Odds &amp; API&quot;}, {&quot;slug&quot;: &quot;sec-edgar-filings-mcp&quot;, &quot;title&quot;: &quot;SEC EDGAR Filings Scraper: 10-K, 8-K, XBRL, Form 4 &amp; Form D&quot;}, {&quot;slug&quot;: &quot;substack-podcast-intel&quot;, &quot;title&quot;: &quot;Substack Scraper &amp; Podcast Scraper: Posts, RSS &amp; Host Emails&quot;}, {&quot;slug&quot;: &quot;extension-plugin-intel&quot;, &quot;title&quot;: &quot;Chrome Web Store Scraper: Extensions, Firefox, VS Code &amp; WP&quot;}, {&quot;slug&quot;: &quot;youtube-transcript-scraper&quot;, &quot;title&quot;: &quot;YouTube Transcript Scraper API: Subtitles, SRT &amp; AI Markdown&quot;}, {&quot;slug&quot;: &quot;website-markdown-rag-crawler&quot;, &quot;title&quot;: &quot;Website to Markdown Crawler: Docs, Sitemaps &amp; LLM RAG&quot;}, {&quot;slug&quot;: &quot;youtube-channel-video-scraper&quot;, &quot;title&quot;: &quot;YouTube Channel Scraper: Videos, Playlists, Views &amp; Stats&quot;}, {&quot;slug&quot;: &quot;google-trends-fast-scraper&quot;, &quot;title&quot;: &quot;Google Trends Scraper: Daily Trending Searches &amp; Keywords&quot;}, {&quot;slug&quot;: &quot;keyword-autocomplete-scraper&quot;, &quot;title&quot;: &quot;Keyword Autocomplete Scraper: Google, YouTube &amp; Amazon SEO&quot;}]"></div>
     </section>
 
-    <section class="server-grid" aria-label="Hosted MCP Servers">
-      <article class="card" id="ats-career-jobs-mcp">
-        <div class="card-top">
-          <h2>ATS Jobs Scraper & API — Greenhouse, Lever, Ashby & Workable</h2>
-          <a href="https://glama.ai/mcp/connectors/io.github.CraftCamp1/ats-career-jobs-mcp" target="_blank" rel="noopener">
-            <img src="https://glama.ai/mcp/connectors/io.github.CraftCamp1/ats-career-jobs-mcp/badges/score.svg" alt="ATS Jobs Scraper &amp; API Glama connector" height="22" />
-          </a>
-        </div>
-        <p>Scrape live open jobs across Greenhouse, Lever, Ashby, Workable, SmartRecruiters, Recruitee &amp; Teamtailor career sites — no API key. $0 start, $1.50/1K jobs.</p>
-        <div class="endpoint"><code>https://mcp.apify.com/?tools=salmon_chaparral/ats-career-jobs-mcp</code></div>
-        <div class="tools"><strong>Tools:</strong> <code>extract_company_jobs</code>, <code>detect_company_ats</code>, <code>search_jobs_across_companies</code></div>
-        <div class="card-links">
-          <a href="https://console.apify.com/actors/aD85ep1wmsQuhOzfv/input" target="_blank" rel="noopener">Try free on Apify ($5/mo credit)</a>
-          <a href="./servers/ats-career-jobs-mcp.html">Full Guide &amp; Configs</a>
-          <a href="https://apify.com/salmon_chaparral/ats-career-jobs-mcp">Apify Store</a>
-          <a href="https://glama.ai/mcp/connectors/io.github.CraftCamp1/ats-career-jobs-mcp">Glama Connector</a>
-        </div>
-      </article>
+    <section class="section" id="servers" aria-label="Hosted MCP servers">
+      <div class="section-head">
+        <h2>Hosted MCP Servers</h2>
+        <span class="note">10 servers on Official MCP Registry</span>
+      </div>
+      <div class="server-grid">
+        <article class="card" id="ats-career-jobs-mcp">
+          <div class="card-top">
+            <h3>ATS Jobs Scraper &amp; API — Greenhouse, Lever, Ashby &amp; Workable</h3>
+            <a href="https://glama.ai/mcp/connectors/io.github.CraftCamp1/ats-career-jobs-mcp" target="_blank" rel="noopener">
+              <img src="https://glama.ai/mcp/connectors/io.github.CraftCamp1/ats-career-jobs-mcp/badges/score.svg" alt="ATS Jobs Scraper &amp; API Glama connector" height="20" />
+            </a>
+          </div>
+          <p>Extract open jobs from Greenhouse, Lever, Ashby, Workable, SmartRecruiters, Recruitee, and Teamtailor career sites with no API key. $0 start, $1.50/1K jobs.</p>
+          <div class="endpoint"><code>https://mcp.apify.com/?tools=salmon_chaparral/ats-career-jobs-mcp</code></div>
+          <div class="tools"><strong>Tools:</strong> <code>extract_company_jobs</code>, <code>detect_company_ats</code>, <code>search_jobs_across_companies</code></div>
+          <div class="card-links">
+            <a href="https://console.apify.com/actors/aD85ep1wmsQuhOzfv/input" target="_blank" rel="noopener">Open in Apify Console</a>
+            <a href="./servers/ats-career-jobs-mcp.html">Guide &amp; configs</a>
+            <a href="https://apify.com/salmon_chaparral/ats-career-jobs-mcp" target="_blank" rel="noopener">Apify Store</a>
+            <a href="https://glama.ai/mcp/connectors/io.github.CraftCamp1/ats-career-jobs-mcp" target="_blank" rel="noopener">Glama</a>
+          </div>
+        </article>
 
-      <article class="card" id="domain-contact-tech-enricher">
-        <div class="card-top">
-          <h2>Domain Enricher &amp; Email Finder: Leads, DNS &amp; Tech Stack</h2>
-          <a href="https://glama.ai/mcp/connectors/io.github.CraftCamp1/domain-contact-tech-enricher" target="_blank" rel="noopener">
-            <img src="https://glama.ai/mcp/connectors/io.github.CraftCamp1/domain-contact-tech-enricher/badges/score.svg" alt="Domain Enricher and Contact Scraper MCP Glama connector" height="22" />
-          </a>
-        </div>
-        <p>Bulk domain enrichment: extract B2B emails, phones, social links, DNS MX/SPF/DMARC deliverability hygiene &amp; 70+ tech stack signals — no API key. $0 start, $2.50/1K domains.</p>
-        <div class="endpoint"><code>https://mcp.apify.com/?tools=salmon_chaparral/domain-contact-tech-enricher</code></div>
-        <div class="tools"><strong>Tools:</strong> <code>enrich_domain</code>, <code>verify_email_hygiene</code>, <code>detect_tech_stack</code></div>
-        <div class="card-links">
-          <a href="https://console.apify.com/actors/ueoAuiJgX2e8HRrfR/input" target="_blank" rel="noopener">Try free on Apify ($5/mo credit)</a>
-          <a href="./servers/domain-contact-tech-enricher.html">Full Guide &amp; Configs</a>
-          <a href="https://apify.com/salmon_chaparral/domain-contact-tech-enricher">Apify Store</a>
-          <a href="https://glama.ai/mcp/connectors/io.github.CraftCamp1/domain-contact-tech-enricher">Glama Connector</a>
-        </div>
-      </article>
+        <article class="card" id="domain-contact-tech-enricher">
+          <div class="card-top">
+            <h3>Domain Enricher &amp; Email Finder: Leads, DNS &amp; Tech Stack</h3>
+            <a href="https://glama.ai/mcp/connectors/io.github.CraftCamp1/domain-contact-tech-enricher" target="_blank" rel="noopener">
+              <img src="https://glama.ai/mcp/connectors/io.github.CraftCamp1/domain-contact-tech-enricher/badges/score.svg" alt="Domain Enricher and Contact Scraper MCP Glama connector" height="20" />
+            </a>
+          </div>
+          <p>Bulk domain enrichment for B2B emails, phones, social links, DNS MX/SPF/DMARC deliverability hygiene, and 70+ tech stack signals. $0 start, $2.50/1K domains.</p>
+          <div class="endpoint"><code>https://mcp.apify.com/?tools=salmon_chaparral/domain-contact-tech-enricher</code></div>
+          <div class="tools"><strong>Tools:</strong> <code>enrich_domain</code>, <code>verify_email_hygiene</code>, <code>detect_tech_stack</code></div>
+          <div class="card-links">
+            <a href="https://console.apify.com/actors/ueoAuiJgX2e8HRrfR/input" target="_blank" rel="noopener">Open in Apify Console</a>
+            <a href="./servers/domain-contact-tech-enricher.html">Guide &amp; configs</a>
+            <a href="https://apify.com/salmon_chaparral/domain-contact-tech-enricher" target="_blank" rel="noopener">Apify Store</a>
+            <a href="https://glama.ai/mcp/connectors/io.github.CraftCamp1/domain-contact-tech-enricher" target="_blank" rel="noopener">Glama</a>
+          </div>
+        </article>
 
-      <article class="card" id="shopify-store-intel">
-        <div class="card-top">
-          <h2>Shopify Store Leads Scraper: Products, Apps, Emails &amp; API</h2>
-          <a href="https://glama.ai/mcp/connectors/io.github.CraftCamp1/shopify-store-intel" target="_blank" rel="noopener">
-            <img src="https://glama.ai/mcp/connectors/io.github.CraftCamp1/shopify-store-intel/badges/score.svg" alt="Shopify Store Scraper MCP Glama connector" height="22" />
-          </a>
-        </div>
-        <p>Scrape any Shopify store: extract product catalogs, variant prices, inventory, store contact emails &amp; detect 130+ apps and pixels — no API key. $0 start, $0.50/1K products.</p>
-        <div class="endpoint"><code>https://mcp.apify.com/?tools=salmon_chaparral/shopify-store-intel</code></div>
-        <div class="tools"><strong>Tools:</strong> <code>profile_shopify_store</code>, <code>detect_shopify_apps</code>, <code>extract_shopify_products</code></div>
-        <div class="card-links">
-          <a href="https://console.apify.com/actors/BQjxwAVGyzqRGfzzz/input" target="_blank" rel="noopener">Try free on Apify ($5/mo credit)</a>
-          <a href="./servers/shopify-store-intel.html">Full Guide &amp; Configs</a>
-          <a href="https://apify.com/salmon_chaparral/shopify-store-intel">Apify Store</a>
-          <a href="https://glama.ai/mcp/connectors/io.github.CraftCamp1/shopify-store-intel">Glama Connector</a>
-        </div>
-      </article>
+        <article class="card" id="shopify-store-intel">
+          <div class="card-top">
+            <h3>Shopify Store Leads Scraper: Products, Apps, Emails &amp; API</h3>
+            <a href="https://glama.ai/mcp/connectors/io.github.CraftCamp1/shopify-store-intel" target="_blank" rel="noopener">
+              <img src="https://glama.ai/mcp/connectors/io.github.CraftCamp1/shopify-store-intel/badges/score.svg" alt="Shopify Store Scraper MCP Glama connector" height="20" />
+            </a>
+          </div>
+          <p>Extract Shopify product catalogs, variant prices, inventory, store contact emails, and detect 130+ installed apps and pixels. $0 start, $0.50/1K products.</p>
+          <div class="endpoint"><code>https://mcp.apify.com/?tools=salmon_chaparral/shopify-store-intel</code></div>
+          <div class="tools"><strong>Tools:</strong> <code>profile_shopify_store</code>, <code>detect_shopify_apps</code>, <code>extract_shopify_products</code></div>
+          <div class="card-links">
+            <a href="https://console.apify.com/actors/BQjxwAVGyzqRGfzzz/input" target="_blank" rel="noopener">Open in Apify Console</a>
+            <a href="./servers/shopify-store-intel.html">Guide &amp; configs</a>
+            <a href="https://apify.com/salmon_chaparral/shopify-store-intel" target="_blank" rel="noopener">Apify Store</a>
+            <a href="https://glama.ai/mcp/connectors/io.github.CraftCamp1/shopify-store-intel" target="_blank" rel="noopener">Glama</a>
+          </div>
+        </article>
 
-      <article class="card" id="seo-llms-auditor">
-        <div class="card-top">
-          <h2>llms.txt &amp; AI Crawler Checker: GPTBot, ClaudeBot &amp; SEO Audit</h2>
-          <a href="https://glama.ai/mcp/connectors/io.github.CraftCamp1/seo-llms-auditor" target="_blank" rel="noopener">
-            <img src="https://glama.ai/mcp/connectors/io.github.CraftCamp1/seo-llms-auditor/badges/score.svg" alt="llms.txt and AI Crawler Checker MCP Glama connector" height="22" />
-          </a>
-        </div>
-        <p>Bulk-audit <code>llms.txt</code>, <code>llms-full.txt</code>, <code>robots.txt</code> AI crawlers (GPTBot, ClaudeBot, PerplexityBot), XML sitemaps, schema &amp; GEO/AEO readiness — no API key. $0 start, $4/1K pages.</p>
-        <div class="endpoint"><code>https://mcp.apify.com/?tools=salmon_chaparral/seo-llms-auditor</code></div>
-        <div class="tools"><strong>Tools:</strong> <code>audit_page_seo</code>, <code>audit_ai_readiness</code>, <code>extract_sitemap_urls</code></div>
-        <div class="card-links">
-          <a href="https://console.apify.com/actors/W564ZQxxanExzD14D/input" target="_blank" rel="noopener">Try free on Apify ($5/mo credit)</a>
-          <a href="./servers/seo-llms-auditor.html">Full Guide &amp; Configs</a>
-          <a href="https://apify.com/salmon_chaparral/seo-llms-auditor">Apify Store</a>
-          <a href="https://glama.ai/mcp/connectors/io.github.CraftCamp1/seo-llms-auditor">Glama Connector</a>
-        </div>
-      </article>
+        <article class="card" id="seo-llms-auditor">
+          <div class="card-top">
+            <h3>llms.txt &amp; AI Crawler Checker: GPTBot, ClaudeBot &amp; SEO Audit</h3>
+            <a href="https://glama.ai/mcp/connectors/io.github.CraftCamp1/seo-llms-auditor" target="_blank" rel="noopener">
+              <img src="https://glama.ai/mcp/connectors/io.github.CraftCamp1/seo-llms-auditor/badges/score.svg" alt="llms.txt and AI Crawler Checker MCP Glama connector" height="20" />
+            </a>
+          </div>
+          <p>Audit <code>llms.txt</code>, <code>llms-full.txt</code>, <code>robots.txt</code> AI crawler rules (GPTBot, ClaudeBot, PerplexityBot), XML sitemaps, and structured schema. $0 start, $4/1K pages.</p>
+          <div class="endpoint"><code>https://mcp.apify.com/?tools=salmon_chaparral/seo-llms-auditor</code></div>
+          <div class="tools"><strong>Tools:</strong> <code>audit_page_seo</code>, <code>audit_ai_readiness</code>, <code>extract_sitemap_urls</code></div>
+          <div class="card-links">
+            <a href="https://console.apify.com/actors/W564ZQxxanExzD14D/input" target="_blank" rel="noopener">Open in Apify Console</a>
+            <a href="./servers/seo-llms-auditor.html">Guide &amp; configs</a>
+            <a href="https://apify.com/salmon_chaparral/seo-llms-auditor" target="_blank" rel="noopener">Apify Store</a>
+            <a href="https://glama.ai/mcp/connectors/io.github.CraftCamp1/seo-llms-auditor" target="_blank" rel="noopener">Glama</a>
+          </div>
+        </article>
 
-      <article class="card" id="mobile-app-store-intel">
-        <div class="card-top">
-          <h2>App Store Scraper &amp; Google Play API: Reviews, Charts &amp; ASO</h2>
-          <a href="https://glama.ai/mcp/connectors/io.github.CraftCamp1/mobile-app-store-intel" target="_blank" rel="noopener">
-            <img src="https://glama.ai/mcp/connectors/io.github.CraftCamp1/mobile-app-store-intel/badges/score.svg" alt="App Store and Google Play Scraper MCP Glama connector" height="22" />
-          </a>
-        </div>
-        <p>Scrape Apple App Store &amp; Google Play iOS/Android apps, ASO keyword rankings, top charts, ratings &amp; user reviews — no API key. $0 start, $0.20/1K reviews.</p>
-        <div class="endpoint"><code>https://mcp.apify.com/?tools=salmon_chaparral/mobile-app-store-intel</code></div>
-        <div class="tools"><strong>Tools:</strong> <code>search_mobile_apps</code>, <code>get_app_profile</code>, <code>get_app_reviews</code>, <code>get_app_store_charts</code></div>
-        <div class="card-links">
-          <a href="https://console.apify.com/actors/Btx9uMGL3PJlYNTKj/input" target="_blank" rel="noopener">Try free on Apify ($5/mo credit)</a>
-          <a href="./servers/mobile-app-store-intel.html">Full Guide &amp; Configs</a>
-          <a href="https://apify.com/salmon_chaparral/mobile-app-store-intel">Apify Store</a>
-          <a href="https://glama.ai/mcp/connectors/io.github.CraftCamp1/mobile-app-store-intel">Glama Connector</a>
-        </div>
-      </article>
+        <article class="card" id="mobile-app-store-intel">
+          <div class="card-top">
+            <h3>App Store Scraper &amp; Google Play API: Reviews, Charts &amp; ASO</h3>
+            <a href="https://glama.ai/mcp/connectors/io.github.CraftCamp1/mobile-app-store-intel" target="_blank" rel="noopener">
+              <img src="https://glama.ai/mcp/connectors/io.github.CraftCamp1/mobile-app-store-intel/badges/score.svg" alt="App Store and Google Play Scraper MCP Glama connector" height="20" />
+            </a>
+          </div>
+          <p>Query Apple App Store and Google Play app metadata, ASO keyword rankings, top charts, ratings, and user reviews. $0 start, $0.20/1K reviews.</p>
+          <div class="endpoint"><code>https://mcp.apify.com/?tools=salmon_chaparral/mobile-app-store-intel</code></div>
+          <div class="tools"><strong>Tools:</strong> <code>search_mobile_apps</code>, <code>get_app_profile</code>, <code>get_app_reviews</code>, <code>get_app_store_charts</code></div>
+          <div class="card-links">
+            <a href="https://console.apify.com/actors/Btx9uMGL3PJlYNTKj/input" target="_blank" rel="noopener">Open in Apify Console</a>
+            <a href="./servers/mobile-app-store-intel.html">Guide &amp; configs</a>
+            <a href="https://apify.com/salmon_chaparral/mobile-app-store-intel" target="_blank" rel="noopener">Apify Store</a>
+            <a href="https://glama.ai/mcp/connectors/io.github.CraftCamp1/mobile-app-store-intel" target="_blank" rel="noopener">Glama</a>
+          </div>
+        </article>
 
-      <article class="card" id="news-rss-article-mcp">
-        <div class="card-top">
-          <h2>Google News Scraper &amp; RSS API: Feeds &amp; Articles to Markdown</h2>
-          <a href="https://glama.ai/mcp/connectors/io.github.CraftCamp1/news-rss-article-mcp" target="_blank" rel="noopener">
-            <img src="https://glama.ai/mcp/connectors/io.github.CraftCamp1/news-rss-article-mcp/badges/score.svg" alt="Google News and RSS Feed Scraper MCP Glama connector" height="22" />
-          </a>
-        </div>
-        <p>Scrape Google News by keyword, aggregate RSS/Atom/JSON feeds, search Hacker News &amp; extract full Markdown article bodies — no API key. $0 start, $0.50/1K items.</p>
-        <div class="endpoint"><code>https://mcp.apify.com/?tools=salmon_chaparral/news-rss-article-mcp</code></div>
-        <div class="tools"><strong>Tools:</strong> <code>search_google_news</code>, <code>read_rss_feeds</code>, <code>search_hacker_news</code>, <code>extract_article_markdown</code></div>
-        <div class="card-links">
-          <a href="https://console.apify.com/actors/oBbjL4OeFidiDIYZQ/input" target="_blank" rel="noopener">Try free on Apify ($5/mo credit)</a>
-          <a href="./servers/news-rss-article-mcp.html">Full Guide &amp; Configs</a>
-          <a href="https://apify.com/salmon_chaparral/news-rss-article-mcp">Apify Store</a>
-          <a href="https://glama.ai/mcp/connectors/io.github.CraftCamp1/news-rss-article-mcp">Glama Connector</a>
-        </div>
-      </article>
+        <article class="card" id="news-rss-article-mcp">
+          <div class="card-top">
+            <h3>Google News Scraper &amp; RSS API: Feeds &amp; Articles to Markdown</h3>
+            <a href="https://glama.ai/mcp/connectors/io.github.CraftCamp1/news-rss-article-mcp" target="_blank" rel="noopener">
+              <img src="https://glama.ai/mcp/connectors/io.github.CraftCamp1/news-rss-article-mcp/badges/score.svg" alt="Google News and RSS Feed Scraper MCP Glama connector" height="20" />
+            </a>
+          </div>
+          <p>Search Google News by keyword, read RSS/Atom/JSON feeds, query Hacker News, and extract full Markdown article bodies. $0 start, $0.50/1K items.</p>
+          <div class="endpoint"><code>https://mcp.apify.com/?tools=salmon_chaparral/news-rss-article-mcp</code></div>
+          <div class="tools"><strong>Tools:</strong> <code>search_google_news</code>, <code>read_rss_feeds</code>, <code>search_hacker_news</code>, <code>extract_article_markdown</code></div>
+          <div class="card-links">
+            <a href="https://console.apify.com/actors/oBbjL4OeFidiDIYZQ/input" target="_blank" rel="noopener">Open in Apify Console</a>
+            <a href="./servers/news-rss-article-mcp.html">Guide &amp; configs</a>
+            <a href="https://apify.com/salmon_chaparral/news-rss-article-mcp" target="_blank" rel="noopener">Apify Store</a>
+            <a href="https://glama.ai/mcp/connectors/io.github.CraftCamp1/news-rss-article-mcp" target="_blank" rel="noopener">Glama</a>
+          </div>
+        </article>
 
-      <article class="card" id="prediction-markets-mcp">
-        <div class="card-top">
-          <h2>Polymarket &amp; Kalshi Scraper: Prediction Markets Odds &amp; API</h2>
-          <a href="https://glama.ai/mcp/connectors/io.github.CraftCamp1/prediction-markets-mcp" target="_blank" rel="noopener">
-            <img src="https://glama.ai/mcp/connectors/io.github.CraftCamp1/prediction-markets-mcp/badges/score.svg" alt="Polymarket and Kalshi Prediction Market Scraper MCP Glama connector" height="22" />
-          </a>
-        </div>
-        <p>Scrape live Polymarket, Kalshi, Manifold &amp; Metaculus prediction market odds, L2 orderbooks, volume &amp; arbitrage spreads — no login or API key. $0 start, $1/1K markets.</p>
-        <div class="endpoint"><code>https://mcp.apify.com/?tools=salmon_chaparral/prediction-markets-mcp</code></div>
-        <div class="tools"><strong>Tools:</strong> <code>search_prediction_markets</code>, <code>get_market_orderbook</code>, <code>compare_cross_venue_odds</code>, <code>get_top_movers_and_volume</code></div>
-        <div class="card-links">
-          <a href="https://console.apify.com/actors/SrOg1wbukRC3KGGaz/input" target="_blank" rel="noopener">Try free on Apify ($5/mo credit)</a>
-          <a href="./servers/prediction-markets-mcp.html">Full Guide &amp; Configs</a>
-          <a href="https://apify.com/salmon_chaparral/prediction-markets-mcp">Apify Store</a>
-          <a href="https://glama.ai/mcp/connectors/io.github.CraftCamp1/prediction-markets-mcp">Glama Connector</a>
-        </div>
-      </article>
+        <article class="card" id="prediction-markets-mcp">
+          <div class="card-top">
+            <h3>Polymarket &amp; Kalshi Scraper: Prediction Markets Odds &amp; API</h3>
+            <a href="https://glama.ai/mcp/connectors/io.github.CraftCamp1/prediction-markets-mcp" target="_blank" rel="noopener">
+              <img src="https://glama.ai/mcp/connectors/io.github.CraftCamp1/prediction-markets-mcp/badges/score.svg" alt="Polymarket and Kalshi Prediction Market Scraper MCP Glama connector" height="20" />
+            </a>
+          </div>
+          <p>Read live Polymarket, Kalshi, Manifold, and Metaculus prediction market odds, L2 orderbooks, volume, and cross-venue spreads. $0 start, $1/1K markets.</p>
+          <div class="endpoint"><code>https://mcp.apify.com/?tools=salmon_chaparral/prediction-markets-mcp</code></div>
+          <div class="tools"><strong>Tools:</strong> <code>search_prediction_markets</code>, <code>get_market_orderbook</code>, <code>compare_cross_venue_odds</code>, <code>get_top_movers_and_volume</code></div>
+          <div class="card-links">
+            <a href="https://console.apify.com/actors/SrOg1wbukRC3KGGaz/input" target="_blank" rel="noopener">Open in Apify Console</a>
+            <a href="./servers/prediction-markets-mcp.html">Guide &amp; configs</a>
+            <a href="https://apify.com/salmon_chaparral/prediction-markets-mcp" target="_blank" rel="noopener">Apify Store</a>
+            <a href="https://glama.ai/mcp/connectors/io.github.CraftCamp1/prediction-markets-mcp" target="_blank" rel="noopener">Glama</a>
+          </div>
+        </article>
 
-      <article class="card" id="sec-edgar-filings-mcp">
-        <div class="card-top">
-          <h2>SEC EDGAR Filings Scraper: 10-K, 8-K, XBRL, Form 4 &amp; Form D</h2>
-          <a href="https://glama.ai/mcp/connectors/io.github.CraftCamp1/sec-edgar-filings-mcp" target="_blank" rel="noopener">
-            <img src="https://glama.ai/mcp/connectors/io.github.CraftCamp1/sec-edgar-filings-mcp/badges/score.svg" alt="SEC EDGAR Filings Scraper MCP Glama connector" height="22" />
-          </a>
-        </div>
-        <p>Scrape official SEC EDGAR 10-K/10-Q/8-K filings, normalized XBRL financials, Form 4 insider trades &amp; Form D funding leads — no API key. $0 start, $2/1K filings.</p>
-        <div class="endpoint"><code>https://mcp.apify.com/?tools=salmon_chaparral/sec-edgar-filings-mcp</code></div>
-        <div class="tools"><strong>Tools:</strong> <code>get_company_filings</code>, <code>get_xbrl_financials</code>, <code>get_insider_form4_trades</code>, <code>search_formd_funding</code>, <code>search_sec_filings_fulltext</code></div>
-        <div class="card-links">
-          <a href="https://console.apify.com/actors/MUnpYGUk252SXAgrV/input" target="_blank" rel="noopener">Try free on Apify ($5/mo credit)</a>
-          <a href="./servers/sec-edgar-filings-mcp.html">Full Guide &amp; Configs</a>
-          <a href="https://apify.com/salmon_chaparral/sec-edgar-filings-mcp">Apify Store</a>
-          <a href="https://glama.ai/mcp/connectors/io.github.CraftCamp1/sec-edgar-filings-mcp">Glama Connector</a>
-        </div>
-      </article>
+        <article class="card" id="sec-edgar-filings-mcp">
+          <div class="card-top">
+            <h3>SEC EDGAR Filings Scraper: 10-K, 8-K, XBRL, Form 4 &amp; Form D</h3>
+            <a href="https://glama.ai/mcp/connectors/io.github.CraftCamp1/sec-edgar-filings-mcp" target="_blank" rel="noopener">
+              <img src="https://glama.ai/mcp/connectors/io.github.CraftCamp1/sec-edgar-filings-mcp/badges/score.svg" alt="SEC EDGAR Filings Scraper MCP Glama connector" height="20" />
+            </a>
+          </div>
+          <p>Fetch SEC EDGAR 10-K/10-Q/8-K filings, normalized XBRL financial statements, Form 4 insider trades, and Form D funding records. $0 start, $2/1K filings.</p>
+          <div class="endpoint"><code>https://mcp.apify.com/?tools=salmon_chaparral/sec-edgar-filings-mcp</code></div>
+          <div class="tools"><strong>Tools:</strong> <code>get_company_filings</code>, <code>get_xbrl_financials</code>, <code>get_insider_form4_trades</code>, <code>search_formd_funding</code>, <code>search_sec_filings_fulltext</code></div>
+          <div class="card-links">
+            <a href="https://console.apify.com/actors/MUnpYGUk252SXAgrV/input" target="_blank" rel="noopener">Open in Apify Console</a>
+            <a href="./servers/sec-edgar-filings-mcp.html">Guide &amp; configs</a>
+            <a href="https://apify.com/salmon_chaparral/sec-edgar-filings-mcp" target="_blank" rel="noopener">Apify Store</a>
+            <a href="https://glama.ai/mcp/connectors/io.github.CraftCamp1/sec-edgar-filings-mcp" target="_blank" rel="noopener">Glama</a>
+          </div>
+        </article>
 
-      <article class="card" id="substack-podcast-intel">
-        <div class="card-top">
-          <h2>Substack Scraper &amp; Podcast Scraper: Posts, RSS &amp; Host Emails</h2>
-          <a href="https://glama.ai/mcp/connectors/io.github.CraftCamp1/substack-podcast-intel" target="_blank" rel="noopener">
-            <img src="https://glama.ai/mcp/connectors/io.github.CraftCamp1/substack-podcast-intel/badges/score.svg" alt="Substack Scraper and Apple Podcasts MCP Glama connector" height="22" />
-          </a>
-        </div>
-        <p>Scrape Substack newsletters &amp; full posts plus Apple Podcasts top charts, reviews, RSS episodes &amp; verified host contact emails — no API key. $0 start, $0.80/1K posts.</p>
-        <div class="endpoint"><code>https://mcp.apify.com/?tools=salmon_chaparral/substack-podcast-intel</code></div>
-        <div class="tools"><strong>Tools:</strong> <code>search_substack_publications</code>, <code>get_substack_posts</code>, <code>search_podcasts_with_contacts</code>, <code>get_podcast_reviews_and_charts</code></div>
-        <div class="card-links">
-          <a href="https://console.apify.com/actors/RbxjFNTfSaP4g1bPA/input" target="_blank" rel="noopener">Try free on Apify ($5/mo credit)</a>
-          <a href="./servers/substack-podcast-intel.html">Full Guide &amp; Configs</a>
-          <a href="https://apify.com/salmon_chaparral/substack-podcast-intel">Apify Store</a>
-          <a href="https://glama.ai/mcp/connectors/io.github.CraftCamp1/substack-podcast-intel">Glama Connector</a>
-        </div>
-      </article>
+        <article class="card" id="substack-podcast-intel">
+          <div class="card-top">
+            <h3>Substack Scraper &amp; Podcast Scraper: Posts, RSS &amp; Host Emails</h3>
+            <a href="https://glama.ai/mcp/connectors/io.github.CraftCamp1/substack-podcast-intel" target="_blank" rel="noopener">
+              <img src="https://glama.ai/mcp/connectors/io.github.CraftCamp1/substack-podcast-intel/badges/score.svg" alt="Substack Scraper and Apple Podcasts MCP Glama connector" height="20" />
+            </a>
+          </div>
+          <p>Extract Substack newsletters and full posts alongside Apple Podcasts charts, reviews, RSS episodes, and host contact emails. $0 start, $0.80/1K posts.</p>
+          <div class="endpoint"><code>https://mcp.apify.com/?tools=salmon_chaparral/substack-podcast-intel</code></div>
+          <div class="tools"><strong>Tools:</strong> <code>search_substack_publications</code>, <code>get_substack_posts</code>, <code>search_podcasts_with_contacts</code>, <code>get_podcast_reviews_and_charts</code></div>
+          <div class="card-links">
+            <a href="https://console.apify.com/actors/RbxjFNTfSaP4g1bPA/input" target="_blank" rel="noopener">Open in Apify Console</a>
+            <a href="./servers/substack-podcast-intel.html">Guide &amp; configs</a>
+            <a href="https://apify.com/salmon_chaparral/substack-podcast-intel" target="_blank" rel="noopener">Apify Store</a>
+            <a href="https://glama.ai/mcp/connectors/io.github.CraftCamp1/substack-podcast-intel" target="_blank" rel="noopener">Glama</a>
+          </div>
+        </article>
 
-      <article class="card" id="extension-plugin-intel">
-        <div class="card-top">
-          <h2>Chrome Web Store Scraper: Extensions, Firefox, VS Code &amp; WP</h2>
-          <a href="https://glama.ai/mcp/connectors/io.github.CraftCamp1/extension-plugin-intel" target="_blank" rel="noopener">
-            <img src="https://glama.ai/mcp/connectors/io.github.CraftCamp1/extension-plugin-intel/badges/score.svg" alt="Chrome Extension Scraper MCP Glama connector" height="22" />
-          </a>
-        </div>
-        <p>Scrape Chrome Web Store extensions, Firefox Add-ons, VS Code Marketplace &amp; WordPress.org plugins: installs, ratings, versions &amp; reviews — no API key. $0 start, $0.30/1K reviews.</p>
-        <div class="endpoint"><code>https://mcp.apify.com/?tools=salmon_chaparral/extension-plugin-intel</code></div>
-        <div class="tools"><strong>Tools:</strong> <code>search_extensions_plugins</code>, <code>get_extension_details</code>, <code>get_extension_reviews</code>, <code>compare_niche_opportunities</code></div>
-        <div class="card-links">
-          <a href="https://console.apify.com/actors/lqy7ad8dPDMPsAHWm/input" target="_blank" rel="noopener">Try free on Apify ($5/mo credit)</a>
-          <a href="./servers/extension-plugin-intel.html">Full Guide &amp; Configs</a>
-          <a href="https://apify.com/salmon_chaparral/extension-plugin-intel">Apify Store</a>
-          <a href="https://glama.ai/mcp/connectors/io.github.CraftCamp1/extension-plugin-intel">Glama Connector</a>
-        </div>
-      </article>
+        <article class="card" id="extension-plugin-intel">
+          <div class="card-top">
+            <h3>Chrome Web Store Scraper: Extensions, Firefox, VS Code &amp; WP</h3>
+            <a href="https://glama.ai/mcp/connectors/io.github.CraftCamp1/extension-plugin-intel" target="_blank" rel="noopener">
+              <img src="https://glama.ai/mcp/connectors/io.github.CraftCamp1/extension-plugin-intel/badges/score.svg" alt="Chrome Extension Scraper MCP Glama connector" height="20" />
+            </a>
+          </div>
+          <p>Extract installs, ratings, versions, and reviews across Chrome Web Store, Firefox Add-ons, VS Code Marketplace, and WordPress.org plugins. $0 start, $0.30/1K reviews.</p>
+          <div class="endpoint"><code>https://mcp.apify.com/?tools=salmon_chaparral/extension-plugin-intel</code></div>
+          <div class="tools"><strong>Tools:</strong> <code>search_extensions_plugins</code>, <code>get_extension_details</code>, <code>get_extension_reviews</code>, <code>compare_niche_opportunities</code></div>
+          <div class="card-links">
+            <a href="https://console.apify.com/actors/lqy7ad8dPDMPsAHWm/input" target="_blank" rel="noopener">Open in Apify Console</a>
+            <a href="./servers/extension-plugin-intel.html">Guide &amp; configs</a>
+            <a href="https://apify.com/salmon_chaparral/extension-plugin-intel" target="_blank" rel="noopener">Apify Store</a>
+            <a href="https://glama.ai/mcp/connectors/io.github.CraftCamp1/extension-plugin-intel" target="_blank" rel="noopener">Glama</a>
+          </div>
+        </article>
+      </div>
     </section>
 
     <!-- PURE-HTTP-SCRAPER-ACTORS-START -->
-    <section class="connect-box" id="scraper-actors" aria-label="Pure-HTTP Apify Store Scrapers and Saved Tasks" style="margin-bottom:0;">
-      <h2>Pure-HTTP Apify Store Scrapers, Hosted MCP &amp; Public Saved Tasks (5 Actors &middot; 14 Saved Tasks)</h2>
-      <p class="note">Dedicated pure-HTTP Apify RUN scrapers (<code>usesStandbyMode: false</code>, 256 MB RAM, zero headless browser) for YouTube transcripts, website-to-Markdown RAG crawling, YouTube channel/playlist metadata, Google Trends velocity, and multi-engine autocomplete keywords. All <strong>5/5</strong> are registered on the <strong>Official MCP Registry</strong> (<code>io.github.CraftCamp1/*</code>) via RUN-mode Hosted MCP (<code>https://mcp.apify.com/?tools=salmon_chaparral/&lt;slug&gt;</code>), and also support 1-click Apify Console, pre-configured public Saved Tasks, and synchronous REST API (<code>run-sync-get-dataset-items</code>) &mdash; <strong>$0 start fee with tiered PPE pricing &amp; $5/mo free Apify credits</strong>.</p>
-    </section>
+    <section class="section" id="scraper-actors" aria-label="Pure-HTTP Apify Store scrapers">
+      <div class="section-head">
+        <h2>Pure-HTTP Apify Store Scrapers</h2>
+        <span class="note">5 RUN actors and 14 public Saved Tasks</span>
+      </div>
+      <p class="section-intro">Dedicated RUN-mode scrapers (<code>usesStandbyMode: false</code>, 256 MB RAM) published on the Official MCP Registry (<code>io.github.CraftCamp1/*</code>). Each supports Hosted MCP, Apify Console, pre-configured public Saved Tasks, and synchronous REST via <code>run-sync-get-dataset-items</code>.</p>
 
-    <section class="server-grid" aria-label="Pure-HTTP Apify Store Scraper Actors">
-      <article class="card" id="youtube-transcript-scraper">
-        <div class="card-top">
-          <h2>YouTube Transcript Scraper API: Subtitles, SRT &amp; AI Markdown</h2>
-          <span class="wf-badge">RUN Actor &middot; Hosted MCP &amp; REST</span>
-        </div>
-        <p>YouTube transcript scraper for manual or auto-generated captions, timestamped segments, SRT subtitles &amp; RAG Markdown chunks from video URLs, Shorts &amp; IDs — no YouTube API key or browser. Export JSON, CSV or SRT. $0 start, from $1/1K transcripts ($2 &rarr; $1/1K tiered PPE); failed videos never charged.</p>
-        <div class="endpoint"><code>https://mcp.apify.com/?tools=salmon_chaparral/youtube-transcript-scraper</code></div>
-        <div class="tools"><strong>Official Registry:</strong> <code>io.github.CraftCamp1/youtube-transcript-scraper</code> &middot; <strong>REST:</strong> <code>run-sync-get-dataset-items</code></div>
-        <div class="tools"><strong>Public Saved Tasks (2):</strong>
-          <ul class="task-list" style="margin-top:6px;">
-            <li><a href="https://apify.com/salmon_chaparral/youtube-transcript-scraper/examples/youtube-video-transcript-rag-markdown" target="_blank" rel="noopener">YouTube Transcript to Clean AI Markdown &amp; RAG Chunks API</a></li>
-            <li><a href="https://apify.com/salmon_chaparral/youtube-transcript-scraper/examples/youtube-bulk-srt-subtitles-extractor" target="_blank" rel="noopener">Bulk YouTube SRT Subtitles &amp; Timed Captions Scraper API</a></li>
-          </ul>
-        </div>
-        <div class="card-links">
-          <a href="https://console.apify.com/actors/CAXlffv2WMpuUDgdM/input" target="_blank" rel="noopener">Try free on Apify ($5/mo credit)</a>
-          <a href="./actors/youtube-transcript-scraper.html">Full Docs &amp; API</a>
-          <a href="https://apify.com/salmon_chaparral/youtube-transcript-scraper" target="_blank" rel="noopener">Apify Store</a>
-        </div>
-      </article>
+      <div class="server-grid">
+        <article class="card" id="youtube-transcript-scraper">
+          <div class="card-top">
+            <h3>YouTube Transcript Scraper API: Subtitles, SRT &amp; AI Markdown</h3>
+          </div>
+          <p>Extract manual or auto-generated captions, timestamped segments, SRT subtitles, and RAG Markdown chunks from YouTube URLs, Shorts, and IDs. $0 start, from $1/1K transcripts; failed videos never charged.</p>
+          <div class="endpoint"><code>https://mcp.apify.com/?tools=salmon_chaparral/youtube-transcript-scraper</code></div>
+          <div class="tools"><strong>Registry:</strong> <code>io.github.CraftCamp1/youtube-transcript-scraper</code></div>
+          <details class="saved-tasks">
+            <summary>Public Saved Tasks (2)</summary>
+            <ul class="task-list">
+              <li><a href="https://apify.com/salmon_chaparral/youtube-transcript-scraper/examples/youtube-video-transcript-rag-markdown" target="_blank" rel="noopener">YouTube Transcript to Clean AI Markdown &amp; RAG Chunks API</a></li>
+              <li><a href="https://apify.com/salmon_chaparral/youtube-transcript-scraper/examples/youtube-bulk-srt-subtitles-extractor" target="_blank" rel="noopener">Bulk YouTube SRT Subtitles &amp; Timed Captions Scraper API</a></li>
+            </ul>
+          </details>
+          <div class="card-links">
+            <a href="https://console.apify.com/actors/CAXlffv2WMpuUDgdM/input" target="_blank" rel="noopener">Open in Apify Console</a>
+            <a href="./actors/youtube-transcript-scraper.html">Docs &amp; API</a>
+            <a href="https://apify.com/salmon_chaparral/youtube-transcript-scraper" target="_blank" rel="noopener">Apify Store</a>
+          </div>
+        </article>
 
-      <article class="card" id="website-markdown-rag-crawler">
-        <div class="card-top">
-          <h2>Website to Markdown Crawler: Docs, Sitemaps &amp; LLM RAG</h2>
-          <span class="wf-badge">RUN Actor &middot; Hosted MCP &amp; REST</span>
-        </div>
-        <p>Website to Markdown crawler &amp; Website Content Crawler: crawl websites, docs, llms.txt &amp; sitemap.xml into clean text, GitHub-Flavored Markdown, metadata &amp; RAG chunks for LLMs and vector databases — no browser or API key. Export JSON/CSV. $0 start, from $0.50/1K pages ($1 &rarr; $0.50/1K tiered PPE); failed pages free.</p>
-        <div class="endpoint"><code>https://mcp.apify.com/?tools=salmon_chaparral/website-markdown-rag-crawler</code></div>
-        <div class="tools"><strong>Official Registry:</strong> <code>io.github.CraftCamp1/website-markdown-rag-crawler</code> &middot; <strong>REST:</strong> <code>run-sync-get-dataset-items</code></div>
-        <div class="tools"><strong>Public Saved Tasks (3):</strong>
-          <ul class="task-list" style="margin-top:6px;">
-            <li><a href="https://apify.com/salmon_chaparral/website-markdown-rag-crawler/examples/docs-llms-txt-to-rag-markdown-chunks" target="_blank" rel="noopener">Docs &amp; llms.txt to Clean Markdown &amp; LLM RAG Chunker API</a></li>
-            <li><a href="https://apify.com/salmon_chaparral/website-markdown-rag-crawler/examples/sitemap-xml-website-to-markdown-crawler" target="_blank" rel="noopener">Sitemap.xml Website to Clean GFM Markdown Crawler API</a></li>
-            <li><a href="https://apify.com/salmon_chaparral/website-markdown-rag-crawler/examples/bulk-webpages-to-llm-markdown-extractor" target="_blank" rel="noopener">Bulk Webpage URLs to Clean LLM Markdown &amp; Metadata API</a></li>
-          </ul>
-        </div>
-        <div class="card-links">
-          <a href="https://console.apify.com/actors/7IAeONVOMutndReP6/input" target="_blank" rel="noopener">Try free on Apify ($5/mo credit)</a>
-          <a href="./actors/website-markdown-rag-crawler.html">Full Docs &amp; API</a>
-          <a href="https://apify.com/salmon_chaparral/website-markdown-rag-crawler" target="_blank" rel="noopener">Apify Store</a>
-        </div>
-      </article>
+        <article class="card" id="website-markdown-rag-crawler">
+          <div class="card-top">
+            <h3>Website to Markdown Crawler: Docs, Sitemaps &amp; LLM RAG</h3>
+          </div>
+          <p>Crawl websites, docs, <code>llms.txt</code>, and <code>sitemap.xml</code> into GitHub-Flavored Markdown, metadata, and RAG chunks for vector databases. $0 start, from $0.50/1K pages; failed pages free.</p>
+          <div class="endpoint"><code>https://mcp.apify.com/?tools=salmon_chaparral/website-markdown-rag-crawler</code></div>
+          <div class="tools"><strong>Registry:</strong> <code>io.github.CraftCamp1/website-markdown-rag-crawler</code></div>
+          <details class="saved-tasks">
+            <summary>Public Saved Tasks (3)</summary>
+            <ul class="task-list">
+              <li><a href="https://apify.com/salmon_chaparral/website-markdown-rag-crawler/examples/docs-llms-txt-to-rag-markdown-chunks" target="_blank" rel="noopener">Docs &amp; llms.txt to Clean Markdown &amp; LLM RAG Chunker API</a></li>
+              <li><a href="https://apify.com/salmon_chaparral/website-markdown-rag-crawler/examples/sitemap-xml-website-to-markdown-crawler" target="_blank" rel="noopener">Sitemap.xml Website to Clean GFM Markdown Crawler API</a></li>
+              <li><a href="https://apify.com/salmon_chaparral/website-markdown-rag-crawler/examples/bulk-webpages-to-llm-markdown-extractor" target="_blank" rel="noopener">Bulk Webpage URLs to Clean LLM Markdown &amp; Metadata API</a></li>
+            </ul>
+          </details>
+          <div class="card-links">
+            <a href="https://console.apify.com/actors/7IAeONVOMutndReP6/input" target="_blank" rel="noopener">Open in Apify Console</a>
+            <a href="./actors/website-markdown-rag-crawler.html">Docs &amp; API</a>
+            <a href="https://apify.com/salmon_chaparral/website-markdown-rag-crawler" target="_blank" rel="noopener">Apify Store</a>
+          </div>
+        </article>
 
-      <article class="card" id="youtube-channel-video-scraper">
-        <div class="card-top">
-          <h2>YouTube Channel Scraper: Videos, Playlists, Views &amp; Stats</h2>
-          <span class="wf-badge">RUN Actor &middot; Hosted MCP &amp; REST</span>
-        </div>
-        <p>YouTube Channel Scraper for channels, @handles, playlists &amp; videos — no YouTube API key, login or browser. Extract subscriber counts, channel profiles, video titles, views, likes, durations, publish dates &amp; thumbnails. Export JSON/CSV via API. $0 start, from $0.25/1K videos ($0.50 &rarr; $0.25/1K tiered PPE).</p>
-        <div class="endpoint"><code>https://mcp.apify.com/?tools=salmon_chaparral/youtube-channel-video-scraper</code></div>
-        <div class="tools"><strong>Official Registry:</strong> <code>io.github.CraftCamp1/youtube-channel-video-scraper</code> &middot; <strong>REST:</strong> <code>run-sync-get-dataset-items</code></div>
-        <div class="tools"><strong>Public Saved Tasks (3):</strong>
-          <ul class="task-list" style="margin-top:6px;">
-            <li><a href="https://apify.com/salmon_chaparral/youtube-channel-video-scraper/examples/youtube-channel-latest-videos-monitor" target="_blank" rel="noopener">YouTube Channel Latest Videos, Views &amp; Likes Scraper API</a></li>
-            <li><a href="https://apify.com/salmon_chaparral/youtube-channel-video-scraper/examples/youtube-playlist-videos-metadata-extractor" target="_blank" rel="noopener">YouTube Playlist Video URLs, Views &amp; Duration Scraper</a></li>
-            <li><a href="https://apify.com/salmon_chaparral/youtube-channel-video-scraper/examples/youtube-bulk-video-stats-metadata-api" target="_blank" rel="noopener">Bulk YouTube Video Metadata, Views &amp; Duration Scraper</a></li>
-          </ul>
-        </div>
-        <div class="card-links">
-          <a href="https://console.apify.com/actors/kzc9EpOcsagyOVL92/input" target="_blank" rel="noopener">Try free on Apify ($5/mo credit)</a>
-          <a href="./actors/youtube-channel-video-scraper.html">Full Docs &amp; API</a>
-          <a href="https://apify.com/salmon_chaparral/youtube-channel-video-scraper" target="_blank" rel="noopener">Apify Store</a>
-        </div>
-      </article>
+        <article class="card" id="youtube-channel-video-scraper">
+          <div class="card-top">
+            <h3>YouTube Channel Scraper: Videos, Playlists, Views &amp; Stats</h3>
+          </div>
+          <p>Extract subscriber counts, channel profiles, playlist video URLs, titles, views, likes, durations, publish dates, and thumbnails. $0 start, from $0.25/1K videos.</p>
+          <div class="endpoint"><code>https://mcp.apify.com/?tools=salmon_chaparral/youtube-channel-video-scraper</code></div>
+          <div class="tools"><strong>Registry:</strong> <code>io.github.CraftCamp1/youtube-channel-video-scraper</code></div>
+          <details class="saved-tasks">
+            <summary>Public Saved Tasks (3)</summary>
+            <ul class="task-list">
+              <li><a href="https://apify.com/salmon_chaparral/youtube-channel-video-scraper/examples/youtube-channel-latest-videos-monitor" target="_blank" rel="noopener">YouTube Channel Latest Videos, Views &amp; Likes Scraper API</a></li>
+              <li><a href="https://apify.com/salmon_chaparral/youtube-channel-video-scraper/examples/youtube-playlist-videos-metadata-extractor" target="_blank" rel="noopener">YouTube Playlist Video URLs, Views &amp; Duration Scraper</a></li>
+              <li><a href="https://apify.com/salmon_chaparral/youtube-channel-video-scraper/examples/youtube-bulk-video-stats-metadata-api" target="_blank" rel="noopener">Bulk YouTube Video Metadata, Views &amp; Duration Scraper</a></li>
+            </ul>
+          </details>
+          <div class="card-links">
+            <a href="https://console.apify.com/actors/kzc9EpOcsagyOVL92/input" target="_blank" rel="noopener">Open in Apify Console</a>
+            <a href="./actors/youtube-channel-video-scraper.html">Docs &amp; API</a>
+            <a href="https://apify.com/salmon_chaparral/youtube-channel-video-scraper" target="_blank" rel="noopener">Apify Store</a>
+          </div>
+        </article>
 
-      <article class="card" id="google-trends-fast-scraper">
-        <div class="card-top">
-          <h2>Google Trends Scraper: Daily Trending Searches &amp; Keywords</h2>
-          <span class="wf-badge">RUN Actor &middot; Hosted MCP &amp; REST</span>
-        </div>
-        <p>Google Trends scraper for daily trending searches, search traffic volumes &amp; linked news across any country, plus Knowledge Graph autocomplete topics, Hacker News &amp; Wikipedia velocity — no browser or API key. Export JSON/CSV via API. $0 start, from $0.60/1K records ($1 &rarr; $0.60/1K tiered PPE); errors free.</p>
-        <div class="endpoint"><code>https://mcp.apify.com/?tools=salmon_chaparral/google-trends-fast-scraper</code></div>
-        <div class="tools"><strong>Official Registry:</strong> <code>io.github.CraftCamp1/google-trends-fast-scraper</code> &middot; <strong>REST:</strong> <code>run-sync-get-dataset-items</code></div>
-        <div class="tools"><strong>Public Saved Tasks (3):</strong>
-          <ul class="task-list" style="margin-top:6px;">
-            <li><a href="https://apify.com/salmon_chaparral/google-trends-fast-scraper/examples/google-trends-us-daily-trending-searches" target="_blank" rel="noopener">Google Trends US Daily Trending Searches &amp; News JSON API</a></li>
-            <li><a href="https://apify.com/salmon_chaparral/google-trends-fast-scraper/examples/google-trends-multi-country-global-tracker" target="_blank" rel="noopener">Multi-Country Google Trends Daily Searches API (US/UK/DE)</a></li>
-            <li><a href="https://apify.com/salmon_chaparral/google-trends-fast-scraper/examples/keyword-autocomplete-hn-wikipedia-velocity" target="_blank" rel="noopener">Keyword Velocity API: Google Autocomplete, HN &amp; Wikipedia</a></li>
-          </ul>
-        </div>
-        <div class="card-links">
-          <a href="https://console.apify.com/actors/6OEAOwIJVmIgVJnsk/input" target="_blank" rel="noopener">Try free on Apify ($5/mo credit)</a>
-          <a href="./actors/google-trends-fast-scraper.html">Full Docs &amp; API</a>
-          <a href="https://apify.com/salmon_chaparral/google-trends-fast-scraper" target="_blank" rel="noopener">Apify Store</a>
-        </div>
-      </article>
+        <article class="card" id="google-trends-fast-scraper">
+          <div class="card-top">
+            <h3>Google Trends Scraper: Daily Trending Searches &amp; Keywords</h3>
+          </div>
+          <p>Pull daily trending searches, traffic volumes, linked news across countries, plus Knowledge Graph topics, Hacker News, and Wikipedia velocity. $0 start, from $0.60/1K records.</p>
+          <div class="endpoint"><code>https://mcp.apify.com/?tools=salmon_chaparral/google-trends-fast-scraper</code></div>
+          <div class="tools"><strong>Registry:</strong> <code>io.github.CraftCamp1/google-trends-fast-scraper</code></div>
+          <details class="saved-tasks">
+            <summary>Public Saved Tasks (3)</summary>
+            <ul class="task-list">
+              <li><a href="https://apify.com/salmon_chaparral/google-trends-fast-scraper/examples/google-trends-us-daily-trending-searches" target="_blank" rel="noopener">Google Trends US Daily Trending Searches &amp; News JSON API</a></li>
+              <li><a href="https://apify.com/salmon_chaparral/google-trends-fast-scraper/examples/google-trends-multi-country-global-tracker" target="_blank" rel="noopener">Multi-Country Google Trends Daily Searches API (US/UK/DE)</a></li>
+              <li><a href="https://apify.com/salmon_chaparral/google-trends-fast-scraper/examples/keyword-autocomplete-hn-wikipedia-velocity" target="_blank" rel="noopener">Keyword Velocity API: Google Autocomplete, HN &amp; Wikipedia</a></li>
+            </ul>
+          </details>
+          <div class="card-links">
+            <a href="https://console.apify.com/actors/6OEAOwIJVmIgVJnsk/input" target="_blank" rel="noopener">Open in Apify Console</a>
+            <a href="./actors/google-trends-fast-scraper.html">Docs &amp; API</a>
+            <a href="https://apify.com/salmon_chaparral/google-trends-fast-scraper" target="_blank" rel="noopener">Apify Store</a>
+          </div>
+        </article>
 
-      <article class="card" id="keyword-autocomplete-scraper">
-        <div class="card-top">
-          <h2>Keyword Autocomplete Scraper: Google, YouTube &amp; Amazon SEO</h2>
-          <span class="wf-badge">RUN Actor &middot; Hosted MCP &amp; REST</span>
-        </div>
-        <p>Keyword autocomplete scraper (Google Suggest) for SEO keyword research across Google, YouTube, Bing, Amazon &amp; DuckDuckGo in any country/language — no API key or browser. Deduplicated long-tail, A-Z &amp; question keywords with intent tags. Export JSON/CSV. $0 start, from $0.30/1K suggestions ($0.50 &rarr; $0.30/1K tiered PPE).</p>
-        <div class="endpoint"><code>https://mcp.apify.com/?tools=salmon_chaparral/keyword-autocomplete-scraper</code></div>
-        <div class="tools"><strong>Official Registry:</strong> <code>io.github.CraftCamp1/keyword-autocomplete-scraper</code> &middot; <strong>REST:</strong> <code>run-sync-get-dataset-items</code></div>
-        <div class="tools"><strong>Public Saved Tasks (3):</strong>
-          <ul class="task-list" style="margin-top:6px;">
-            <li><a href="https://apify.com/salmon_chaparral/keyword-autocomplete-scraper/examples/multi-engine-seo-keyword-suggestions-api" target="_blank" rel="noopener">Multi-Engine SEO Keyword Autocomplete API (Google/Bing)</a></li>
-            <li><a href="https://apify.com/salmon_chaparral/keyword-autocomplete-scraper/examples/google-youtube-questions-comparison-keywords" target="_blank" rel="noopener">Google &amp; YouTube Question &amp; Comparison Keywords Scraper</a></li>
-            <li><a href="https://apify.com/salmon_chaparral/keyword-autocomplete-scraper/examples/amazon-ecommerce-az-longtail-keywords-scraper" target="_blank" rel="noopener">Amazon &amp; Google A-Z Long-Tail Buyer Keywords Scraper API</a></li>
-          </ul>
-        </div>
-        <div class="card-links">
-          <a href="https://console.apify.com/actors/NINMXuG3irrGyiGyq/input" target="_blank" rel="noopener">Try free on Apify ($5/mo credit)</a>
-          <a href="./actors/keyword-autocomplete-scraper.html">Full Docs &amp; API</a>
-          <a href="https://apify.com/salmon_chaparral/keyword-autocomplete-scraper" target="_blank" rel="noopener">Apify Store</a>
-        </div>
-      </article>
+        <article class="card" id="keyword-autocomplete-scraper">
+          <div class="card-top">
+            <h3>Keyword Autocomplete Scraper: Google, YouTube &amp; Amazon SEO</h3>
+          </div>
+          <p>Deduplicated long-tail, A-Z, and question keyword suggestions across Google, YouTube, Bing, Amazon, and DuckDuckGo in any country or language. $0 start, from $0.30/1K suggestions.</p>
+          <div class="endpoint"><code>https://mcp.apify.com/?tools=salmon_chaparral/keyword-autocomplete-scraper</code></div>
+          <div class="tools"><strong>Registry:</strong> <code>io.github.CraftCamp1/keyword-autocomplete-scraper</code></div>
+          <details class="saved-tasks">
+            <summary>Public Saved Tasks (3)</summary>
+            <ul class="task-list">
+              <li><a href="https://apify.com/salmon_chaparral/keyword-autocomplete-scraper/examples/multi-engine-seo-keyword-suggestions-api" target="_blank" rel="noopener">Multi-Engine SEO Keyword Autocomplete API (Google/Bing)</a></li>
+              <li><a href="https://apify.com/salmon_chaparral/keyword-autocomplete-scraper/examples/google-youtube-questions-comparison-keywords" target="_blank" rel="noopener">Google &amp; YouTube Question &amp; Comparison Keywords Scraper</a></li>
+              <li><a href="https://apify.com/salmon_chaparral/keyword-autocomplete-scraper/examples/amazon-ecommerce-az-longtail-keywords-scraper" target="_blank" rel="noopener">Amazon &amp; Google A-Z Long-Tail Buyer Keywords Scraper API</a></li>
+            </ul>
+          </details>
+          <div class="card-links">
+            <a href="https://console.apify.com/actors/NINMXuG3irrGyiGyq/input" target="_blank" rel="noopener">Open in Apify Console</a>
+            <a href="./actors/keyword-autocomplete-scraper.html">Docs &amp; API</a>
+            <a href="https://apify.com/salmon_chaparral/keyword-autocomplete-scraper" target="_blank" rel="noopener">Apify Store</a>
+          </div>
+        </article>
+      </div>
     </section>
     <!-- PURE-HTTP-SCRAPER-ACTORS-END -->
 
-    <section class="connect-box" aria-label="Runnable Starter Templates">
-      <h2>Zero-Auth Runnable Starter Templates (Claude Desktop, Cursor, Windsurf, VS Code, Cline, Claude Code)</h2>
-      <p class="note" style="margin-bottom:12px;">Test live public APIs locally with Node.js &gt;= 20 (zero keys, zero dependencies), then copy 1-click Streamable HTTP MCP configs for all 6 AI clients plus LangChain, CrewAI, n8n &amp; OpenAI Agents SDK (10&times;4 starters):</p>
-      <ul class="task-list">
-        <li><a href="./templates/greenhouse-lever-ashby-ats-jobs-starter.html">ATS Jobs Scraper & API — Greenhouse, Lever, Ashby & Workable + MCP Starter</a></li>
-        <li><a href="./templates/domain-contact-tech-enricher-starter.html">Domain Enricher &amp; Email Finder: Leads, DNS &amp; Tech Stack + MCP Starter</a></li>
-        <li><a href="./templates/shopify-store-intel-starter.html">Shopify Store Leads Scraper: Products, Apps, Emails &amp; API + MCP Starter</a></li>
-        <li><a href="./templates/seo-llms-auditor-starter.html">llms.txt &amp; AI Crawler Checker: GPTBot, ClaudeBot &amp; SEO Audit + MCP Starter</a></li>
-        <li><a href="./templates/mobile-app-store-intel-starter.html">App Store Scraper &amp; Google Play API: Reviews, Charts &amp; ASO + MCP Starter</a></li>
-        <li><a href="./templates/news-rss-article-mcp-starter.html">Google News Scraper &amp; RSS API: Feeds &amp; Articles to Markdown + MCP Starter</a></li>
-        <li><a href="./templates/polymarket-kalshi-prediction-markets-mcp-starter.html">Polymarket &amp; Kalshi Scraper: Prediction Markets Odds &amp; API + MCP Starter</a></li>
-        <li><a href="./templates/sec-edgar-10k-8k-filings-mcp-starter.html">SEC EDGAR Filings Scraper: 10-K, 8-K, XBRL, Form 4 &amp; Form D + MCP Starter</a></li>
-        <li><a href="./templates/substack-podcast-intel-starter.html">Substack Scraper &amp; Podcast Scraper: Posts, RSS &amp; Host Emails + MCP Starter</a></li>
-        <li><a href="./templates/extension-plugin-intel-starter.html">Chrome Web Store Scraper: Extensions, Firefox, VS Code &amp; WP + MCP Starter</a></li>
-      </ul>
-    </section>
-
-    <section class="connect-box" aria-label="Developer Guides">
-      <h2>Developer Setup &amp; Workflow Guides</h2>
-      <ul class="task-list">
-        <li><a href="./guides/app-store-google-play-aso-intel-mcp-guide.html">Apple App Store &amp; Google Play ASO, Reviews &amp; Charts API via MCP (vs Sensor Tower &amp; Appfigures)</a></li>
-        <li><a href="./guides/llms-txt-ai-seo-readiness-audit-mcp-guide.html">Technical SEO, XML Sitemap &amp; llms.txt AI-Readiness Audit MCP (vs Screaming Frog &amp; Ahrefs)</a></li>
-        <li><a href="./guides/ats-jobs-api-claude-cursor-mcp-comparison.html">Greenhouse, Lever &amp; Ashby Jobs API for Claude Desktop &amp; Cursor (MCP vs Scraping)</a></li>
-        <li><a href="./guides/shopify-catalog-pricing-intelligence-mcp-guide.html">Shopify Store Catalog, Pricing &amp; App Intelligence API via MCP (Claude &amp; Cursor)</a></li>
-        <li><a href="./guides/b2b-domain-enrichment-tech-stack-mcp-guide.html">B2B Domain Contact, DNS Hygiene &amp; Tech-Stack Enrichment MCP (vs Clearbit &amp; BuiltWith)</a></li>
-        <li><a href="./guides/claude-code-apify-mcp-setup.html">Connect Apify Remote MCP Servers to Claude Code, Cursor, VS Code, Windsurf &amp; n8n</a></li>
-        <li><a href="./guides/scrape-greenhouse-ashby-lever-jobs-mcp.html">Extract Live Greenhouse, Lever, Ashby &amp; Workable Jobs from AI Agents via MCP</a></li>
-        <li><a href="./guides/shopify-competitor-app-stack-audit-mcp.html">Audit Competitor Shopify App Stacks, Pixels &amp; Pricing with an MCP Server</a></li>
-        <li><a href="./guides/audit-llms-txt-ai-seo-readiness.html">Audit Technical SEO, XML Sitemaps, robots.txt AI Crawlers &amp; llms.txt via MCP</a></li>
-        <li><a href="./guides/enrich-b2b-domains-mx-dmarc-tech-stack.html">Enrich B2B Domains with Emails, DNS MX/SPF/DMARC Hygiene &amp; Tech Stacks via MCP</a></li>
-        <li><a href="./guides/sec-edgar-filings-xbrl-form4-mcp.html">Query SEC EDGAR 10-K/10-Q Filings, XBRL Financials, Form 4 &amp; Form D via MCP</a></li>
-        <li><a href="./guides/polymarket-kalshi-prediction-markets-mcp.html">Track Polymarket &amp; Kalshi Odds, L2 Orderbooks &amp; Arbitrage Spreads via MCP</a></li>
-        <li><a href="./guides/news-rss-hacker-news-markdown-mcp.html">Monitor Google News, RSS/Atom Feeds &amp; Hacker News + Extract Markdown via MCP</a></li>
-        <li><a href="./guides/substack-newsletters-podcast-host-emails-mcp.html">Find Podcast Host RSS Emails &amp; Extract Substack Newsletters via MCP</a></li>
-        <li><a href="./guides/chrome-vscode-wordpress-extension-intel-mcp.html">Mine High-Install Low-Rating Chrome, Firefox, VS Code &amp; WordPress Plugins via MCP</a></li>
-      </ul>
-    </section>
-
-    <section class="connect-box" aria-label="Buyer Cookbook Recipes">
-      <h2>Runnable Buyer Cookbook Recipes (Zero-Auth Local + Hosted MCP)</h2>
-      <p class="note" style="margin-bottom:12px;">Clone the repo and run complete buyer workflows locally with zero keys (`Node.js &gt;= 20`), then scale with our hosted MCP endpoints:</p>
-      <ul class="task-list">
-        <li><a href="https://github.com/CraftCamp1/apify-mcp-servers/blob/main/recipes/shopify-domain-b2b-enrichment.mjs" target="_blank" rel="noopener">Shopify + Domain B2B Lead Enrichment (`shopify-store-intel` + `domain-contact-tech-enricher`)</a></li>
-        <li><a href="https://github.com/CraftCamp1/apify-mcp-servers/blob/main/recipes/polymarket-kalshi-arb-monitor.mjs" target="_blank" rel="noopener">Polymarket vs Kalshi Live Odds &amp; Arbitrage Monitor (`prediction-markets-mcp`)</a></li>
-        <li><a href="https://github.com/CraftCamp1/apify-mcp-servers/blob/main/recipes/llms-txt-geo-aeo-ci-auditor.mjs" target="_blank" rel="noopener">llms.txt + GEO/AEO CI Readiness Auditor (`seo-llms-auditor`)</a></li>
-        <li><a href="https://github.com/CraftCamp1/apify-mcp-servers/blob/main/recipes/README.md" target="_blank" rel="noopener">10&times;4 Framework Buyer Starters Matrix (LangChain, CrewAI, n8n &amp; OpenAI Agents SDK)</a></li>
-      </ul>
-    </section>
-
-    <section class="connect-box">
-      <h2>Quick Connect (Claude Code)</h2>
-      <pre><code>claude mcp add --transport http shopify-intel \
-  "https://mcp.apify.com/?tools=salmon_chaparral/shopify-store-intel"</code></pre>
-      <p class="note">Auth: Apify OAuth (interactive) or <code>Authorization: Bearer &lt;APIFY_TOKEN&gt;</code>. $0 start with $5/mo free Apify credits; all 6 client configs are in the <a href="#config-generator">1-Click Config Generator</a> and <a href="https://github.com/CraftCamp1/apify-mcp-servers#quick-connect">README</a>.</p>
-    </section>
-    <!-- HUB-FAQ-SECTION -->
-    <section class="connect-box" id="faq" aria-label="Frequently Asked Questions">
-      <h2>Frequently Asked Questions</h2>
-      <details class="faq-item"><summary>How do I connect these Apify Remote MCP servers to Claude Desktop, Cursor, Windsurf, VS Code, or Cline?</summary><p>Pick any of the 15 Official MCP Registry actors in the 1-Click MCP Client Config Generator above and paste the generated JSON into your client config pointing to Apify Hosted MCP at https://mcp.apify.com/?tools=salmon_chaparral/&lt;slug&gt; with interactive Apify OAuth 2.1 or Authorization: Bearer YOUR_APIFY_TOKEN (executes in pure-HTTP RUN mode).</p></details>
-      <details class="faq-item"><summary>How does pricing work and is there a free tier?</summary><p>Every Apify account includes $5/month in free platform credits with no credit card required to test. All servers use transparent Pay-Per-Event (PPE) billing with automatic discounts on paid Apify tiers, and empty searches, 404s, invalid inputs, or SSRF-blocked URLs are never billed.</p></details>
-      <details class="faq-item"><summary>How do Hosted MCP connections and the REST API execute these Actors?</summary><p>All 15/15 public Actors execute in pure-HTTP Apify RUN mode (<code>actorStandby.isEnabled: false</code>, 256 MB RAM) and are published on the Official MCP Registry (<code>io.github.CraftCamp1/*</code>). Connect any of the 15 Actors via <code>https://mcp.apify.com/?tools=salmon_chaparral/&lt;slug&gt;</code> (OAuth 2.1 or Bearer token, including multi-server bundling), or call any of the 15 Actors directly over REST via <code>POST https://api.apify.com/v2/acts/salmon_chaparral~&lt;slug&gt;/run-sync-get-dataset-items</code>.</p></details>
-      <details class="faq-item"><summary>Can AI crawlers and agents read complete tool schemas programmatically?</summary><p>Yes. Fetch https://craftcamp1.github.io/apify-mcp-servers/llms.txt for a compact overview or https://craftcamp1.github.io/apify-mcp-servers/llms-full.txt for complete MCP tool names, JSON input schemas, PPE pricing, Hosted MCP & REST API URLs, and 1-click client configs.</p></details>
-    </section>
-    <!-- GEMININEON-CROSS-LINK -->
-    <section class="cross-promo" aria-label="GeminiNeon JetBrains Marketplace Plugins">
-      <div class="cross-promo-copy">
-        <div class="cross-promo-kicker">Sibling Developer Tools &middot; GeminiNeon</div>
-        <h2>Building in IntelliJ IDEA, WebStorm, PyCharm, GoLand, or Rider?</h2>
-        <p>Explore our <strong>41 offline, pure-JVM JetBrains Marketplace plugins</strong> for OpenAPI, Docker/K8s, Terraform, CloudFormation, CI/CD, and security linting &mdash; free core tier + 30-day Pro trial.</p>
+    <section class="section" id="resources" aria-label="Starter templates, guides, and recipes">
+      <div class="section-head">
+        <h2>Starters, Guides &amp; Cookbook Recipes</h2>
+        <span class="note">Node.js &gt;= 20, LangChain, CrewAI, n8n &amp; OpenAI Agents SDK</span>
       </div>
-      <a class="btn btn-primary" href="https://craftcamp1.github.io/geminineon-jetbrains-plugins/" target="_blank" rel="noopener">Browse 41 JetBrains Plugins &rarr;</a>
+      <div class="directory-grid">
+        <div class="directory-block">
+          <h3>Zero-Auth Starter Templates (10)</h3>
+          <p class="note">Local zero-key tests plus MCP configs for 6 clients and LangChain, CrewAI, n8n &amp; OpenAI Agents SDK.</p>
+          <ul class="link-list">
+            <li><a href="./templates/greenhouse-lever-ashby-ats-jobs-starter.html">ATS Jobs Scraper &amp; API — Greenhouse, Lever, Ashby &amp; Workable</a></li>
+            <li><a href="./templates/domain-contact-tech-enricher-starter.html">Domain Enricher &amp; Email Finder: Leads, DNS &amp; Tech Stack</a></li>
+            <li><a href="./templates/shopify-store-intel-starter.html">Shopify Store Leads Scraper: Products, Apps, Emails &amp; API</a></li>
+            <li><a href="./templates/seo-llms-auditor-starter.html">llms.txt &amp; AI Crawler Checker: GPTBot, ClaudeBot &amp; SEO Audit</a></li>
+            <li><a href="./templates/mobile-app-store-intel-starter.html">App Store Scraper &amp; Google Play API: Reviews, Charts &amp; ASO</a></li>
+            <li><a href="./templates/news-rss-article-mcp-starter.html">Google News Scraper &amp; RSS API: Feeds &amp; Articles to Markdown</a></li>
+            <li><a href="./templates/polymarket-kalshi-prediction-markets-mcp-starter.html">Polymarket &amp; Kalshi Scraper: Prediction Markets Odds &amp; API</a></li>
+            <li><a href="./templates/sec-edgar-10k-8k-filings-mcp-starter.html">SEC EDGAR Filings Scraper: 10-K, 8-K, XBRL, Form 4 &amp; Form D</a></li>
+            <li><a href="./templates/substack-podcast-intel-starter.html">Substack Scraper &amp; Podcast Scraper: Posts, RSS &amp; Host Emails</a></li>
+            <li><a href="./templates/extension-plugin-intel-starter.html">Chrome Web Store Scraper: Extensions, Firefox, VS Code &amp; WP</a></li>
+          </ul>
+
+          <h3 style="margin-top:28px;">Cookbook Recipes (4)</h3>
+          <p class="note">Clone the repository and run complete workflows locally with Node.js &gt;= 20.</p>
+          <ul class="link-list">
+            <li><a href="https://github.com/CraftCamp1/apify-mcp-servers/blob/main/recipes/shopify-domain-b2b-enrichment.mjs" target="_blank" rel="noopener">Shopify + Domain B2B Lead Enrichment</a></li>
+            <li><a href="https://github.com/CraftCamp1/apify-mcp-servers/blob/main/recipes/polymarket-kalshi-arb-monitor.mjs" target="_blank" rel="noopener">Polymarket vs Kalshi Live Odds &amp; Arbitrage Monitor</a></li>
+            <li><a href="https://github.com/CraftCamp1/apify-mcp-servers/blob/main/recipes/llms-txt-geo-aeo-ci-auditor.mjs" target="_blank" rel="noopener">llms.txt + GEO/AEO CI Readiness Auditor</a></li>
+            <li><a href="https://github.com/CraftCamp1/apify-mcp-servers/blob/main/recipes/README.md" target="_blank" rel="noopener">10&times;4 Framework Starters Matrix (LangChain, CrewAI, n8n, OpenAI Agents SDK)</a></li>
+          </ul>
+        </div>
+
+        <div class="directory-block">
+          <h3>Developer Setup &amp; Workflow Guides (15)</h3>
+          <p class="note">Setup walkthroughs, architecture notes, and tool comparisons.</p>
+          <ul class="link-list">
+            <li><a href="./guides/claude-code-apify-mcp-setup.html">Connect Apify Remote MCP Servers to Claude Code, Cursor, VS Code, Windsurf &amp; n8n</a></li>
+            <li><a href="./guides/llms-txt-ai-seo-readiness-audit-mcp-guide.html">Technical SEO, XML Sitemap &amp; llms.txt AI-Readiness Audit MCP</a></li>
+            <li><a href="./guides/ats-jobs-api-claude-cursor-mcp-comparison.html">Greenhouse, Lever &amp; Ashby Jobs API for Claude Desktop &amp; Cursor</a></li>
+            <li><a href="./guides/shopify-catalog-pricing-intelligence-mcp-guide.html">Shopify Store Catalog, Pricing &amp; App Intelligence API via MCP</a></li>
+            <li><a href="./guides/b2b-domain-enrichment-tech-stack-mcp-guide.html">B2B Domain Contact, DNS Hygiene &amp; Tech-Stack Enrichment MCP</a></li>
+            <li><a href="./guides/app-store-google-play-aso-intel-mcp-guide.html">Apple App Store &amp; Google Play ASO, Reviews &amp; Charts API via MCP</a></li>
+            <li><a href="./guides/scrape-greenhouse-ashby-lever-jobs-mcp.html">Extract Live Greenhouse, Lever, Ashby &amp; Workable Jobs via MCP</a></li>
+            <li><a href="./guides/shopify-competitor-app-stack-audit-mcp.html">Audit Competitor Shopify App Stacks, Pixels &amp; Pricing via MCP</a></li>
+            <li><a href="./guides/audit-llms-txt-ai-seo-readiness.html">Audit Technical SEO, XML Sitemaps, robots.txt AI Crawlers &amp; llms.txt</a></li>
+            <li><a href="./guides/enrich-b2b-domains-mx-dmarc-tech-stack.html">Enrich B2B Domains with Emails, DNS MX/SPF/DMARC &amp; Tech Stacks</a></li>
+            <li><a href="./guides/sec-edgar-filings-xbrl-form4-mcp.html">Query SEC EDGAR 10-K/10-Q Filings, XBRL Financials, Form 4 &amp; Form D</a></li>
+            <li><a href="./guides/polymarket-kalshi-prediction-markets-mcp.html">Track Polymarket &amp; Kalshi Odds, L2 Orderbooks &amp; Arbitrage Spreads</a></li>
+            <li><a href="./guides/news-rss-hacker-news-markdown-mcp.html">Monitor Google News, RSS/Atom Feeds &amp; Hacker News + Markdown Extraction</a></li>
+            <li><a href="./guides/substack-newsletters-podcast-host-emails-mcp.html">Find Podcast Host RSS Emails &amp; Extract Substack Newsletters</a></li>
+            <li><a href="./guides/chrome-vscode-wordpress-extension-intel-mcp.html">Mine High-Install Chrome, Firefox, VS Code &amp; WordPress Plugins</a></li>
+          </ul>
+        </div>
+      </div>
     </section>
-  
-  
-  
-  
-  
+
+    <section class="section" aria-label="Quick connect for Claude Code">
+      <h2>Quick Connect (Claude Code)</h2>
+      <p class="section-intro">Authenticate interactively with Apify OAuth 2.1 or pass <code>Authorization: Bearer &lt;APIFY_TOKEN&gt;</code>. See the <a href="#config-generator">Config Generator</a> or <a href="https://github.com/CraftCamp1/apify-mcp-servers#quick-connect" target="_blank" rel="noopener">README</a> for all six clients.</p>
+      <pre class="cfg-pre"><code>claude mcp add --transport http shopify-intel \
+  "https://mcp.apify.com/?tools=salmon_chaparral/shopify-store-intel"</code></pre>
+    </section>
+
+    <!-- HUB-FAQ-SECTION -->
+    <section class="section" id="faq" aria-label="Frequently asked questions">
+      <h2>Frequently Asked Questions</h2>
+      <div class="faq-list">
+        <details class="faq-item">
+          <summary>How do I connect these Apify Remote MCP servers to Claude Desktop, Cursor, Windsurf, VS Code, or Cline?</summary>
+          <p>Pick any of the 15 Official MCP Registry actors in the <a href="#config-generator">MCP Client Config Generator</a> above and paste the generated JSON into your client config pointing to <code>https://mcp.apify.com/?tools=salmon_chaparral/&lt;slug&gt;</code> with interactive Apify OAuth 2.1 or <code>Authorization: Bearer YOUR_APIFY_TOKEN</code>.</p>
+        </details>
+        <details class="faq-item">
+          <summary>How does pricing work and is there a free tier?</summary>
+          <p>Every Apify account includes $5/month in free platform credits with no credit card required to test. All servers use Pay-Per-Event (PPE) billing with automatic discounts on paid Apify tiers, and empty searches, 404s, invalid inputs, or SSRF-blocked URLs are never billed.</p>
+        </details>
+        <details class="faq-item">
+          <summary>How do Hosted MCP connections and the REST API execute these Actors?</summary>
+          <p>All 15 public Actors execute in pure-HTTP Apify RUN mode (<code>actorStandby.isEnabled: false</code>, 256 MB RAM) and are published on the Official MCP Registry (<code>io.github.CraftCamp1/*</code>). Connect via <code>https://mcp.apify.com/?tools=salmon_chaparral/&lt;slug&gt;</code> or call REST directly via <code>POST https://api.apify.com/v2/acts/salmon_chaparral~&lt;slug&gt;/run-sync-get-dataset-items</code>.</p>
+        </details>
+        <details class="faq-item">
+          <summary>Can AI crawlers and agents read complete tool schemas programmatically?</summary>
+          <p>Yes. Fetch <a href="./llms.txt"><code>llms.txt</code></a> for a compact overview or <a href="./llms-full.txt"><code>llms-full.txt</code></a> for complete MCP tool names, JSON input schemas, PPE pricing, Hosted MCP and REST URLs, and client configs.</p>
+        </details>
+      </div>
+    </section>
+
+    <!-- GEMININEON-CROSS-LINK -->
+    <section class="section" aria-label="GeminiNeon JetBrains Marketplace plugins">
+      <div class="cross-promo">
+        <div class="cross-promo-copy">
+          <div class="cross-promo-kicker">Sibling project from CraftCamp1</div>
+          <h2>Building in IntelliJ IDEA, WebStorm, PyCharm, GoLand, or Rider?</h2>
+          <p>Explore 41 offline, pure-JVM JetBrains Marketplace plugins for OpenAPI, Docker/K8s, Terraform, CloudFormation, CI/CD, and security linting. Free core tier with a 30-day Pro trial.</p>
+        </div>
+        <a class="btn btn-secondary" href="https://craftcamp1.github.io/geminineon-jetbrains-plugins/" target="_blank" rel="noopener">Browse 41 JetBrains plugins</a>
+      </div>
+    </section>
   </main>
 
   <footer class="site-footer wrap">
-    <span>Published by <a href="https://github.com/CraftCamp1">CraftCamp1</a> &middot; Hosted on <a href="https://apify.com/salmon_chaparral">Apify</a> &middot; Verified on <a href="https://registry.modelcontextprotocol.io/v0/servers?search=CraftCamp1">Official MCP Registry (15/15)</a> &middot; <a href="./llms.txt">llms.txt</a> &middot; <a href="./llms-full.txt">llms-full.txt</a> &middot; <a href="./sitemap.xml">sitemap.xml</a> &middot; <a href="https://craftcamp1.github.io/geminineon-jetbrains-plugins/" target="_blank" rel="noopener">GeminiNeon JetBrains Plugins (41)</a></span>
+    <div class="footer-inner">
+      <span>Published by <a href="https://github.com/CraftCamp1" target="_blank" rel="noopener">CraftCamp1</a> on <a href="https://apify.com/salmon_chaparral" target="_blank" rel="noopener">Apify</a></span>
+      <div class="footer-links">
+        <a href="https://registry.modelcontextprotocol.io/v0/servers?search=CraftCamp1" target="_blank" rel="noopener">Official MCP Registry (15/15)</a>
+        <a href="./llms.txt">llms.txt</a>
+        <a href="./llms-full.txt">llms-full.txt</a>
+        <a href="./sitemap.xml">sitemap.xml</a>
+        <a href="https://craftcamp1.github.io/geminineon-jetbrains-plugins/" target="_blank" rel="noopener">GeminiNeon JetBrains Plugins (41)</a>
+      </div>
+    </div>
   </footer>
+
   <script src="./workflows.js"></script>
   <script src="./mcp-config.js"></script>
 </body>
