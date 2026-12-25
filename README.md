@@ -8,15 +8,28 @@ Use this repository to explore the tools locally, configure an MCP client, or ca
 
 ## Quick start
 
-### Try a local example
+### Inspect the launcher offline
 
-Requirements: Node.js 20 or newer and an internet connection. This example reads publicly available ATS job data without an Apify account.
+Requires Node.js 20 or newer (CI tests 22 and 24). There are no runtime dependencies. Listing integrations and generating configuration do not require internet access, an Apify account, or a token.
 
 ```bash
 git clone https://github.com/CraftCamp1/apify-mcp-servers.git
 cd apify-mcp-servers
+node bin/apify-mcp.mjs --list
+node bin/apify-mcp.mjs --config cursor ats-career-jobs-mcp
+```
+
+`--list` prints JSON metadata for the 10 dedicated integrations. `--config` prints a client snippet pointing to `https://mcp.apify.com/?tools=salmon_chaparral/ats-career-jobs-mcp`; replace `YOUR_APIFY_TOKEN` before using that snippet. `--list-actors` lists the 5 additional scrapers.
+
+### Try a live example
+
+With internet access, this example reads publicly available ATS job data without an Apify account:
+
+```bash
 node templates/greenhouse-lever-ashby-ats-jobs/demo.mjs --limit 5
 ```
+
+The JSON output includes per-board fetch results and sample jobs. Check `boards` for provider errors; a partial result is not proof that every board succeeded.
 
 The [starter template](templates/greenhouse-lever-ashby-ats-jobs/) includes source and setup instructions. See [recipes](recipes/) and [all starter templates](templates/) for more examples.
 
@@ -129,8 +142,14 @@ For other actor payloads, full client configs, benchmarks and tool schemas, see 
 ## Development
 
 ```bash
+npm ci
+npm run lint
 npm test
 ```
+
+`lint` syntax-checks the JavaScript launcher, scripts, starters, recipes, and documentation code without executing hosted actors. Tests cover configuration, JSON-RPC forwarding, SSE parsing, templates, and documentation consistency; they run offline. [CI](https://github.com/CraftCamp1/apify-mcp-servers/actions/workflows/ci.yml) runs both checks on pull requests.
+
+`npm run check:live` is a separate network-dependent integration check, not a CI gate. Hosted calls and billing are not exercised by the offline test suite.
 
 - [bin/](bin/) – launcher and client configuration output
 - [templates/](templates/) – runnable starter projects

@@ -10,7 +10,8 @@
     ".": "./bin/apify-mcp.mjs"
   },
   "scripts": {
-    "test": "node --test test/cli.test.mjs",
+    "lint": "node scripts/check_syntax.mjs",
+    "test": "node --test",
     "check:live": "node scripts/check_live_links.mjs"
   },
   "engines": {
