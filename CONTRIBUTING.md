@@ -9,6 +9,8 @@ Use Node.js 20 or newer.
 ```bash
 git clone https://github.com/CraftCamp1/apify-mcp-servers.git
 cd apify-mcp-servers
+npm ci
+npm run lint
 npm test
 ```
 

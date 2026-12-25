@@ -308,14 +308,21 @@ export function extractJsonRpcMessages(bodyText, contentType = '') {
   if (!trimmed) return [];
   if (contentType.includes('text/event-stream') || trimmed.startsWith('event:') || trimmed.startsWith('data:')) {
     const messages = [];
+    let dataLines = [];
+    const flushEvent = () => {
+      const data = dataLines.join('\n');
+      if (data.trim() && data.trim() !== '[DONE]') messages.push(data);
+      dataLines = [];
+    };
     for (const line of trimmed.split(/\r?\n/)) {
-      if (line.startsWith('data:')) {
-        const data = line.slice(5).trim();
-        if (data && data !== '[DONE]') {
-          messages.push(data);
-        }
+      if (line === '') {
+        flushEvent();
+      } else if (line.startsWith('data:')) {
+        const data = line.slice(5);
+        dataLines.push(data.startsWith(' ') ? data.slice(1) : data);
       }
     }
+    flushEvent();
     return messages;
   }
   return [trimmed];
