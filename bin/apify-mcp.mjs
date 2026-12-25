@@ -3,6 +3,7 @@
  * Zero-dependency stdio <-> Streamable HTTP MCP bridge and config helper
  * for hosted salmon_chaparral Apify MCP servers.
  */
+import { realpathSync } from 'node:fs';
 import { createInterface } from 'node:readline';
 import { fileURLToPath } from 'node:url';
 
@@ -296,36 +297,62 @@ export function resolveEndpoint(slug, { direct = false } = {}) {
       .join(',');
     return `https://mcp.apify.com/?tools=${tools}`;
   }
-  const server = SERVERS[slug] || RUN_ACTORS[slug];
-  if (!server) {
+  if (!ALL_REGISTRY_SLUGS.includes(slug)) {
     throw new Error(`Unknown server "${slug}". Valid slugs: ${ALL_REGISTRY_SLUGS.join(', ')}, all`);
   }
+  const server = SERVERS[slug] || RUN_ACTORS[slug];
   return direct && server.standbyUrl ? server.standbyUrl : server.oauthUrl;
+}
+
+function isEventStream(contentType) {
+  return /^text\/event-stream\s*(?:;|$)/i.test(contentType);
+}
+
+function createSseParser() {
+  let partial = '';
+  let trailingCR = false;
+  let dataLines = [];
+  return (chunk) => {
+    // CRLF may span two chunks. A lone CR also terminates a line.
+    if (trailingCR && chunk.startsWith('\n')) chunk = chunk.slice(1);
+    trailingCR = chunk.endsWith('\r');
+    const lines = chunk.split(/\r\n|[\r\n]/);
+    lines[0] = partial + lines[0];
+    partial = lines.pop();
+    const messages = [];
+    for (const line of lines) {
+      if (line === '') {
+        const data = dataLines.join('\n').trim();
+        if (data && data !== '[DONE]') messages.push(data);
+        dataLines = [];
+      } else if (line === 'data' || line.startsWith('data:')) {
+        dataLines.push(line.slice(5).replace(/^ /, ''));
+      }
+    }
+    return messages;
+  };
 }
 
 export function extractJsonRpcMessages(bodyText, contentType = '') {
   const trimmed = bodyText.trim();
   if (!trimmed) return [];
-  if (contentType.includes('text/event-stream') || trimmed.startsWith('event:') || trimmed.startsWith('data:')) {
-    const messages = [];
-    let dataLines = [];
-    const flushEvent = () => {
-      const data = dataLines.join('\n');
-      if (data.trim() && data.trim() !== '[DONE]') messages.push(data);
-      dataLines = [];
-    };
-    for (const line of trimmed.split(/\r?\n/)) {
-      if (line === '') {
-        flushEvent();
-      } else if (line.startsWith('data:')) {
-        const data = line.slice(5);
-        dataLines.push(data.startsWith(' ') ? data.slice(1) : data);
-      }
-    }
-    flushEvent();
-    return messages;
+  if (isEventStream(contentType) || /^(?:event|data|id|retry)?:/.test(trimmed)) {
+    return createSseParser()(trimmed + '\n\n');
   }
   return [trimmed];
+}
+
+async function* responseMessages(res) {
+  if (!res.body || !isEventStream(res.headers.get('content-type'))) {
+    yield* extractJsonRpcMessages(await res.text());
+    return;
+  }
+  const parse = createSseParser();
+  const decoder = new TextDecoder();
+  for await (const chunk of res.body) {
+    yield* parse(decoder.decode(chunk, { stream: true }));
+  }
+  yield* parse(decoder.decode() + '\n\n');
 }
 
 export function formatClientConfig(client, slug) {
@@ -401,50 +428,83 @@ export function formatClientConfig(client, slug) {
   }
 }
 
-export async function forwardJsonRpc(endpoint, token, rawLine, sessionId, fetchImpl = fetch) {
+export async function forwardJsonRpc(endpoint, token, rawLine, sessionId, fetchImpl = fetch, options = {}) {
+  const messages = [];
+  const send = options.onMessage ?? ((line) => messages.push(line));
+  const result = { sessionId, messages };
+  function fail(id, code, message) {
+    send(JSON.stringify({ jsonrpc: '2.0', id, error: { code, message } }));
+    return result;
+  }
+
+  let request;
+  try {
+    request = JSON.parse(rawLine);
+  } catch {
+    return fail(null, -32700, 'Parse error');
+  }
+  const hasId = typeof request?.id === 'string' || Number.isInteger(request?.id);
+  const hasMethod = typeof request?.method === 'string';
+  const isResponse = hasId && (request.result !== undefined || request.error !== undefined);
+  if (request?.jsonrpc !== '2.0' || (request.id !== undefined && !hasId) || (!hasMethod && !isResponse)) {
+    return fail(null, -32600, 'Invalid Request');
+  }
+  const expectsReply = hasId && hasMethod;
   const headers = {
     'Content-Type': 'application/json',
     Accept: 'application/json, text/event-stream',
     Authorization: `Bearer ${token}`,
   };
-  if (sessionId) {
-    headers['Mcp-Session-Id'] = sessionId;
+  if (sessionId) headers['Mcp-Session-Id'] = sessionId;
+  if (options.protocolVersion) headers['MCP-Protocol-Version'] = options.protocolVersion;
+
+  try {
+    const res = await fetchImpl(endpoint, { method: 'POST', headers, body: rawLine });
+    // Notifications and client responses have no JSON-RPC reply, even on HTTP failure.
+    if (!expectsReply) {
+      await res.body?.cancel();
+      return result;
+    }
+    if (!res.ok) {
+      const decoder = new TextDecoder();
+      let detail = '';
+      for await (const chunk of res.body ?? []) {
+        detail += decoder.decode(chunk, { stream: true });
+        if (detail.length >= 300) break;
+      }
+      return fail(request.id, -32000, `Remote MCP HTTP ${res.status}: ${(detail + decoder.decode()).slice(0, 300)}`);
+    }
+
+    for await (const data of responseMessages(res)) {
+      let message;
+      try {
+        message = JSON.parse(data);
+      } catch {
+        return fail(request.id, -32000, 'Invalid JSON from remote MCP server');
+      }
+      if (message?.jsonrpc !== '2.0') return fail(request.id, -32000, 'Invalid remote JSON-RPC message');
+      // Remove formatting newlines without reserializing large JSON numbers.
+      const line = data.replace(/[\r\n]/g, ' ');
+      if (typeof message.method === 'string') {
+        send(line);
+        continue;
+      }
+      if (message.id !== request.id || !('result' in message || 'error' in message)) {
+        return fail(request.id, -32000, 'Unexpected remote JSON-RPC response');
+      }
+      result.sessionId = res.headers.get('mcp-session-id') || sessionId;
+      if (request.method === 'initialize' && typeof message.result?.protocolVersion === 'string') {
+        result.protocolVersion = message.result.protocolVersion;
+      }
+      // Returning closes the iterator and cancels any remaining SSE body.
+      send(line);
+      return result;
+    }
+    return fail(request.id, -32000, 'Remote MCP server closed without a response');
+  } catch (err) {
+    if (!expectsReply) return result;
+    return fail(request.id, -32603, err instanceof Error ? err.message : String(err));
   }
-
-  const res = await fetchImpl(endpoint, {
-    method: 'POST',
-    headers,
-    body: rawLine,
-  });
-
-  const nextSessionId = res.headers.get('mcp-session-id') || sessionId;
-  const contentType = res.headers.get('content-type') || '';
-  const bodyText = await res.text();
-
-  if (!res.ok) {
-    let parsedId = null;
-    try {
-      parsedId = JSON.parse(rawLine)?.id ?? null;
-    } catch {}
-    return {
-      sessionId: nextSessionId,
-      messages: [
-        JSON.stringify({
-          jsonrpc: '2.0',
-          id: parsedId,
-          error: {
-            code: -32000,
-            message: `Remote MCP HTTP ${res.status}: ${bodyText.slice(0, 300)}`,
-          },
-        }),
-      ],
-    };
-  }
-
-  return {
-    sessionId: nextSessionId,
-    messages: extractJsonRpcMessages(bodyText, contentType),
-  };
 }
 
 function printHelp() {
@@ -477,33 +537,18 @@ async function runBridge(slug, { direct = false } = {}) {
   }
   const endpoint = resolveEndpoint(slug, { direct });
   let sessionId = null;
+  let protocolVersion;
 
   const rl = createInterface({ input: process.stdin, crlfDelay: Infinity });
   for await (const line of rl) {
     const trimmed = line.trim();
     if (!trimmed) continue;
-    try {
-      const result = await forwardJsonRpc(endpoint, token, trimmed, sessionId);
-      sessionId = result.sessionId;
-      for (const msg of result.messages) {
-        process.stdout.write(`${msg}\n`);
-      }
-    } catch (err) {
-      let parsedId = null;
-      try {
-        parsedId = JSON.parse(trimmed)?.id ?? null;
-      } catch {}
-      process.stdout.write(
-        `${JSON.stringify({
-          jsonrpc: '2.0',
-          id: parsedId,
-          error: {
-            code: -32603,
-            message: err instanceof Error ? err.message : String(err),
-          },
-        })}\n`,
-      );
-    }
+    const result = await forwardJsonRpc(endpoint, token, trimmed, sessionId, fetch, {
+      protocolVersion,
+      onMessage: (msg) => process.stdout.write(`${msg}\n`),
+    });
+    sessionId = result.sessionId;
+    protocolVersion = result.protocolVersion ?? protocolVersion;
   }
 }
 
@@ -532,7 +577,7 @@ async function main(argv = process.argv.slice(2)) {
   await runBridge(slug, { direct });
 }
 
-if (process.argv[1] && fileURLToPath(import.meta.url) === process.argv[1]) {
+if (import.meta.main ?? (process.argv[1] && fileURLToPath(import.meta.url) === realpathSync(process.argv[1]))) {
   main().catch((err) => {
     process.stderr.write(`${err instanceof Error ? err.message : String(err)}\n`);
     process.exit(1);

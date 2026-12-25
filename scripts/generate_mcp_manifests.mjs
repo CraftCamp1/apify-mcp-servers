@@ -6,8 +6,9 @@
  * Usage:
  *   node scripts/generate_mcp_manifests.mjs --out-dir dist/mcp-registry [--only slug1,slug2]
  */
-import { mkdirSync, rmSync, writeFileSync } from 'node:fs';
+import { existsSync, lstatSync, mkdirSync, readFileSync, realpathSync, rmSync, writeFileSync } from 'node:fs';
 import { join, resolve } from 'node:path';
+import { fileURLToPath } from 'node:url';
 
 export const SCHEMA_URL = 'https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json';
 export const REPO_URL = 'https://github.com/CraftCamp1/apify-mcp-servers';
@@ -160,13 +161,14 @@ function parseArgs(argv) {
     const arg = argv[i];
     if (arg === '--out-dir') {
       outDir = argv[++i];
-      if (!outDir) throw new Error('--out-dir requires a path');
+      if (!outDir || outDir.startsWith('--')) throw new Error('--out-dir requires a path');
     } else if (arg === '--only') {
       const raw = argv[++i] || '';
       only = raw
         .split(/[\s,]+/)
         .map((s) => s.trim())
         .filter(Boolean);
+      if (!only.length) throw new Error('--only requires at least one slug');
     } else if (arg === '--help' || arg === '-h') {
       console.log('Usage: node scripts/generate_mcp_manifests.mjs --out-dir <dir> [--only slug1,slug2]');
       process.exit(0);
@@ -187,8 +189,24 @@ function main() {
 
   const targets = only.length > 0 ? REGISTRY_SERVERS.filter((s) => only.includes(s.slug)) : REGISTRY_SERVERS;
   const resolvedOut = resolve(outDir);
-  rmSync(resolvedOut, { recursive: true, force: true });
   mkdirSync(resolvedOut, { recursive: true });
+  // Only replace files from the previous run, never the caller's entire directory.
+  const indexPath = join(resolvedOut, 'manifest-index.json');
+  if (lstatSync(indexPath, { throwIfNoEntry: false })?.isSymbolicLink()) {
+    throw new Error('Refusing to overwrite a linked manifest index');
+  }
+  const previous = existsSync(indexPath) ? JSON.parse(readFileSync(indexPath, 'utf8')) : [];
+  const generated = [];
+  for (const { slug } of REGISTRY_SERVERS) {
+    const dir = join(resolvedOut, slug);
+    if (lstatSync(dir, { throwIfNoEntry: false })?.isSymbolicLink()) {
+      throw new Error('Refusing to write through a symlink: ' + dir);
+    }
+    const file = join(dir, 'server.json');
+    if (previous.some((row) => row.slug === slug)) generated.push(file);
+    else if (existsSync(file)) throw new Error('Refusing to overwrite an untracked manifest: ' + file);
+  }
+  for (const file of generated) rmSync(file, { force: true });
 
   const index = [];
   for (const entry of targets) {
@@ -196,7 +214,7 @@ function main() {
     const dir = join(resolvedOut, entry.slug);
     mkdirSync(dir, { recursive: true });
     const filePath = join(dir, 'server.json');
-    writeFileSync(filePath, `${JSON.stringify(manifest, null, 2)}\n`, 'utf8');
+    writeFileSync(filePath, `${JSON.stringify(manifest, null, 2)}\n`, { flag: 'wx' });
     index.push({
       slug: entry.slug,
       name: manifest.name,
@@ -207,13 +225,18 @@ function main() {
     });
   }
 
-  writeFileSync(join(resolvedOut, 'manifest-index.json'), `${JSON.stringify(index, null, 2)}\n`, 'utf8');
+  writeFileSync(indexPath, `${JSON.stringify(index, null, 2)}\n`, 'utf8');
   console.log(`Generated ${index.length} MCP Registry server.json manifests in ${resolvedOut}`);
   for (const row of index) {
     console.log(`  ${row.name}@${row.version} (desc=${row.descLen}c) -> ${row.remote}`);
   }
 }
 
-if (import.meta.url === `file://${process.argv[1].replace(/\\/g, '/')}` || process.argv[1]?.endsWith('generate_mcp_manifests.mjs')) {
-  main();
+if (import.meta.main ?? (process.argv[1] && fileURLToPath(import.meta.url) === realpathSync(process.argv[1]))) {
+  try {
+    main();
+  } catch (err) {
+    console.error(err.message);
+    process.exitCode = 1;
+  }
 }
