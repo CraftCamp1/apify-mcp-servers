@@ -138,6 +138,8 @@ npm test
 - [docs/](docs/) – documentation site
 - [test/](test/) – automated regression checks
 
+See [CONTRIBUTING.md](CONTRIBUTING.md) for setup, test instructions, and what to include in a pull request.
+
 If something breaks, please [open an issue](https://github.com/CraftCamp1/apify-mcp-servers/issues) with the client, actor slug, expected result and a minimal reproduction. Do not include API tokens.
 
 ## Authentication & Billing
