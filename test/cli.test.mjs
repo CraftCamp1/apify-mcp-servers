@@ -52,6 +52,9 @@ test('resolveEndpoint returns OAuth proxy and direct Standby URLs', () => {
   assert.equal(SERVERS['extension-plugin-intel'].title, 'Chrome Web Store Scraper: Extensions, Firefox, VS Code & WP');
   assert.deepEqual(SERVERS['ats-career-jobs-mcp'].categories, ['JOBS', 'LEAD_GENERATION', 'DEVELOPER_TOOLS']);
   assert.throws(() => resolveEndpoint('does-not-exist'), /Unknown server/);
+  for (const slug of ['constructor', '__proto__', 'toString']) {
+    assert.throws(() => formatClientConfig('cursor', slug), /Unknown server/);
+  }
 });
 
 test('extractJsonRpcMessages parses JSON and SSE payloads', () => {
