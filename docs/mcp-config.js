@@ -233,7 +233,7 @@
     var freeBadge = document.createElement("div");
     freeBadge.className = "cfg-free-badge";
     freeBadge.innerHTML =
-      '<strong>$0 start &middot; $5/mo free Apify credits</strong> (no credit card required) &mdash; Pay-Per-Event on returned results only. <a href="https://apify.com/salmon_chaparral" target="_blank" rel="noopener">Open Apify Store &rarr;</a>';
+      '<strong>$0 start with $5/mo free Apify credits</strong> (no credit card required). Pay-Per-Event on returned results only. <a href="https://apify.com/salmon_chaparral" target="_blank" rel="noopener">Open Apify Store</a>';
 
     var endpointBar = document.createElement("div");
     endpointBar.className = "cfg-endpoint";
@@ -302,7 +302,7 @@
     function render() {
       var url = hostedMcpUrl(activeSlug);
       endpointBar.innerHTML =
-        '<span>Hosted MCP Endpoint (RUN mode &middot; OAuth 2.1 / Bearer):</span> <code>' + url + "</code>";
+        '<span>Hosted MCP endpoint (RUN mode, OAuth 2.1 or Bearer):</span> <code>' + url + "</code>";
       pathBadge.innerHTML = "Config file: <code>" + activeClient.path + "</code>";
       code.textContent = activeClient.build(activeSlug, url);
       if (activeClient.id === "cursor") {

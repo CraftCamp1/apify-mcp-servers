@@ -10,7 +10,7 @@
       actorId: "W564ZQxxanExzD14D",
       consoleUrl: "https://console.apify.com/actors/W564ZQxxanExzD14D/input",
       storeUrl: "https://apify.com/salmon_chaparral/seo-llms-auditor",
-      badge: "Verified Benchmark · 8.3s / 25 sites",
+      badge: "Verified: 8.3s / 25 sites",
       payload: {
         startUrls: ["https://supabase.com", "https://stripe.com", "https://figma.com"],
         maxPages: 5,
@@ -28,7 +28,7 @@
       actorId: "SrOg1wbukRC3KGGaz",
       consoleUrl: "https://console.apify.com/actors/SrOg1wbukRC3KGGaz/input",
       storeUrl: "https://apify.com/salmon_chaparral/prediction-markets-mcp",
-      badge: "Verified Benchmark · 2.0s / 120 markets",
+      badge: "Verified: 2.0s / 120 markets",
       payload: {
         mode: "markets",
         venues: ["polymarket", "kalshi"],
@@ -46,7 +46,7 @@
       actorId: "ueoAuiJgX2e8HRrfR",
       consoleUrl: "https://console.apify.com/actors/ueoAuiJgX2e8HRrfR/input",
       storeUrl: "https://apify.com/salmon_chaparral/domain-contact-tech-enricher",
-      badge: "Verified Benchmark · 4.0s / 10 domains",
+      badge: "Verified: 4.0s / 10 domains",
       payload: {
         domains: ["stripe.com", "linear.app", "supabase.com"],
         maxPagesPerDomain: 3,
@@ -219,7 +219,7 @@
     runLink.className = "btn btn-primary";
     runLink.target = "_blank";
     runLink.rel = "noopener";
-    runLink.textContent = "Try free on Apify ($5/mo credit) \u2192";
+    runLink.textContent = "Try free on Apify ($5/mo credit)";
 
     var storeLink = document.createElement("a");
     storeLink.className = "btn btn-secondary";
